@@ -151,6 +151,68 @@ datiert erst von 1375 und 1376*» (J S. 80); 1375 176 per weight mark. Pennies: 
 names only «*der Durchschnittsrechnung von 1372*» (mainly penny pieces) and the 1374 average price — yields, not
 parameters. Mark weight: J S. 64 «*für das 14. Jahrhundert ist die Größe der kölnischen Mark zu 233 g unbestritten*».
 
+**The 1373 rate under three readings of «lødig mark», checked against prices and coins; forecasts for the
+fineness-only mint-book entries (2026-11-30, curator question; all figures [C] on 233,856 g unless named).**
+Silver prices (mint book via Gr): 1365–1369 3 ℳ 8 ß – 3 ℳ 10 ß 10 ₰ per fine mark; 1374 4 ℳ 1 ß 3 ₰ (Gr S. 128).
+
+| Reading | lødig mark = | fine per ₰ | ₰ per fine mark | Witten (4 ₰) fine |
+|---|---|---|---|---|
+| A (Gr S. 128, mint language) | fine-silver mark | 0,40600 g | **3 ℳ** | 1,62400 g |
+| B | 14¼-lot (Lübeck-sign) mark | 0,36159 g | **3 ℳ 5 ß 10,7 ₰** | 1,44637 g |
+| C (J S. 86 «*Schrot*») | 576 pieces per weighed mark | rough 0,40600 g; fine by fineness | at 13¼ lot **3 ℳ 9 ß 11,5 ₰**; 8 lot 6 ℳ; 9 lot 5 ℳ 5 ß 4 ₰ | — |
+
+- A and B yield LESS than the silver price of 1365–1369 and far less than 1374: minting at a loss, unless the price
+  fell below 3 ℳ — the recess's aim, not achieved (1375 pennies at 4 ℳ 10 ß 1 ₰, Gr S. 129).
+- C with the old 13¼ lot (chronicle 1350 «576 / 13¼») gives 3 ℳ 9 ß 11,5 ₰ — the 1365 price level, and Jesse's working
+  average «*576 Pfennigen und ein Durchschnittsgewicht von 0,4 g*» till 1379 (J S. 75). Reading [C, hypothesis]: the
+  «old points» = 576 per mark at the old fineness; the 8- / 9-lot pennies are the deterioration the recess meant to
+  undo. Not stated by any source.
+
+*Forecast — Hohlpfennig 8 lot, 1367* (J S. 74 «*Vom Schrot dieser Pfennige wird leider nichts gesagt*»):
+
+| Basis | rough | per mark | fine | ₰ per fine mark |
+|---|---|---|---|---|
+| A | 0,81200 g | 288 | 0,40600 | 3 ℳ |
+| B | 0,72319 g | 323 | 0,36159 | 3 ℳ 5 ß 11 ₰ |
+| C / Wistedt hoard (c. 1350–1375; Lübeck 78 ex. avg 0,40 g, Hamburg 303 ex. 0,416, Lüneburg 141 ex. 0,392; J S. 75) | 0,406 / 0,40 g | 576 / 585 | 0,203 / 0,20 | 6 ℳ |
+| 1367 silver price + c. 10 % mint margin (as 1392: Pf 5-2-8 against silver 4-10) | c. 0,61 g | c. 385 | c. 0,30 | c. 4 ℳ |
+
+Contradictory: the hoard weight at 8 lot implies c. 65 % margin (implausible); the price route gives a weight not
+known for hollow pennies. Possibly the Wistedt pennies are older and finer. No reliable forecast for 1367.
+
+*Forecast — flat Viertelwitten 9 lot, 1373–1376:*
+
+| Basis | rough | per mark | fine |
+|---|---|---|---|
+| A | 0,72178 g | 324 | 0,40600 |
+| B | 0,64283 g | 364 | 0,36159 |
+| C | 0,40600 g | 576 | 0,22837 (5 ℳ 5 ß 4 ₰ per fine mark) |
+| **Gr 1375 penny yield 4 ℳ 10 ß 1 ₰ = 889 ₰** | **0,46765 g** | **500** | **0,26306** |
+| cf. 1353, 486 / 11 (J doubts) | 0,48119 g | 486 | 0,33081 |
+| cf. recess 1379, 516 / 9 | 0,45321 g | 516 | 0,25493 |
+
+Consistent: forecast **c. 0,45–0,47 g, 500–516 per mark, fine c. 0,25–0,26 g**, bracketed by two independent anchors
+(Gr 1375 yield, 1379 recess). A and B give a coin 1½ times heavier than any known Viertelwitten.
+
+*Our period-0 coins* (Lindahl 1955 / Numista):
+
+| Coin | fine | per ₰ | ₰ per fine mark |
+|---|---|---|---|
+| Witten 339 (1,27–1,29 × .779) | 0,98933–1,00491 | 0,247–0,251 | 4 ℳ 13 ß 7 ₰ – 4 ℳ 14 ß 10 ₰ |
+| Ribe Hvid (1,19 × .800) | 0,95200 | 0,238 | 5 ℳ 1 ß 11 ₰ |
+| Penning 340 (0,34 × .530) as 1 ₰ | 0,18020 | 0,180 | 6 ℳ 12 ß 2 ₰ |
+| Dreiling 427 (0,81–0,90 × .675–.759) | 0,54675–0,68310 | 0,182–0,228 | 5 ℳ 5 ß 7 ₰ – 6 ℳ 10 ß 11 ₰ |
+| cf. Witten 1375, 176 / 13 | 1,07959 | 0,270 | 4 ℳ 8 ß 3 ₰ |
+
+Witten-class coins (339, Hvid) carry 0,95–1,00 g fine: 8–12 % below the 1375 Witten, 31–41 % below readings A / B —
+unrelated to the 1373 rate (which does not cover Witten). Penning 340 (.530 ≈ 8½ lot) matches the 8–9-lot mint-book
+pennies in fineness but is lighter than the 0,45–0,47 g forecast; one specimen, wear vs. another standard not
+decidable from the data.
+
+**Conclusion [C].** A and B fit neither the silver prices nor the coin weights; C fits the hoard weights and Jesse's
+average. The 1373 rate most likely sets the piece count of the old good penny, not a fine content — computation, not a
+source statement. Only the 1373–1376 Viertelwitten admits a firm forecast (c. 0,46 g, c. 500 per mark).
+
 **The Witten before 1379.** Privilege of Ludwig the Bavarian 1340: Lübeck may strike «*eine größere Silbermünze
 im Werte bis zu 6 Hellern*» (J S. 78); first mentions 1347 (Lübeck) and 1348/49 (Wismar), and the finds give no
 earlier date than the 1340s (J S. 79) — against W's «from 1356» and B / M's «c. 1365», which are later anchors,
