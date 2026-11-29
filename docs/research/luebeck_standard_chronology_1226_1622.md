@@ -44,6 +44,14 @@ Units: Cologne mark 233,856 g = 16 lot = 64 quentin = 288 grän (18 grän per lo
 in ℳ» are recomputed here [C]; the sources' own figures are quoted beside them. «Mark Lübeck-sign silver» (lødig)
 = 14¼-lot (Gr S. 129: «Silber lübischen Zeichens … 14¼löthig»; «de marca was ghespiset mit VII quentinen»).
 
+> ⚠ Corrected 2026-11-30: the line above equated «Mark Lübeck-sign silver» with the **lødig** mark. Grautoff keeps
+> them apart. S. 128 (page image): in the mint book «*der Ausdruck lodighe Mark damals gleichbedeutend war mit Mark
+> feinen Silbers*» — lødig = FINE silver. He adds that only in mint language: «*in Verschreibungen hat die löthige
+> Mark als Geldrechnungssatz auch in dieser Zeit einen ganz anderen Werth*». S. 129: «*das lübeckische Silber oder
+> Silber lübeckischen Zeichens damals nur 14¼löthig war*» — the 14¼-lot mark is the «Lübeck-sign» silver, NOT the
+> lødig mark. So: lødig mark (mint book) = mark of fine silver; Lübeck-sign silver = 14¼ lot. Whether the lødig
+> mark of a recess or deed is the fine mark stays open (Grautoff's own warning).
+
 ## §2. The chronology (revised 2026-10-28 with Jesse 1928)
 
 **Jesse's tables are the backbone** (`jesse-1928`, Tabellen S. 209–213: I Pfennig, II Witten, III Sechslinge /
@@ -93,6 +101,55 @@ Witten exists before the 1379 recess; the series above rests on three kinds of r
 3. **Chronicle notices and Grautoff's readings** (1329/1339, 1334, 1346, c. 1350, 1353, 1364, c. 1370) — Gd's own
    warning: «*theils ohne Jahr, theils verfälscht*»; «*Eine urkundlich belegte Nachricht über den Münzfuss erhalten
    wir für Hamburg erst 1379*» (Gd S. 167).
+
+**The Rostock recess of 29 June 1373 — what it orders (2026-11-30, curator question; HR I 2 Nr. 63–64, S. 74–75,
+page image read).** Language: Middle Low German, the written language of the Hanse («*binnen twen jaren*» = «within
+two years»; *twen* is the dative of *twê*, «two»).
+- **Status — a draft ad referendum, not a final ordinance.** L (Lübeck) = «*korrigirter Entwurf*» (ed.); § 1 opens
+  «*rameden ener endracht van der münte uppe der van Lubeke unde Hamborch behagh*» — agreed subject to the consent of
+  Lübeck and Hamburg; Hamburg's envoys were absent (ed., from the Hamburg Kämmereirechnungen). Footnote b): «*§ 2–6
+  nur in L.*» S (Stralsund) carries the coin decisions as a separate record, Nr. 64, titled by the editor «*Massregeln,
+  welche die Städte zu ergreifen gedenken, um fremde Münzen von sich fern zu halten und den Preis des Silbers
+  herabzudrücken*»; parties there: Wismar, Rostock, Stralsund, Greifswald, Stettin; it ends «*Dit schal eyn jewelk to
+  sim rade bryngen, unde eyn antwarde tho scrivende*» — referred to the councils.
+- **Articles (L):** § 1 only the towns' own coin circulates in the nine towns; imitations and foreign coin banned
+  (not to be taken, paid out or brought in), fine 10 mark silver and the money forfeited. § 2 «*binnen twen jaren nene
+  penninghe en slóghe al dar umme, dat me dat sulver konde torügghe dringhen, alzo dat men des betern coop hebben
+  mochte*» — no pennies struck for two years, to push the silver price down. § 3 no silver exported for two years,
+  to Novgorod or anywhere. § 4 «*dat me na den twen jaren de munte uppe ere olden pünte brechte, unde na der olden
+  wonheid gude penninghe sloghe, alse de lodige mark uppe dre Lubesche mark, unde de Sundeschen uppe vôftehalve, unde
+  so vortan na bornisse*». § 5 only the council may burn (refine) silver.
+- **Parameters:** only the § 4 RATE (lødig mark → 3 ℳ lüb., 4½ ℳ sund.) — no piece count, no fineness, no weight;
+  J S. 86 «*Über die Feinheit des Silbers wurde nichts bestimmt*», reads the rate as «*vorgesehenen Schrot*» (576 per
+  mark) and limits it to hollow pennies. ⚠ § 4 is absent from S / Nr. 64 (which has §§ 1, 2, 3, 5): the rate rests
+  on the Lübeck draft alone.
+- **The two years** are in this text itself (§§ 2–4); the ban lapses by its own term (c. mid-1375). No later act
+  re-permitting striking is known (HR, J); J S. 87: until 1379 «*bindende Bestimmungen über den Münzfuß*» were still
+  lacking. The mint book records striking again in 1375 (Witten 176 / 13, Viertelwitten 9 lot), not at the 3 ℳ rate:
+  Gr S. 129, 1375 «*die Mark fein … in Pfennigen aber zu 4 ℳ 10 ß 1 ₰ vermünzt*».
+- **«Olden pünte» is not dated by the text** — it is defined by the rate itself. J S. 87 infers only «*eine vordem
+  eingetretene Verschlechterung*». [C] Which earlier level 3 ℳ matches depends on the reading: fine mark → 576 ₰ per
+  fine mark ≈ 1304/05–1325 (498 / 14 → 2 ℳ 15 ß 5 ₰); Jesse's Schrot reading → the 1350 chronicle «576 / 13¼». The
+  state just before the recess J tentatively finds in the undated Münzchronik note 53 ß = 636 ₰ from the 13-lot mark
+  («*nicht abzuweisen*»); [C] 636 × 16 / 13 = 782,8 ₰ ≈ 4 ℳ 1 ß 3 ₰ per fine mark = Grautoff's 1374 average price
+  (S. 128 «*Auch 1374 wurde die Mark fein schon wieder im Durchschnitte mit 4 ℳ 1 ß 3 ₰ bezahlt*») — a coincidence of
+  figures, the chronicle gives no date.
+- **Open:** the mint book records Viertelwitten 9 lot «aus diesem Jahre» 1373 (J S. 80) while § 2 bans pennies from
+  29 June 1373 — whether Lübeck ratified the ban, and in which part of 1373 the entry falls, is not known. Would be
+  settled by the Lübeck mint book itself (Liber monetalis, via Grautoff's full transcript) or a Lübeck council record.
+- **Not usable as a standard on the card:** at most a decree row «ban on striking pennies for two years from 29 June
+  1373», with the § 4 rate given as a plan attested only in the Lübeck draft. A Witten value cannot be derived from it
+  (J S. 86–87: Witten not covered; Witten and pennies were not struck to one standard, Gr S. 129).
+
+**Lübeck mint book 1365–1376 — what it gives, and the gap 1370–1374 (2026-11-30).** Witten: 1365 «*174 dn. debent
+ponderare 1 mr. lodich*» (J S. 80 refers it to the Witten: «*auf die Pfennige angewendet, wäre die Zahl
+unverständlich*»; whether 174 is per mark of alloy or per mark of fine silver is not stated — [C, hypothesis] per
+fine mark → 1,34400 g fine; 174 × 4 = 696 ₰ = 3 ℳ 10 ß, near the 1365 silver price 3 ℳ 8 ß); fineness 1366–1369;
+then «*Dabei ist es … in den Jahren 1368 und 1369, vielleicht auch länger, geblieben. Die nächste Eintragung darüber
+datiert erst von 1375 und 1376*» (J S. 80); 1375 176 per weight mark. Pennies: FINENESS ONLY — Hohlpfennig 8 lot
+(1367), flat Viertelwitten 9 lot (1373, 1375); no piece count for any penny. 1370–1372: no coin parameter; Gr S. 128
+names only «*der Durchschnittsrechnung von 1372*» (mainly penny pieces) and the 1374 average price — yields, not
+parameters. Mark weight: J S. 64 «*für das 14. Jahrhundert ist die Größe der kölnischen Mark zu 233 g unbestritten*».
 
 **The Witten before 1379.** Privilege of Ludwig the Bavarian 1340: Lübeck may strike «*eine größere Silbermünze
 im Werte bis zu 6 Hellern*» (J S. 78); first mentions 1347 (Lübeck) and 1348/49 (Wismar), and the finds give no
