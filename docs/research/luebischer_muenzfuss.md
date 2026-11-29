@@ -1915,8 +1915,10 @@ dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `
 ### §3.13b Datings of the period-0 coins by researcher — Flensborg Witten, Penning, Dreiling; Ribe Hvid (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
 All passages read in the corpus (Jesse pages checked by search hit; Lüb. UB, HR and Lindahl on page images earlier).
-Our data now: Flensborg Witten Jesse 339 «1350-1381», Witten Jesse 371 «1379», Penning (Viertelwitten) Jesse 340
-«1350-1381», Dreiling Jesse 427 «1392»; Ribe Hvid Galster 1 «1373-1381».
+Our data BEFORE 2026-11-29: Flensborg Witten Jesse 339 «1350-1381», Witten Jesse 371 «1379», Penning (Viertelwitten)
+Jesse 340 «1350-1381», Dreiling Jesse 427 «1392»; Ribe Hvid Galster 1 «1373-1381». Changed the same day — see
+§3.13b «Standardised table» and «Datings adopted» below (the «card and coin datings NOT changed» in the heading held
+until then).
 
 **Flensborg Witten** — two type groups: shield with leopards in arcs (Jesse 339) and nettle leaf (Jesse 371).
 
@@ -1981,6 +1983,85 @@ Our data now: Flensborg Witten Jesse 339 «1350-1381», Witten Jesse 371 «1379�
 
 **Open.** Galster NNÅ 1942 (Aarhus hoard), Galster 1947 «Ribe Mønt», Galster 1972 — not in the corpus, no online copy
 found (2026-11-29); each would give Galster's own later arguments.
+
+#### Standardised table with marks (2026-11-29, curator-reviewed in chat)
+
+Notation: `[a – b]` both bounds given; `~` = «circa»; `[? – b]` only an upper bound; `(a – ?]` «after a» (a itself
+excluded); `в межах [a – b]` = a frame the coin lies in, not a claim about start or end. Marks: ❌ most likely wrong
+(arguments exist the author did not know or weigh); ❌❓ probably too late, not refuted; ❓ weakened — neither refuted nor
+confirmed. A mark before the bracket = the whole period; a mark beside a year = only that bound. Superscripts → notes.
+
+| Researcher | Witten, shield (Jesse 339) | Witten, nettle leaf (Jesse 371) | Penning / ¼ Witten (Jesse 340) | Dreiling (Jesse 427) | Ribe Hvid (Galster 1, Jesse 692) |
+|---|---|---|---|---|---|
+| Hauberg 1886 | ❌[1388 – 1395]¹ | (1379 – 1386] | ❌[1388 – 1395]¹ (as «Topenning», 2 Pf) | [? – ~1400] | [❌❓1380 – 1390]² |
+| Jesse 1928 | [? – 1379] | (1379 – ?] | [? – 1379] | [❓1392 – ?]³ | [❌1392 – ?]⁴ |
+| Nöbbe 1930 | [? – 1379] | [1379 – 1387] | [? – 1379] | [~1392 – 1400] | — |
+| Galster 1936 | (❌1386 – ?]¹ | (1375 – ?] | (❌1386 – ?]¹ | [~1400] | (1375 – ?] |
+| Galster 1941 (via Ernst) | — | — | — | — | ❌❓[~1380]² |
+| Galster, NNÅ 1942 (via Ernst) | — | — | — | — | [? – 1381] |
+| Galster 1947 «Ribe Mønt» (via Ernst) | — | — | — | — | (1369 – 1396] |
+| Ernst 1948 | — | — | — | — | [1373 – ~1377] |
+| Lindahl 1955 | [❓~1350 – 1379/81]⁵ | (1379/81 – ?] | [❓~1350 – 1379/81]⁵ | (❓1392 – ?]³, possibly (~1382 – ?] | [1373/77 – 1396] |
+| Galster 1972 / Stefke | — | — | — | — | [~1379] |
+| Märcher 2018 | в межах [1350 – 1400]⁸ | в межах [1350 – 1400]⁸ | в межах [1350 – 1400]⁸ | в межах [1350 – 1400]⁸ | [~1376 – 1381]¹³ |
+| Numista | [❓1359 – 1378]⁵ | — | — | ❌[1400 – 1425]⁶ | — |
+| danskmoent (Galster 1) | — | — | — | — | ❌❓[~1380]² |
+| Our data before 2026-11-29 | [❓1350 – 1381]⁵ | [1379]⁷ | [❓1350 – 1381]⁵ | [❓1392]³ ⁷ | [1373 – 1381] |
+| **Compiled from the unmarked datings** | **[? – 1379/81]**, not before the 1340s⁹ | **[1379 – ~1387]**¹⁰ | **[? – 1379/81]**⁹ | **[? – ~1400]**, start between ~1382 and ~1392¹¹ | **[1373 – ~1380]**, end not after 1396¹² |
+
+Notes:
+1. Shield type (339, and 340 of the same series) dated after the nettle leaf — the whole late dating wrong. Its cross
+   with quatrefoil and no star matches Hanseatic Witten before 1379; the 1379 recess star is on the nettle-leaf type only
+   (Jesse S. 80, Nöbbe, Lindahl / NNÅ 1942). Hauberg knew the nettle type from one specimen; the Aarhus 1908 hoard
+   (57 ex. of 339) came after his work. Galster 1936's 340 is the leopard ¼ Witten of the same series → same mark.
+2. Ribe from 1380 / ~1380 — probably too late a start: no 1379 star on the coin; Ernst 1948 adds the council holding the
+   advocatio 1373–1377 and the leopard seal first used 1377. Hauberg's end 1390 is not refuted.
+3. Dreiling from 1392 — lower bound unproven: Lindahl n. 4 allows it «muligvis en halv snes år ældre», Lübeck and
+   Hamburg Dreilinge being named 1374 and 1382 (Jesse S. 91).
+4. Ribe 1392 as Margrete's coinage — start wrong: rests only on Hauberg's guess about the «40 Mark danske» of 1392
+   (Hauberg himself gave 1380–1390); against it — town legend with no ruler's name, no 1379 star, imitation of Lüneburg
+   Witten of the 1370s, Ernst's advocatio and seal arguments.
+5. Start ~1350 / 1359 — neither refuted nor confirmed: rests only on the Wittenborg 1359 entry («penninge», not Witten);
+   Lüb. UB IV Nr. 117 (1360, §3.13a) names «denarii argenti», no Witten either. The end 1379/81 (Numista 1378) is sound.
+6. Numista Dreiling [1400 – 1425] — whole period wrong: the coin is in the Kalby hoard, deposited c. 1400 (Hauberg);
+   Nöbbe «*senest … mellem 1392 og 1400*». Numista gives no basis.
+7. Our [1379] and [1392] — not wrong as years, but Lindahl's lower bounds «after 1379/81», «after 1392» written as a
+   single year: narrower than the source.
+8. Märcher «*i anden halvdel af 1300tallet*» (s. 368) — a frame, not a start/end claim; not used in the compilation.
+9. 339 / 340: end 1379/81 common to Jesse, Nöbbe, Lindahl. No unmarked dating gives a start; the floor comes from the
+   Lübeck Witten (named from 1347, §3.13a), so not before the 1340s. First mention of a Flensborg coin 1358/59, whether
+   Witten unknown.
+10. 371: start 1379 from the recess star (Hauberg, Jesse, Nöbbe, Lindahl); end 1386 (Hauberg) / 1387 (Nöbbe), others open.
+11. Dreiling: end c. 1400 from Hauberg (Kalby hoard), Nöbbe, Galster 1936; start between ~1382 (Lindahl's alternative)
+    and ~1392 (Nöbbe, «maaske allerede før»).
+12. Ribe: start 1373 from Ernst and Lindahl (Galster 1936 «after 1375» and Märcher compatible); end c. 1380 from Galster
+    NNÅ 1942 «før 1381», Galster 1972 / Stefke «um 1379», Märcher; «not after 1396» from Galster 1947 and Lindahl.
+13. Märcher s. 372: «*En datering af udmøntningen til ca. 1376-1381 synes på nuværende tidspunkt at være*» […] —
+    earlier written in chat as [~1375 – ~1380] from s. 368 / 371 «*formentlig i anden halvdel af 1370'erne*»; the
+    s. 372 wording is the precise one (correction 2026-11-29).
+
+**Why «1379/81» and not a sharp 1379.** The recess of 9 Feb 1379 bound only Lübeck, Hamburg and Wismar; Lüneburg
+(with, per Märcher, Rostock and Stralsund) joined in 1381 and struck the old type until then — Ernst: Lüneburg's old type
+«*senest ophørte, da Lüneburg tiltraadte Recessen af 6. April 1381*». Hence Jesse's «*vor 1379 bzw. 1381*» (S. 80),
+carried over by Lindahl as «1379/81». Flensborg was not a party: it imitated, so its switch to the star type cannot
+precede 1379 (no model before) but need not fall by 1381. No source gives Flensborg's year of change; Hauberg's and
+Nöbbe's 1379–1386/87 for the nettle type is inferred from imitation [C].
+
+#### Datings adopted (curator, 2026-11-29)
+
+Written to `data/v2/attributions/flensborg_medieval.yml` and `ribe_medieval.yml` (basis compiled, year tooltips list
+every non-empty dating with its argument and end with what the range is compiled from), re-flowed, commit `f126322`.
+
+| Coin | Before | Adopted | Compiled from |
+|---|---|---|---|
+| Flensborg Witten Jesse 339 | 1350–1381 | **1350–1381** (unchanged) | end 1379/81 Jesse, Nöbbe, Lindahl (upper variant 1381); start ~1350 kept from Lindahl as the floor (❓, note 5) |
+| Flensborg Witten Jesse 371 | 1379 | **1379–1387** | start 1379 recess star; end Nöbbe 1387 (Hauberg 1386) |
+| Flensborg Penning Jesse 340 | 1350–1381 | **1350–1381** (unchanged) | as 339 |
+| Flensborg Dreiling Jesse 427 | 1392 | **1382–1400** | start Lindahl n. 4 (c. 1382); end c. 1400 Nöbbe 1930, Hauberg 1886 (Kalby hoard), Galster 1936 |
+| Ribe Hvid Galster 1 | 1373–1381 | **1373–1380** | start 1373 Ernst 1948, Lindahl 1955; end c. 1380 Galster 1942, Galster 1972, Märcher 2018; Hauberg 1886 and Jesse 1928 left out |
+
+Open: the 1350 floor of 339 / 340 still rests only on the 1359 «penninge» entry (note 5) — a dated record naming
+Flensborg Witten, or Hasse IV / Mollwo 1901 (§3.13a), would settle it.
 
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
 
