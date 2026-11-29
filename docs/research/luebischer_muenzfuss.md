@@ -1882,11 +1882,34 @@ parameters: `luebeck_standard_chronology_1226_1622.md` §2a.
 ⚠ 1358 (Jesse S. 69) vs 1359 (Lindahl n. 1, Nöbbe, Galster): both rest on Wittenborg's ledger. Jesse's 1358 may come
 from Lüb. UB IV 117 (also cited by him for 1360). Not resolved.
 
+**Search of 2026-11-29 in the works harvested for this question** (by the session «Continue the instrument
+dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `hasse-shl-regesten-3`,
+`zfn-26-1908-h4` (Weinmeister), `zfn-27-1909-h3-4` (his Nachträge). **None gives the year of Flensborg's mint right.**
+- **Lüb. UB IV Nr. 117** (extracts from the Niederstadtbuch 1352–1368), S. 111, image read: 5 Apr 1360, Bertram Vorrad
+  received from Hermann Dene «*CC marcas in denariis argenti lubicensis et vlensborgensibus*» (a ransom). So the
+  1360 record names Lübeck and Flensborg silver pennies paid together in one sum of marks — it does NOT say «of the
+  same value» and does NOT say Witten; Nöbbe's «af samme Værd» and Nöbbe's / Jesse's «(Witten)» are readings. As
+  printed, «denarii argenti» may as well be pennies; this weakens the «Witten by 1360» point (reading 3 above) and
+  leaves Galster 1936's «Hulpenninge» possible. No 1358 entry found here.
+- **Dipl. Flensb. 1** (1200–1500): no grant or confirmation of a mint right; the only «muntmester» is «*mester Gherd,
+  muntmester to Nestwede*» (Lübeck, 27 May 1407, S. 160). Coin in the town's charters: 23 Jun 1340 payments «*mith
+  lodighem suluere Colniszer wight oder mith groten tornoysen oder mith enghelschen oder mith lubeschen penninghen*»
+  (S. 40 — no Flensborg coin named); 21 Sep 1409 «*jn sulken penningen, alsz jn Flenzeborch nu genge vnde geue sint*»
+  (S. 162); 9 Oct 1409 «*alsulker munte, alse nu bynnen Flenzeborgh genge vnde geue synt, ane hole penninge*» (S. 164).
+- **Hasse III** (1301–1340): no Flensborg grant. Holds the primary texts of the Lübeck–Hamburg treaty of 29 Nov 1304
+  (Nr. 90, S. 49: «*quadraginta solidi et decem et octo denarii vnam marcam ponderabunt*») and of Count Johann's grant
+  to Kiel, 10 Nov 1318 (Nr. 374, S. 202: «*dimisimus et dedimus monetam dictam munte perpetuis temporibus*») — the
+  pattern a Flensborg grant would follow, if one was made. Hasse IV (1341–1375), the volume that would hold it, is
+  not online.
+- **Weinmeister 1908**: about the Holstein-Schauenburg line; for the 13th c. he notes the 1293 lease of the Hamburg
+  mint, «*nec in alio loco denarios cudat aut faciat, quam nobiscum*» (S. 373) — Hamburg then the counts' only mint.
+  Nothing on Flensborg.
+
 **Open (each with what would settle it).**
 - Year of Flensborg's mint right — a grant or confirmation by the Holstein counts (Klaus, Henrik) or the duke; would be
-  settled by Hasse, *Schleswig-Holsteinische Regesten und Urkunden* III/IV, or by Hatz 1952 «Die Anfänge der
+  settled by Hasse IV (1341–1375, ed. Pauls 1924 — not online; Hasse III read, nothing) or by Hatz 1952 «Die Anfänge der
   Münzprägung in Holstein» and Weinmeister 1908 (ZfN) «Münzgeschichte der Grafschaft Holstein-Schauenburg» (not in the corpus).
-- 1358 vs 1359 and whether the 1360 «denarii argentei» are Witten — Mollwo 1901 (Wittenborg's ledger) and Lüb. UB IV 117.
+- 1358 vs 1359 — Mollwo 1901 (Wittenborg's ledger; UB Leipzig urn:nbn:de:bsz:15-0011-200958 behind a bot check, Google Books 1ivZAAAAMAAJ). Lüb. UB IV 117 read 2026-11-29 (above): no Witten, no «same value».
 - NNÅ 1942 s. 101 (Lindahl's n. 3 — the dating of the cross forms) — no copy found (already open in §3.13).
 
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
