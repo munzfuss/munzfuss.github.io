@@ -1912,6 +1912,76 @@ dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `
 - 1358 vs 1359 — Mollwo 1901 (Wittenborg's ledger; UB Leipzig urn:nbn:de:bsz:15-0011-200958 behind a bot check, Google Books 1ivZAAAAMAAJ). Lüb. UB IV 117 read 2026-11-29 (above): no Witten, no «same value».
 - NNÅ 1942 s. 101 (Lindahl's n. 3 — the dating of the cross forms) — no copy found (already open in §3.13).
 
+### §3.13b Datings of the period-0 coins by researcher — Flensborg Witten, Penning, Dreiling; Ribe Hvid (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
+
+All passages read in the corpus (Jesse pages checked by search hit; Lüb. UB, HR and Lindahl on page images earlier).
+Our data now: Flensborg Witten Jesse 339 «1350-1381», Witten Jesse 371 «1379», Penning (Viertelwitten) Jesse 340
+«1350-1381», Dreiling Jesse 427 «1392»; Ribe Hvid Galster 1 «1373-1381».
+
+**Flensborg Witten** — two type groups: shield with leopards in arcs (Jesse 339) and nettle leaf (Jesse 371).
+
+| Researcher | Dating | Argument |
+|---|---|---|
+| Hauberg 1886 s. 153–154 | **nettle leaf the oldest**, «*efterat de holstenske Grever Aar 1375 havde sat sig fast i Sønderjylland*», «*i en nær Tid*» after the common type of 1379; **shield type** (his Fig. 2) «*formentlig i Tiden 1388-1395*» | Holstein mark and legend; 1379 type; the shield type matches Lübeck after 1387 |
+| Nöbbe 1930 s. 2–3 | **shield** (Fig. 1) «*Før 1379*»; **nettle** (Fig. 3) 1379–1387, possibly only 1386 | comparison with Hanseatic types dated by the recesses; Fig. 3 = the 1379 «Stjernemønt»; 1386 = Gert VI's enfeoffment |
+| Galster 1936 (galkult) | 1359 = «*smaa, nu ukendte Hulpenninge*»; Witten «*efter 1375*» with the nettle leaf, after 1386 with the lions | 1375 counts in the duchy; 1386 enfeoffment |
+| Jesse 1928 | 339 before 1379 (cross with quatrefoil, the mark of Witten «*vor 1379 bzw. 1381*», S. 80); 371 after 1379 (recess star) | type of the cross |
+| Lindahl 1955 s. 74–75 | 339 «*ca. 1350 til reces 1379/81*»; 371 «*efter reces 1379/81*» | Wittenborg 1359 (n. 1); cross forms as Lübeck before / after 1379 (n. 3, NNÅ 1942 s. 101) |
+| Märcher 2018 s. 368 | Flensburg coins «*i anden halvdel af 1300tallet*» | general |
+| Numista 179715 | 1359–1378 | evidently from the 1359 note |
+
+**Flensborg Penning / Viertelwitten (Jesse 340).**
+
+| Researcher | Dating | Argument |
+|---|---|---|
+| Hauberg 1886 s. 154 | read as a **Topenning** (0,38 g), with the shield Witten 1388–1395 | type |
+| Nöbbe s. 2 | «*Penning eller 1/4 Witten*», «*Før 1379*» | type |
+| Jesse S. 80 | Viertelwitten of the same towns as the Witten before 1379 | type |
+| Lindahl s. 75 | «*ca. 1350 til reces 1379/81*» | with 339 |
+
+⚠ Denomination differs too: 2 Pf (Hauberg) vs 1 Pf (Nöbbe, Lindahl, our «1 Penning»).
+
+**Flensborg Dreiling (Jesse 427).**
+
+| Researcher | Dating | Argument |
+|---|---|---|
+| Hauberg 1886 s. 155–156 | «*samtidig med eller kun lidt yngre end*» the Lübeck Dreilinge before the 1403 Witten; first in the Kalby hoard c. 1400 | type; hoards |
+| Nöbbe s. 3–4 | like Lübeck's Dreilinge «*efter, maaske allerede før, 1392*»; «*senest … mellem 1392 og 1400*» | type; Nørretorv hoard |
+| Jesse S. 92 | «*Dem Muster der Städte folgen auch Flensburger Dreilinge*» — with the 1392 Dreilinge | type |
+| Galster 1936 | «*Henimod Aar 1400*» | — |
+| Lindahl s. 76 | «*efter reces 1392*»; n. 4 «*muligvis en halv snes år ældre*», nearer the Lübeck and Hamburg Dreilinge named 1374 and 1382 | source dates of the city Dreilinge |
+| Numista 241401 | 1400–1425 | — |
+
+**Ribe Hvid (Galster 1, Jesse 692).**
+
+| Researcher | Dating | Argument |
+|---|---|---|
+| Hauberg 1886 s. 157 | «*sandsynligvis … 1380—1390*» | likeness to a Lüneburg type of 1360–1378; oldest hoard (Basnæs) late 14th c.; perhaps behind the «40 Mark danske» of 1392 |
+| Jesse 1928 S. 99 | **1392**, as Margrete's coinage: «*zuerst 1392 in Ribe [692], dann 1396 … in Nestved*» | n. 382 → Hauberg 1886 S. 156 ff. |
+| Galster 1936 | «*kort efter Valdemar Atterdags Død*» (after 1375) | Ribe acquired or took the right |
+| Galster 1941 / NNÅ 1942 (via Ernst) | «ca. 1380» / «før 1381» | — |
+| Galster 1947 «Ribe Mønt» s. 605–606 (via Ernst) | after the 1369 ban; stopped before 1396 | Margrete's 1396 measures |
+| Ernst NNÅ 1948 s. 9–15 (danskmoent ribeaxe1) | **1373 or shortly after, to 1377** | Ribe back to the crown 1373, the council holds the advocatio to c. 1377; town seal with the leopard first used 1377; before the 1379 star Witten, which Ribe would otherwise have copied; German hoards (Hagenow, Rüst, Zarnechow) |
+| Lindahl 1955 s. 76 | «*1373/77—96*» | after Ernst (n. 5) |
+| Galster 1972 S. 17 f., 47 Nr. 1 (via Stefke) | «um 1379» | — |
+| Stefke (danskmoent artikler/stefke, n. 4) | «*um 1379*», but «*nicht für den numismatischen Beleg eines städtischen Münzrechts*» | against Hauberg 1886 s. 157 «dem die gesamte neuere Literatur folgt» |
+| Märcher 2018 s. 368, 371 | «*formentlig i anden halvdel af 1370'erne*», prompted by Flensburg | reverse copies North German Witten of the 1370s, «*i særdeleshed de lüneburgske*» |
+| danskmoent m1g1 (Galster 1) | «ca. 1380» | — |
+
+**Reading [C, «можна вважати»].**
+- Flensborg Witten: two orders. Hauberg 1886 / Galster 1936 put the nettle-leaf type first (after 1375); Nöbbe, Jesse,
+  Lindahl put the shield type first (before 1379), Lindahl from «ca. 1350». The later school rests on comparing cross
+  types with dated Hanseatic coins; the earlier on the Holstein mark and the counts' entry in 1375. The 1360 record
+  (Lüb. UB IV 117, §3.13a) names Flensborg «denarii argenti» but not Witten, so it decides neither way.
+- Dreiling: mostly 1392–1400; Lindahl allows the 1380s.
+- Ribe: 1373–1392. The newer literature (Ernst, Lindahl, Galster 1972, Märcher, Stefke) agrees on the 1370s before
+  1379; Hauberg and Jesse date later (1380–1392).
+- Correction to the chat summary of 2026-11-29: Jesse's Ribe 1392 is S. 99 and the Flensburg Dreilinge S. 92 (written
+  there as S. 101 / 102).
+
+**Open.** Galster NNÅ 1942 (Aarhus hoard), Galster 1947 «Ribe Mønt», Galster 1972 — not in the corpus, no online copy
+found (2026-11-29); each would give Galster's own later arguments.
+
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
 
 **Circulation — c. 1330 to c. 1580 (both approximate).**
