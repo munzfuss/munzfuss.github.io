@@ -2045,8 +2045,10 @@ summary.fuss-summary:hover .fs-toggle { filter: brightness(1.08); }
   line-height: 1.55;
   color: var(--text-secondary);
   margin: 6px 0 10px 12px;
-  font-style: italic;
 }
+/* Period text is upright; only direct quotes (<i>/<em>) are italic, as in
+   .fuss-hintergrund (curator 2026-11-29). */
+.phd i, .phd em { font-style: italic; color: var(--text-muted); }
 [data-theme="v1"] .phd { color: var(--text-secondary); }
 
 .phc {
