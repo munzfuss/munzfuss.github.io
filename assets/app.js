@@ -580,8 +580,24 @@
     setTipText(p, text, trigger);
     p.style.visibility = "hidden";
     p.style.opacity = "0";
-    // First measure with content laid out
+    // Adaptive width (curator 2026-11-29): a long text widens the box
+    // instead of growing it past the screen height. Start from the CSS
+    // 320 px; beyond ~400 characters, or when the box is taller than the
+    // room above / below the trigger, widen step by step — never wider
+    // than the viewport minus a 4 px gutter on each side.
     var rect = trigger.getBoundingClientRect();
+    var vw = document.documentElement.clientWidth;
+    var vh = document.documentElement.clientHeight;
+    var cap = Math.max(160, vw - 8);
+    var room = Math.max(rect.top, vh - rect.bottom) - 12;
+    var len = (p.textContent || "").length;
+    var w = Math.min(320, cap);
+    if (len > 400) w = Math.min(cap, Math.round(320 * Math.sqrt(len / 400)));
+    p.style.maxWidth = w + "px";
+    while (p.offsetHeight > room && w < cap) {
+      w = Math.min(cap, Math.round(w * 1.25));
+      p.style.maxWidth = w + "px";
+    }
     var tw = p.offsetWidth;
     var th = p.offsetHeight;
     var pad = 4;  // gap between trigger and tooltip
@@ -590,8 +606,9 @@
     var left = rect.left + rect.width / 2 - tw / 2;
     // Flip below if there's not enough room above
     if (top < 4) top = rect.bottom + pad;
+    // Still taller than the room below even at full width: pin to the top.
+    if (top + th > vh - 4) top = Math.max(4, vh - th - 4);
     // Clamp horizontally to viewport
-    var vw = document.documentElement.clientWidth;
     if (left < 4) left = 4;
     if (left + tw > vw - 4) left = vw - tw - 4;
     p.style.top = top + "px";
