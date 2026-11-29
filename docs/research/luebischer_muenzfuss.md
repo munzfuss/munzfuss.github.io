@@ -1833,6 +1833,62 @@ Overensstemmelse med det tilvante lybske Myntsystem og efter Overenskomst med de
 1396–1403). The card has no founding paragraph yet (its text is the units block only) — this goes in when it is
 written (plan 3.5 / 7.2). No pool key made yet.
 
+### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
+
+**Curator decision 2026-11-29:** record the analysis; the card (period 0 from 1350) and the coins' datings stay as
+they are.
+
+**Lübeck Witten — start.**
+
+| Evidence | Date | Source |
+|---|---|---|
+| Privilege of Ludwig the Bavarian: «*eine größere Silbermünze im Werte bis zu 6 Hellern*» | 1340 | Jesse 1928 S. 78 |
+| «*Hansestæderne omtrent 1345*» began the Witten | c. 1345 | Nöbbe 1930 s. 1 |
+| first mentions Lübeck 1347, Wismar 1348/49; «*Auch die Funde gestatten keine frühere Ansetzung als die 40er Jahre*»; Jesse: «*sehr wahrscheinlich, daß die Wittenprägung zuerst auf Grund der Privilegien von 1339/40 in Lübeck erfolgt ist*» | 1347–1349 | Jesse S. 79 |
+
+The later dates are not the start: Dummler «frühestens seit 1356» (via Wikipedia DE, unexplained); Bobzin «1365
+beginnt Lübeck mit der Wittenprägung» and Märcher «omkring 1365» = the start of the surviving mint book
+(1365–1376, Jesse S. 166). Gaedechens' 1334 is rejected by Jesse (the «quadrantes» are ¼-Pfennige). Pre-1379
+parameters: `luebeck_standard_chronology_1226_1622.md` §2a.
+
+**Flensborg — the evidence, oldest first.**
+
+| Evidence | Date | Source |
+|---|---|---|
+| Schleswig mint stops; later, «*paa et ukjendt Tidspunkt*», coinage resumes at Flensborg, the town's own | c. 1336 → ? | Hauberg 1886 s. 152 |
+| After the Holstein counts became lords of South Jutland (1326), «*oprettedes vistnok i Midten af det 14de Aarhundrede … et Myntsted i Flensborg*», the coin «*Stadens egen, mod en Afgift af Udmyntningen til Kongen*» | «vistnok» mid-14th c. | Hauberg 1884 s. 244–245 |
+| mint right from the Holstein counts — «*uden at vi dog har nogen Efterretning om, naar det er sket*» | ? | Nöbbe 1930 s. 2 |
+| Flensburg coins «*1358 zuerst urkundlich*» (n. 244: Lüb. UB IV 117; Wittenborgs Handlungsbuch 297; Aarb. 1884 S. 245, 1886 S. 152 ff.) | 1358 | Jesse S. 69 |
+| Wittenborg's ledger: «*penninge van der Wismer unde Flensborch*» (after Jesse, Quellenkunde 1924 S. 262 Nr. 380) — the basis Lindahl gives for «ca. 1350» | 1359 | Lindahl 1955 s. 74 n. 1 |
+| «*Lybækker og Flensborger denarii argentei (Witten) betegnes 1360 som af samme Værd*» — «(Witten)» is Nöbbe's / Jesse's gloss of «denarii argentei» | 1360 | Nöbbe s. 2; Jesse S. 86 |
+| Lübeck: Flensburg and Kiel money «minderwertig» (Dec 1367), banned (Mar 1369) | 1367–1369 | Jesse S. 86; HR I 1 489 |
+| Galster: «*Flensborgsk Mønt nævnes allerede 1359; det har været smaa, nu ukendte Hulpenninge; efter 1375 lader Byen slaa ‹holstensk Mønt› … Det er Witten og 1/4 Witten*» | 1359 hollow pennies; Witten after 1375 | Galster 1936 «Danmarks Mønter» (`galster-1936-danmarks-moenter`, galkult) |
+| Hauberg 1886: whether two-sided coin or only bracteates were struck in South Jutland and Holstein at that time «*lader sig ikke paavise*» | — | Hauberg 1886 s. 152–153 |
+| Lindahl dates the Flensborg Witten (Jesse 339) and Viertelwitten (Jesse 340) «ca. 1350 til reces 1379/81»; the cross form follows the Lübeck types «*før og efter recessen 1379*» (n. 3, citing NNÅ 1942 s. 101) | c. 1350 | Lindahl s. 73–74 |
+| Nöbbe: the Flensborg Witten type Fig. 1 «*Før 1379*» — dated by the Hanseatic type, no start year | before 1379 | Nöbbe s. 2 |
+| web, not read: Numista 179715 (Flensburg Witten «1359–1378»); KMM 254987 (Løgumkloster find, «1350–1379»); lex.dk «slesvig-holstensk møntvæsen»: «*I Holsten fandt udmøntning først sted i sidste del af 1300-tallet*» | — | leads only |
+
+**Reading [C, «можна вважати»].**
+1. Earliest possible date: the 1340s (Lübeck's Witten exists) — and only once Flensborg holds a mint right, whose date
+   no source gives. Hauberg 1884's «vistnok i Midten af det 14de Aarhundrede» is the nearest thing to a date for the
+   mint, and it is hedged.
+2. First documentary trace of Flensborg coin: 1358 (Jesse) / 1359 (Wittenborg, «penninge», not named Witten).
+3. Witten explicitly: 1360 — if «denarii argentei» is read as Witten (Jesse, Nöbbe).
+4. Two schools: Galster 1936 — 1359 = hollow pennies, Witten only after 1375; Lindahl 1955 (Hauberg's revision) and
+   Jesse / Nöbbe — Witten type before 1379, Lindahl «ca. 1350». Lindahl's «ca. 1350» is the 1359 note rounded, in
+   line with Hauberg 1884's «mid-14th century» mint.
+5. So «1350» does not contradict the sources but is not attested; documented: 1358–1360.
+
+⚠ 1358 (Jesse S. 69) vs 1359 (Lindahl n. 1, Nöbbe, Galster): both rest on Wittenborg's ledger. Jesse's 1358 may come
+from Lüb. UB IV 117 (also cited by him for 1360). Not resolved.
+
+**Open (each with what would settle it).**
+- Year of Flensborg's mint right — a grant or confirmation by the Holstein counts (Klaus, Henrik) or the duke; would be
+  settled by Hasse, *Schleswig-Holsteinische Regesten und Urkunden* III/IV, or by Hatz 1952 «Die Anfänge der
+  Münzprägung in Holstein» and Weinmeister 1908 (ZfN) «Münzgeschichte der Grafschaft Holstein-Schauenburg» (not in the corpus).
+- 1358 vs 1359 and whether the 1360 «denarii argentei» are Witten — Mollwo 1901 (Wittenborg's ledger) and Lüb. UB IV 117.
+- NNÅ 1942 s. 101 (Lindahl's n. 3 — the dating of the cross forms) — no copy found (already open in §3.13).
+
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
 
 **Circulation — c. 1330 to c. 1580 (both approximate).**
