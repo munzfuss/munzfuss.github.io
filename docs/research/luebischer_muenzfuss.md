@@ -1909,7 +1909,7 @@ dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `
 - Year of Flensborg's mint right — a grant or confirmation by the Holstein counts (Klaus, Henrik) or the duke; would be
   settled by Hasse IV (1341–1375, ed. Pauls 1924 — not online; Hasse III read, nothing) or by Hatz 1952 «Die Anfänge der
   Münzprägung in Holstein» and Weinmeister 1908 (ZfN) «Münzgeschichte der Grafschaft Holstein-Schauenburg» (not in the corpus).
-- 1358 vs 1359 — Mollwo 1901 (Wittenborg's ledger; UB Leipzig urn:nbn:de:bsz:15-0011-200958 behind a bot check, Google Books 1ivZAAAAMAAJ). Lüb. UB IV 117 read 2026-11-29 (above): no Witten, no «same value».
+- 1358 vs 1359 — Mollwo 1901 (Wittenborg's ledger; UB Leipzig urn:nbn:de:bsz:15-0011-200958 behind a bot check, Google Books 1ivZAAAAMAAJ). Tried 2026-11-29 in the curator's Chrome: UB Leipzig (digital.ub.uni-leipzig.de/object/viewid/0000010092) returns an error page (also no answer to curl); HathiTrust «Limited (search only)»; Google Books (no preview) finds «Flensborch» on **S. 45 and S. 94** — S. 45 matches Nöbbe's «S. 45. II. 297», so «297» is evidently an entry number (section II), not a page; the entry text and its year still unread. Lüb. UB IV 117 read 2026-11-29 (above): no Witten, no «same value».
 - NNÅ 1942 s. 101 (Lindahl's n. 3 — the dating of the cross forms) — no copy found (already open in §3.13).
 
 ### §3.13b Datings of the period-0 coins by researcher — Flensborg Witten, Penning, Dreiling; Ribe Hvid (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
