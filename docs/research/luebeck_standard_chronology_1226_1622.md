@@ -5,6 +5,12 @@
 > system from c. 1350 to c. 1600, because Denmark built its silver on it (`luebischer_muenzfuss.md`;
 > `wendischer_muenzverein_c1400.md` holds the c. 1400 detail and is superseded by this file for the series).
 
+> **2026-11-29 (curator question «by what standard were Witten / pennies struck before the 1379 recess?»):**
+> §2a extended — the 1373 recess read in the original (HR I 2 Nr. 63 § 4, S. 74: a fine-mark rate, no piece
+> count), Gaedechens' pre-1379 series with his own warning, the 1364 notice, the Witten's start (privilege 1340,
+> first mentions 1347 / 1348–49), the physical weights of the oldest Witten; §2a-bis answers the question; §4's
+> 1379 row now carries Jesse's own notes 327 / 328 and the arithmetic of the 1384 assay under both readings.
+
 ## §0. Scope
 
 **Settles:** the chronology of the Lübeck / Wendish silver standard — instrument, members, coin formula,
@@ -57,17 +63,47 @@ carried out (Jesse). A row marked «plan» did not govern any coinage.
 | 1304/05 | Pfennig 498 / 14 | 0,469 / 0,41 | 2-15-5 | treaty Lübeck–Hamburg (B; HUB II 62) |
 | 1323 / 1325 | Hohlpfennig 498 / 14 (1324: 508 / 14, uncertain) | 0,469 / 0,41 | 2-15-5 (silver 2 ℳ 15 ß) | Grautoff; Chronik |
 | (1329) | Pfennig 532 / 14; Blaffert (2 Pf) 266 / 14 | 0,44 / 0,385 | 3-2-8 | Grautoff (uncertain) |
+| 1334 (Gd) | «Pfennige zu 14 Loth fein, 42 Schillinge 8 Pfennige auf die Mark löthig» (= 512 per lødig mark) struck «von den Seestädten» | — | Gd «3 ℳ … ß 9 ₰» (OCR garbled) | Gd S. 167 (after Schlesw.-Holst.-Lauenb. Urkundensamml. S. 484 No. XII); Gd dates the first Witten here — J S. 79 rejects that: the «quadrantes» of 1334 / 1336 are ¼-Pfennige |
 | 1346 | Hohlpfennig | — | 3-9-8 (profit 44 ₰) | Grautoff |
 | 1350 | Pfennig 576 / 13¼ | 0,405 / 0,335 | 3-9-11 (silver 3 ℳ 2 ß) | Chronik |
 | 1353 | Viertelwitten (1 Pf) 486 / 11 | 0,48 / 0,33 | 3-10-11 | Lübeck notice (J: «falls … richtig») |
+| (1364) | Pfennig 408 / 9 | — | Gd 3-12-5 | Grautoff / Gd S. 168; J S. 74: «Sehr unwahrscheinlich» — not a governing value |
 | 1365 | Witten «174 dn. debent ponderare 1 mr. lodich» (J S. 80); silver 3 ℳ 8 ß | — | 3 ℳ 8 ß 1½ ₰ (profit 18 ₰) | Lübeckisches Münzbuch |
 | c. 1365–1370 | Schilling 57 / 15 | 4,10 / 3,84 | 3-12-9 | Chronik and Lüb. UB III 529 |
 | 1366–1369 | Witten 15 → 14¼ lot (Münzbuch); silver 3 ℳ 9 ß – 3 ℳ 10 ß 10 ₰ | — | — | Münzbuch |
 | 1367 | Pfennig 8-lot | — | — | Münzbuch |
-| 1373 | Pfennig 576 (rough 0,405 g), fineness not given | 0,405 / — | — | J Tab. I |
+| **1373** | **Recess Rostock, 29 Jun 1373** (8 towns: Lübeck, Hamburg, Rostock, Stralsund, Wismar, Greifswald, Stettin, Anklam, Demmin — the editor’s «erste uns erhaltene Münzrecess der wendischen Städte»): two years without striking, then «*de munte uppe ere olden pünte brechte, unde na der olden wonheid gude penninghe sloghe, alse de lodige mark uppe dre Lubesche mark, unde de Sundeschen uppe vôftehalve*» (HR I 2 Nr. 63 § 4, S. 74, image read 2026-11-29). A RATE — the lødig mark struck into 3 ℳ lüb. (= 576 ₰), the sundish into 4½ ℳ — no piece count, no fineness, pennies only (J S. 86–87: «Um die Wittenprägung hat es sich offenbar 1373 noch nicht gehandelt»). J Tab. I turns it into «Pfennig 576» | 0,405 / — (J) | 3 ℳ per lødig mark (text) | **R** + J Tab. I |
 | 1376 | Witten 13-lot (Lübeck), count not given | — | — | J Tab. II n. 1 |
 | 1372 / 1374 / 1376 | average reckonings (Gr S. 128–130) | — | Gr 4-2-4; 4-1-3*; 4-2-6* | Münzbuch |
 | **1375** | **Witten 176 / 13** («3¾ mr. 2 ß 2 Witten» per mark, J S. 80); Viertelwitten 9-lot | 1,328 / 1,079 | **4 ℳ 8 ß** (Gr: in Schillingen 4-3, Pfennige 4-10-1) | Münzbuch |
+
+**What governed striking before 1379 (2026-11-29, curator question).** No inter-town numerical rule for the
+Witten exists before the 1379 recess; the series above rests on three kinds of record:
+1. **Treaties for the penny only:** Lübeck–Hamburg 1255 and 1304/05 (498 / 14, still in 1325 at the sale of the
+   Hamburg mint, «*quadraginta solidos et sedecim aut octo decem denarios in pondere*», J S. 70); the 1373 recess
+   (a rate of 3 ℳ per lødig mark, above). J S. 74: from 1325 the sources «*fließen … spärlicher*» and are «*nicht
+   so einwandfrei beglaubigt wie die Urkunden von 1255—1325*»; his working average «*für die Zeit bis 1379 eine
+   Ausprägung der Mark zu 576 Pfennigen und ein Durchschnittsgewicht von 0,4 g*» (J S. 75).
+2. **Lübeck's own mint book (Liber monetalis / Münzbuch), 1365–1376,** known through Grautoff and Jesse — the
+   Witten's fineness year by year (15 → 14¾ → 14¼ → 13 lot) and, for 1375, 176 per weighed mark (J S. 79–80).
+   These are mint records, not an agreed standard; Jesse calls 1350s–early 1370s «*eine Zeit der Schwankungen im
+   Münzfuß*» (J S. 74).
+3. **Chronicle notices and Grautoff's readings** (1329/1339, 1334, 1346, c. 1350, 1353, 1364, c. 1370) — Gd's own
+   warning: «*theils ohne Jahr, theils verfälscht*»; «*Eine urkundlich belegte Nachricht über den Münzfuss erhalten
+   wir für Hamburg erst 1379*» (Gd S. 167).
+
+**The Witten before 1379.** Privilege of Ludwig the Bavarian 1340: Lübeck may strike «*eine größere Silbermünze
+im Werte bis zu 6 Hellern*» (J S. 78); first mentions 1347 (Lübeck) and 1348/49 (Wismar), and the finds give no
+earlier date than the 1340s (J S. 79) — against W's «from 1356» and B / M's «c. 1365», which are later anchors,
+not the start. Physical evidence (J S. 79, Lelkendorf hoard): average weights Hamburg 1,28 g (23 pieces), Lüneburg
+1,28 (27), Lübeck 1,31, Wismar 1,26 (77), Rostock 1,25, Stralsund 1,27 (180); «*Als Feingehalt darf wohl durchweg
+ein Korn von 13—14 Lot angenommen werden*». The Holstein and Mecklenburg mints, Flensburg among them, struck Witten
+«*nach gleichem Typ*» and «*erreichten ähnliche Gewichte*» (J S. 79).
+
+**For the Lybsk Møntfod card, period 0 (1350–1392)** [C, «можна вважати»]: the coins of Flensborg and Ribe were
+struck to the Lübeck practice of the moment, which before 1379 is attested only through Lübeck's mint book
+(Witten) and the penny treaties / the 1373 rate; the first numerical inter-town Witten rule falls inside the
+period, in 1379.
 
 ### 2b. The Wendish union (1379–1572)
 
@@ -249,7 +285,7 @@ fine), between 1392 (penny 0,254 g) and 1403 (0,952 g). Hans' Skilling of c. 149
 
 | Point | Resolution |
 |---|---|
-| 1379: 152 / 12-lot (HR reading, Grautoff) vs 176 / 13½ | **Jesse: 176 / 13½** (J S. 80, S. 194 n. 332 — Münzbuch 1375 «3¾ mr. 2 ß 2 Witten», the 152 reading «kommt zu falschen Ergebnissen»); a 1379 Witten assayed 798 ‰ ≈ 12¾ lot (J S. 88). The HR text as printed («3 mark unde 32 penninghe», ed. «Lies: 13?») stays quoted ⚠ |
+| 1379: 152 / 12-lot (HR reading, Grautoff) vs 176 / 13½ | **Jesse: 176 / 13½** (J S. 80, S. 194 n. 332 — Münzbuch 1375 «3¾ mr. 2 ß 2 Witten», the 152 reading «kommt zu falschen Ergebnissen»); a 1379 Witten assayed 798 ‰ ≈ 12¾ lot (J S. 88). The HR text as printed («3 mark unde 32 penninghe», ed. «Lies: 13?») stays quoted ⚠. **Added 2026-11-29 (J endnotes read):** n. 327 — «*Die bisher allgemein angenommene Ausschrotung zu 152 Witten aus der Mark, indem man in den ‹32 penninghen› des Rezesses einzelne Pfennige sah, habe ich in Berl. Mbl. 1925 S. 315 ff. berichtigt*»; Grote III S. 217 and IV S. 249 n. 10 already had 176. So the dispute is how «32 penninghe» is read: 32 Witten (3 ℳ = 144 Witten + 32 = 176) or 32 single pennies (608 ₰ / 4 = 152). n. 328 — fineness: «16 Lot Silber ‹lubeschen tekens› + 3 Lot Kupfer» read by Grautoff S. 131 as 12-lot (Lübeck silver 14¼-lot), by Grote III S. 217 as 13 9/19 (Lübeck silver 16-lot); Jesse follows Grote, «*nicht ganz 13½ Lot*», «*virtuelle Feingehalt … 842,1, der heutige Befund 798 Tausendteile*». The 1384 assay (178–180 Witten per «marca puri argenti») does not decide alone [C]: read as the mark of Lübeck-sign silver (= 19 lot rough, the HR editor) it equals 152 × 19/16 = 180,5; read as the rough mark (J S. 89) it is 176 slightly overshot; J n. 334 adds «*Eigentlich 44½ Wurf, aber das Gewicht von 2 Witten ging beim Weißsieden verloren*». What decides for Jesse [C]: the weights — 176–180 per mark give 1,30–1,33 g, the Lelkendorf averages are 1,25–1,31 g (J S. 79), while 152 would give 1,54 g; and the 1387 Lüneburg–Hamburg agreement on «45 Wurf = 180 Stück» (J S. 89). Recomputed [C]: 176 / 13 9/19 → 1,32873 g rough, 1,11893 g fine; 152 / 12 → 1,53853 / 1,15389 g. |
 | 1381 members | resolved: Lüneburg, Rostock, Stralsund (Gr S. 130; J) |
 | 1410: 49 / 50 Wurf | resolved: the Dec 1410 recess was probably only a draft (J S. 96); J table 200 / 12 |
 | 1422 Hohlpfennig 780 vs 684 | resolved: 684 (Techen 1903 corrects HR's «4 ℳ + 1 ß», J n. 376) |

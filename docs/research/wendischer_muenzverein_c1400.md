@@ -42,7 +42,7 @@ reckon in «Lubycenses», «lybske», «Lubeske» pennies and marks (Hauberg 188
 
 | Short | Work | Locator / form | Notes |
 |---|---|---|---|
-| J | Jesse, W., *Der wendische Münzverein* (Lübeck 1928) | only S. 99–104 cached (`scripts/cache/danskmoent/jesse_1927/`, danskmoent PDF via Wayback) | the standard work; most recess texts are in it. **Not read beyond S. 99–104** — the main gap of this dossier |
+| J | Jesse, W., *Der wendische Münzverein* (Lübeck 1928) | S. 99–104 read here first (`scripts/cache/danskmoent/jesse_1927/`); the whole book cached since 2026-10-28 as `hanse/jesse_1928/`, corpus `jesse-1928` | the standard work; most recess texts are in it. Read in full for the series in `luebeck_standard_chronology_1226_1622.md`, which supersedes this file for the parameters |
 | M | Märcher, M., *Fra denar til daler* (2018) | `danskmoent/hans_1481_1513/denar_til_daler_2018.extract.txt`, book pages | secondary, Danish view; parameters at s. 345, 368 |
 | B | Bobzin, H., «Lübisches Münzsystem» (hagen-bobzin.de/hobby/muenzverein_wendisch.html) | web page, no pagination | secondary, compiled from Jesse 1928, Stefke 2002, Witthöft 1989; gives recess figures |
 | Hb | Hauberg, P., *Danmarks Myntvæsen 1377–1481* (1886) | s. 136 n. 2, s. 141 | deeds 1380–1410; the Danish denomination set |
@@ -102,9 +102,14 @@ Blafferte, Dreilinge, Wittenpfennige, Sechslinge og Schillinge*».
   (image checked): «*de Engelsche nobele 2 mark 4 penninghe, de Vlamesche nobele 32 schillinge. De Rinsche gulden 13
   schillinge 4 penninghe, de Ghelrische gulden 7 schillinge 4 penninge, de Lubesche ghulden to 16 schillinge*».
 
-**Corrections from the primary texts:** the 1379 Witten is **152 per weighed mark of the 12-lot alloy** (B is right;
+**Corrections from the primary texts:** ~~the 1379 Witten is **152 per weighed mark of the 12-lot alloy** (B is right;
 M's «176 / 13½-lot» and «176 / 13-lot 1375» are not the 1379 Rezess — possibly Lübeck's own Münzbuch figures,
-open). The «1403 Wismar 70 ß / 12½-lot» of B does not match the 1403 Vertrag (192 Witten = 64 ß) — B's figure may
+open).~~ **Retracted 2026-11-29:** 152 is Grautoff's / the HR editor's reading of «3 mark unde 32 penninghe» (32
+single pennies); Jesse 1928 n. 327 reads the 32 as Witten — 176 per weighed mark, as Grote and Märcher — and n. 328
+gives the fineness as «nicht ganz 13½ Lot» (Lübeck silver taken as 16-lot), against Grautoff's 12-lot. The weights of
+the oldest Witten (1,25–1,31 g) fit 176–180 per mark, not 152 (1,54 g). Full argument:
+`luebeck_standard_chronology_1226_1622.md` §4 (1379 row). This file's tables below still carry 152 and stay as
+written, superseded by that row. The «1403 Wismar 70 ß / 12½-lot» of B does not match the 1403 Vertrag (192 Witten = 64 ß) — B's figure may
 be the Wismar mint alone, open. The 1381 enlargement is not in HR I Bd. 2 (searched); open.
 
 
