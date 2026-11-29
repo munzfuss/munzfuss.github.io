@@ -1705,6 +1705,24 @@ h2[style] {
   color: var(--accent);
   margin-bottom: 6px;
 }
+/* Sub-blocks inside the Rechnungsfraktionen text (e.g. the Lübeck system,
+   then the Danish units by period), each with its own small heading and a
+   dotted rule between them (curator 2026-11-29). */
+.gw-fr .gw-fr-block + .gw-fr-block {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: var(--hairline) dotted var(--border-soft);
+}
+.gw-fr .gw-fr-sub {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
 /* Optional 2nd right-column block (e.g. «Verhältnis zu anderen Füßen»):
    sits below the Rechnungsfraktionen in the same .gw-fr box, separated by
    a hairline. When it is the only content (no Rechnungsfraktionen), drop
