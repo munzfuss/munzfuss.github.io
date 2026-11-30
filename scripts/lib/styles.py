@@ -187,7 +187,7 @@ def build_prefix(theme: dict, languages: list[str] | None = None) -> str:
   --font-display:   'Cormorant Garamond', 'EB Garamond', Georgia, serif;
   --font-body:      'Spectral', 'Source Serif Pro', Georgia, serif;
   --font-sans:      'Inter', system-ui, -apple-system, sans-serif;
-  --font-mono:      'JetBrains Mono', 'SF Mono', Consolas, monospace;
+  --font-mono:      'Inter Fractions', 'JetBrains Mono', 'SF Mono', Consolas, monospace;
 
   --radius-card:    6px;
   --radius-pill:    999px;

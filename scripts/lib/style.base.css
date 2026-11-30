@@ -18,6 +18,21 @@
    sizes and layout are Noir's for both themes.
    ========================================================================== */
 
+/* Fractions in the monospace text (curator 2026-11-30). JetBrains Mono squeezes
+   ¼ ½ ¾ ⅓ … and the ⁵⁵⁄₆₄ digits into one character cell: 3-4 px numerals that
+   blur into a blot on a 1x screen, worse in bold. These glyphs only are taken
+   from Inter (assets/inter-fractions.woff2: a Google Fonts `text=` subset of
+   Inter v20, variable 400-700, SIL OFL), via unicode-range; every other
+   character stays JetBrains Mono. */
+@font-face {
+  font-family: 'Inter Fractions';
+  src: url(inter-fractions.woff2) format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: block;
+  unicode-range: U+B2-B3, U+B9, U+BC-BE, U+2044, U+2070, U+2074-2079, U+2080-2089, U+2150-215E;
+}
+
 /* ==========================================================================
    Müntzfüße — two-theme stylesheet: v3 dark (Noir, reference) / v1 light
    Default = dark. Switcher in nav toggles `[data-theme="v1"]`.
