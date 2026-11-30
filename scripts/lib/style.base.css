@@ -1588,6 +1588,12 @@ h2[style] {
   padding: 7px 8px;
   margin: 0 -8px;
 }
+/* Two decree rows in a row (mint-book years, recesses): a 5px strip of the
+   card's own background between the tints, rounded ends — the rows read as
+   separate acts without a rule as heavy as the period boundary (curator
+   2026-11-30). */
+.gw-row.gw-decree { border-radius: 3px; }
+.gw-row.gw-decree:has(+ .gw-row.gw-decree) { border-bottom: 0; margin-bottom: 5px; }
 /* The period rule sits flush under the group label and indents its content by
    8px only, so a sub-phase's own .gw-phase rule lands about where a decree
    row's does instead of a further 20px to the right. */
@@ -1637,14 +1643,24 @@ h2[style] {
    Pfennig separately, curator 2026-11-30): a muted heading above that coin's
    own .gw-phase lines; blocks parted by a dotted hairline. */
 .gw-v .gw-coins-head {
-  display: block;
+  /* Group heading over the coin blocks: accent colour like the value labels,
+     told apart from them by the hairline running to the right edge — it
+     heads the whole group, not one value (curator 2026-11-30). */
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-family: var(--font-sans);
   font-size: 10.5px;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--text-muted);
-  margin-bottom: 4px;
+  color: var(--accent);
+  margin: 2px 0 6px;
+}
+.gw-v .gw-coins-head::after {
+  content: '';
+  flex: 1;
+  border-top: var(--hairline) solid color-mix(in srgb, var(--accent) 35%, transparent);
 }
 .gw-v .gw-coin { display: block; }
 .gw-v .gw-coin-label .gw-note { font-weight: 400; margin-top: 1px; }
