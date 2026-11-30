@@ -151,6 +151,33 @@ datiert erst von 1375 und 1376*» (J S. 80); 1375 176 per weight mark. Pennies: 
 names only «*der Durchschnittsrechnung von 1372*» (mainly penny pieces) and the 1374 average price — yields, not
 parameters. Mark weight: J S. 64 «*für das 14. Jahrhundert ist die Größe der kölnischen Mark zu 233 g unbestritten*».
 
+**«174 dn. debent ponderare 1 mr. lodich» (1365) — which mark? Tested against the Witten weights (2026-11-30,
+curator question).** Two readings: (R) the mark is a WEIGHT (rough) mark of standard alloy — 174 pieces weigh one
+mark; (F) the mark is a mark of FINE silver — 174 pieces contain one fine mark (Grautoff S. 128: in the mint book
+«*lodighe Mark … gleichbedeutend … mit Mark feinen Silbers*»).
+- Coin weights: J S. 79, average weights of the oldest Witten (cross type, before 1379): «*die lübeckischen (Behrens
+  44—47 [3o2]) 1,31*» g; Hamburg 1,28 (23 ex.), Lüneburg 1,28 (27), Wismar 1,26 (77), Rostock 1,25, Stralsund 1,27
+  (180); fineness «*durchweg ein Korn von 13—14 Lot*», one Hamburg assay 13½ lot (J S. 79–80).
+- [C] on 233,856 g: (R) 233,856 / 174 = **1,34400 g** rough → Lübeck average 1,31 g is −2,5 %. (F) at the mint-book
+  fineness 1366 15–14¾ lot: rough 1,43360–1,45790 g (−8,6 … −10,1 %); at 14¼ lot (1367–69) 1,50906 g (−13,2 %).
+- (R) also fits: «ponderare» (pieces WEIGH the mark); 174 next to the 176 «*weghene mark*» of 1379 (HR I 2 Nr. 172)
+  and of 1375 (J S. 80, «*Gewichtsmark*»); Bobzin's definition of the term: «*eine raue Mark 14 lötigen Silbers …
+  Man spricht auch von einer lötigen Mark Silber*» (hagen-bobzin.de, Münzen und Gewichte; cache
+  `scripts/cache/bobzin/muenzen_gewichte.extract.txt`); and the 1373 rate, where reading C (Jesse's Schrot = a
+  weighed mark) was the only one consistent with prices and coin weights (block below).
+- Against (R): Grautoff S. 128 only. His statement stands in his discussion of silver PRICES («*die Mark fein …
+  bezahlt*»); whether he meant it for the piece-count entries is not stated.
+- Conclusion [C, synthesised]: (R) can be regarded as the reading the coins support; (F) rests on one general
+  statement. The averages are of the whole pre-1379 cross type (J S. 80: the types of c. 40 years cannot be grouped),
+  not of 1365 pieces alone. Would be settled by Grautoff's full transcript of the 1365 entry or weights of Witten
+  datable to 1365–69.
+- ⚠ Source discrepancy: Bobzin (muenzverein_wendisch) reads the 1379 «*3 mark unde 32 penninghe*» as 608 Pfennig =
+  **152** Witten per weighed mark; Jesse S. 80 (and our card) **176** (3 ℳ = 144 Witten + 32 Witten). J's reading
+  matches the 1375 «3½ mr. 2 ß 2 Witten» = 176; Bobzin gives no argument. Not changed.
+- Correction of 2026-11-30 (chat): Grautoff's S. 128 was described as giving the mint-book meaning «only in general»;
+  in fact he states it for the mint book of that time — still a single source, now weighed against the coin evidence
+  above.
+
 **Card decisions on the mint-book rows (curator, 2026-11-30).** Rows split 1365–1369 / 1373–1376 (no data 1370–1372;
 the 1373 Viertelwitten moved to the second row). Mark weight added to both rows: Cologne mark 233 g, J S. 64 (key
 `jesse-1928-koelnische-mark-233-g`). NOT changed: «174 aus der lötigen Marck» was not rewritten as «per mark of fine
