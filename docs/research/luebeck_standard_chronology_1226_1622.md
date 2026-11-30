@@ -187,7 +187,11 @@ curator's conditions were (a) it set parameters, (b) a return to old ones names 
 it; (a) only the § 4 rate, in the Lübeck draft alone, no count / fineness / weight; (b) «olden pünte» undated; (c) the
 1375 striking was at 4 ℳ 10 ß 1 ₰ per fine mark (Gr S. 129), not at 3 ℳ, and the 1373 Viertelwitten entry stands
 against the two-year ban. Would change if a Lübeck record of striking at the 3 ℳ rate, or a ratified text of § 4,
-turned up.
+turned up. UPDATE same day (curator «так, роби з чистою вагою по роках»): the 1365 Witten now reads «174 aus der
+lötigen Marck / з lødig-марки (233,856 g)» with a note — rough (weight) mark per the coin weights (J S. 79), Bobzin's
+definition, Grautoff's contrary reading named — rough weight 1,34400 g and fine weight per year from the 1366–1369
+fineness, computed with the 1365 count of 174 (stated in the card). Keys `jesse-1928-aelteste-witten-1-31-g`,
+`bobzin-gewichte-loetige-mark-rau`, `grautoff-1836-lodighe-mark-fein`.
 
 **The 1373 rate under three readings of «lødig mark», checked against prices and coins; forecasts for the
 fineness-only mint-book entries (2026-11-30, curator question; all figures [C] on 233,856 g unless named).**
