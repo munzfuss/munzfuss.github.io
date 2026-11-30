@@ -151,6 +151,17 @@ datiert erst von 1375 und 1376*» (J S. 80); 1375 176 per weight mark. Pennies: 
 names only «*der Durchschnittsrechnung von 1372*» (mainly penny pieces) and the 1374 average price — yields, not
 parameters. Mark weight: J S. 64 «*für das 14. Jahrhundert ist die Größe der kölnischen Mark zu 233 g unbestritten*».
 
+**Card decisions on the mint-book rows (curator, 2026-11-30).** Rows split 1365–1369 / 1373–1376 (no data 1370–1372;
+the 1373 Viertelwitten moved to the second row). Mark weight added to both rows: Cologne mark 233 g, J S. 64 (key
+`jesse-1928-koelnische-mark-233-g`). NOT changed: «174 aus der lötigen Marck» was not rewritten as «per mark of fine
+silver» — the curator allowed it only with certainty; Grautoff S. 128 gives the mint-book meaning only in general, Jesse
+S. 80 does not say which mark is meant, and the entry stays a hypothesis above. NO decree row for the 1373 recess: the
+curator's conditions were (a) it set parameters, (b) a return to old ones names which, (c) striking actually followed
+it; (a) only the § 4 rate, in the Lübeck draft alone, no count / fineness / weight; (b) «olden pünte» undated; (c) the
+1375 striking was at 4 ℳ 10 ß 1 ₰ per fine mark (Gr S. 129), not at 3 ℳ, and the 1373 Viertelwitten entry stands
+against the two-year ban. Would change if a Lübeck record of striking at the 3 ℳ rate, or a ratified text of § 4,
+turned up.
+
 **The 1373 rate under three readings of «lødig mark», checked against prices and coins; forecasts for the
 fineness-only mint-book entries (2026-11-30, curator question; all figures [C] on 233,856 g unless named).**
 Silver prices (mint book via Gr): 1365–1369 3 ℳ 8 ß – 3 ℳ 10 ß 10 ₰ per fine mark; 1374 4 ℳ 1 ß 3 ₰ (Gr S. 128).
