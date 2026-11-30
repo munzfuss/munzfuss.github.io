@@ -1639,6 +1639,18 @@ h2[style] {
   color: var(--accent);
   margin-bottom: 2px;
 }
+/* A parameter line (`kv`, render.gw_kv): «LABEL: value» on one line when the
+   value fits there (app.js gwKvLayout adds `inl`), else the label above and
+   the value under it — in both cases the value and its notes stand 16px in
+   from the label (curator 2026-11-30). Without JS: label above, value
+   indented. */
+.gw-v .gw-phase.kv { padding-left: calc(9px + 16px); }
+.gw-v .gw-phase.kv:not(.inl) > .gw-phase-label { margin-left: -16px; }
+.gw-v .gw-phase.kv.inl { text-indent: -16px; }
+.gw-v .gw-phase.kv.inl > * { text-indent: 0; }
+.gw-v .gw-phase.kv.inl > .gw-phase-label { display: inline; margin: 0 0.5em 0 0; }
+.gw-v .gw-phase.kv.inl > .gw-phase-label::after { content: ':'; }
+.gw-v .gw-phase.kv.inl + .gw-phase.kv.inl { margin-top: 5px; }
 /* One coin's block inside a gw-v (a mint-book row giving the Witten and the
    Pfennig separately, curator 2026-11-30): a muted heading above that coin's
    own .gw-phase lines; blocks parted by a dotted hairline. */

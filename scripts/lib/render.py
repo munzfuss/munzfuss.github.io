@@ -63,6 +63,7 @@ def build_env(template_dir: str) -> Environment:
     env.filters["mint_label"] = mint_label
     env.filters["nb_dashes"] = nb_dashes
     env.filters["nb_units"] = nb_units
+    env.filters["gw_kv"] = gw_kv
     env.filters["plain_tip"] = plain_tip
     env.filters["fin_unit"] = fin_unit
     env.filters["fin_txt"] = fin_txt
@@ -243,6 +244,47 @@ def nb_units(s):
     for i in range(0, len(parts), 2):
         parts[i] = _NB_GRAM_RE.sub("\\1\u00a0\\2", _NB_EQ_RE.sub("\\1\u00a0", parts[i]))
     return Markup("".join(parts))
+
+
+# Card-value labels that name a parameter of the standard. Their line reads
+# «LABEL: value» when the value fits on that line (app.js `gwKvLayout`
+# decides, after layout) and «LABEL» over an indented value otherwise
+# (curator 2026-11-30). Other labels («Kurs», «Pfennig», «Norwegen») head free
+# text and keep the label above. A compound label («A / B», «A · coin») is a
+# parameter label when each part's head is one.
+_GW_KV_LABELS = frozenset({
+    # de
+    "Nominale", "Parameter", "Stück aus der Marck", "Stückelung", "Rauhgewicht",
+    "Raugewicht", "Probe", "Feingehalt", "Feingewicht",
+    # en
+    "Denominations", "Parameters", "Pieces per mark", "Rough weight", "Fineness",
+    "Fine weight",
+    # uk
+    "Номінали", "Параметри", "Штук з марки", "Повна вага", "Проба", "Чиста вага",
+    # da
+    "Nominaler", "Parametre", "Stykker af marken", "Styktal pr. mark", "Bruttovægt",
+    "Lødighed", "Finvægt",
+})
+_GW_PHASE_RE = re.compile(r"""<span class=(['"])gw-phase\1>(<span class=(['"])gw-phase-label\3>)([^<]*)</span>""")
+
+
+def _gw_kv_label(label: str) -> bool:
+    parts = [p.split("·")[0].strip() for p in label.split("/")]
+    return bool(parts) and all(p in _GW_KV_LABELS for p in parts)
+
+
+def gw_kv(s):
+    """Add class `kv` to every card-value phase whose label names a parameter
+    (`_GW_KV_LABELS`), for the «LABEL: value» layout."""
+    from markupsafe import Markup
+    if not s:
+        return s
+    def sub(m):
+        if not _gw_kv_label(m.group(4)):
+            return m.group(0)
+        q = m.group(1)
+        return f"<span class={q}gw-phase kv{q}>{m.group(2)}{m.group(4)}</span>"
+    return Markup(_GW_PHASE_RE.sub(sub, str(s)))
 
 
 # A Danish king written exactly as `canonical_ruler_display` writes him,

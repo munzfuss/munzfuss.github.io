@@ -650,6 +650,66 @@
 })();
 
 /* ---------------------------------------------------------------------
+ * Parameter lines in the Grundwerte cards (`.gw-phase.kv`, render.gw_kv).
+ *
+ * A line whose value is ONE line beside its label reads «LABEL: value»
+ * (class `inl`); a value of several lines (a <br>) or one that would wrap
+ * beside the label goes under the label instead (curator 2026-11-30). Whether
+ * it fits depends on the width and the fonts, so it is measured: the line is
+ * set inline, and if any piece of the value (up to the first .gw-note) sits
+ * off the label's line, `inl` is taken away again. Re-run on resize and
+ * exposed as window.gwKvLayout(root) for the act hover card.
+ */
+(function () {
+  function fits(p) {
+    var lab = p.querySelector(":scope > .gw-phase-label");
+    if (!lab) return false;
+    var first = null, last = null;
+    for (var n = lab.nextSibling; n; n = n.nextSibling) {
+      if (n.nodeType === 1 && n.classList.contains("gw-note")) break;
+      if (n.nodeType === 1 && n.tagName === "BR") return false;
+      if (!first) first = n;
+      last = n;
+    }
+    if (!first) return true;
+    var r = document.createRange();
+    r.setStartBefore(first);
+    r.setEndAfter(last);
+    var rs = r.getClientRects();
+    var lt = lab.getBoundingClientRect();
+    if (!rs.length || !lt.height) return null;           // not laid out (hidden)
+    var lh = parseFloat(getComputedStyle(p).lineHeight) || 20;
+    var lm = (lt.top + lt.bottom) / 2;
+    for (var i = 0; i < rs.length; i++) {
+      if (!rs[i].width) continue;
+      if (Math.abs((rs[i].top + rs[i].bottom) / 2 - lm) > lh * 0.6) return false;
+    }
+    return true;
+  }
+  function layout(root) {
+    var ps = (root || document).querySelectorAll(".gw-v .gw-phase.kv");
+    for (var i = 0; i < ps.length; i++) ps[i].classList.add("inl");
+    for (i = 0; i < ps.length; i++) {
+      var ok = fits(ps[i]);
+      if (ok === false) ps[i].classList.remove("inl");
+      else if (ok === null) ps[i].classList.remove("inl");
+    }
+  }
+  window.gwKvLayout = layout;
+  function run() { layout(document); }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+  else run();
+  var t = null, w = window.innerWidth;
+  window.addEventListener("resize", function () {
+    if (window.innerWidth === w) return;                 // mobile URL-bar height changes
+    w = window.innerWidth;
+    clearTimeout(t);
+    t = setTimeout(run, 120);
+  });
+})();
+
+/* ---------------------------------------------------------------------
  * Act hover cards in the Grundwerte cards.
  *
  * A value line «per <act>» carries `<span class="gw-act" data-act="slug">`
@@ -769,6 +829,8 @@
     var p = ensurePop();
     p.textContent = "";
     p.appendChild(content);
+    p.style.left = "0px";
+    if (window.gwKvLayout) window.gwKvLayout(p);
     openFor = trigger;
     trigger.classList.add("gw-act-open");
     trigger.setAttribute("aria-describedby", p.id);
