@@ -1618,6 +1618,23 @@ h2[style] {
   color: var(--accent);
   margin-bottom: 2px;
 }
+/* One coin's block inside a gw-v (a mint-book row giving the Witten and the
+   Pfennig separately, curator 2026-11-30): a muted heading above that coin's
+   own .gw-phase lines; blocks parted by a dotted hairline. */
+.gw-v .gw-coin { display: block; }
+.gw-v .gw-coin + .gw-coin {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: var(--hairline) dotted var(--border-soft);
+}
+.gw-v .gw-coin-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
 /* Specimen / exception annotation inside a gw-v — a muted footnote on its own
    line (single-piece outlier data etc.), set apart from the standard values. */
 .gw-v .gw-note {
