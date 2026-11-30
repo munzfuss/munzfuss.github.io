@@ -5792,9 +5792,10 @@ def validate_attributions_doc(doc: dict, path: str = "<attributions>") -> list[s
             tr = wk.get("translation") if isinstance(wk, dict) else None
             if tr is not None and not (isinstance(tr, dict) and all(tr.get(k) for k in ("de", "en", "uk"))):
                 errs.append(f"{w}.works[{j}] 'translation' needs de/en/uk")
-        note = a.get("note")
-        if note is not None and not (isinstance(note, dict) and all(note.get(k) for k in ("de", "en", "uk", "da"))):
-            errs.append(f"{w} 'note' needs de/en/uk/da")
+        for nk in ("note", "basis_note"):
+            note = a.get(nk)
+            if note is not None and not (isinstance(note, dict) and all(note.get(k) for k in ("de", "en", "uk", "da"))):
+                errs.append(f"{w} '{nk}' needs de/en/uk/da")
     return errs
 
 
@@ -5867,6 +5868,12 @@ def apply_attribution(unified: dict, attr: dict) -> None:
         unified["year_note"] = dict(attr["note"])
     else:
         unified.pop("year_note", None)
+    # The «[ ]» of a compiled range explains only the years taken for it; the
+    # «(?)» keeps the survey of every work's dating (curator 2026-11-30).
+    if attr.get("basis_note"):
+        unified["year_basis_note"] = dict(attr["basis_note"])
+    else:
+        unified.pop("year_basis_note", None)
     entries = []
     for wk in attr["works"]:
         # a work may date the type to one part of the class's years

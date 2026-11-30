@@ -1196,6 +1196,9 @@ class Coin(_StrictBase):
     # curator `year_window` (merge_decisions), when the shown year compiles
     # several sources' datings; carried to final by absorb.
     year_note: I18nText | None = None
+    # The tooltip of the «[ ]» of a compiled hedged range: only the datings the
+    # range is taken from (attribution `basis_note`, curator 2026-11-30).
+    year_basis_note: I18nText | None = None
     # One source prints the year plainly, another uncertainly (Bruun «ND (ca.
     # …)», NGC «(ca1611)»): the year stays unverified and both sides are kept
     # for review — the plain one is not necessarily right (curator

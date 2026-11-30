@@ -1193,9 +1193,12 @@ def _enrich_final_entry(final_entry: dict, members: list[dict],
     # year_note (a curator year_window's explanation) comes from the live
     # members only, so it leaves with the window.
     out.pop("year_note", None)
+    out.pop("year_basis_note", None)
     for _m in (members[1:] if len(members) > 1 else members):
         if isinstance(_m, dict) and _m.get("year_note"):
             out["year_note"] = dict(_m["year_note"])
+            if _m.get("year_basis_note"):
+                out["year_basis_note"] = dict(_m["year_basis_note"])
             break
 
     # year_conflict (merger's `_year_attestation`): the live members' sides,
