@@ -111,3 +111,34 @@ class FussLabel(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CompiledHedgedYear(unittest.TestCase):
+    """A year range compiled from works whose datings carry their own
+    reservation shows both markers, «[1350–1381] (?)» (curator 2026-11-30)."""
+
+    def _c(self, *entries):
+        return coin("year", *entries, year_label="1350-1381")
+
+    def test_compiled_with_hedge_is_bracketed(self):
+        m = render.uncertainty_mark(self._c(
+            {"kind": "inferred", "how": "compiled", "source": "lindahl",
+             "value": "1350-1381", "as_printed": "ca. 1350 til reces 1379/81"},
+            {"kind": "hedged", "how": "circa", "source": "lindahl",
+             "value": "1350-1381", "as_printed": "ca. 1350 til reces 1379/81"}),
+            "year", UI, "uk")
+        self.assertEqual(m["kind"], "hedged")
+        self.assertTrue(m.get("bracket"))
+
+    def test_compiled_without_hedge_is_plain_inferred(self):
+        m = render.uncertainty_mark(self._c(
+            {"kind": "inferred", "how": "compiled", "source": "lindahl",
+             "value": "1350-1381", "as_printed": "1350-1381"}), "year", UI, "uk")
+        self.assertEqual(m["kind"], "inferred")
+        self.assertNotIn("bracket", m)
+
+    def test_hedge_without_compilation_has_no_bracket(self):
+        m = render.uncertainty_mark(self._c(
+            {"kind": "hedged", "how": "circa", "source": "lindahl",
+             "value": "1350-1381", "as_printed": "ca. 1350"}), "year", UI, "uk")
+        self.assertNotIn("bracket", m)

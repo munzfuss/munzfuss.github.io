@@ -879,7 +879,14 @@ def uncertainty_mark(raw: dict, field: str, ui: dict, lang: str) -> dict | None:
             push(i18n.ui_get(ui, "uncertainty.confident", lang))
             for r in conf:
                 push(f"[b]{_UNC_SOURCE.get(r.get('source'), r.get('source'))}[/b]: {r.get('years') or ''}")
-    return {"kind": "hedged" if hedged else "inferred", "tip": "\n".join(lines)}
+    out = {"kind": "hedged" if hedged else "inferred", "tip": "\n".join(lines)}
+    # A year range compiled from works whose datings carry their own
+    # reservation («ca. 1350», «efter reces 1379/81») is both: the range is
+    # the compilation, «[ ]», and its bounds are hedged, «(?)» — the page
+    # shows «[1350–1381] (?)» (curator 2026-11-30, variant B).
+    if field == "year" and hedged and any(e.get("how") == "compiled" for e in inferred):
+        out["bracket"] = True
+    return out
 
 
 def derived_mark(raw, ui: dict, lang: str) -> dict | None:

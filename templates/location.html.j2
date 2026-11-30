@@ -103,13 +103,14 @@
 {#- Coin.uncertainty (docs/plans/uncertainty_markers.md, curator 2026-10-29):
     `u` is `umark(coin.raw, field)`. A value a source gives with reservation
     keeps «(?)», its tooltip the sources' own text; a value the pipeline
-    inferred sits in «[ ]», the tooltip naming the basis. No entry: the generic
+    inferred sits in «[ ]», the tooltip naming the basis; a year range
+    compiled from hedged datings (`u.bracket`) gets both, «[…] (?)». No entry: the generic
     «(?)». `br=False` for cells whose value is split into segments (weight,
     fineness, diameter): «(?)» with the entries' tooltip. -#}
 {%- macro ubr(u, side) -%}<span class="unc-br unc-inferred" data-tooltip="{{ u.tip|replace('"', '&quot;') }}">{{ side }}</span>{%- endmacro -%}
 {%- macro uq(u, br=True, fallback=None) -%}
   {%- if u and u.kind == 'inferred' and br -%}{{ ubr(u, ']') }}
-  {%- else -%}&nbsp;<span class="unverified{% if u %} unc-{{ u.kind }}{% endif %}" data-tooltip="{{ (u.tip if u else (fallback or ui_get('marker.unverified')))|replace('"', '&quot;') }}">(?)</span>
+  {%- else -%}{%- if u and u.bracket and br -%}{{ ubr(u, ']') }}{%- endif -%}&nbsp;<span class="unverified{% if u %} unc-{{ u.kind }}{% endif %}" data-tooltip="{{ (u.tip if u else (fallback or ui_get('marker.unverified')))|replace('"', '&quot;') }}">(?)</span>
   {%- endif -%}
 {%- endmacro -%}
 {#- A derived value's marker: «[?]» when every unverified input is our
@@ -126,7 +127,7 @@
     are not computed. -#}
 {%- macro nvf(raw) -%}{%- if raw.fineness_trace -%}<span class="unknown" data-tooltip="{{ ui_get('marker.trace') }}{% for t in raw.fineness_trace %}&#10;[b]{{ t.source }}[/b]: [i]«{{ t.as_printed }}»[/i]{% endfor %}">?</span>{%- else -%}{{ nv() }}{%- endif -%}{%- endmacro -%}
 {%- macro nvd(raw) -%}{%- if raw.fineness_trace -%}<span class="unknown" data-tooltip="{{ ui_get('marker.trace_derived') }}">?</span>{%- else -%}{{ nv(True) }}{%- endif -%}{%- endmacro -%}
-{%- macro uopen(u) -%}{%- if u and u.kind == 'inferred' -%}{{ ubr(u, '[') }}{%- endif -%}{%- endmacro -%}
+{%- macro uopen(u) -%}{%- if u and (u.kind == 'inferred' or u.bracket) -%}{{ ubr(u, '[') }}{%- endif -%}{%- endmacro -%}
 
 {#- One catalogue number, with its mark when it carries one (ComputedCoin
     .catalog_marks): «(?)» for a number only a curator's attribution supplies,
@@ -180,7 +181,7 @@
     {%- set parts = coin.raw.year_label.split(',') -%}
     {#- The (?) sits INSIDE the last chunk: `.yr-chunk` is display:block, so a
         sibling after it starts a new line whatever space precedes it. -#}
-    {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified and not coin.raw.year_note else none -%}
+    {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified else none -%}{#- A curated year note replaces the tooltip; a compiled hedged range keeps its «[ ]» (curator 2026-11-30). -#}{%- if coin.raw.year_note -%}{%- set _yu = {'kind': 'hedged', 'bracket': True, 'tip': coin.raw.year_note|t(lang)} if _yu and _yu.bracket else none -%}{%- endif -%}
     {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% endif %}{{ p.strip() }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
     {%- set shown = parts|map('trim')|list -%}
     {%- for a in coin.raw.year_alts or [] if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
@@ -496,7 +497,7 @@
     {%- set parts = coin.raw.year_label.split(',') -%}
     {#- The (?) sits INSIDE the last chunk: `.yr-chunk` is display:block, so a
         sibling after it starts a new line whatever space precedes it. -#}
-    {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified and not coin.raw.year_note else none -%}
+    {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified else none -%}{#- A curated year note replaces the tooltip; a compiled hedged range keeps its «[ ]» (curator 2026-11-30). -#}{%- if coin.raw.year_note -%}{%- set _yu = {'kind': 'hedged', 'bracket': True, 'tip': coin.raw.year_note|t(lang)} if _yu and _yu.bracket else none -%}{%- endif -%}
     {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% endif %}{{ p.strip() }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
     {%- set shown = parts|map('trim')|list -%}
     {%- for a in coin.raw.year_alts or [] if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
