@@ -62,6 +62,7 @@ def build_env(template_dir: str) -> Environment:
     env.filters["nominal_nbsp"] = nominal_nbsp
     env.filters["mint_label"] = mint_label
     env.filters["nb_dashes"] = nb_dashes
+    env.filters["nb_units"] = nb_units
     env.filters["plain_tip"] = plain_tip
     env.filters["fin_unit"] = fin_unit
     env.filters["fin_txt"] = fin_txt
@@ -222,6 +223,26 @@ def nb_dashes(s: str | None) -> str:
         import re
         _NB_DASH_RE = re.compile(r"(\S)([\-‐‑‒–—―])(\S)")
     return _NB_DASH_RE.sub("\\1⁠\\2⁠\\3", s)
+
+
+_NB_UNIT_TAG_RE = re.compile(r"(<[^>]+>)")
+# «(= .9375)», «= 1,344 × 15/16»: never leave «=» / «≈» alone at a line end.
+_NB_EQ_RE = re.compile(r"([=≈]) ")
+# «1,344 г», «233,856 g)»: never part a number from its gram sign.
+_NB_GRAM_RE = re.compile(r"(\d) ([гg])(?![^\W\d_])")
+
+
+def nb_units(s):
+    """Non-breaking spaces in a value line (curator 2026-11-30): after «=» /
+    «≈», and between a number and the gram sign «г» / «g». Text outside HTML
+    tags only, so attributes and links stay as written."""
+    from markupsafe import Markup
+    if not s:
+        return s
+    parts = _NB_UNIT_TAG_RE.split(str(s))
+    for i in range(0, len(parts), 2):
+        parts[i] = _NB_GRAM_RE.sub("\\1\u00a0\\2", _NB_EQ_RE.sub("\\1\u00a0", parts[i]))
+    return Markup("".join(parts))
 
 
 # A Danish king written exactly as `canonical_ruler_display` writes him,
