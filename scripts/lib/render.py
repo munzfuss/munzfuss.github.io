@@ -255,15 +255,15 @@ def nb_units(s):
 _GW_KV_LABELS = frozenset({
     # de
     "Nominale", "Parameter", "Stück aus der Marck", "Stückelung", "Rauhgewicht",
-    "Raugewicht", "Probe", "Feingehalt", "Feingewicht",
+    "Raugewicht", "Probe", "Feingehalt", "Feingewicht", "Weitere Parameter",
     # en
     "Denominations", "Parameters", "Pieces per mark", "Rough weight", "Fineness",
-    "Fine weight",
+    "Fine weight", "Other parameters",
     # uk
-    "Номінали", "Параметри", "Штук з марки", "Повна вага", "Проба", "Чиста вага",
+    "Номінали", "Параметри", "Штук з марки", "Повна вага", "Проба", "Чиста вага", "Інші параметри",
     # da
     "Nominaler", "Parametre", "Stykker af marken", "Styktal pr. mark", "Bruttovægt",
-    "Lødighed", "Finvægt",
+    "Lødighed", "Finvægt", "Øvrige parametre",
 })
 _GW_PHASE_RE = re.compile(r"""<span class=(['"])gw-phase\1>(<span class=(['"])gw-phase-label\3>)([^<]*)</span>""")
 
