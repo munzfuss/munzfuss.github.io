@@ -1563,8 +1563,14 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
     # stay as weights only (curator 2026-11-28, Galster 4).
     _spec_toks = set().union(*(_toks(weight_pairs[i][1]) for i in range(n_specimen_w))) \
         if n_specimen_w else set()
-    _bare = {i for i in range(n_specimen_w, len(weight_pairs))
-             if _toks(weight_pairs[i][1]) & _spec_toks}
+    # A single fineness value (however many sources give it) applies to every
+    # weight, range bounds included (curator 2026-11-30: Flensborg Witten,
+    # Lindahl .779 against his «gn. 1,29 g» and 0,98-1,33 g). The rule above
+    # holds only when there is more than one fineness value.
+    _one_fin = len({round(v, 5) for v, _ in fineness_pairs if v is not None}) == 1
+    _bare = set() if _one_fin else {
+        i for i in range(n_specimen_w, len(weight_pairs))
+        if _toks(weight_pairs[i][1]) & _spec_toks}
 
     def _w_idx_for(f_src, f_spec=None) -> list[int]:
         ft = _toks(f_src)
