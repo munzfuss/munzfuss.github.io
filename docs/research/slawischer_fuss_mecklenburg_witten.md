@@ -273,6 +273,21 @@ the charters are not named individually in our sources (they sit behind Oertzen 
   - «Slawisch / slavisch» does not occur in the samples or the reviews as a coin or standard term. In the
     sample it appears once, as a chapter title of an 18th-century manuscript: «*Von dem ersten (Slavischen) Gelde,
     welches man gewogen hat*» (UB Halle, Pon. Hist 4° 24).
+    - **The manuscript itself.** Johann Christian Schöttgen (1687–1751), «De re monetali Pomoranorum», ULB Halle,
+      Pon. Hist 4° 24 (III), unprinted, 13 chapters (Kunzel/Morlang sample S. 24–25, nn. 116–124).
+      - Not found online on 2026-12-01: the Halle repository lists other Pon. Hist manuscripts but not 4° 24.
+        This is likely, not proven.
+      - Its only published description is Giesebrecht 1860, which gives the chapter list and no content:
+        «*Nr. III. begreift dreizehn Kapitel: 1. von dem ersten slavischem Gelde, welches man gewogen hat. 2. Von
+        der Mark. 3. Von den Denareis oder Pfennigen und Vinkenaugen. … 5. Von den Witten und Vierchen …*»
+        (Baltische Studien 18 ff., 32. Jahresbericht, S. 23, read on the image; `baltische-studien-18-19-1860`).
+      - «Slavisches Geld, welches man gewogen hat» names weighed silver of the Slavic period, i.e. pre-coin
+        bullion. It is not a penny or Witten standard, and not evidence for layer (c).
+      - Schöttgen's printed journal «Altes und Neues Pommerland» (Stargard 1721–22, `schoettgen-pommerland-1…4`)
+        only announces the dissertation: «*behalte mir aber vor in einer absonderlich Dissertation das alte
+        Pommerische Müntz-Wesen weitläufftig zu untersuchen*» (St. 1, S. 36, n. s, read on the image by the
+        harvesting session). A search of Stück 1–4 for slavisch / wendisch / Vinkenaugen / Witten found no
+        passage on money standards.
   - Witten totals in the book, per Wiechmann S. 387: 24.920 coins from 224 hoards and 180 single finds,
     of them 21.882 Witten.
 
@@ -358,6 +373,10 @@ What we lack, in order of value: Kunzel/Morlang 2024 (purchase or library), Ueck
 - **Heineken 1920**, «Zur mittelalterlichen Münzkunde Brandenburgs», ZfN 32, S. 93–145, used S. 118–123:
   `zfn-32-1920` (cache `d2104b99e`). Plain-text order inside a page is scrambled, so read hits with
   `--mode layout` or on the image.
+- **Giesebrecht 1860**, «Bericht … über Pommersche Handschriften der Universitäts-Bibliothek in Halle», Baltische
+  Studien Jg. 18 ff., 32. Jahresbericht, S. 8–26 (S. 23–24 on Schöttgen's manuscript): `baltische-studien-18-19-1860`
+  (pdf 223–241). Fraktur OCR poor; quote from the image.
+- **Schöttgen 1721–22**, «Altes und Neues Pommerland», Stück 1–4: `schoettgen-pommerland-1` … `-4` (MDZ OCR).
 - **Lübeck UB I** p. 483 (testament before 1289, «den. … Slavicalium») (`luebeck-ub-1`).
 Added to the corpus 2026-12-01 (cache `daf7d5ad9`; extracts under `scripts/cache/literature/mecklenburg/`):
 - **Uecker 2023**, reading sample: `uecker-2023-leseprobe`. Mapping pdf 2–5 = S. 7–10, 6–11 = S. 25–30,
