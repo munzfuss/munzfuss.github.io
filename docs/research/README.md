@@ -53,6 +53,7 @@ Every new dossier gets a row here in the same commit (`tests/test_research_index
 | File | Covers |
 |---|---|
 | [`wendischer_muenzverein_c1400.md`](wendischer_muenzverein_c1400.md) | the Wendish system c. 1365–1424 that Denmark took up |
+| [`slawischer_fuss_mecklenburg_witten.md`](slawischer_fuss_mecklenburg_witten.md) | Jesse's «slawischer Fuß»: Mecklenburg Slavic penny (2 : 1 to Lübeck from 1329) and the light Rostock / Werle Witten c. 1365–1410 (0,73–0,92 g, ½ a Lübeck Witten); 1389 «Wentlandesch ghelt» = 2 Pf; modern «rostock-sundisch» reading |
 | [`mark_lybsk_mark_dansk.md`](mark_lybsk_mark_dansk.md) | Mark lübisch vs Mark dansk c. 1300–1514, the ratio and why two |
 | [`gotland_gote.md`](gotland_gote.md) | the gote and Gotlandic reckoning c. 1340–1450; Danish reckoning c. 1450–1490; «gullandsk mønt» again c. 1500/1510–1565 |
 | [`luebischer_muenzfuss.md`](luebischer_muenzfuss.md) | the Lübeck standard and King Hans' silver 1481–1513 (accepted periodisation §0.6, assays §3) |

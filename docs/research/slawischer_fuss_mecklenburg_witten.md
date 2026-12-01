@@ -1,0 +1,273 @@
+# The «slawischer Fuß» — Mecklenburg «Slavic» pennies and the light Witten (c. 1270–1425)
+
+Started 2026-12-01 on the curator's request («збери досьє по цьому slawische fuss, все що взагалі відомо про
+неї»). The request was triggered by Jesse 1928 S. 95, where Rostock Witten struck after 1381 «nach slawischem Fuß»
+assay at 0,854 g / 627‰. Role-1 surface (§0z). Verbatim quotes stay in the original. Figures marked **[C]** are
+this dossier's own arithmetic. Figures marked **[H]** are hypotheses and carry what would settle them.
+
+## 0. Scope
+
+**Question.** What is Jesse's «slawischer (slavischer) Fuß»? Which coins does he assign to it, with which
+parameters? What period terms and instruments stand behind it? How does modern research (Uecker 2023,
+Kunzel/Morlang 2024) treat the same coins?
+
+**What it is not.** This is not a project Müntzfuß. No card, no Fuß id, and no coin in our data carry this name
+(§6). It also does not enter the Lybsk Møntfod card. Both points are recorded here so that no later session goes
+looking for it.
+
+**Excluded, and where it lives.**
+- The Lübeck / Wendish standard itself (the lübischer Fuß, the recesses 1379–1424, Witten 1365–1411):
+  `luebeck_standard_chronology_1226_1622.md` §2a and `wendischer_muenzverein_c1400.md`.
+- The Rostock-Stralsund («sundisch») standard as a system, 1325–1489. It touches this subject (§4), but it is
+  treated only as far as needed to separate it from the «slawisch» label. No dossier on it exists yet. The
+  modern monograph is Kunzel/Morlang 2024 (§5.2), which we do not hold.
+- The «Holstein» Witten of Kiel and Flensborg. Jesse gives them no separate Fuß (`luebischer_muenzfuss.md` §3.13).
+- Pomeranian Finkenaugen / Vinkenogen. They are named in §1 only as the eastern neighbour.
+
+## 1. What Jesse means by the term — three layers
+
+Jesse 1928 uses «slawisch / slavisch» on three distinct levels, and they must be kept apart.
+
+**(a) The Mecklenburg princely penny («denarii slavicales»), 13th–14th c.** This is the original meaning, and
+it is a PENNY standard.
+- Index, Jesse S. 286: «*slawischer Münzfuß (denarii slavicales) 62. 7of. 87.*»
+- S. 62, on the finds of c. 1260–70: «*Da damals die mecklenburgischen denarii slavicales den lübischen noch
+  gleichwertig waren …*» (n. 213: Oertzen I S. 8; Heineken, Z. f. N. 33 S. 120).
+- S. 70 gives the drift against the Lübeck penny. This is the backbone of the subject:
+
+  > «Ob bereits die Erwähnung von Marken lübischer und slawischer Pfennige nebeneinander in der gleichen Urkunde
+  > von 1272, 1279, 1282 usw. bis 1303 auf einen Unterschied schließen läßt, ist zweifelhaft, denn 1283 (Mecklbg.
+  > U. B. III 1695) werden ausdrücklich beide Pfennigsorten noch gleichgestellt … Gegen Schluß des 13. Jahrhunderts
+  > hat sich dann der mecklenburgische Pfennig verschlechtert, so daß 14—15 = 12 lübische gelten, und seit etwa
+  > 1300 ist das Verhältnis 1,33 : 1 (16 slaw. = 12 lüb.). Von 1324 an finden wir ein Verhältnis von 1,5 : 1
+  > (18 slaw. = 12 lüb. Pf.) und endlich seit 1329 das seitdem dauernd beibehaltene von 2 : 1.» (S. 70; n. 247:
+  > Oertzen I S. 8; Heineken S. 118 ff.)
+
+  Exception on the same page: the pennies of Schwerin (bishop) were somewhat better, «*(18 : 12)*».
+
+**(b) Towns that kept to it, 14th c.** All on S. 71.
+- Wismar «*1312 und 1313 noch die slawische Währung*», then Lübeck money from c. 1317–24.
+- Rostock followed the Mecklenburg Landesmünzfuß «*bis die Urkunde von 1325 bestimmte, daß im ersten Jahre 6 Mark,
+  im zweiten 5 und dann 4½ Mark Pfennige aus der rauhen Mark ausgebracht werden sollten*». That put Rostock at
+  3 : 2 to Lübeck, i.e. on the later «sundisch» footing (S. 70).
+- «*Güstrow und Parchim nach lübischem, Güstrow daneben auch nach slawischem und Gnoien lediglich nach slawischem
+  Fuß geprägt*» (S. 71).
+- Jesse S. 87, on the 1373 recess: «*Slawische Pfennige werden bezeichnenderweise nicht mehr erwähnt, da Wismar
+  sich dem lübischen, Rostock dem sundischen Fuß angeschlossen hatten.*»
+
+**(c) Witten «nach slawischem Fuß», c. 1365–1410.** This is a classification of WITTEN by weight (and two
+assays). Jesse applies the penny label to the four-penny piece. These are the coins in the curator's quote.
+- S. 79, Witten before 1379: the small Mecklenburg and Holstein mints reached the Hanseatic weights «*soweit sie
+  nicht wie Rostock, Gnoien und Güstrow u. a. gleichzeitig nach dem leichteren slavischen Fuß (0,73 —0,85 g)
+  [308. 318. 319. 327] geprägt haben*».
+- S. 89, after 1381: «*Rostock hat daneben auch Sternwitten mit fünfstrahligem Stern nach slawischem Fuß geprägt
+  (Oertzen 349—57 [369]), die nur ein Durchschnittsgewicht von 0,92 g erreichen.*»
+- S. 95 (the curator's passage): «*Nach slawischem Fuß geprägte Rostocker Witten nach 1381 desselben Fundes
+  (Nr. 12—14 = Oertzen 349—67 [369]) ergaben 0,854 (aus 82 Stück) und 627/1000 = 10 Lot fein.*» «Desselben
+  Fundes» = Klein-Woltersdorf, reaching to c. 1425 (n. 350: E. Bahrfeldt, Mittelaltermünzen 1915).
+- S. 91, on the Dreilinge: «*Vielleicht sollten sie den leichteren slawischen und sundischen Witten oder den
+  Sterlingen entsprechen.*» Jesse's own hedge.
+
+Jesse never states a formula (pieces per mark, fineness) for (c). No recess, privilege or account he cites sets a
+«slawischer» Witten. **(c) is therefore an analyst's category inferred from specimens, not an instrument-defined
+standard.** That bears on C3 below.
+
+## 2. Parameters
+
+### 2.1 The Slavic penny (layer a)
+
+| Period | Ratio to Lübeck penny (Jesse S. 70) | Lübeck penny then | Slavic penny fine Ag **[C]** | Instrument / basis |
+|---|---|---|---|---|
+| c. 1260–83 | 1 : 1 | 1255: 466 / 15-lot mark (≈ 0,5 g, S. 62) | ≈ Lübeck | 1283 MUB III 1695 «*gleichgestellt*»; finds Alt-Bauhof, Malchow |
+| late 13th c. | 14–15 slav = 12 lüb | 1293: 480 / 15½-lot | — | documents (Jesse n. 247) |
+| c. 1300 | 16 : 12 (1,33 : 1) | 1304: 498 / 14-lot, 0,469 g rough, 0,41 g fine (S. 70) | 0,41 / 1,333 = **0,31 g** | documents; Hohenwalde find c. 1280: Mecklenburg / Pomeranian pennies 0,43 g, 843‰ (S. 63) |
+| from 1324 | 18 : 12 (1,5 : 1) | 1324: 508 pcs (n. 246, Grautoff) | ≈ 0,41 / 1,5 = **0,27 g** | documents |
+| from 1329 | 2 : 1, «*dauernd beibehalten*» | to 1379 ≈ 576 pcs, 0,4 g (S. 75) | see note below | documents 1329 ff. |
+
+Note on the 1329 row: from 1373 the Lübeck penny is 576 per lötige mark, 9-lot (1367 8-lot) (S. 86–87). That
+gives Lübeck 0,406 g × 9/16 = 0,228 g fine, and a Slavic penny ≈ **0,114 g fine [C]**.
+
+- No pieces-per-mark or fineness for the Slavic penny itself is given in anything we hold. The fine-silver
+  column is pure ratio arithmetic on the Lübeck penny **[C]**. It is valid only if the stated ratios were
+  intrinsic ratios, which a rate need not be (§3 rule «Kurs»).
+- **Gap:** the 1325 Rostock and Greifswald/Anklam contracts give Rostock / Pomerania 4½ Mark per rough mark
+  (= 864 pcs) but no fineness (S. 71, 86). The Slavic penny proper has no published specification.
+
+### 2.2 The light Witten (layer c) — every figure Jesse prints
+
+| Jesse no. | Mint, type | Weight (Jesse) | Fineness | Fine Ag **[C]** | Page |
+|---|---|---|---|---|---|
+| 308 | Rostock before 1379, «Slavischer Fuß», cross with quatrefoil, 5-point star in one angle | 0,87 g; Kl.-Woltersdorf 4–11: **0,807 g from 200** | **631** | 0,509 g | S. 238 |
+| 318 | Gnoien before 1379, «Slav. Fuß», half lily | 0,73–0,75 g | — | — | S. 239 |
+| 319 | Gnoien, var. | 0,75 g; Kl.-Woltd. 21: 0,66 g from 20 | **477** (one piece) | 0,358 g | S. 239 |
+| 327 | Güstrow before 1379, «Slavischer Fuß» | 0,72 g | — | — | S. 239 |
+| 369 | Rostock after 1381, «Slav. Fuß», 5-point stars and quatrefoil instead of the ring | **0,92 g**; Kl.-Woltd. 12–14: **0,854 g from 82** | **627** («= 10 Lot») | 0,535 g | S. 89, 95, 242 |
+| 372 | Friedland after 1381, «Slav. Fuß», 6-point star | 0,85 g; Kl.-Woltd. 24/25: 0,63–1 g | — | — | S. 242 |
+| 374 | Güstrow after 1381, «Slav. Fuß», 5-point stars | 0,75 g | — | — | S. 242 |
+
+The same mints' Witten «Lüb. Fuß», for contrast:
+- Rostock 307: 1,22–1,25 g;
+- Rostock 368: 1,14–1,27 g;
+- Güstrow 325: 1,3 g;
+- Güstrow 373: 1,2 g;
+- Lübeck recess 1379: 176 / 13½-lot mark = 1,328 g (S. 87).
+
+The light pieces weigh about two thirds of the full ones and carry about half the silver.
+
+**Converted [C]** (Cologne mark 233,855 g):
+- Rostock 369 at 0,854 g → 273,8 pcs per rough mark; at 0,92 g → 254,2.
+- 627‰ = 10,03 lot. Jesse's «= 10 Lot» is 625‰ ✓.
+- 631‰ = 10,10 lot.
+- 477‰ = 7,63 lot.
+
+### ⚠ Source-internal discrepancies (Jesse 1928)
+
+1. **Oertzen range for Jesse 369 is printed three ways:** «Oertzen 349—57» (S. 89), «349—67» (S. 95), «349—68»
+   (S. 242). Settled by Oertzen 1902 itself (the Schwerin catalogue), which we do not hold.
+2. **Weight band of the pre-1379 light Witten:** S. 79 gives «0,73 —0,85 g» for nos. 308, 318, 319 and 327. The
+   catalogue gives 308 Rostock 0,87 g, which is outside that band. The find mean 0,807 g lies inside it. The band
+   evidently rests on means, and the catalogue figure on a single piece. Not a contradiction of substance, but
+   the 0,87 must not be quoted as inside Jesse's band.
+3. **Rostock's footing:** S. 87 states Rostock had joined the **sundisch** Fuß by 1373 (pennies). S. 89 and 95
+   call Rostock's light post-1381 Witten **slawisch**. Jesse does not reconcile the two labels. See §4: whether
+   the light Rostock Witten are «Slavic» (2 lüb Pf) or «sundisch» (3 lüb Pf) is the main open question.
+4. **Mean weight of 369:** 0,92 g (S. 89 and 242, collection pieces) against 0,854 g (S. 95, the 82 find
+   pieces). These are different samples, not an error. Quote each with its sample.
+
+## 3. Instruments and period terms (C3)
+
+| Date | Instrument | What it says about «Slavic» money | Where |
+|---|---|---|---|
+| before 1289 | Lübeck testament (Lüb. UB I p. 483) | legacies «*XX marcas den. utrobique Slavicalium*» to churches in Rostock and Greifswald: a money of account «den. Slavicales» | luebeck-ub-1 p. 483 |
+| 1272–1303 | Mecklenburg charters | marks of «lübischer und slawischer Pfennige» side by side (Jesse S. 70, sources not itemised in our extract) | Jesse S. 70 |
+| 1283 | MUB III 1695 | both penny kinds equal | Jesse S. 70 |
+| c. 1300 / 1324 / 1329 | Mecklenburg charters (via Oertzen I S. 8, Heineken S. 118 ff.) | ratios 16 : 12, 18 : 12, 2 : 1 | Jesse S. 70, n. 247 |
+| 1325 | Rostock mint contract | 6 → 5 → 4½ Mark from the rough mark; Rostock leaves the Mecklenburg Landesmünzfuß for 3 : 2 | Jesse S. 70 (MUB number not in our extract) |
+| 1361 | Rostock freed from that obligation, keeps the footing | — | Jesse S. 70, n. 250 |
+| **1389 May 17** | **Münzrezess Hamburg, Wismar, Lüneburg, Art. 6** (HR I 8 nr. 936, p. 608) | **the only period instrument that values the light Witten.** Rostock and Stralsund Witten «*nicht dürer … wen vor dre lutteke penninghe*»; «*Parchymssch, Gustrowssch unde Calandessch ghelt unde Wentlandesch ghelt unde al andere ghelt, dat up wit ghelt slaghen is, schal me den witten penningh nemen unde gheven vor tve penninghe unde nicht dürer*» | koppmann_1897_hanserecesse_1_bd8.extract.txt:30223–30227 |
+
+Art. 6 of 1389 is the anchor. «Wentlandesch ghelt» is the period name that best matches what Jesse files as Slavic Witten. **[H2]** It means
+the money of the «Wendland», i.e. the Werle principality, whose lords styled themselves «Fürsten von Wenden».
+This is an interpretation, not stated in the recess. It is settled by the usage of «Wentland» in the Werle
+charters or in Uecker 2023 ch. 2. Its value, **2 Lübeck pennies per Witten**,
+is the 2 : 1 of 1329 applied to a four-penny coin. Read precisely, the Art. 6 rate is a **Kurs** (CLAUDE.md §3).
+It sets a tariff, not a content. The agreement with the assays is in §5.
+
+No ordinance prescribing a «slawischer» Witten is known to Jesse, to us, or to the modern works as far as we can
+see them (§5.2). The parameter changes in 2.1 are known only as RATIOS in charters. Each is tied to a date, but
+the charters are not named individually in our sources (they sit behind Oertzen I S. 8 and Heineken).
+
+## 4. Modern research: the term has been replaced
+
+- **Uecker 2023**:
+  - Reinhard Uecker, *Die fürstlichen Wittenprägungen in Mecklenburg 1377/78–1430* (Regenstauf: Battenberg Gietl
+    2023). Read from the publisher's reading sample only. The PDF text layer was read in this session; the file
+    was not added to the library.
+  - He names these coins «*werlesch-mecklenburgische Wittengepräge*» (Einführung, S. 9) and puts the beginning
+    of Werle Witten **before** 1379: «*die Wittenprägung in Werle begann … bereits vor dem ersten Rezess des
+    Wendischen Münzvereins. Dieses Ergebnis korrigiert die bisherigen Ansichten*» (S. 92). He gives three
+    periods: 1377/78–1395, 1410–1415, 1425/28–1430 (S. 25).
+  - The back cover claims his silver analyses resolve «*die Wertverhältnisse zwischen den werlesch-mecklenburgischen,
+    lübischen und sundischen Witten*». The chapters (7.3 Silbergehalt, 8 «Währungssystem der werleschen
+    Wittengepräge», S. 133–147) are **not** in the sample.
+  - The term «slawisch» does not occur in the sample.
+- **Kunzel/Morlang 2024**:
+  - Michael Kunzel and Ascan Morlang, *Gryp und Stral. Die Münzen der rostock-sundischen Währung 1365 bis 1489*.
+    Contributions by Gerald Stefke and Markus Leukhardt. Berliner Numismatische Forschungen N.F. 15 (Regenstauf
+    2024), ISBN 978-3-86646-258-8. Read only through two reviews:
+    - GN 60, Heft 342 (Nov. 2025), review incl. p. 385 (reviewer's name not in the extracted text);
+    - Joachim Krüger, Baltische Studien 2026, p. 207.
+  - From the GN review:
+    - Rostock and Stralsund struck Lübeck sorts from the late 1360s, but «*die traditionelle Relation 1 Mark lübisch
+      = 1,5 Mark sundisch beibehalten wurde. Ein „Witten“ sundischer Währung … war also immer ein Sechspfennig-
+      oder Halbschillingstück*».
+    - Most relevant for layer (c): «*Die Analysen von Kunzel/Morlang ergeben für die jüngsten werlesch/wendischen
+      Witten aus Güstrow und Parchim, dass es sich dabei eher um sundische Münzen handelt. Dafür sprechen auch die
+      vorliegenden Feingehaltsuntersuchungen, die einen sundischen Münzfuß erkennen lassen.*»
+    - Eastward lies the lighter «*Vinkenogen­währung*» (Mecklenburg-Stargard, Pomerania, Uckermark, Neumark).
+  - The same review calls Dannenberg, Oertzen and Jesse «*sehr alt und stark überarbeitungswürdig*».
+
+**Consequence.** Current literature divides this area into three currencies: lübisch, rostock-sundisch and
+Vinkenogen. Werle princely Witten are put into the sundisch system, at least the youngest ones. Jesse's
+«slawischer Fuß» as a Witten class is not a term of current research. Where the 2023/2024 works use it at all
+cannot be checked from what we hold.
+
+## 5. Recomputation (C6)
+
+**[C1] The light Witten carry half a Lübeck Witten.**
+- Rostock 369: 0,854 × 0,627 = 0,535 g fine.
+- Lübeck 1379: 1,328 × 13,5/16 = 1,121 g. Ratio **0,478**.
+- Against the pre-1379 Lübeck Witten (1375: 176 / 13-lot → 1,079 g): Rostock 308 0,509 g → **0,472**.
+- Both ≈ ½. This agrees with the 2 : 1 penny ratio of 1329 and with the 1389 tariff of 2 Pf per «wentlandesch»
+  Witten (§3).
+
+**[C2] Per fine mark.**
+- 233,855 / 0,535 = 437 Rostock-369 Witten per fine mark. At 2 lüb Pf each = **874 lüb Pf**.
+- Lübeck 1379: 233,855 / 1,121 = 208,7 Witten × 4 = **835 lüb Pf**.
+- At the 1389 tariff the light Witten was therefore rated about 4,6 % above its silver. A plausible ordinary
+  small-coin margin, not evidence of anything by itself.
+
+**[C3] Witten vs. its own pennies.**
+- Lübeck Witten (1,121 g) / 4 Lübeck pennies (4 × 0,228 g = 0,913 g) = 1,23.
+- Rostock 369 (0,535) / 4 Slavic pennies (4 × 0,114 = 0,457) = 1,17.
+- The light Witten stands to the Slavic penny about as the full Witten stands to the Lübeck penny.
+- **[H1]** Read this way, Jesse's «slawischer Witten» is a four-Slavic-penny piece (= 2 lüb Pf). Hypothesis. It
+  rests on the 2 : 1 ratio being intrinsic, and the penny fineness (9 lot) is taken from the Lübeck side. Settled
+  by an assay series of Mecklenburg pennies after 1329 (Uecker 2023 ch. 7.3 or Kunzel/Morlang 2024 may contain
+  one).
+
+**[C4] Against the sundisch reading.**
+- A sundisch Witten = 6 sundisch Pf = 4 lüb Pf in account (GN review).
+- At 0,535 g fine, Rostock 369 holds the silver of ~2 lüb Pf = 3 sundisch Pf.
+- If it was a sundisch coin, it was not a «Witten = half-Schilling sundisch» at full value.
+- 1389 Art. 6 puts Rostock / Stralsund Witten at **3** lüb Pf, i.e. 0,75 of a Lübeck Witten. That fits the
+  ~1,1–1,2 g Rostock pieces of Lübeck type, not the 0,85–0,92 g star Witten.
+- So both a «3 Pf» class (Rostock / Stralsund) and a «2 Pf» class (Werle, «Wentlandesch») existed in 1389. The
+  open question is which class Rostock's light 5-star Witten fall in (§7, Q1).
+
+**[C5] Gnoien 319** (0,75 g × 477‰ = 0,358 g) = 0,32 of the Lübeck Witten. That is ⅓, not ½. It is one assayed
+piece. Either Gnoien was worse, or the piece is not representative (§7, Q4).
+
+## 6. Our own data
+
+- There is no seed or final for any 14th-century Mecklenburg, Rostock or Werle Witten or Slavic penny. A grep
+  of `data/v2/final`, `data/v2/seed`, `fuesse.yml` and `refs_pool.yml` (2026-12-01) found «Güstrow» only in
+  `christian_ii_supporters` (Count's Feud coins 1534–36, unrelated). «Rostock» appears only on 17th-century
+  `_unclassified` IKMK records.
+- No `refs_pool` key exists for Jesse's «slawischer Fuß», for HR I 8 nr. 936, or for Uecker / Kunzel–Morlang.
+- Nothing to inventory, so no FUSS_REVIEW_FINDINGS row. If the Denmark page ever takes up the Wendish Witten
+  that circulated in Denmark (Danish finds are full of them: Uecker S. 92–94, Hauberg 1891 S. 31–32), this
+  dossier is the starting point for the light ones.
+
+## 7. Open questions
+
+| # | Question | Settled by |
+|---|---|---|
+| Q1 | Are Rostock's light 5-star Witten (Jesse 369, 0,85–0,92 g, 627‰) «Slavic» (2 lüb Pf) or «sundisch» (3 Pf / quarter-Schilling sundisch)? Jesse calls them slawisch, but has Rostock on the sundisch Fuß by 1373 (§2 ⚠3). | Kunzel/Morlang 2024 ch. 3 (Rostock) and the Stefke chapter on the sundisch : lübisch ratio; Rostock Münzherrenrechnungen (15th c.) |
+| Q2 | Did Uecker's assays confirm ½ of the Lübeck Witten for Werle Witten, or the sundisch ratio Kunzel/Morlang report for the youngest Güstrow / Parchim pieces? | Uecker 2023 ch. 7.3–8 (S. 133–147) |
+| Q3 | The Oertzen range for Jesse 369 (349–57 / 67 / 68). | Oertzen 1902 |
+| Q4 | Gnoien 477‰: real or one bad piece? | further assays (Uecker 2023 ch. 7.3) |
+| Q5 | The charters behind the ratios 16 : 12 (c. 1300), 18 : 12 (1324), 2 : 1 (1329), with MUB numbers. | Oertzen I S. 8; Heineken, Z. f. N. 33 S. 118 ff.; MUB |
+| Q6 | Does any modern author still use «slawischer Fuß» for Witten? | the two monographs' indexes |
+
+What we lack, in order of value: Kunzel/Morlang 2024 (purchase or library), Uecker 2023 (same), Oertzen 1902.
+The Uecker reading sample (publisher PDF) can be added to the library with `add-source-work` if wanted. It has a
+text layer, but it holds no figures for this question.
+
+## 8. Sources
+
+- **Jesse 1928** (`jesse-1928`, printed page = pdf − 10):
+  - text S. 62, 70–71, 79, 87, 89, 91, 95;
+  - catalogue S. 238, 239, 242, read from the page images (the text layer interleaves the columns);
+  - notes S. 188 (n. 213), 190 (n. 246–251), 195 (n. 350);
+  - index S. 274, 281, 286.
+- **HR I 8** (Koppmann 1897) nr. 936, Münzrecess Hamburg–Wismar–Lüneburg 17 May 1389, Art. 6, p. 608
+  (`hanserecesse-1-8`).
+- **Lübeck UB I** p. 483 (testament before 1289, «den. … Slavicalium») (`luebeck-ub-1`).
+- **Uecker 2023**, reading sample (publisher PDF, battenberg-bayerland.de, path
+  `/uploads/produkt/die-fuerstlichen-wittenpraegungen-in-mecklenburg-1377781430/…leseprobe-2023-04-26-123801.pdf`),
+  S. 7–10, 25, 91–94.
+- **Kunzel/Morlang 2024**, through the reviews: GN 60 Heft 342 (Nov. 2025); J. Krüger, Baltische Studien 2026,
+  p. 207 (files.battenberg-gietl.de/public/press-comments/).
+- Related dossiers: `luebeck_standard_chronology_1226_1622.md` §2a, `wendischer_muenzverein_c1400.md`,
+  `luebischer_muenzfuss.md` §3.13.
