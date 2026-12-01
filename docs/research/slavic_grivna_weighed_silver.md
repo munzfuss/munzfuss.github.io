@@ -16,12 +16,14 @@ Gelde, welches man gewogen hat», ch. 2 «Von der Mark».
 
 **Regions.** (A) southern Baltic West Slavs (Obodrites, Wilzi/Liutici, Rani, Pomeranians); (B) Poland and
 Bohemia/Moravia; (C) Rus' (Kyiv, Novgorod, Smolensk); (D) South Slavs; (E) the Carpathian Basin (Kingdom of
-Hungary) with its Slavic substrate.
+Hungary) with its Slavic substrate; for comparison (§7a) Scandinavia and (§7b) fixed-weight ingots, rings and rods
+of non-Slavic peoples.
 
 **Excluded.** Coin typology and mint attribution (only where they date the end of weight money); the 14th–15th c.
-Wendish Witten (sibling dossier); Scandinavian weight-money except as a comparison.
+Wendish Witten (sibling dossier, `slawischer_fuss_mecklenburg_witten.md`); Scandinavian and non-Slavic money
+except as a comparison.
 
-**State of evidence.** This first version rests on what four research passes read on open pages on 2026-12-01
+**State of evidence.** This first version rests on what seven research passes read on open pages on 2026-12-01
 (editions on archive.org / Wikisource / izbornyk; open-access articles), plus our corpus. Monographs (Kiersnowski
 1960, Yanin 1956/2009, Spassky, Kotlyar 1971, Steuer 1987) were NOT read; their figures appear only as cited by
 others and are marked so. Quotes taken through a summarising extractor are marked «(extractor)» and must be
@@ -345,6 +347,41 @@ the Slovak historical dictionary HSSJ s.v. hrivna and the full Árpádian charte
   1259, 1270), marcae slavicales (Polish Pomerania, last quarter of 13th c.)»** — the only statement found that
   ties the term «marca slavicalis» to INGOTS rather than pennies; ⚠ contradicts the charter reading of §3.2
   (marks of Slavic pennies). To check against the Polish / Pomeranian documents Shtalenkow cites (Q9).
+
+## 7b. Comparison: metal ingots, rings and rods of roughly fixed weight among non-Slavic peoples
+
+Added at the curator's request (2026-12-01), incl. rods / bars of any metal with a money or probable money function.
+Quote reliability: (A) read directly from the PDF text; (B) relayed from an opened page by a summarising
+extractor — re-read before citing; (W) Wikipedia sentence + the source its footnote names, source NOT opened.
+
+| People / period | Object | Metal | Weight / standard | Evidence of money use | Source |
+|---|---|---|---|---|---|
+| Lithuania, 13th–mid-15th c. | «longs» (ilgieji), semicircular rods; later triangular ingots | silver | rods ≈ 100–110 g (W, no footnote); triangular 170.94–185.72 g (W → Duksa 1981 p. 120) | called «kapos, monetiniais lydiniais, grivinomis, rubliais» in the literature; cut along notches into fragments of 0.54–1.53 g; replaced by coin mid-15th c. | Bagdzevičienė & Vėlius 2010, Archaeologia Lituana 11 p. 156, 167–168 (A); en.wikipedia «Lithuanian long currency» (W) |
+| Livonia / Courland, 1212 – 1582 | «osering»; «stuck sulvers»; stamped ingots (cross stamp, Memel 1250s) | silver | 1212: «100 oserings, i.e. 50 marks of silver. As a mark weighed approximately 200 g … one osering was equal to approximately 100 g»; Lithuania and Riga ingots «on average, 100 g» | fines and taxes counted in oserings | Leimus 2013, LVIŽ 2013/4 p. 40–42 (A) |
+| Gotland / East Baltic, 10th–11th c. | spiral money rings; spiral bands; cast bars | silver | rings and bands «mostly weighing 100 g»; bars «usually twice as heavy» | hoard evidence | Leimus 2013 p. 49 (A) |
+| Golden Horde, 14th c. | «som / sum», boat-shaped ingots («Tatar grivnas» in Russian literature) | silver | 204.8 g | named as means of payment | ru.wikipedia «Сум» (W → Shtalenkow, Bankovskii vestnik 2006/2 pp. 26–30) |
+| China, Jin / Song / Yuan (from 1276 «yuanbao») to Qing | saddle-shaped ingots | silver | 1, 2, 3, 5, 10, 50 liang; the 50-liang «yuanbao» | state ingots | zh.wikipedia 銀錠 (W → Nat. Museum of History Taipei); en.wikipedia «Sycee» (W → Morse 1907 p. 36, late Qing) |
+| Late Rome, 4th c. | stamped ingots, hide or double-axe form | silver | ≈ 1 Roman pound (327.45 g) | «issued, officially stamped, instead of coin, in payments to soldiers and officials»; from 361 the accession donative = 5 solidi + 1 lb silver | RIB 2402 (B); Painter 1972, Antiq. J. 52 p. 84–92 (B): «more than forty» known; earliest dated AD 305 |
+| Late Rome, late 4th c. | stamped gold bars (Brașov, Crasna) | gold | e.g. 476.2 g; stamps of procurator and assayer | state bullion (tax gold — unverified) | BM bar via Harvard image record (B) |
+| Medieval W. Europe, 12th–15th c. | silver ingots for large payments | silver | «There is some evidence to suggest that they were also frequently of a standard weight, the mark» | «major payments … continued to be made not in coin, but in silver ingots» | Spufford 1988 ch. 9 pp. 209–224, Cambridge abstract (B); body not read |
+| Cuerdale (c. 905–910) | Viking ingots | silver | 19th-c. account: «not adjusted to any particular weight» (unverified) | hoard | — |
+| N. German towns, 14th c. | stamped cast silver cakes («Gusskönige») | silver | — | town stamps (Halberstadt, Braunschweig lion; Pyrzyce c. 1300) | Berlin Münzkabinett records, not opened — UNVERIFIED |
+| Greece, before c. 800 BC – archaic | iron spits (obeloi) | iron | — (six rod-shaped obols from the Argive Heraion) | Plutarch, Lysander 17.2: «some peoples using iron spits for coins … six 'oboli' make a 'drachma,' or handful» (B) — the name «obol» / «drachma» survives in coinage | Plutarch (Perrin tr.); en.wikipedia «Obol (coin)» (W) |
+| Sparta, archaic–classical | iron money | iron | heavy, low value | Plutarch, Lycurgus 9.1–2: «ordained the use of iron money only … ten minas' worth required a large store-room» (B) | Plutarch |
+| Britain / Gaul, c. 200 BC – 1st c. BC | iron «currency bars» (sword-, spit-, plough-, leaf-shaped) | iron | 0.3–0.5 kg (W → Cunliffe 2005 pp. 495–496); standardisation disputed | Caesar BG V,12: «aut taleis ferreis ad certum pondus examinatis pro nummo» (B; readings vary) | Caesar; Allen 1967 (not read) |
+| Rome, 5th–3rd c. BC | aes signatum (stamped bars), aes rude | bronze | ramo secco bars 600–2500 g; later bars ≈ 5 asses | state-stamped, before cast coin | en.wikipedia «Aes signatum» (W → Grueber 1910; Evans 1992 pp. 23 ff.) |
+| Egypt, Old–New Kingdom | deben (a weight, not a fixed object) | copper / silver | ≈ 13.6 g (OK); ≈ 90–95 g (NK) | prices expressed in deben of copper | en.wikipedia «Deben (unit)» (W → Janssen 1975; Edwards CAH II.1 p. 390) |
+| Germanic, 3rd–5th c. | gold Kolbenarmringe | gold | weight / purity related to the solidus; some from melted coins | status-grave objects; bullion | de.wikipedia «Kolbenarmring» (W) |
+| Scandinavia, 500–1000; 1357–1604 | spade-shaped iron bars (ämnesjärn); osmund iron (≈ 300 g) | iron | osmund ≈ 300 g (unverified) | trade units; money use not claimed | sv.wikipedia «Ämnesjärn» (W) |
+| W. Africa, 15th–20th c. | manillas | copper → brass | 600 g (1529) → ≈ 250 g (1548); «250g Guinea and 312g Mina type» | legal tender in British West Africa until 1 Apr 1949 | en.wikipedia «Manilla (money)» (W → Einzig 1949 pp. 150–155) |
+| Central Africa, 19th–20th c. | Katanga crosses; mitako brass rods | copper / brass | crosses ≈ 1 kg, various sizes (no standard); mitako valued by length (unverified) | currency | en.wikipedia «Katanga cross» (W) |
+
+**What the comparison shows (our reading, to be worded cautiously).** Fixed-weight or weight-graded bullion
+appears wherever large payments outran the coin supply, and in several cases the period name of the coin or
+weight comes from the object (obolos «spit» → coin; drachma «handful»; grivna «neck-ring» → weight / money unit;
+osering; som). The Baltic 100 g / 200 g levels (Gotland rings, Livonian oserings, Lithuanian rods, Perm' rings,
+Novgorod grivna ≈ 200 g, Horde som 204.8 g) form one cluster in the numbers; whether they derive from one norm is
+not established (H2, Q5).
 
 **Consequence for the term.** A modern scholar writing «hřivna» about Moravian iron bars is NOT evidence of a
 period West-Slavic grivna (the trap: the label projects the Rus' word backwards).
