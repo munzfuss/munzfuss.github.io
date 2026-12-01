@@ -436,20 +436,121 @@ period. The dossier informs the sibling dossier and any future prose on the orig
 ## 11. Sources (as read 2026-12-01)
 
 Corpus: `jesse-1928`, `luebeck-ub-1`, `denar-til-daler-2018`, `kunzel-morlang-2024-leseprobe`,
-`baltische-studien-18-19-1860`, `schoettgen-pommerland-1`.
+`baltische-studien-18-19-1860`, `schoettgen-pommerland-1`, `hauberg-1891`, `danskmoent-typepages`
+(artikler_filippa).
 
-Editions online: Helmold, ed. Lappenberg 1868 (archive.org helmoldipresbyt00pertgoog); Saxo XIV
-(la.wikisource Gesta_Danorum/Liber_XIV); Herbord and Ebo, ed. Jaffé, Monumenta Bambergensia 1869 (archive.org
-monumentabamber00babegoog; vitaottonisepisc00ebbo); PUB I/1, II/1, II/2 (archive.org kpbc.umk.pl.Pomorze_062_01_23488,
-_062_03_23539, _062_04_23540); MUB II (bub_gb_NHsKAAAAIAAJ), MUB IV + register (bub_gb_20w8AAAAMAAJ), register V–X
-(bub_gb_B3MKAAAAIAAJ); Primary Chronicle (izbornyk.org.ua/ipatlet/ipat01–03.htm); Russkaya Pravda
-(ru.wikisource); Smolensk treaty 1229 (pravo.by).
+URLs as reported by the research passes on 2026-12-01; «★» = open PDF proposed for the corpus (not yet added,
+awaiting the curator). Links not re-checked since.
 
-Articles (open access): Mishin, Annual of Medieval Studies at CEU 1994–95 (ams.ceu.edu/1994_5/Mishin.pdf);
-Wachowski, WN 46 (2002); Paszkiewicz, Roczniki Historyczne 74 (2008); Piniński, Archeologia Polski 19 (1974);
-Gieysztor, APH 7 (1962); Bogucki, Slavia Antiqua 66 (2025); Janowski, Slavia Antiqua 54 (2013); Kratochvíl &
-Koláček, EXARC 2020/4; Shtalenkow, WN 63 (2019); Leimus 2013 (LVIŽ 2013/4), 2015 (SSBP 2015/1); Bektineev 2013
-(cyberleninka).
+### 11.1 Editions and primary texts
 
-Not read (cited only through others): Kiersnowski 1960, 1961, 1969, 1985; Suchodolski 1971, 1981; Żabiński 1981;
-Yanin 1956, 1985, 2009; Bauer 1937; Spassky; Kotlyar 1971, 1998; Noonan 1987; Steuer 1987, 1997; Kilger 2000.
+- Helmold, ed. Lappenberg 1868: https://archive.org/details/helmoldipresbyt00pertgoog
+  (text: https://archive.org/download/helmoldipresbyt00pertgoog/helmoldipresbyt00pertgoog_djvu.txt)
+- Saxo, Gesta Danorum XIV: https://la.wikisource.org/wiki/Gesta_Danorum/Liber_XIV
+- Herbord and Ebo, ed. Jaffé, Monumenta Bambergensia 1869: https://archive.org/details/monumentabamber00babegoog ;
+  Ebo, ed. Jaffé 1869: https://archive.org/details/vitaottonisepisc00ebbo
+- Adam of Bremen 1876 (poor OCR): https://archive.org/details/gestahammaburgen00adamuoft
+- Pommersches Urkundenbuch I/1: https://archive.org/details/kpbc.umk.pl.Pomorze_062_01_23488 ; II/1:
+  https://archive.org/details/kpbc.umk.pl.Pomorze_062_03_23539 ; II/2: https://archive.org/details/kpbc.umk.pl.Pomorze_062_04_23540
+- Mecklenburgisches Urkundenbuch II: https://archive.org/details/bub_gb_NHsKAAAAIAAJ ; IV + register I–IV:
+  https://archive.org/details/bub_gb_20w8AAAAMAAJ ; register V–X: https://archive.org/details/bub_gb_B3MKAAAAIAAJ
+- Primary Chronicle (Ipatiev, PSRL 2): http://izbornyk.org.ua/ipatlet/ipat01.htm , …/ipat02.htm , …/ipat03.htm
+- Russkaya Pravda, Short: https://ru.wikisource.org/wiki/Русская_Правда/Краткая_Русская_Правда ; Expanded:
+  https://ru.wikisource.org/wiki/Русская_Правда/Пространная_Русская_Правда
+- Smolensk–Riga–Gotland treaty 1229 (Karamzin's text, via pravo.by):
+  https://pravo.by/pravovaya-informatsiya/pomniki-gistoryi-prava-belarusi/kanstytutsyynae-prava-belarusi/letapisy-gramaty-pryvilei-khii-khvi-st-st/belaruskiya-gramaty-i-pryvilei-khiii-khiv-st-st/dagavor-smalenskaga-vitsebskaga-i-polatskaga-knyastva-z-rygay-gotlandskay-zamley-i-nyametskimi-garad/
+- Novgorod privileges «1229» (Fordham Sourcebook): https://sourcebooks.web.fordham.edu/source/1229novgorod-germans.asp
+- Dušan's Zakonik (modern rendering): https://sr.wikisource.org/wiki/Душанов_законик
+- Miklosich, Lexicon palaeoslovenico-graeco-latinum (OCR):
+  https://archive.org/download/lexiconpalaeoslo00mikluoft/lexiconpalaeoslo00mikluoft_djvu.txt
+- Miklosich, Monumenta Serbica (OCR): https://archive.org/download/monumentaserbic00miklgoog/monumentaserbic00miklgoog_djvu.txt
+- Kosmas, partial copy of Bretholz 1923: https://urls.ff.cuni.cz/wp-content/uploads/sites/66/2025/05/cosmas.pdf
+- Plutarch, Lysander / Lycurgus (Perrin):
+  https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Lysander*.html
+- Caesar, BG V: https://www.thelatinlibrary.com/caesar/gall5.shtml
+- Roman Inscriptions of Britain 2402 (silver ingots): https://romaninscriptionsofbritain.org/instrumentum/2402
+- Scandinavian laws, not opened: Danmarks gamle Landskabslove https://tekstnet.dk/facs/dgl_1/dgl_1.pdf (dgl_2,
+  dgl_3); Grágás https://archive.org/download/Gragaselztalogbo000142084v3GragReyk/Gragaselztalogbo000142084v3GragReyk_orig.pdf
+
+### 11.2 Articles and books (open access)
+
+West Slavs, Poland, Bohemia
+- Mishin, Ibrahim ibn Ya'qub, Annual of Medieval Studies at CEU 1994–95: https://ams.ceu.edu/1994_5/Mishin.pdf
+- ★ Wachowski 2002, WN 46/1: https://www.czasopisma.pan.pl//Content/121070/PDF/6_WN_ROK%20XLVI_ZESZYT%201_(173)_2002_Wachowski_System.pdf
+- ★ Paszkiewicz 2008, Roczniki Historyczne 74: https://www.wbc.poznan.pl//Content/333770/PDF/02-Paszkiewicz_RH_74_2008.pdf
+- Piniński 1974 (review of Suchodolski 1971), Archeologia Polski 19:
+  https://rcin.org.pl//Content/38391/PDF/WA308_45838_P319_RECENZJE_I.pdf
+- Gieysztor 1962 (review of Kiersnowski 1960), APH 7: https://rcin.org.pl/ihpan//Content/8779/PDF/WA303_23392_1962-07_APH-07_o.pdf
+- Kiersnowski, Kwartalnik Historyczny 94 (1987), not checked:
+  https://rcin.org.pl/ihpan//Content/14380/PDF/WA303_4912_KH94-r1987-R94-nr1_Kwartalnik-Historyczny%2014%20Kiersnowski.pdf
+- Bogucki 2025, Slavia Antiqua 66: https://pressto.amu.edu.pl/index.php/sla/article/download/51040/41337/126349
+- Janowski 2013, Slavia Antiqua 54: https://pressto.amu.edu.pl/index.php/sla/article/download/12480/12314/24969
+- Adamczyk 2022, WN 66: https://czasopisma.pan.pl//Content/123940/PDF/2022-01-WNUM-06-Adamczyk.pdf
+- Kratochvíl & Koláček 2020, EXARC 2020/4: https://exarc.net/ark:/88735/10544
+- Numismatický sborník volumes (not opened): https://rukovet.cms.flu.cas.cz/static/Odkazy_upload/
+- Wikipedia (secondary, used only with the cited source named): https://en.wikipedia.org/wiki/Grzywna_(unit) ;
+  https://cs.wikipedia.org/wiki/H%C5%99ivna ; https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%BD_gro%C5%A1 ;
+  https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/grivьna
+
+Rus'
+- ★ Shtalenkow 2019, WN 63: https://journals.pan.pl//Content/114616/PDF/WN%20207-2019%207Shtalenkow.pdf
+- ★ Leimus 2015, SSBP 2015/1: https://slavica-petropolitana.spbu.ru/files/2015-1/13-Leimus.pdf
+  (also https://cyberleninka.ru/article/n/o-nekotoryh-russkih-denezhnyh-ponyatiyah-upotreblyaemyh-sredi-ganzeyskogo-kupechestva-v-livonii-i-novgorode)
+- ★ Leimus 2013, LVIŽ 2013/4: https://oldlvi.lu.lv/lv/LVIZ_2013_files/4numurs/I_Leimus_Monetary_History_LVIZ_2013_4.pdf
+- Bektineev 2013: https://cyberleninka.ru/article/n/smolenskaya-denezhno-vesovaya-sistema-xiii-veka
+- Turmys (historiography): https://clio.lnu.edu.ua/wp-content/uploads/2016/08/Peredumovy_stanovlennia_hroshovoi_systemy_Kyivskoi_Rusi2-1.pdf
+- Kovalev, «Grivna», Encyclopedia of Russian History:
+  https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/grivna
+- Not opened / unreachable: Yushkov, Pamyatniki russkogo prava 1
+  https://azbyka.ru/otechnik/assets/uploads/pamjatniki-russkogo-prava/Pamyatniki_russkogo_prava-1_Yushkov_S_V.pdf ;
+  Kotlyar 1981 https://chtyvo.org.ua/authors/Kotliar_Mykola/Narysy_istorii_obihu_i_lichby_monet_na_Ukraini_XIVXIVIII_st.pdf ;
+  Zubko https://shron1.chtyvo.org.ua/Zubko_Andrii/Hroshovo-vahovi_systemy_v_Kyivskii_Rusi.pdf
+
+South Slavs
+- Živković 1985, Anali Dubrovnik 22–23: https://hrcak.srce.hr/file/353240 (article page https://hrcak.srce.hr/clanak/353241)
+- Mirnik 2020, Starohrvatska prosvjeta III/47: https://hrcak.srce.hr/file/375942
+- Granic 2008, Review of Croatian History 4/1: https://hrcak.srce.hr/file/77563
+- National Bank of Serbia, history of money: https://nbs.rs/en/novac-i-placanja/numizmatika_str/istorijat-novca/
+
+Carpathian Basin
+- ÚESz letter files: https://uesz.nytud.hu/files/uesz-P.pdf (also -NY, -M, -F, -G)
+- Hóman 1916, Magyar pénztörténet: https://real-eod.mtak.hu/976/1/magyarpnztrt00hm.pdf ; HTML
+  https://www.mek.oszk.hu/07100/07139/ (mark chapter …/html/0004/0004/0002-231.html; font chapter
+  …/html/0004/0004/0001-230.html; Stephen I …/html/0010/0015/0001-380.html)
+- Hlavica, Kouřil, Mikulec 2022, Slovenská archeológia 70/2:
+  https://www.sav.sk/journals/uploads/0317102004_Hlavica%20a%20kol.pdf
+- Pleiner 1961, Slovenská archeológia 9 (whole issue): https://cevnad.sav.sk/aktivita_1_1/slovenska_archeologia_1961_1_2.pdf
+- Bilić 2024, Radovi ZHP 56/2: https://hrcak.srce.hr/file/477592
+- Harvát 2019 (unreachable):
+  https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.desklight-91cbe27b-911a-4362-85e1-0f4abd4f35cd/c/AHN_1_2019_Harvat.pdf
+- https://en.wikipedia.org/wiki/Moravian_axe-shaped_bars
+
+Scandinavia
+- ★ Hårdh 2016, The Perm'/Glazov rings: https://lucris.lub.lu.se/ws/files/17664547/H_rdh_the_perm_2.pdf
+- ★ Edvinsson, Franzén, Söderberg 2010 (Riksbank): https://www.riksbank.se/globalassets/media/forskning/monetar-statistik/volym1/3.pdf
+- ★ Mäkeler 2005, QMAN 10: https://www.hendrik.maekeler.eu/wikingerzeitlicher-geldumlauf-im-ostseeraum.pdf
+- Love et al. 2020, A Lexicon of Medieval Nordic Law, App. D1 / D2:
+  https://books.openbookpublishers.com/10.11647/obp.0188/appendixD1.xhtml , …/appendixD2.xhtml ; headwords
+  http://www.dhi.ac.uk/lmnl/nordicheadword/displayPage/400 (auralag), …/displayPage/597 (bogher / baugr)
+- Steuer 1987, Fornvännen 82: https://pub.raa.se/dokumentation/9fbb87a2-78e8-40cf-934b-09218a7d2e08/original/1
+- Gustafsson & Östergren 2017, Lund Archaeological Review 23: https://journals.lub.lu.se/lar/article/download/21650/19494
+- Hayeur Smith 2014, World Archaeology: https://par.nsf.gov/servlets/purl/10077867
+- Forsa ring (news): https://www.su.se/english/news/articles/2024-08-14-new-interpretation-of-runes-reveals-pricing-in-viking-age
+
+Non-Slavic ingots and rods
+- Bagdzevičienė & Vėlius 2010, Archaeologia Lituana 11: https://journals.vu.lt/archaeologia-lituana/en/article/download/5306/3465/4076
+- Spufford 1988 ch. 9 (abstract): https://www.cambridge.org/core/books/money-and-its-use-in-medieval-europe/ingots-of-silver/9BCB1F38EE669B21562F6B9BD0098DC9
+- Painter 1972 / Late Roman gold bar (Harvard image record): https://haaimagehosting.omeka.fas.harvard.edu/items/show/1436
+- Wikipedia (secondary): https://en.wikipedia.org/wiki/Lithuanian_long_currency ; https://ru.wikipedia.org/wiki/Сум ;
+  https://zh.wikipedia.org/wiki/銀錠 ; https://en.wikipedia.org/wiki/Sycee ; https://en.wikipedia.org/wiki/Obol_(coin) ;
+  https://en.wikipedia.org/wiki/British_Iron_Bar_currency ; https://en.wikipedia.org/wiki/Aes_signatum ;
+  https://en.wikipedia.org/wiki/Deben_(unit) ; https://de.wikipedia.org/wiki/Kolbenarmring ;
+  https://sv.wikipedia.org/wiki/Ämnesjärn ; https://en.wikipedia.org/wiki/Manilla_(money) ;
+  https://en.wikipedia.org/wiki/Katanga_cross
+
+### 11.3 Not read (cited only through others)
+
+Kiersnowski 1960, 1961, 1969, 1985; Suchodolski 1971, 1981; Żabiński 1981; Yanin 1956, 1985, 2009; Bauer 1929/1931,
+1937; Spassky; Kotlyar 1971, 1998; Noonan 1987; Steuer 1987 (Göttingen), 1997; Kilger 2000, 2008; Kyhlberg 1980;
+Gustin 2004; Brøgger 1921; Duksa 1981; Allen 1967; Einzig 1949; Graham-Campbell 2011; Rengjeo 1959;
+Ivanišević 2001; Metcalf 1979; Engel 2001; Weisz 2018.
