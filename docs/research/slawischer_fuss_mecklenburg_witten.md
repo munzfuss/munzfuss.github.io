@@ -146,10 +146,24 @@ The light pieces weigh about two thirds of the full ones and carry about half th
 | 1361 | Rostock freed from that obligation, keeps the footing | — | Jesse S. 70, n. 250 |
 | **1389 May 17** | **Münzrezess Hamburg, Wismar, Lüneburg, Art. 6** (HR I 8 nr. 936, p. 608) | **the only period instrument that values the light Witten.** Rostock and Stralsund Witten «*nicht dürer … wen vor dre lutteke penninghe*»; «*Parchymssch, Gustrowssch unde Calandessch ghelt unde Wentlandesch ghelt unde al andere ghelt, dat up wit ghelt slaghen is, schal me den witten penningh nemen unde gheven vor tve penninghe unde nicht dürer*» | koppmann_1897_hanserecesse_1_bd8.extract.txt:30223–30227 |
 
-Art. 6 of 1389 is the anchor. «Wentlandesch ghelt» is the period name that best matches what Jesse files as Slavic Witten. **[H2]** It means
-the money of the «Wendland», i.e. the Werle principality, whose lords styled themselves «Fürsten von Wenden».
-This is an interpretation, not stated in the recess. It is settled by the usage of «Wentland» in the Werle
-charters or in Uecker 2023 ch. 2. Its value, **2 Lübeck pennies per Witten**,
+Art. 6 of 1389 is the anchor. «Wentlandesch ghelt» is the period name that best matches what Jesse files as Slavic Witten. **Wentland = Wendland =
+Latin «Slavia», the land of the Wends (German name for the Slavs).** The equation is given by the editors of the
+Hanserecesse: HR I 1 index p. 512 «*Wenden, Wendland: Slavia*»; HR III 5 index p. 759 «*Wentlande, die Gegend der
+wendischen Städte*». Detmar on 1313 (quoted HR I 1 p. 55): «*tuschen deme koninghe van Denemarken unde den steden
+in Wentlanden*». The Werle lords are «*de heren van Wenden*» (Lüb. UB V p. 77, 101; «dominus Slavie» in the
+Latin charters). So «wentlandesch ghelt» is the vernacular counterpart of «denarii Slavicales» (§3, before 1289).
+Jesse's «slawisch» is therefore a modern rendering of the period word itself, not a coinage of his
+(curator's question 2026-12-01: «може це типу венди-венеди?» — yes on the Wend = Slav = Wendland side).
+- The word is broader than Werle: Detmar's «steden in Wentlanden» are the Wendish towns, Lübeck included. In
+  the 1389 recess it cannot mean the issuers' own money or Lübeck's (both valued separately in the same
+  article). Parchim, Güstrow and Neukalen (Werle mints) are named, «unde ander», as instances of it.
+- **[H2, narrowed]** In 1389 «Wentlandesch ghelt» = the princely / small-town Witten of the Slavic land east
+  of Wismar (Werle, Mecklenburg, probably Gnoien and Friedland). That Rostock's light star Witten fell under it
+  is not stated: Art. 6 names Rostock separately at 3 Pf (§5 C4, §7 Q1).
+- The further link Wenden ↔ ancient Venedi / Veneti (Tacitus, Jordanes) is the usual etymology of the German
+  name. It is outside numismatics, and no source we hold discusses it. Not needed for anything here.
+
+Its value, **2 Lübeck pennies per Witten**,
 is the 2 : 1 of 1329 applied to a four-penny coin. Read precisely, the Art. 6 rate is a **Kurs** (CLAUDE.md §3).
 It sets a tariff, not a content. The agreement with the assays is in §5.
 
