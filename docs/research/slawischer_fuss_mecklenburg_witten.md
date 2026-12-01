@@ -32,7 +32,7 @@ Jesse 1928 uses «slawisch / slavisch» on three distinct levels, and they must 
 it is a PENNY standard.
 - Index, Jesse S. 286: «*slawischer Münzfuß (denarii slavicales) 62. 7of. 87.*»
 - S. 62, on the finds of c. 1260–70: «*Da damals die mecklenburgischen denarii slavicales den lübischen noch
-  gleichwertig waren …*» (n. 213: Oertzen I S. 8; Heineken, Z. f. N. 33 S. 120).
+  gleichwertig waren …*» (n. 213: Oertzen I S. 8; Heineken, Z. f. N. 33 [sic, = 32] S. 120).
 - S. 70 gives the drift against the Lübeck penny. This is the backbone of the subject:
 
   > «Ob bereits die Erwähnung von Marken lübischer und slawischer Pfennige nebeneinander in der gleichen Urkunde
@@ -133,6 +133,63 @@ The light pieces weigh about two thirds of the full ones and carry about half th
    the light Rostock Witten are «Slavic» (2 lüb Pf) or «sundisch» (3 lüb Pf) is the main open question.
 4. **Mean weight of 369:** 0,92 g (S. 89 and 242, collection pieces) against 0,854 g (S. 95, the 82 find
    pieces). These are different samples, not an error. Quote each with its sample.
+5. **Rough or fine mark in the Rostock contract of 1325.** Jesse S. 70: «*aus der rauhen Mark*». The charter
+   (MUB VII 4675, printed by Heineken 1920 S. 121) says «*quorum sex marce numerate unam marcam argenti puri
+   optineant in examine*»: Mark of pennies per **fine** mark. The charter wins; Jesse's «rauhe» is wrong.
+6. **Start of the 2 : 1 ratio.** Jesse S. 70: «*seit 1329*». Heineken 1920 S. 120: «*Seit 1325: 12 Pf. lüb. = 24 Pf.
+   wend.; 1 : 2 (vor 1329: X n. 6629; 1331 …)*». The 1325 Rostock charter shows the princely pennies already at
+   half the Lübeck value (§2.2). Heineken's 1325 is the better-founded date; Jesse's 1329 probably reads the
+   first dated attestation. Settled by MUB X 6629 (date «vor 1329»).
+7. **Heineken's volume.** Jesse cites Heineken as «Z. f. N. 32» in n. 208 and n. 238, but as «Z. f. N. 33 S. 120»
+   in n. 213. The article is in ZfN 32 (verified: S. 120 there carries the «denarii slavicales» passage). The
+   «33» is a misprint. Our dossier carried it into §7 and §8 until 2026-12-01.
+
+### 2.2 The 1325 contracts — what Heineken 1920 prints
+
+Hermann Heineken, «Zur mittelalterlichen Münzkunde Brandenburgs. 2. Das Münzwesen Salzwedels im 14. Jahrhundert»,
+Zeitschrift für Numismatik 32 (1915–20), S. 118–123 for this subject. Public domain; archive.org
+`numismatik-32`. Read from its djvu text on 2026-12-01. **Figures must still be checked on the page image.**
+
+- S. 120, the series with MUB numbers (this is the source behind Jesse S. 70):
+
+  > «Die Münzen Mecklenburgs, wendische Pfennige oder denarii slavicales genannt, stimmten, wie Oertzen S. 8
+  > ausführt, zunächst mit den lübischen überein … (1283: Meckl. Urkb. III n. 1695) … 1300—1320: 12 Pf. lüb. =
+  > 16 Pf. wend.; 1 : 1,33 (IV n. 2612; VI n. 4178—81). 1324: 12 Pf. lüb. = 18 Pf. wend.; 1 : 1,5 (VII n. 4535;
+  > VIII n. 5291). 1324: 11 Pf. lüb. = 20 Pf. wend.; 1 : 1,82 (VII n. 4533). Seit 1325: 12 Pf. lüb. = 24 Pf.
+  > wend.; 1 : 2 (vor 1329: X n. 6629; 1331: VIII n. 5203; 1335: VIII n. 5569; 1340: IX n. 6051; 1350: X n.
+  > 7041; 1372: XVIII n. 10362; 1375: XVII n. 10804; 1382: XX n. 11409).»
+
+  Note: Heineken's period word is «**wendische** Pfennige»; Jesse's «slawisch» renders the Latin «slavicales».
+- Lübeck 1325: «*aus der feinen Mark ausgebracht 2 Mark 15 Schillinge 5 Pfennige, also rund 3 Mark*»
+  (S. 120). The lötige Mark is therefore 3 Mark lübisch, and «*6 Mark wendischer Pfennige eine lötige Mark
+  (1348: X n. 6874)*» (S. 121).
+- **Rostock, 1325** (MUB VII 4675), S. 121:
+
+  > «Quod dicti nostri consules per primum annum … denarios fabricari faciant, quorum sex marce numerate unam
+  > marcam argenti puri optineant in examine. Deinde per secundum annum … quinque marce … et extunc in anno
+  > tercio ac deinceps in perpetuum … quatuor marce cum dimidia …»
+
+  Heineken: «*so folgt daraus, daß die bisher in der Stadt geprägten landesherrlichen Münzen ebenso wie die
+  übrigen mecklenburgischen schon auf den halben Wert der lübischen gesunken waren*». The 3 : 2 is confirmed
+  1329–1387 (MUB VIII 5021 … XXI 11855).
+- **Greifswald and Anklam, 1325** (Pom. UB VI 3835), S. 122:
+
+  > «… monetam infra Swinam et Penam fluvios currere debentem pro novis denariis slavicalibus cudendis …, ita ut
+  > de quatuor marcis cum dimidia marca denariorum dictorum in igne examinatis … marca puri argenti generetur.»
+
+  **The new 3 : 2 pennies are themselves called «denarii slavicales».** In 1325, then, «slavicalis» names the
+  money of the Slavic land as a whole, the 4½-Mark (later «sundisch») penny included. It is not a name for the
+  2 : 1 Mecklenburg penny alone. This weakens any reading of Jesse's «slawisch / sundisch» pair as two named
+  standards (§7 Q1).
+- Stralsund 1325 (Pom. UB VI 3894): no coinage terms; 3 : 2 attested from 1344/50 (MUB X 7389, 7092).
+- Wismar 1359 (MUB XIV 8612): «*denarios ita bonos, sicuti Lubicenses*».
+
+**[C] 1325, per fine mark.**
+- Lübeck ≈ 3 Mark (2 ℳ 15 ß 5 ₰ = 2,951 ℳ).
+- Rostock before 1325: 6 Mark → 2,03 : 1.
+- Rostock year 2: 5 Mark → 1,69 : 1.
+- Rostock from year 3, and Greifswald / Anklam: 4½ Mark → 1,52 : 1.
+- The charters' 6 and 4½ match Heineken's 2 : 1 and 3 : 2.
 
 ## 3. Instruments and period terms (C3)
 
@@ -275,14 +332,15 @@ piece. Either Gnoien was worse, or the piece is not representative (§7, Q4).
 | Q2 | Did Uecker's assays confirm ½ of the Lübeck Witten for Werle Witten, or the sundisch ratio Kunzel/Morlang report for the youngest Güstrow / Parchim pieces? | Uecker 2023 ch. 7.3–8 (S. 133–147) |
 | Q3 | The Oertzen range for Jesse 369 (349–57 / 67 / 68). | Oertzen 1902 |
 | Q4 | Gnoien 477‰: real or one bad piece? | further assays (Uecker 2023 ch. 7.3) |
-| Q5 | The charters behind the ratios 16 : 12 (c. 1300), 18 : 12 (1324), 2 : 1 (1329), with MUB numbers. | Oertzen I S. 8; Heineken, Z. f. N. 33 S. 118 ff.; MUB |
+| Q5 | ~~The charters behind the ratios, with MUB numbers.~~ **Answered 2026-12-01**: Heineken 1920 S. 120 lists them (§2.2). What remains: whether the 2 : 1 starts 1325 (Heineken) or 1329 (Jesse). | MUB X 6629 |
 | Q6 | Does any modern author still use «slawischer Fuß» for Witten? | the two monographs' indexes |
 
 What we lack, in order of value: Kunzel/Morlang 2024 (purchase or library), Uecker 2023 (same), Oertzen 1902.
 - Oertzen 1900 / 1902: no scan on archive.org or elsewhere (search 2026-12-01). A partial HTML transcription,
   not checked against the print, is at coingallery.de/stadt/ostsee/_oertzen.htm.
-- Heineken, ZfN 33 (1921–22): HathiTrust lists it as full view (records 000642633, 008883154); it needs
-  opening in a browser.
+- Heineken: the citation «ZfN 33» was Jesse's misprint (§2 ⚠7). The article is in ZfN 32 (1915–20), which is
+  on archive.org. HathiTrust's ZfN 33 is search-only outside the USA, and «Heineken» occurs there once, on
+  p. 208.
 
 ## 8. Sources
 
@@ -293,6 +351,8 @@ What we lack, in order of value: Kunzel/Morlang 2024 (purchase or library), Ueck
   - index S. 274, 281, 286.
 - **HR I 8** (Koppmann 1897) nr. 936, Münzrecess Hamburg–Wismar–Lüneburg 17 May 1389, Art. 6, p. 608
   (`hanserecesse-1-8`).
+- **Heineken 1920**, «Zur mittelalterlichen Münzkunde Brandenburgs», ZfN 32, S. 118–123 (archive.org
+  `numismatik-32`, djvu text). It is not yet in the corpus.
 - **Lübeck UB I** p. 483 (testament before 1289, «den. … Slavicalium») (`luebeck-ub-1`).
 Added to the corpus 2026-12-01 (cache `daf7d5ad9`; extracts under `scripts/cache/literature/mecklenburg/`):
 - **Uecker 2023**, reading sample: `uecker-2023-leseprobe`. Mapping pdf 2–5 = S. 7–10, 6–11 = S. 25–30,
