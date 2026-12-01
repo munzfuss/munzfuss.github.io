@@ -147,8 +147,12 @@ The light pieces weigh about two thirds of the full ones and carry about half th
 ### 2.2 The 1325 contracts — what Heineken 1920 prints
 
 Hermann Heineken, «Zur mittelalterlichen Münzkunde Brandenburgs. 2. Das Münzwesen Salzwedels im 14. Jahrhundert»,
-Zeitschrift für Numismatik 32 (1915–20), S. 118–123 for this subject. Public domain; archive.org
-`numismatik-32`. Read from its djvu text on 2026-12-01. **Figures must still be checked on the page image.**
+Zeitschrift für Numismatik 32 (1915–20), S. 93–145, for this subject S. 118–123. The Inhalt spells the name
+«Heinecken». Corpus `zfn-32-1920` (archive.org `numismatik-32`, public domain; S. 118–123 = pdf 128–133).
+- **S. 120 (the MUB series below) is checked on the page image.** The djvu text had «1375: XVII», but the print
+  reads XVIII n. 10804. The two 1324 lines are bracketed together in the print.
+- The other quotes are from the text layer. Check them on the page image before citing (`kb.py image zfn-32-1920
+  <S.>`).
 
 - S. 120, the series with MUB numbers (this is the source behind Jesse S. 70):
 
@@ -157,7 +161,7 @@ Zeitschrift für Numismatik 32 (1915–20), S. 118–123 for this subject. Publi
   > 16 Pf. wend.; 1 : 1,33 (IV n. 2612; VI n. 4178—81). 1324: 12 Pf. lüb. = 18 Pf. wend.; 1 : 1,5 (VII n. 4535;
   > VIII n. 5291). 1324: 11 Pf. lüb. = 20 Pf. wend.; 1 : 1,82 (VII n. 4533). Seit 1325: 12 Pf. lüb. = 24 Pf.
   > wend.; 1 : 2 (vor 1329: X n. 6629; 1331: VIII n. 5203; 1335: VIII n. 5569; 1340: IX n. 6051; 1350: X n.
-  > 7041; 1372: XVIII n. 10362; 1375: XVII n. 10804; 1382: XX n. 11409).»
+  > 7041; 1372: XVIII n. 10362; 1375: XVIII n. 10804; 1382: XX n. 11409).»
 
   Note: Heineken's period word is «**wendische** Pfennige»; Jesse's «slawisch» renders the Latin «slavicales».
 - Lübeck 1325: «*aus der feinen Mark ausgebracht 2 Mark 15 Schillinge 5 Pfennige, also rund 3 Mark*»
@@ -351,8 +355,9 @@ What we lack, in order of value: Kunzel/Morlang 2024 (purchase or library), Ueck
   - index S. 274, 281, 286.
 - **HR I 8** (Koppmann 1897) nr. 936, Münzrecess Hamburg–Wismar–Lüneburg 17 May 1389, Art. 6, p. 608
   (`hanserecesse-1-8`).
-- **Heineken 1920**, «Zur mittelalterlichen Münzkunde Brandenburgs», ZfN 32, S. 118–123 (archive.org
-  `numismatik-32`, djvu text). It is not yet in the corpus.
+- **Heineken 1920**, «Zur mittelalterlichen Münzkunde Brandenburgs», ZfN 32, S. 93–145, used S. 118–123:
+  `zfn-32-1920` (cache `d2104b99e`). Plain-text order inside a page is scrambled, so read hits with
+  `--mode layout` or on the image.
 - **Lübeck UB I** p. 483 (testament before 1289, «den. … Slavicalium») (`luebeck-ub-1`).
 Added to the corpus 2026-12-01 (cache `daf7d5ad9`; extracts under `scripts/cache/literature/mecklenburg/`):
 - **Uecker 2023**, reading sample: `uecker-2023-leseprobe`. Mapping pdf 2–5 = S. 7–10, 6–11 = S. 25–30,
