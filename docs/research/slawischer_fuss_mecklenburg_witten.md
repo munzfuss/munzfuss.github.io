@@ -72,6 +72,42 @@ Jesse never states a formula (pieces per mark, fineness) for (c). No recess, pri
 «slawischer» Witten. **(c) is therefore an analyst's category inferred from specimens, not an instrument-defined
 standard.** That bears on C3 below.
 
+### 1a. Before coin: weighed silver and the grivna (context for Schöttgen ch. 1)
+
+Schöttgen's ch. 1 «*von dem ersten slavischem Gelde, welches man gewogen hat*» is followed by ch. 2 «*Von der
+Mark*» (§4). The curator asked (2026-12-01) whether ch. 1 means weight grivnas. What the corpus holds:
+
+- **Jesse 1928 S. 32.** Before Saxon minting (c. 1000) the lower-Elbe trade used precious metal «*in der Form von
+  Barren- und Hacksilber sowohl wie gezählten oder gewogenen Pfennigen*».
+- **Jesse S. 36.** «*Das 11. Jahrhundert ist für den slawischen Osten von Mecklenburg bis tief nach Rußland
+  hinein … die Zeit der großen Münzfunde, die unter dem Namen der „Hacksilberfunde“ bekannt sind*».
+- **Jesse S. 50.** «*Daß auch das 10. und 11. Jahrhundert bereits das Wiegen des Silbers, und zwar des gemünzten
+  sowohl wie des ungemünzten gekannt und vielleicht sogar bevorzugt hat, beweisen die Hacksilberfunde des Ostens
+  zur Genüge*». The first documentary «marca argenti» (weighed bar mark) dates to the late 11th / early 12th c.
+  (n. 167).
+- **Denar til daler 2018 S. 178** (Danish context). Weight-adjusted silver rings («permiske ringe», Russia, Sweden,
+  less Denmark) «*vejer omkring 100, 200, 300 eller 400 g. Ordet grivna, der er navnet på en gammel russisk
+  vægtenhed, betyder faktisk oprindeligt halsring*» (transl.: «weigh about 100, 200, 300 or 400 g. The word
+  grivna, the name of an old Russian weight unit, originally means neck-ring»). Same page: Viking-age Scandinavian
+  weight systems likely rooted in Arabic and Russian standards.
+- **The grivna as a period unit in a Hanseatic document.** Lübeck UB I, Anhang, p. 689–690, the Smolensk–Riga–
+  Gotland trade treaty (dated 1228 in the UB), in the editor's German translation: «*Wenn ein freier Mann erschlagen
+  wird, zehn Grivnen Silbers für den Kopf … Wenn ein Knecht erschlagen wird, so bezahlt man eine Grivna Silbers,
+  sowohl in Ssmolensk, als in Riga und am gotischen Ufer*».
+- **Miller (Münzverwaltungslehre) S. 146**: a «*Gewichtsgeldwirtschaft auf Silberbasis*» in these regions
+  instead of a coin economy.
+
+**[H3] — curator's guess, partly supported.**
+- Weighed silver as the first money of the Slavic lands is the standard picture in Jesse. The East-Slavic weight
+  unit is the grivna, attested in a 1228 Hanseatic treaty.
+- For Pomerania and Mecklenburg (West-Slavic), the cognate unit would be the Polish «grzywna». It is rendered
+  «marca» in Latin, which would explain why Schöttgen passes from ch. 1 (weighed Slavic money) to ch. 2 (the
+  Mark).
+- **Not in our corpus:** no West-Slavic / Pomeranian source naming a grzywna, and no statement of what Schöttgen
+  wrote in ch. 1. Settled by the manuscript (Pon. Hist 4° 24 (III), ch. 1; order a scan from ULB Halle) and, for
+  grzywna = marca in Pomerania, by the Pommersches Urkundenbuch or Polish metrological literature (e.g. Kiersnowski).
+- Not related to layer (c) of this dossier.
+
 ## 2. Parameters
 
 ### 2.1 The Slavic penny (layer a)
