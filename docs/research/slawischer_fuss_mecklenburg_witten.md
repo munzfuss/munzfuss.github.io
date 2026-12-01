@@ -314,7 +314,18 @@ the charters are not named individually in our sources (they sit behind Oertzen 
       - Not digitised (checked 2026-12-01). A title search of the Halle repository Share_it for «Pon Hist.»
         returns exactly six Ponickau manuscripts: 2° 92, 179, 183 and 4° 249, 346, 350. Neither 4° 24 nor 4° 8 is
         among them.
-      - Kalliope has no record for «Schöttgen Pomoranorum».
+      - Kalliope: a search for «Schöttgen Pomoranorum» (the Kunzel/Morlang spelling) finds nothing. «Schöttgen
+        Pomeranorum» finds the record DE-611-HS-3299295
+        (https://kalliope-verbund.info/DE-611-HS-3299295): «De re monetali Pomeranorum», Signatur «in Hist. 4 24»,
+        «o.O.. - 41 Blatt», Bemerkung «Autographum auctoris». It was entered on 4 March 2003 and has no link to a
+        digital copy. The earlier line here («Kalliope has no record») was wrong: it rested on the one spelling;
+        corrected 2026-12-01.
+        - ⚠ 41 Blatt (Kalliope) vs 76 pages = 38 leaves (Kunzel/Morlang sample). The three extra leaves are
+          probably the appendix or blank leaves (hypothesis). The scan order (ULB Halle) would settle it.
+      - Re-checked 2026-12-01 for an online copy made after Kunzel/Morlang's order. Share_it simple search
+        «Schöttgen» (109 hits, all printed works), «monetali», and «Pon Hist.» (the same six manuscripts) found
+        none. Handschriftenportal «Schöttgen monetali»: 0. The Deutsche Digitale Bibliothek blocked the
+        automated search (bot check), so it was not checked.
       - Handschriftenportal lists other Schöttgen Pomeranica in Dresden (SLUB Mscr.Dresd.H.153 «Annales
         Pomeraniae», title in Schöttgen's hand; Mscr.Dresd.K.4.m), not the coin treatise.
       - Web search: no edition or copy. The book Kunzel/Morlang 2024 is the only modern work known to have used it
