@@ -311,8 +311,15 @@ the charters are not named individually in our sources (they sit behind Oertzen 
     welches man gewogen hat*» (UB Halle, Pon. Hist 4° 24).
     - **The manuscript itself.** Johann Christian Schöttgen (1687–1751), «De re monetali Pomoranorum», ULB Halle,
       Pon. Hist 4° 24 (III), unprinted, 13 chapters (Kunzel/Morlang sample S. 24–25, nn. 116–124).
-      - Not found online on 2026-12-01: the Halle repository lists other Pon. Hist manuscripts but not 4° 24.
-        This is likely, not proven.
+      - Not digitised (checked 2026-12-01). A title search of the Halle repository Share_it for «Pon Hist.»
+        returns exactly six Ponickau manuscripts: 2° 92, 179, 183 and 4° 249, 346, 350. Neither 4° 24 nor 4° 8 is
+        among them.
+      - Kalliope has no record for «Schöttgen Pomoranorum».
+      - Handschriftenportal lists other Schöttgen Pomeranica in Dresden (SLUB Mscr.Dresd.H.153 «Annales
+        Pomeraniae», title in Schöttgen's hand; Mscr.Dresd.K.4.m), not the coin treatise.
+      - Web search: no edition or copy. The book Kunzel/Morlang 2024 is the only modern work known to have used it
+        (from digitisations supplied by ULB Halle). Route: order a scan from ULB Halle
+        (historische-sammlungen@bibliothek.uni-halle.de).
       - Its only published description is Giesebrecht 1860, which gives the chapter list and no content:
         «*Nr. III. begreift dreizehn Kapitel: 1. von dem ersten slavischem Gelde, welches man gewogen hat. 2. Von
         der Mark. 3. Von den Denareis oder Pfennigen und Vinkenaugen. … 5. Von den Witten und Vierchen …*»
