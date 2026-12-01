@@ -322,7 +322,19 @@ the charters are not named individually in our sources (they sit behind Oertzen 
         corrected 2026-12-01.
         - ⚠ 41 Blatt (Kalliope) vs 76 pages = 38 leaves (Kunzel/Morlang sample). The three extra leaves are
           probably the appendix or blank leaves (hypothesis). The scan order (ULB Halle) would settle it.
-      - Re-checked 2026-12-01 for an online copy made after Kunzel/Morlang's order. Share_it simple search
+      - Schultze's handwritten 1897 catalogue of the Ponickau manuscripts, ULB Halle MsCat 2 (online,
+        https://opendata.uni-halle.de/handle/1981185920/32745, no text layer), S. 295 (pdf p. 313), section
+        «Geschichte Preussens (Forts.) — Pommern (Forts.)». It lists the parts of the compound volume, read on the
+        page image:
+        - «Chr. Schöttgen, Einleitung zur Kenntniss der Pommerischen Geschichtschreiber. [Autograph.] Hist 24 Q.»
+        - «[Anony]mi Beschreibung des Pommer Landes. an Hist 24 Q₂.»
+        - «Chr. Schöttgen, De re monetali Pomeranorum. an Hist 24 Q₃.»
+        - «[…] Rango, Colberga togata oder gelehrtes Colberg [übers. v. Chr.] Schöttgen. [Autograph Schöttgens.]
+          an Hist 24 Q₄.»
+
+        This is the same order as Giesebrecht 1860 (I–IV). The entry gives no leaf count or contents for part 3.
+        The Stargard history is entered as «Hist 10 Q», not 4° 8 as in Kunzel/Morlang n. 121. The difference is
+        not resolved (hypothesis: a later re-shelving); the scan order would settle it. made after Kunzel/Morlang's order. Share_it simple search
         «Schöttgen» (109 hits, all printed works), «monetali», and «Pon Hist.» (the same six manuscripts) found
         none. Handschriftenportal «Schöttgen monetali»: 0. The Deutsche Digitale Bibliothek blocked the
         automated search (bot check), so it was not checked.
