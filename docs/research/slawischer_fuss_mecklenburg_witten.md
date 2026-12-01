@@ -20,7 +20,7 @@ looking for it.
   `luebeck_standard_chronology_1226_1622.md` §2a and `wendischer_muenzverein_c1400.md`.
 - The Rostock-Stralsund («sundisch») standard as a system, 1325–1489. It touches this subject (§4), but it is
   treated only as far as needed to separate it from the «slawisch» label. No dossier on it exists yet. The
-  modern monograph is Kunzel/Morlang 2024 (§5.2), which we do not hold.
+  modern monograph is Kunzel/Morlang 2024 (§4), which we hold only as a reading sample and two reviews.
 - The «Holstein» Witten of Kiel and Flensborg. Jesse gives them no separate Fuß (`luebischer_muenzfuss.md` §3.13).
 - Pomeranian Finkenaugen / Vinkenogen. They are named in §1 only as the eastern neighbour.
 
@@ -175,8 +175,7 @@ the charters are not named individually in our sources (they sit behind Oertzen 
 
 - **Uecker 2023**:
   - Reinhard Uecker, *Die fürstlichen Wittenprägungen in Mecklenburg 1377/78–1430* (Regenstauf: Battenberg Gietl
-    2023). Read from the publisher's reading sample only. The PDF text layer was read in this session; the file
-    was not added to the library.
+    2023). Read from the publisher's reading sample only (corpus `uecker-2023-leseprobe`, added 2026-12-01).
   - He names these coins «*werlesch-mecklenburgische Wittengepräge*» (Einführung, S. 9) and puts the beginning
     of Werle Witten **before** 1379: «*die Wittenprägung in Werle begann … bereits vor dem ersten Rezess des
     Wendischen Münzvereins. Dieses Ergebnis korrigiert die bisherigen Ansichten*» (S. 92). He gives three
@@ -188,18 +187,33 @@ the charters are not named individually in our sources (they sit behind Oertzen 
 - **Kunzel/Morlang 2024**:
   - Michael Kunzel and Ascan Morlang, *Gryp und Stral. Die Münzen der rostock-sundischen Währung 1365 bis 1489*.
     Contributions by Gerald Stefke and Markus Leukhardt. Berliner Numismatische Forschungen N.F. 15 (Regenstauf
-    2024), ISBN 978-3-86646-258-8. Read only through two reviews:
-    - GN 60, Heft 342 (Nov. 2025), review incl. p. 385 (reviewer's name not in the extracted text);
-    - Joachim Krüger, Baltische Studien 2026, p. 207.
-  - From the GN review:
+    2024), ISBN 978-3-86646-258-8. Read only through its reading sample and two reviews. The sample (corpus
+    `kunzel-morlang-2024-leseprobe`, S. 11–26) is the history of collecting only; nothing monetary. The reviews:
+    - Ralf Wiechmann, Geldgeschichtliche Nachrichten 60, Heft 342 (Nov. 2025), S. 384–387
+      (`wiechmann-2025-rez-gryp-und-stral`; S. 387 is an image without text: read it with `kb.py image --pdf`);
+    - Joachim Krüger, Baltische Studien N.F. 111 (2025), S. 205–207 (`krueger-2025-rez-gryp-und-stral`).
+      Earlier drafts of this dossier said «2026»; that comes only from the publisher's file name, and the offprint
+      title page says 2025.
+  - From Wiechmann's review:
     - Rostock and Stralsund struck Lübeck sorts from the late 1360s, but «*die traditionelle Relation 1 Mark lübisch
       = 1,5 Mark sundisch beibehalten wurde. Ein „Witten“ sundischer Währung … war also immer ein Sechspfennig-
-      oder Halbschillingstück*».
-    - Most relevant for layer (c): «*Die Analysen von Kunzel/Morlang ergeben für die jüngsten werlesch/wendischen
+      oder Halbschillingstück*» (S. 385).
+    - Chapter 4 of the book: «*Dabei sind z. B. Witten nach lübischem Fuß klar von Witten nach sundischem Fuß zu
+      unterscheiden. Diese Übersicht räumt mit dem Begriffswirrwarr der letzten Jahrzehnte auf*» (S. 387, read
+      from the page image). This is the modern counterpart of Jesse's lübisch / slawisch pair for Rostock: the
+      light Rostock class is filed as «Witten nach sundischem Fuß». Whether Jesse 369 is in it remains Q1.
+    - Most relevant for layer (c), S. 386: «*Die Analysen von Kunzel/Morlang ergeben für die jüngsten werlesch/wendischen
       Witten aus Güstrow und Parchim, dass es sich dabei eher um sundische Münzen handelt. Dafür sprechen auch die
       vorliegenden Feingehaltsuntersuchungen, die einen sundischen Münzfuß erkennen lassen.*»
-    - Eastward lies the lighter «*Vinkenogen­währung*» (Mecklenburg-Stargard, Pomerania, Uckermark, Neumark).
-  - The same review calls Dannenberg, Oertzen and Jesse «*sehr alt und stark überarbeitungswürdig*».
+    - Eastward lies the lighter «*Vinkenogen­währung*» (Mecklenburg-Stargard, Pomerania, Uckermark, Neumark) (S. 384).
+  - The same review calls Dannenberg, Oertzen and Jesse «*sehr alt und stark überarbeitungswürdig*» (S. 384). It
+    ends by asking for a like study of the lübisch currency, «*denn die Untersuchungen von Jesse (1927/1967) sind
+    überarbeitungs- und aktualisierungsbedürftig*» (S. 387).
+  - «Slawisch / slavisch» does not occur in the samples or the reviews as a coin or standard term. In the
+    sample it appears once, as a chapter title of an 18th-century manuscript: «*Von dem ersten (Slavischen) Gelde,
+    welches man gewogen hat*» (UB Halle, Pon. Hist 4° 24).
+  - Witten totals in the book, per Wiechmann S. 387: 24.920 coins from 224 hoards and 180 single finds,
+    of them 21.882 Witten.
 
 **Consequence.** Current literature divides this area into three currencies: lübisch, rostock-sundisch and
 Vinkenogen. Werle princely Witten are put into the sundisch system, at least the youngest ones. Jesse's
@@ -265,8 +279,10 @@ piece. Either Gnoien was worse, or the piece is not representative (§7, Q4).
 | Q6 | Does any modern author still use «slawischer Fuß» for Witten? | the two monographs' indexes |
 
 What we lack, in order of value: Kunzel/Morlang 2024 (purchase or library), Uecker 2023 (same), Oertzen 1902.
-The Uecker reading sample (publisher PDF) can be added to the library with `add-source-work` if wanted. It has a
-text layer, but it holds no figures for this question.
+- Oertzen 1900 / 1902: no scan on archive.org or elsewhere (search 2026-12-01). A partial HTML transcription,
+  not checked against the print, is at coingallery.de/stadt/ostsee/_oertzen.htm.
+- Heineken, ZfN 33 (1921–22): HathiTrust lists it as full view (records 000642633, 008883154); it needs
+  opening in a browser.
 
 ## 8. Sources
 
@@ -278,10 +294,12 @@ text layer, but it holds no figures for this question.
 - **HR I 8** (Koppmann 1897) nr. 936, Münzrecess Hamburg–Wismar–Lüneburg 17 May 1389, Art. 6, p. 608
   (`hanserecesse-1-8`).
 - **Lübeck UB I** p. 483 (testament before 1289, «den. … Slavicalium») (`luebeck-ub-1`).
-- **Uecker 2023**, reading sample (publisher PDF, battenberg-bayerland.de, path
-  `/uploads/produkt/die-fuerstlichen-wittenpraegungen-in-mecklenburg-1377781430/…leseprobe-2023-04-26-123801.pdf`),
-  S. 7–10, 25, 91–94.
-- **Kunzel/Morlang 2024**, through the reviews: GN 60 Heft 342 (Nov. 2025); J. Krüger, Baltische Studien 2026,
-  p. 207 (files.battenberg-gietl.de/public/press-comments/).
+Added to the corpus 2026-12-01 (cache `daf7d5ad9`; extracts under `scripts/cache/literature/mecklenburg/`):
+- **Uecker 2023**, reading sample: `uecker-2023-leseprobe`. Mapping pdf 2–5 = S. 7–10, 6–11 = S. 25–30,
+  12–13 = S. 75–76, 14–18 = S. 90–94. Cited here: S. 9, 25, 92, back cover.
+- **Kunzel/Morlang 2024**, reading sample: `kunzel-morlang-2024-leseprobe` (S. 11–26; collecting history only).
+- **Wiechmann 2025**, review in GN 60 Heft 342, S. 384–387: `wiechmann-2025-rez-gryp-und-stral`. S. 387 has no
+  text layer.
+- **Krüger 2025**, review in Baltische Studien N.F. 111, S. 205–207: `krueger-2025-rez-gryp-und-stral`.
 - Related dossiers: `luebeck_standard_chronology_1226_1622.md` §2a, `wendischer_muenzverein_c1400.md`,
   `luebischer_muenzfuss.md` §3.13.
