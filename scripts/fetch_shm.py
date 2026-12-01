@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Harvest coin records from SHM (Statens historiska museer, Stockholm).
+
+Phase 1 (HARVEST). SHM's collection portal `samlingar.shm.se` holds the coins
+of Ekonomiska museet – Kungliga myntkabinettet (Stockholm), find coins from
+Swedish hoards among them. The portal page renders in the browser; its data
+come from an open JSON API with no key:
+
+* object  — ``https://samlingar.shm.se/api/v1/object/<uuid>`` → one record
+  (``fields.objectNumber``, ``nominalValues``, ``materials``, ``dimensions``
+  «Vikt 1.38 g», ``productionDates``, ``productionPlaces``, ``documentation``
+  = literature, ``relatedAccession``, ``fieldCollectionPlaces`` = find place,
+  ``uri``, images with their CC licence).
+* search  — ``…/api/v1/search?query=<q>&type=object&offset=<n>`` (50 per page;
+  ``offset`` pages, ``page`` is ignored). Not used here yet: candidates are
+  picked by hand and listed in ``OBJECTS``.
+
+The harvest is the list ``OBJECTS`` below (object uuid → why it is here): a
+new candidate is one line, or ``--uuid <uuid|object URL>`` for a one-off. Each
+record is written whole to ``scripts/cache/shm/raw/<uuid>.json``; a cached
+record is skipped unless ``--refresh``. Requests are serial with a pause: the
+API refuses bursts of parallel requests (HTTP 429, 2026-11-30).
+
+Next phase: ``scripts/parse_shm.py``.
+
+Usage::
+
+    python scripts/fetch_shm.py [--refresh] [--uuid <uuid|url> …]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lib.paths import SHM_CACHE  # noqa: E402
+
+API = "https://samlingar.shm.se/api/v1/object/{uuid}"
+USER_AGENT = "Mozilla/5.0 (research; muentzfuesse numismatic register)"
+SLEEP_SECS = 2.0
+RAW = SHM_CACHE / "raw"
+
+# uuid → why it is harvested (curator 2026-12-01: these two first; more
+# candidates from SHM later).
+OBJECTS: dict[str, str] = {
+    "0f02365d-9491-4bd1-8e0e-d72526ddbd42":
+        "Flensburg witten, Jesse 339 — SHM 3395588, Ven/Tuna hoard (acc. 6550)",
+    "805fbf9e-71a8-4fe3-af4e-941c840b47bf":
+        "Flensburg witten, Jesse 339 — SHM 3395589, Ven/Tuna hoard (acc. 6550)",
+}
+
+_UUID_RE = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.I)
+
+
+def uuid_of(arg: str) -> str:
+    """The object uuid of a bare uuid or a portal / API URL."""
+    m = _UUID_RE.search(arg)
+    if not m:
+        raise ValueError(f"no SHM object uuid in {arg!r}")
+    return m.group(0).lower()
+
+
+def fetch(uuid: str) -> dict:
+    req = urllib.request.Request(API.format(uuid=uuid),
+                                 headers={"User-Agent": USER_AGENT,
+                                          "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--refresh", action="store_true",
+                    help="re-fetch records already in the cache")
+    ap.add_argument("--uuid", nargs="*", default=[],
+                    help="extra object uuid(s) or portal URL(s) beyond OBJECTS")
+    args = ap.parse_args()
+    RAW.mkdir(parents=True, exist_ok=True)
+    wanted = list(OBJECTS) + [uuid_of(a) for a in args.uuid]
+    new = failed = 0
+    for i, uuid in enumerate(dict.fromkeys(wanted)):
+        out = RAW / f"{uuid}.json"
+        if out.exists() and not args.refresh:
+            print(f"  cached   {uuid}")
+            continue
+        if i:
+            time.sleep(SLEEP_SECS)
+        try:
+            rec = fetch(uuid)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+            print(f"  FAILED   {uuid}: {e}", file=sys.stderr)
+            failed += 1
+            continue
+        if rec.get("id") != uuid:
+            print(f"  FAILED   {uuid}: API returned id {rec.get('id')!r}", file=sys.stderr)
+            failed += 1
+            continue
+        out.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        num = ((rec.get("fields") or {}).get("objectNumber") or {}).get("value")
+        print(f"  fetched  {uuid}  (SHM {num})")
+        new += 1
+    print(f"{new} fetched, {failed} failed, {len(wanted)} listed")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

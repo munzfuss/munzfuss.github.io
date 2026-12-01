@@ -1135,6 +1135,49 @@ Sampled records are genuinely in scope, e.g. «1/16 thaler, 1596/1597, **Johan A
 
 **KMM citation thinning (render declutter, 2026-06-08).** 79 % of all KMM citations carry NEITHER a weight NOR an image — bare «museum holds a specimen» records. `absorb._suppress_weightless_museum_overcollection` thins per coin by information class: **weight** (±image) → untouched (the §9a weight-specimen min/mid/max thinning owns those); **image-only** (no weight) → keep 3; **neither** → keep 1. Surplus hidden via `display: false` (data kept per §9a — NOT deleted; the URLs stay queryable). Weight presence is read from cache `measurements[dimension="Vægt"]` (`_kmm_specimen_has_weight`).
 
+### 8.4 SHM Stockholm — `samlingar.shm.se` (harvested since 2026-12-01)
+
+Statens historiska museer, Stockholm. The portal holds the coins of
+Ekonomiska museet – Kungliga myntkabinettet, including find coins from
+Swedish hoards (Danish, Hanseatic and North German issues among them).
+Object pages are licensed CC BY 4.0 (images credited to the photographer).
+
+**Access — open JSON API, no key.** The portal page renders in the browser
+(its HTML carries no data); the data come from
+`https://samlingar.shm.se/api/v1/object/<uuid>` (one record) and
+`https://samlingar.shm.se/api/v1/search?query=<q>&type=object&offset=<n>`
+(50 per page; `offset` pages, `page` is ignored; `totalResults` in the
+answer). The API refuses bursts of parallel requests (HTTP 429, 2026-11-30):
+fetch serially with a pause. The CSV export offered by the portal has no
+dating or place columns — do not use it.
+
+**Record fields.** `objectNumber` (the SHM number, e.g. 3395589),
+`nominalValues` («1 witten»), `materials` («Silver»), `dimensions`
+(«Vikt 1.38 g»; diameter not seen so far), `productionDates`
+(«1359 – 1378»), `productionPlaces` (country, then town: «Tyskland»,
+«Flensburg»), `documentation` = literature («Der wendische Münzverein, 1928,
+Jesse 339 (Jesse, Wilhelm)»), `relatedAccession` (förvärvsnummer 6550),
+`alternativeNumbers` («Undernummer: 53»), `fieldCollectionPlaces` (find
+place), `uri`.
+
+**Datings carry no stated basis.** The record gives a range without saying
+where it comes from; for the pre-1379 wittens the ranges differ from mint to
+mint and within one mint (Lübeck 1350–1378 / 1350–1379 / 1365–1379; checked
+on ~530 records 2026-11-30, `docs/research/luebischer_muenzfuss.md` §3.13b).
+Treat a SHM dating as the cataloguer's frame, not as a finding; the object
+itself (weight, find, literature locator) is what the museum attests.
+
+**Pipeline:** `scripts/fetch_shm.py` (harvest list `OBJECTS`, uuid → why;
+`--uuid` for a one-off) → `scripts/cache/shm/raw/<uuid>.json` →
+`scripts/parse_shm.py` → `scripts/cache/shm/<object number>.json` +
+`_parsed_index.json` → `scripts/maintenance/build_shm_seed.py` →
+`data/v2/seed/shm/<entity>.yml`, id `shm-<object number>`, weight readings
+labelled `shm` (shown as «SHM Stockholm»). Literature locators go into the
+typed register when known («Jesse 339» → `jesse`), else `others`; mint and
+entity from the production place via the mint registry. First objects:
+SHM 3395588 and 3395589, Flensburg wittens Jesse 339 from the Ven/Tuna hoard
+(acc. 6550; 1,28 and 1,38 g), merged automatically into the Jesse 339 class.
+
 ---
 
 ## 9. Academic / research repositories

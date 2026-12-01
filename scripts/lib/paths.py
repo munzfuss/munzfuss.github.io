@@ -205,6 +205,12 @@ KMK_CACHE: Path = HARVEST_ROOT / "kmk"
 #   <region>/cuid_<N>.json      — one extracted record per coin TYPE
 #   <region>/cuid_<N>.txt       — page innertext, provenance for the record
 NGC_CACHE: Path = HARVEST_ROOT / "ngc"
+# SHM — Statens historiska museer, Stockholm (samlingar.shm.se), the coins of
+# Ekonomiska museet – Kungliga myntkabinettet. Open JSON API, one object per
+# request. Layout: shm/raw/<uuid>.json (whole API record, scripts/fetch_shm.py)
+# → shm/<object number>.json + _parsed_index.json (scripts/parse_shm.py).
+# Added 2026-12-01.
+SHM_CACHE: Path = HARVEST_ROOT / "shm"
 
 
 def refresh() -> None:
@@ -216,7 +222,7 @@ def refresh() -> None:
     before doing any actual cache I/O so the eager resolution at import-
     time is already correct.
     """
-    global HARVEST_ROOT, HEDE_CACHE, IKMK_CACHE, NUMISTA_CACHE, UCOIN_CACHE, BRUUN_CACHE, GALSTER_CACHE, KONKORDANS_CACHE, NUMISMASTER_CACHE, KMK_CACHE, NGC_CACHE
+    global HARVEST_ROOT, HEDE_CACHE, IKMK_CACHE, NUMISTA_CACHE, UCOIN_CACHE, BRUUN_CACHE, GALSTER_CACHE, KONKORDANS_CACHE, NUMISMASTER_CACHE, KMK_CACHE, NGC_CACHE, SHM_CACHE
     global MORD_CACHE, SECHER_CACHE, SCHOU_CACHE, MB_CACHE
     global LIBRARY_ROOT
     HARVEST_ROOT = _resolve_harvest_root()
@@ -235,3 +241,4 @@ def refresh() -> None:
     NUMISMASTER_CACHE = HARVEST_ROOT / "numismaster"
     KMK_CACHE = HARVEST_ROOT / "kmk"
     NGC_CACHE = HARVEST_ROOT / "ngc"
+    SHM_CACHE = HARVEST_ROOT / "shm"

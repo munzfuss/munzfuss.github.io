@@ -447,6 +447,7 @@ def group_timeline_bars(bars):
 _SOURCE_DISPLAY = {
     "kmk": "KMM",
     "ikmk": "IKMK Berlin",
+    "shm": "SHM Stockholm",
     "numista": "Numista",
     "numismaster": "NumisMaster",
     "ngc": "NGC",
