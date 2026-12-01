@@ -16,6 +16,20 @@
 > `docs/TODO.md` (with full context).
 
 
+## 2026-12-01 — Slavic weighed silver / grivna research (local, unpushed)
+
+- **New dossier** `docs/research/slavic_grivna_weighed_silver.md` (index row added): West Slavs, Poland / Bohemia,
+  Rus', South Slavs (no grivna unit), Hungary (no grivna; *pénz* the Slavic loan), Scandinavian comparison,
+  non-Slavic fixed-weight ingots / rods. Built from seven web passes; many figures are (B) relayed or (W)
+  Wikipedia-sourced — re-read before any citation. Open: Q1–Q10 in its §10.
+- **Sibling** `slawischer_fuss_mecklenburg_witten.md` extended: Schöttgen MS «De re monetali Pomeranorum» =
+  ULB Halle Pon. Hist. 4° 24 (III), not digitised; Kalliope DE-611-HS-3299295 (41 Bl.); Schultze MsCat 2
+  S. 295 «an Hist 24 Q₃» (Stargard history entered as «Hist 10 Q», ⚠ vs 4° 8). Scan-order cost estimate given
+  in chat (≈ 140–245 €, ULB Entgeltverzeichnis 2023); the curator decides whether to write to ULB.
+- **Offered, not done:** add the open PDFs to the corpus (Hårdh 2016, Shtalenkow 2019, Leimus 2013/2015,
+  Wachowski 2002, Paszkiewicz 2008, Edvinsson 2010, Mäkeler 2005) — wait for the curator's yes.
+- `~/Downloads/1688812849.pdf` = MsCat 2 (625 MB), downloaded by the curator.
+
 ## 2026-11-26 — source collection, period 1558–1700 (local, unpushed)
 
 - **In the corpus now:** Hirsch, Münz-Archiv Theil 1–9 complete; Corpus Constitutionum Regio-Holsaticarum
