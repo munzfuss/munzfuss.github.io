@@ -148,12 +148,19 @@ WESSEL_BERG = {
     "b4": "URN:NBN:no-nb_digibok_2010022412001",   # 1797-1813
     "register": "URN:NBN:no-nb_digibok_2010021712005",  # Register (1847)
 }
+# Diplomatarium Norvegicum XVII, «Romerske oldbreve» (Christiania 1902-1913).
+# Catalogue API checked 2026-12-02: «accessAllowedFrom: EVERYWHERE».
+DIPL_NORV = {
+    "b17_1": "URN:NBN:no-nb_digibok_2007102512001",  # XVII 1
+    "b17_2": "URN:NBN:no-nb_digibok_2007100512002",  # XVII 2
+}
 COLLECTIONS = {  # name -> (volumes, cache directory, PDF file prefix)
     "schou": (VOLUMES, CACHE_DIR, "schou"),
     "fogtman": (FOGTMAN, CACHE_DIR.parent / "fogtman", "fogtman"),
     "nrr": (NRR, CACHE_DIR.parent / "norske_rigsregistranter", "nrr"),
     "ngl": (NGL, CACHE_DIR.parent / "norges_gamle_love", "ngl"),
     "wessel_berg": (WESSEL_BERG, CACHE_DIR.parent / "wessel_berg", "wessel_berg"),
+    "dipl_norv": (DIPL_NORV, CACHE_DIR.parent / "diplomatarium_norvegicum", "dipl_norv"),
 }
 PDF_PREFIX = "schou"
 API = "https://api.nb.no/catalog/v1"

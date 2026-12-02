@@ -1782,7 +1782,8 @@ Question: does that make Flensborg's coins (period 0, 1350–1392) a different s
   3 Pf — the Wendish set.
 - Where a separate standard existed, Jesse names it: same paragraph S. 79, Rostock, Gnoien, Güstrow struck
   «*gleichzeitig nach dem leichteren slavischen Fuß (0,73 —0,85 g)*». For Holstein he gives no Fuß — only bad money.
-  Lindahl himself: the Holstein standard «*ikke nøjagtig kendes*». No act or parameter for it is known.
+  Lindahl himself: the Holstein standard «*ikke nøjagtig kendes*». No act or parameter for it was known on
+  2026-11-04 — ⚠ superseded: the Kiel contract of 25 July 1379 gives both (Addendum 2026-12-02 below).
 - Orientation on the towns: Jesse S. 86 — after the ban of Kiel and Flensburg money (Lübeck, March 1369) Kiel asked
   the towns «*ihr eine Silberprobe als Stal zu überlassen, um sich danach richten zu können*».
 - Size of the shortfall, period rates: 1374 «Holsten ghelt» 26 Mark = 22 Mark Hamburg pennies (84,6 %), «Kyler
@@ -1800,14 +1801,99 @@ Question: does that make Flensborg's coins (period 0, 1350–1392) a different s
 denominations, type and reckoning in Lübeck ß — struck about 15–17 % worse by the period rates; no separate standard
 is attested. Flensborg's coins stay in the Lybsk Møntfod, phase 0, like the debased Danish coins of 1403–1440s.
 Hypothesis left open: the 10 : 12 rate may reflect a deliberately lower norm rather than poor execution; no numerical
-norm is known. **Nöbbe 1930 read (corpus `noebbe-1930`, 2026-11-04)** — no Holstein norm either: the Holstein
+norm is known (⚠ one is, for Kiel 1379 — Addendum 2026-12-02). **Nöbbe 1930 read (corpus `noebbe-1930`, 2026-11-04)** — no Holstein norm either: the Holstein
 counts, then holding Flensborg in pledge, set up mints at Rendsburg, Kiel, Itzehoe, Oldesloe, Neustadt «*hvor der
 blev slaaet Witten efter hanseatisk Mønster*» (s. 1–2); «*Lybækker og Flensborger denarii argentei (Witten)
 betegnes 1360 som af samme Værd. Men derefter er de holstenske Stæders og ogsaa Flensborgs Penge blevet
 forringet*» (s. 2); the Flensborg coins «*i deres Præg svarer til Hansestædernes Mønt*» (s. 2); the Dreiling
 «*ganske svarende til Lybæks Dreilinge efter, maaske allerede før, 1392*», struck «*senest … mellem 1392 og
 1400*» (s. 3–4). Fig. 2 is captioned «*Penning eller 1/4 Witten*» (s. 2) — the page's «1 Penning» for the
-Viertelwitten matches Nöbbe's name. Still open: NNÅ 1942 s. 101 (probably Galster on the Aarhus hoard — no copy found).
+Viertelwitten matches Nöbbe's name. NNÅ 1942 s. 101 = Galster on the Aarhus hoard; read 2026-12-02 in danskmoent's abridged text (below).
+
+**Addendum 2026-12-02 (curator question: are the formulas of the five period 0 coins known?).** Not for these coins
+themselves; but a Holstein norm exists — Kiel 1379, next paragraph.
+
+**The Kiel mint contract of 25 July 1379 — the one Holstein norm with numbers.** Tydeke Rekelinghusen, «*muntmester to
+dem Kyle*», takes the mint from the council until the coming Shrovetide. *Urkundensammlung der
+Schleswig-Holstein-Lauenburgischen Gesellschaft* I (Kiel 1839) S. 490–491 nr XXI, «Aus Bremers Chronik» (a chronicle
+copy, not the original; also Falck, N. Staatsb. Mag. VII p. 229); read on the page images, BSB `bsb10363189` scans 530–531
+(<https://www.digitale-sammlungen.de/de/view/bsb10363189?page=530>); found through Reuter 1891 S. XCIX n. 9.
+- «*Dat grote gheld de weghene mark scal holden in wychte vere mark vere scyllinghe myn und twe wytte penninghe
+  unthovarne, und in stykene des sulvers drutteyn half loot na Lubescheme tekene und ein quentyn unthovarne.*»
+- «*Und dat lutteke kleine gheld dat scal holden in wychte de weghene marke dre mark dryer scyllinghe myn unde vere
+  klene penninghe unthovarne. und de weghene mark de scal holden in sulver achte lood na Lubescheme tekene und ein half
+  quentyn unthovarne.*»
+
+| [C], mark 233,856 g, Lot as 1/16 fine | pieces | rough | fine | per ₰ | Lübeck recess 9 Feb 1379 | Kiel : recess, per ₰ |
+|---|---|---|---|---|---|---|
+| «grote gheld» = Witten: 4 ℳ − 4 ß = 60 ß = 720 ₰ | **180** (± 2) | 1,2992 g | **12½ Lot** (± ¼): 1,0150 g | 0,25375 g | Witten 176 / 13½: 1,32873 / 1,12111 g | 90,5 % |
+| «lutteke kleine gheld», reckoned in ₰: 3 ℳ − 3 ß = 45 ß | **540** (± 4) | 0,43307 g | **8 Lot** (± ⅛): 0,21653 g | 0,21653 g | Viertelwitten 516 / 9: 0,45321 / 0,25493 g | 84,9 % |
+
+- **Readings.** «unthovarne» is read as the tolerance (± is our reading; the text gives no direction). «drutteyn half» =
+  dreizehnthalb = 12½ by the usual counting (as «drudde half» = 2½); 13½ would be «verteyn half». A copyist's slip for
+  13½ cannot be excluded from this print; the 8 Lot of the small money, also one Lot under the recess's 9, speaks for 12½.
+  Same counting elsewhere: the recess of 6 Feb 1403 writes its 12½ Lot «*drutteindehalf loet fynes lodiges suluers*» (Lüb. UB 5 Nr. 66).
+  «na Lubescheme tekene» carries the same open question as the recess (silver of the Lübeck mark taken as 16-Lot fine or
+  not; chronology §«1379» row). Whether the «kleine gheld» is the Viertelwitten or a hollow penny is not said.
+- **What it settles.** Kiel struck by a deliberately lower norm, defined in Lübeck's own terms (mark, ß, ₰, Witten, Lübeck
+  silver mark): a lighter variant of the Lübeck system, not another system. It supports the 2026-11-04 placement, and
+  shows the shortfall was at least partly a norm. Reuter S. XCIX: a silver content «*dem Lübeckischen ziemlich
+  gleichkommenden*»; he puts the recovery of the Kiel rate after it.
+- **Hypothesis for Flensborg:** Jesse 339 in Lindahl — mean 1,29 g, 779 ‰ — equals the Kiel Witten norm (1,299 g, 781 ‰)
+  almost exactly; Jesse 371 weighs 1,22 g (no assay). So the «MONETA HOLSACIE» may name this norm. Against a firm claim:
+  the contract binds Kiel only and is of July 1379, while 339 is the type before the recess; one assay. The Viertelwitten
+  340 (0,34 g, 530 ‰) does not fit in weight. A Flensborg act, or assays of Kiel Witten (Jesse 341), would settle it.
+- The contract does not explain the 12 : 10 or the 1376 rates (81–85 %): those precede it or belong to older accounts.
+
+No ordinance, contract or mint account with pieces per mark and fineness was found for Jesse 339, 340, 371, 427 or 692
+themselves — in the corpus or in works added for this search (`nirrnheim-1895-geldersen`, `diplomatarium-norvegicum-17`,
+`dorfmann-1930-sarnekow`, `hatz-1952-holstein`; Hatz stops at 1325). Pieces per mark back-computed from Lindahl's mean
+weights of worn hoard coins (233,856 g): ≈ 181 / 688 / 192 / 260 / 197 [C] — not a norm. What the new primary texts add
+(all read on the page image):
+- **Period rates, primary.** Vicko van Geldersen's book, nr 199 (S. LXXII): 1372, 1 Mark Lübeck = 1 3/32 Mark Holstein
+  money (18 Pf agio a Mark; 91 %); nr 317 (S. 55, bought 11 Feb 1376): «*2 breves pannos pro 22 [Mark] Hamborgher
+  penninghe, unde gheven se my Holsten ghelt, so scholden se my gheven 26*» (85 %); nr 318: 12 Mark «*quades gheldes*»
+  for 10 (83 %); nr 319 (15 June 1376): 11 Mark = «*Kyler ghelt … 13½*» (81 %).
+- **⚠ Date.** Jesse S. 86 dates the 26 : 22 and 13½ : 11 rates **1374**; the edition dates both entries **1376**
+  (S. 55 n. 1–3; S. LXXII «1376»). Use 1376 — the «1374» in the Evidence list above is Jesse's.
+- **Flensborg money apart.** The same book, nr 369 (S. 64–65): 10 Mark paid 15 Aug 1378, «*interfuerunt 3 [Mark] et
+  4 ß monetarum Vlensborgensium*», no agio noted; Nirrnheim S. LXXII: Flensburg coins «*wohl den lübischen
+  gleichwerthig*» (his inference, from this one entry). Against it stands the papal rate 12 : 10.
+- **⚠ Dipl. Norv. XVII nr 923** (s. 853–854, Rome, 26 April 1380): «*679 mr. 14 sol. et 7 den. monete Lubicensis,
+  computando 12 sol. Vlensbergenses ad 10 sol. Lubicenses*». Addressed to the council and citizens of **Bremen**, not to
+  the papal nuncios as Lindahl n. 3 says (that is nr 924). The sum is the arrears of Henrik, Bishop of Ösel, from his
+  time as collector in the three realms, so the rate belongs to those accounts and may be older than 1380.
+- **Kiel ready to follow the towns' sample**, primary text of the request Jesse S. 86 paraphrases: Hanserecesse I 1,
+  S. 455 § 6 (13 July 1369), «*unam massam argenti, que een stal dicitur; juxta quantitatem ejus volunt libenter
+  denarios suos fabricare*». No numbers.
+- **Dreiling:** Dorfmann 1930 S. 30 — the Flensburg Dreiling follow the 1392 type outwardly, «*so war doch wegen des
+  Nichtanschlusses Flensburgs eine Gewähr für den Feingehalt nicht gegeben*».
+- **Ribe:** only the model is known (Ernst 1948: the older Lüneburg Witten; Lüneburg was to strike «*in sulker weringe
+  na deme slage der stad to Lubeke*», 1371). That Ribe aimed at the Lübeck norm is a hypothesis; a Ribe act would
+  settle it.
+- **Lüneburg Witten 1340–1400, the model's own standard** (curator question 2026-12-02; per mark of 233,856 g, weights [C]):
+  - *Before 1381: no act with numbers found.* Parity with Lübeck is attested: the dukes' charter of 6 Jan 1371, «*in
+    vorjaren de muente unde penninghe to Lunemborch und to Lubeke in ener weringe unde gude sint gewesen*» (Volger, UB der
+    Stadt Lüneburg II Nr. 668, archive.org `11315191bsb`; read in OCR, image not checked). Lübeck's own Witten norm is
+    known from 1375 (176 / 13 = 1,32873 / 1,07959 g); before 1366 not even for Lübeck. Coins: Jesse 305 (Bahrfeldt 5) mean
+    1,28 g from 27 ex. (S. 79); the oldest Witten 12⅓ Lot in the Valvationsbuch of 1445 (S. 80), i.e. c. 0,987 g fine.
+    Jesse 306 (Bahrfeldt 16, four lions in the angles; the Ribe model): 1,34 and 1,3 g, «*dürfte vielmehr vor 1381 geprägt
+    sein*» (S. 96).
+  - *6 Apr 1381* recess: 176 / 13½ = 1,32873 / 1,12111 g. Coins (Jesse 367) mean 1,30 g, Valvationsbuch 12⅓ Lot = 1,00208 g.
+  - *1384* assay (HR I 2 Nr. 288, S. 341): «*De schrodinghe van Luneborch holt 44 worpe unde 2 witte; de holt in deme vure
+    1 marcam puri preter unum solidum*» = 178 Witten, one ß short of the fine mark.
+  - *1387* Mölln recess (1 May) and the letter of 25 May (HR I 2 Nr. 340, 341): fineness as Lübeck's; 44½ Wurf = 178 before
+    whitening, 45 Wurf = 180 after = 1,29920 g; the Lot figure is not given (13½ would give 1,09620 g — hypothesis).
+  - *1389* (17 May) again «as Lübeck», no figures; *1392* (10 March) no Witten (Sechsling 114 / 12, Dreiling 230 / 12).
+  - *1398* recess: 193 / 13 = 1,21169 / 0,98450 g (Jesse S. 93).
+  - Would settle the pre-1381 gap: M. Bahrfeldt, *Die Münzen der Stadt Lüneburg* (Berliner Münzblätter 1884); H. Mader
+    2012; the Lüneburg Valvationsbuch of 1445 itself. None found online.
+- **Galster, NNÅ 1942 (Aarhus hoard 1908), read in danskmoent's abridged text** (`galster-1942-aarhus`): Flensborg
+  struck «*efter den holstenske Møntfod, der ikke nøjagtig kendes, men som antagelig maa være lidt ringere end den
+  lybske*» — an assumption, no numbers; Lindahl's n. 3 repeats it. Hoard weights: Ribe 1,13–1,30, mean 1,21 g; Jesse 339
+  1,09–1,33, mean 1,29 g; Jesse 340 0,28–0,41 g (3 ex.); Dreling Jesse 427 32 ex. mean 1,01 g, the rest 0,92 g.
+- **Reuter 1891 S. XCVIII–XCIX** (`reuter-1891-kieler-rentebuch`): Kiel coin in the Rentebuch 1362–1382; in 1376 a loan
+  of 60 ℳ is to be repaid in Lübeck pennies while its rent «*potest exsolvere in moneta Kylonensi*».
 
 **Nominals (curator 2026-11-04).** Flensborg's coins carry «MONETA HOLSACIE» on the Lübeck type, so they keep the
 German names on the Denmark page: Witten, Dreiling (Lindahl «Dreling», Numista «Dreiling»); the Viertelwitten shows as
@@ -1910,7 +1996,8 @@ dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `
   settled by Hasse IV (1341–1375, ed. Pauls 1924 — not online; Hasse III read, nothing) or by Hatz 1952 «Die Anfänge der
   Münzprägung in Holstein» and Weinmeister 1908 (ZfN) «Münzgeschichte der Grafschaft Holstein-Schauenburg» (not in the corpus).
 - 1358 vs 1359 — Mollwo 1901 (Wittenborg's ledger; UB Leipzig urn:nbn:de:bsz:15-0011-200958 behind a bot check, Google Books 1ivZAAAAMAAJ). Tried 2026-11-29 in the curator's Chrome: UB Leipzig (digital.ub.uni-leipzig.de/object/viewid/0000010092) returns an error page (also no answer to curl); HathiTrust «Limited (search only)»; Google Books (no preview) finds «Flensborch» on **S. 45 and S. 94** — S. 45 matches Nöbbe's «S. 45. II. 297», so «297» is evidently an entry number (section II), not a page; the entry text and its year still unread. Lüb. UB IV 117 read 2026-11-29 (above): no Witten, no «same value».
-- NNÅ 1942 s. 101 (Lindahl's n. 3 — the dating of the cross forms) — no copy found (already open in §3.13).
+- NNÅ 1942 s. 101 (Lindahl's n. 3 — the dating of the cross forms) — read 2026-12-02 in danskmoent's abridged text only
+  (`galster-1942-aarhus`, §3.13); the full print not seen.
 
 ### §3.13b Datings of the period-0 coins by researcher — Flensborg Witten, Penning, Dreiling; Ribe Hvid (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
@@ -1982,7 +2069,7 @@ until then).
 - Correction to the chat summary of 2026-11-29: Jesse's Ribe 1392 is S. 99 and the Flensburg Dreilinge S. 92 (written
   there as S. 101 / 102).
 
-**Open.** Galster NNÅ 1942 (Aarhus hoard), Galster 1947 «Ribe Mønt», Galster 1972 — not in the corpus, no online copy
+**Open.** Galster NNÅ 1942 (Aarhus hoard; abridged text in the corpus since 2026-12-02, `galster-1942-aarhus`), Galster 1947 «Ribe Mønt», Galster 1972 — not in the corpus, no online copy
 found (2026-11-29); each would give Galster's own later arguments.
 
 #### Standardised table with marks (2026-11-29, curator-reviewed in chat)
@@ -2652,7 +2739,7 @@ Cologne mark @ 9 Lot (Jesse: treaty Hamburg–Lübeck 15 June 1468, «so 1483 un
 | Card grid: Schilling 103½/9-lot as the defining value, or the Mark lübsch | curator, at plan step 3.2 |
 | Written mention of Korshvide in 1580 — a Malmø probate inventory (Jensen, Hikuin 35 s. 158 n. 28); which estate, how many Hvide | Bager & Jensen, «Papir-skattefund» fra Frederik II's og Christian IV's Malmø, NNUM 1987 s. 2–6 (not in the corpus) |
 | Lübeck coin in Danish deeds from 1330 — the underlying list | Hauberg 1884 now in the corpus (`hauberg-1884`, s. 217–374; s. 238 and 241 missing from the scan); its tables s. 256–259, 264 ff. (OCR of figures unreliable — read from the images) not yet worked through |
-| Holstein standard — a numerical norm behind «12 sol. Vlensbergenses : 10 sol. Lubicenses»? (§3.13) | Nöbbe 1930 read — none given; NNÅ 1942 s. 101 (no copy found) |
+| Holstein standard — a numerical norm behind «12 sol. Vlensbergenses : 10 sol. Lubicenses»? (§3.13) | **Kiel 25 July 1379: Witten 180 / 12½ Lot, small money 540 ₰ / 8 Lot** (found 2026-12-02). Open: whether Flensborg struck by it — a Flensborg act, or assays of Kiel Witten (Jesse 341) |
 | Duchy coins 1514–1571 → period II of this card (curator 2026-11-04, §3.15) — classification not yet done | curator «так» on the coin list |
 | End of Gottorp's Lübeck-type small coin (Adolf 1544–1586, Johann Adolf; ~90 classes 1575–1599 in `seed_unsorted`) | Lange 1908/12; Jesse; Wilcke 1919 s. 62, 87 (bad Gottorp coin c. 1600) |
 | Small coin 1514–1540 (Skilling, Hvid, Klipping, Søsling; `seed_unsorted`) — belongs to 8½- / 8-Gylden-Fod by the acts (§3.14) | per-Fuß review of those cards |
