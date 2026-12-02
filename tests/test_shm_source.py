@@ -4,8 +4,10 @@ The parser reads the record's own strings («Vikt 1.38 g», «1359 – 1378»,
 «Der wendische Münzverein, 1928, Jesse 339 (Jesse, Wilhelm)»); the builder
 turns a locator into the typed register, the production place into the mint
 and, with the first year, into the entity (Flensburg before 1448 →
-flensborg_medieval). The first two tests use a synthetic record; the last
-reads the live cache.
+flensborg_medieval). The forms the two first records do not have — «(Cirka)»,
+several places or issuers, «20/23», «G:31», «Jfr.» (2026-12-02, read from the
+records of the candidates list) — are tested on a synthetic record with the
+record's own strings; the last test reads the live cache.
 """
 from __future__ import annotations
 
@@ -54,6 +56,114 @@ class Parse(unittest.TestCase):
                                     documentation={"value": ["Okänd referens"]}))
         self.assertEqual((s["year_first"], s["year_last"]), (1392, 1392))
         self.assertEqual(s["literature"], [{"as_printed": "Okänd referens"}])
+
+
+_GALSTER = ("Unionstidens udmøntninger. Danmark og Norge 1397-1540. "
+            "Sverige 1363-1521, 1972, {} (Galster, Georg)")
+
+
+class Locator(unittest.TestCase):
+    def check(self, printed, number=None, open_number=None, register="Galster"):
+        lit = ps.parse_literature(_GALSTER.format(printed))
+        self.assertEqual((lit.get("register"), lit.get("number"), lit.get("open_number")),
+                         (register, number, open_number), printed)
+
+    def test_one_number(self):
+        for printed in ("Galster 31", "Galster  31", "Galster 31 ", "G:31", "Glaster 31"):
+            self.check(printed, "31")
+        self.check("Galster 23c", "23c")
+        for printed in ("Galster 23c-d", "Galster 23a-d", "Galster 23c/d"):
+            self.check(printed, "23")
+        self.check("Galster 42/ jfr. Ahlström 1976: s. 32", "42")
+
+    def test_open_number_is_no_number(self):
+        for printed in ("20/23", "31/34/36", "5?", "20/23?", "155, 157-160",
+                        '19B? treklöver "...S  N")("...MALM..."'):
+            self.check(f"Galster {printed}", open_number=printed)
+
+    def test_comparison_is_no_reference(self):
+        self.check("Jfr. Galster 37B", register=None)
+
+    def test_work_without_locator(self):
+        line = ("Unionstidens udmøntninger. Danmark og Norge 1397-1540. "
+                "Sverige 1363-1521, 1972 (Galster, Georg)")
+        self.assertEqual(ps.parse_literature(line), {"as_printed": line})
+
+
+def _places(*names):
+    return {"value": [{"value": n} for n in names]}
+
+
+def _creators(*pairs):
+    return {"value": [{"value": n, **({"category": r} if r else {})} for n, r in pairs]}
+
+
+class SeedForms(unittest.TestCase):
+    def entry(self, **fields):
+        return bs.entry_for(ps.parse_record(_record(**fields)))
+
+    def test_circa_years(self):
+        for printed in ("1448 (Cirka) – 1481 (Cirka)", "1448 (cirka) – 1481"):
+            e = self.entry(productionDates={"value": {"dates": [printed]}})
+            self.assertEqual((e["year_first"], e["year_last"], e["year_verified"]),
+                             (1448, 1481, False))
+            self.assertEqual(e["uncertainty"]["year"], [
+                {"kind": "hedged", "how": "circa", "source": "shm",
+                 "as_printed": printed, "value": "1448-1481"}])
+        self.assertNotIn("year_verified", self.entry())
+        e = self.entry(productionDates={"value": {"dates": ["1448 (januari) – 1448 (september)"]}})
+        self.assertEqual((e["year_label"], e.get("year_verified")), ("1448", None))
+
+    def test_issuer_mint_and_number(self):
+        e = self.entry(productionPlaces=_places("Danmark", "Köpenhamn"),
+                       productionDates={"value": {"dates": ["1512"]}},
+                       creators=_creators(("Hans (Johan II)", "Myntherre")),
+                       documentation={"value": [_GALSTER.format("Galster 32")]})
+        self.assertEqual((e["ruler"], e["mint"], e["issuing_entity"], e["catalog"]),
+                         ("Hans", "Kopenhagen", "danish_realm", {"galster": "32"}))
+
+    def test_alternatives(self):
+        e = self.entry(productionPlaces=_places("Danmark", "Lund (Skåne)", "Malmö"),
+                       productionDates={"value": {"dates": ["1440 – 1481"]}},
+                       creators=_creators(("Kristofer av Bayern", "Myntherre"),
+                                          ("Kristian I", None)),
+                       documentation={"value": [_GALSTER.format("Galster 20/23")]})
+        self.assertEqual((e["ruler"], e["mint"], e["mint_verified"], e["catalog"]),
+                         (None, ["Lund", "Malmø"], False, {}))
+        self.assertEqual(e["uncertainty"]["ruler"][0]["value"], "Christoffer III, Christian I")
+        self.assertEqual(e["uncertainty"]["mint"][0]["as_printed"],
+                         "Danmark, Lund (Skåne), Malmö")
+        self.assertIn("cites «Galster 20/23»", e["sources"][0]["ref"])
+
+    def test_mintmaster(self):
+        e = self.entry(creators=_creators(("Kristian II av Danmark", "Myntherre"),
+                                          ("Blicher, Dines", "Myntmästare")))
+        self.assertEqual((e["ruler"], e["mintmaster"]), ("Christian II", "Dines Blicher"))
+
+    def test_country_without_town(self):
+        e = self.entry(productionPlaces=_places("Danmark"))
+        self.assertEqual((e["mint"], e["mint_verified"], e["issuing_entity"]),
+                         (None, False, "danish_realm"))
+        self.assertEqual(self.entry(productionPlaces=_places("Danmark", "Norge"))
+                         ["issuing_entity"], "danish_norway")
+        self.assertIsNone(self.entry(productionPlaces=_places())["issuing_entity"])
+
+    def test_nominals(self):
+        for raw, want in (("rhensk gyllen", "Rhinsk Gylden"), ("hvid", "Hvid"),
+                          ("1 kopparsterling", "1 Kobbersterling"),
+                          ("1/2 skilling", "1 Søsling"), ("1/2 hvid", "1/2 Hvid")):
+            self.assertEqual(bs._nominal([raw]), want)
+        erik = _creators(("Erik av Pommern", "Myntherre"))
+        nine = {"value": ["9 penning"]}
+        self.assertEqual(self.entry(nominalValues=nine, creators=erik)["nominal"], "1 Gros")
+        self.assertEqual(self.entry(nominalValues=nine)["nominal"], "9 Penning")
+
+    def test_cabinet_number(self):
+        e = self.entry(objectNumber={"value": "302226_KMK"}, documentation=None)
+        self.assertEqual((e["id"], e["catalog"]), ("shm-302226-kmk", {}))
+
+    def test_several_pieces_have_no_weight(self):
+        self.assertIsNone(self.entry(numberOfParts={"value": "3"})["weight_rough_g"])
 
 
 class Seed(unittest.TestCase):

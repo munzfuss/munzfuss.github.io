@@ -12,11 +12,13 @@ come from an open JSON API with no key:
   = literature, ``relatedAccession``, ``fieldCollectionPlaces`` = find place,
   ``uri``, images with their CC licence).
 * search  — ``…/api/v1/search?query=<q>&type=object&offset=<n>`` (50 per page;
-  ``offset`` pages, ``page`` is ignored). Not used here yet: candidates are
-  picked by hand and listed in ``OBJECTS``.
+  ``offset`` pages, ``page`` is ignored); used by ``scripts/search_shm.py``.
 
-The harvest is the list ``OBJECTS`` below (object uuid → why it is here): a
-new candidate is one line, or ``--uuid <uuid|object URL>`` for a one-off. Each
+The harvest is the list ``OBJECTS`` below (object uuid → why it is here), a
+one-off ``--uuid <uuid|object URL>``, or ``--candidates <name>``: the records of
+``scripts/cache/shm/candidates/<name>.json`` (``scripts/search_shm.py``),
+narrowed by ``--tier`` / ``--fuss`` and cut into portions by ``--limit`` (only
+records not yet cached count, so the same command run again goes on). Each
 record is written whole to ``scripts/cache/shm/raw/<uuid>.json``; a cached
 record is skipped unless ``--refresh``. Requests are serial with a pause: the
 API answers HTTP 429 to two processes at once (seen 2026-12-02), and the
@@ -28,6 +30,8 @@ Next phase: ``scripts/parse_shm.py``.
 Usage::
 
     python scripts/fetch_shm.py [--refresh] [--uuid <uuid|url> …]
+    python scripts/fetch_shm.py --candidates lybsk_guldgylden_nobel \
+        [--tier number|review] [--fuss <id>] [--limit 300]
 """
 from __future__ import annotations
 
@@ -83,17 +87,44 @@ def fetch(uuid: str) -> dict:
     raise AssertionError("unreachable")
 
 
+def candidates(name: str, tier: str | None = None,
+               fuss: str | None = None) -> list[str]:
+    """The uuids of a candidates file, in its own order (by museum number)."""
+    doc = json.loads((SHM_CACHE / "candidates" / f"{name}.json").read_text(encoding="utf-8"))
+    return [uuid_of(e["uuid"]) for e in doc["records"]
+            if (tier is None or e["tier"] == tier)
+            and (fuss is None or fuss in (e["fuss"] or []))]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--refresh", action="store_true",
                     help="re-fetch records already in the cache")
     ap.add_argument("--uuid", nargs="*", default=[],
                     help="extra object uuid(s) or portal URL(s) beyond OBJECTS")
+    ap.add_argument("--candidates", metavar="NAME",
+                    help="also the records of candidates/<NAME>.json")
+    ap.add_argument("--tier", choices=("number", "review"),
+                    help="with --candidates: only this tier")
+    ap.add_argument("--fuss", help="with --candidates: only records of this Fuß")
+    ap.add_argument("--limit", type=int,
+                    help="fetch at most this many records not yet cached")
     args = ap.parse_args()
+    if (args.tier or args.fuss) and not args.candidates:
+        ap.error("--tier / --fuss need --candidates")
     RAW.mkdir(parents=True, exist_ok=True)
     wanted = list(OBJECTS) + [uuid_of(a) for a in args.uuid]
+    if args.candidates:
+        wanted += candidates(args.candidates, args.tier, args.fuss)
+        # hundreds of records: a line per cached one would bury the rest
+        have = {u for u in wanted if (RAW / f"{u}.json").exists()}
+        if not args.refresh:
+            print(f"{len(have)} of {len(set(wanted))} already cached")
+            wanted = [u for u in wanted if u not in have]
     new = failed = 0
     for i, uuid in enumerate(dict.fromkeys(wanted)):
+        if args.limit is not None and new + failed >= args.limit:
+            break
         out = RAW / f"{uuid}.json"
         if out.exists() and not args.refresh:
             print(f"  cached   {uuid}")

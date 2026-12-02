@@ -3,24 +3,38 @@
 
 From the sidecars ``scripts/cache/shm/<object number>.json``
 (``scripts/parse_shm.py``) one seed entry per museum object, id
-``shm-<object number>``. The harvest is a hand-picked list
-(``scripts/fetch_shm.py::OBJECTS``), so every sidecar enters the seed.
+``shm-<object number>``, a cabinet coin «302226_KMK» as ``shm-302226-kmk``.
+The harvest is a chosen list (``scripts/fetch_shm.py``: ``OBJECTS`` or a
+candidates file), so every sidecar enters the seed.
 
 Fields as the record gives them:
 
-* nominal  — «1 witten» → «1 Witten» (the denomination word capitalised;
-  the writer's nominal normalisation runs on top)
+* nominal  — «1 witten» → «1 Witten» (the denomination word capitalised; the
+  writer adds the missing «1» of a bare «hvid»); the Swedish names in the
+  project's form (``_DENOMINATIONS``: «rhensk gyllen» → «Rhinsk Gylden»)
 * metal    — ``materials`` (Silver / Guld / Koppar / Billon)
 * weight   — «Vikt 1.38 g», a reading labelled ``shm``; diameter likewise
-  when the record gives one
-* years    — ``productionDates`` as printed («1359 – 1378»)
-* mint     — the production place the mint registry knows («Flensburg»;
-  the country «Tyskland» before it is not a mint)
+  when the record gives one. A record of several pieces (``parts``) gives none:
+  the figure would be theirs together
+* years    — ``productionDates`` as printed («1359 – 1378»); the museum's
+  «(Cirka)» is its own reservation → ``year_verified: false`` + `circa`
+* ruler    — the issuer (``creators``, «Myntherre») in the project's form
+  (``_RULERS``); two issuers («Kristofer av Bayern», «Kristian I» on a coin
+  «Galster 20/23») are alternatives → no ruler, both in ``uncertainty``. A
+  «Myntmästare» goes to ``mintmaster``. With the ruler the merger derives the
+  Galster scope itself, so ``galster_volume`` is not written
+* mint     — the towns among the production places, countries and regions
+  left out. Several towns on one coin («Lund», «Næstved») are alternatives:
+  list form, ``mint_verified: false``
 * catalogue — the «Litteratur» locators: a known register into its typed
-  field («Jesse 339» → ``jesse: '339'``), any other as «Name# N» in
-  ``others``
-* entity   — from the mint and the first year (``entity_for_canon_year``:
-  Flensburg before 1448 → ``flensborg_medieval``)
+  field («Jesse 339» → ``jesse: '339'``, «Galster 23c» → ``galster: 23C``),
+  any other as «Name# N» in ``others``. A locator that names several numbers
+  or doubts its one («20/23», «5?») is no index of this coin — written, it
+  would merge the coin into whichever type came first. It stays in the
+  citation («cites «Galster 20/23»»), as with KMM's «eller» lists
+* entity   — from the mint and the first year (``classify_mint_to_entity``:
+  Flensburg before 1448 → ``flensborg_medieval``), without a town from the
+  country; with neither, the writer's ``_unclassified`` file
 
 The dating carries no stated basis in the record; it is written as printed,
 like every museum year, and the class's year is settled by the merge (and
@@ -44,8 +58,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from lib.paths import SHM_CACHE  # noqa: E402
-from lib.mint_registry import (canon_for_alias, display_for_alias,  # noqa: E402
-                               entity_for_alias, entity_for_canon_year)
+from lib import uncertainty as unc  # noqa: E402
+from lib.mint_registry import (classify_nation_to_entity,  # noqa: E402
+                               display_for_alias)
+from lib.v2_entity_classify import classify_mint_to_entity  # noqa: E402
 from lib.v2_seed_writer import write_v2_seed  # noqa: E402
 
 SOURCE = "shm"
@@ -59,16 +75,55 @@ _TYPED = {"jesse": "jesse", "hauberg": "hauberg", "galster": "galster",
           "behrens": "behrens", "gaedechens": "gaedechens", "thomsen": "thomsen",
           "bergsøe": "bergsoe", "aagaard": "aagaard", "kreber": "kreber"}
 
-_NOMINAL_RE = re.compile(r"^(\S+)\s+(.+)$")
+# «Litteratur» register → the name our `others` use for the same work
+_OTHERS = {"ll": "Lagerqvist"}          # «LL 7b», Lagerqvist 1970
+
+_NOMINAL_RE = re.compile(r"^(\d[\d/ ]*)\s+(.+)$")
+
+# Swedish denomination names → the form of our other sources
+_DENOMINATIONS = {
+    "rhensk gyllen": "Rhinsk Gylden", "kopparsterling": "Kobbersterling",
+    "silvergyllen": "Sølvgylden", "örtug": "Ørtug",
+}
+# whole values whose word and number do not simply stand side by side
+_NOMINALS = {"9 penning (gros)": "1 Gros",              # the record's own gloss
+             "fyraskilling skilling": "4 Skilling",
+             "1/2 skilling": "1 Søsling"}                # as build_metallanalyser_seed
+
+# Erik VII's coins: SHM names one and the same type now by its name, now by its
+# worth («sterling» and «3 penning» both on Galster 4, «9 penning (gros)» and
+# «9 penning» both on Galster 16).
+_ERIK_VII_WORTH = {"3 Penning": "1 Sterling", "9 Penning": "1 Gros"}
+
+# SHM's issuers → our spelling; None = no issuer named
+_RULERS = {
+    "Erik av Pommern": "Erik VII", "Kristofer av Bayern": "Christoffer III",
+    "Kristian I": "Christian I", "Hans (Johan II)": "Hans",
+    "Kristian II av Danmark": "Christian II", "Fredrik I av Danmark": "Frederik I",
+    "Christian III av Danmark": "Christian III", "Fredrik II av Danmark": "Frederik II",
+    "Kristian IV av Danmark": "Christian IV", "Riksrådet i Danmark": "Rigsrådet",
+    "Ivarsson, Gaute": "Gaute Ivarsson", "Norby, Sören Severin": "Søren Norby",
+    "Okänd": None, "Interregnum": None,
+}
+
+# Production places that are no town. «Gotland» is not here: the registry has
+# it as the Visby mint.
+_REGIONS = {"danmark", "norge", "sverige", "tyskland", "skåne", "mecklenburg",
+            "holstein", "england", "svensk besittning", "europa"}
+# SHM's town names the registry has in another form
+_TOWNS = {"köpenhamn": "Kopenhagen", "lund (skåne)": "Lund"}
 
 
 def _nominal(raw: list[str]) -> str | None:
     if len(raw) != 1:
         return None
-    m = _NOMINAL_RE.match(raw[0].strip())
-    if not m:
-        return raw[0].strip() or None
-    return f"{m[1]} {m[2][:1].upper()}{m[2][1:]}"
+    s = raw[0].strip()
+    if s in _NOMINALS:
+        return _NOMINALS[s]
+    m = _NOMINAL_RE.match(s)
+    count, word = (m[1] + " ", m[2]) if m else ("", s)
+    word = _DENOMINATIONS.get(word.lower(), word[:1].upper() + word[1:])
+    return (count + word) or None
 
 
 def _metal(materials: list[str]) -> str | None:
@@ -77,13 +132,31 @@ def _metal(materials: list[str]) -> str | None:
     return found.pop() if len(found) == 1 else None
 
 
-def _mint(places: list[str]) -> tuple[str | None, str | None]:
-    """(canon, display) of the last production place the registry knows."""
-    for p in reversed(places):
-        canon = canon_for_alias(p)
-        if canon:
-            return canon, display_for_alias(p)
-    return None, None
+def _mints(places: list[str]) -> list[str]:
+    """The towns among the production places, in the record's order; one the
+    registry does not know («Rostock») as printed."""
+    out: list[str] = []
+    for p in places:
+        if p.lower() in _REGIONS:
+            continue
+        town = _TOWNS.get(p.lower()) or display_for_alias(p) or p
+        if town not in out:
+            out.append(town)
+    return out
+
+
+def _people(creators: list[dict]) -> tuple[list[str], list[str]]:
+    """(issuers as SHM prints them, mintmasters «Dines Blicher»)."""
+    issuers, masters = [], []
+    for c in creators:
+        if c["role"] == "Myntmästare":
+            last, _, first = c["name"].partition(", ")
+            masters.append(f"{first} {last}".strip())
+        elif c["role"] in (None, "Myntherre"):
+            issuers.append(c["name"])
+        else:
+            print(f"  role {c['role']!r} of {c['name']!r} not used", file=sys.stderr)
+    return issuers, masters
 
 
 def _catalog(literature: list[dict]) -> dict:
@@ -94,11 +167,13 @@ def _catalog(literature: list[dict]) -> dict:
         if not reg or not num:
             continue
         field = _TYPED.get(reg.lower())
+        if field == "galster":          # «23c» — the letters as our finals have them
+            num = num.upper()
         if field:
             prev = cat.get(field)
             cat[field] = num if prev is None else sorted({*([prev] if isinstance(prev, str) else prev), num})
         else:
-            others.append(f"{reg}# {num}")
+            others.append(f"{_OTHERS.get(reg.lower(), reg)}# {num}")
     if others:
         cat["others"] = others
     return cat
@@ -106,32 +181,49 @@ def _catalog(literature: list[dict]) -> dict:
 
 def _ref(side: dict) -> str:
     bits = [f"acc. {side['accession']}"] if side.get("accession") else []
-    if side.get("sub_number"):
+    if side.get("sub_number") not in (None, "?"):
         bits.append(f"sub-no. {side['sub_number']}")
+    bits += [f"cites «{lit['register']} {lit['open_number']}»"
+             for lit in side.get("literature") or [] if lit.get("open_number")]
     return f"SHM {side['object_number']}" + (f" ({', '.join(bits)})" if bits else "")
 
 
-def entry_for(side: dict) -> dict | None:
-    canon, display = _mint(side.get("places") or [])
+def entry_for(side: dict) -> dict:
+    places = side.get("places") or []
     y0, y1 = side.get("year_first"), side.get("year_last")
-    entity = None
-    if canon:
-        entity = (entity_for_canon_year(canon, y0) if y0 else None) or entity_for_alias(canon)
-    if not entity:
-        print(f"  SKIP SHM {side['object_number']}: no entity for places "
-              f"{side.get('places')}", file=sys.stderr)
-        return None
+    towns = _mints(places)
+    entity = classify_mint_to_entity(towns, year=y0) if towns else None
+    via = "mint" if entity else None
+    if entity is None and not towns:
+        # from the last, the closest («Danmark», «Norge» — as «Danmark»,
+        # «Norge», «Bergen»: Norway under the Danish crown)
+        entity = next((x for p in reversed(places)
+                       if (x := classify_nation_to_entity(p, year=y0))), None)
+        via = "nation" if entity else None
+    issuers, masters = _people(side.get("creators") or [])
+    for name in issuers:
+        if name not in _RULERS:
+            print(f"  SHM {side['object_number']}: issuer {name!r} not in _RULERS, "
+                  "kept as printed", file=sys.stderr)
+    rulers = [r for r in (_RULERS.get(n, n) for n in issuers) if r]
+    nominal = _nominal(side.get("nominal_raw") or [])
+    if rulers == ["Erik VII"]:
+        nominal = _ERIK_VII_WORTH.get(nominal, nominal)
     metal = _metal(side.get("materials") or [])
     w, d = side.get("weight_g"), side.get("diameter_mm")
+    if str(side.get("parts") or "1") != "1":      # «1» — a string in the API
+        print(f"  SHM {side['object_number']}: {side['parts']} pieces, "
+              "measurements left out", file=sys.stderr)
+        w = d = None
     e = {
-        "id": f"{SOURCE}-{side['object_number']}",
+        "id": f"{SOURCE}-{side['object_number'].lower().replace('_', '-')}",
         "fuss": "seed_unsorted",
         "phase": SOURCE,
         "kind": "kurant",
-        "nominal": _nominal(side.get("nominal_raw") or []),
-        "ruler": None,
-        "mint": display,
-        "mint_verified": bool(display),
+        "nominal": nominal,
+        "ruler": rulers[0] if len(rulers) == 1 else None,
+        "mint": towns[0] if len(towns) == 1 else (towns or None),
+        "mint_verified": len(towns) == 1,
         "catalog": _catalog(side.get("literature") or []),
         "metal": metal,
         "metal_verified": metal is not None,
@@ -143,10 +235,24 @@ def entry_for(side: dict) -> dict | None:
         "verified": False,
         "sources": [{"type": "museum", "url": side["url"], "ref": _ref(side)}],
     }
+    if via == "nation":
+        e["entity_classified_via"] = via
+    if masters:
+        e["mintmaster"] = ", ".join(masters)
     if y0:
         e.update(year_first=y0, year_last=y1,
                  year_label=f"{y0}" if y0 == y1 else f"{y0}-{y1}",
                  year_ranges=[[y0, y1]])
+        if side.get("year_circa"):
+            e["year_verified"] = False
+            unc.add(e, "year", "circa", SOURCE, as_printed=side["dates_raw"][0],
+                    value=unc.year_value(y0, y1))
+    if len(rulers) > 1:
+        unc.add(e, "ruler", "alternatives", SOURCE, as_printed="; ".join(issuers),
+                value=", ".join(rulers))
+    if len(towns) > 1:
+        unc.add(e, "mint", "alternatives", SOURCE, as_printed=", ".join(places),
+                value=", ".join(towns))
     return e
 
 
@@ -155,9 +261,7 @@ def collect() -> list[dict]:
     for p in sorted(SHM_CACHE.glob("*.json")):
         if p.name.startswith("_"):
             continue
-        e = entry_for(json.loads(p.read_text(encoding="utf-8")))
-        if e:
-            coins.append(e)
+        coins.append(entry_for(json.loads(p.read_text(encoding="utf-8"))))
     return coins
 
 
@@ -172,8 +276,8 @@ def main() -> int:
     stats = write_v2_seed(
         coins, SOURCE,
         "SHM — Statens historiska museer, Stockholm (samlingar.shm.se), coins of "
-        "Ekonomiska museet – Kungliga myntkabinettet: hand-picked object records "
-        "(scripts/fetch_shm.py OBJECTS), one entry per object.",
+        "Ekonomiska museet – Kungliga myntkabinettet: chosen object records "
+        "(scripts/fetch_shm.py), one entry per object.",
         source_label=SOURCE,
         dry_run=args.dry_run,
     )

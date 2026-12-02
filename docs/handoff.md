@@ -21,7 +21,8 @@
 - **Shipped:** SHM as a source (`474eca1`, two Jesse 339 wittens) and the candidate search for Lybsk Møntfod /
   Guldgyldenfod / Nobelfod: 2 632 coins by Galster / Jesse number, 291 to review (5 of them gold). All links in
   `scripts/cache/shm/candidates/`. How to work with the resource: `docs/SHM_HARVEST.md`.
-- **Waits for the curator:** which of them to harvest. Before that, close the gaps listed in that file.
+- **Waits for the curator:** which of them to harvest. The scripts are ready for it (nine gaps closed
+  2026-12-02); commands and field rules: that file, «From the candidates list to the seed».
 
 ## 2026-12-01 — Slavic weighed silver / grivna research (local, unpushed)
 

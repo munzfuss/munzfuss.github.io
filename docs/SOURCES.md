@@ -1145,7 +1145,7 @@ The images of the records seen are CC BY 4.0, credited to the photographer.
 **Read `docs/SHM_HARVEST.md` before any request**: the API, its traps (a space
 must be `%20`, `rows` ≤ 500, the year filter drops undated coins, 429 for two
 processes), the two kinds of record, how to search a catalogue number, the
-candidates found so far and the gaps in our scripts.
+candidates found so far and how a record's fields reach the seed.
 
 **Candidates (2026-12-02):** `scripts/search_shm.py` →
 `scripts/cache/shm/candidates/lybsk_guldgylden_nobel.json`, 2 923 coins with

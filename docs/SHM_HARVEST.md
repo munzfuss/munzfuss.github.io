@@ -10,8 +10,8 @@
 | Step | Script | State |
 |---|---|---|
 | Find candidates | `scripts/search_shm.py` | done for Lybsk Møntfod, Guldgyldenfod, Nobelfod (2026-12-02) |
-| Fetch records | `scripts/fetch_shm.py` (`OBJECTS`, `--uuid`) | 2 records (Jesse 339) |
-| Parse | `scripts/parse_shm.py` | works for those two; gaps below |
+| Fetch records | `scripts/fetch_shm.py` (`OBJECTS`, `--uuid`, `--candidates`) | 2 records (Jesse 339) |
+| Parse | `scripts/parse_shm.py` | ready for the candidates («From the candidates list to the seed» below) |
 | Seed | `scripts/maintenance/build_shm_seed.py` | same |
 
 The museum holds 157 571 objects named «Mynt». The coins are those of
@@ -162,24 +162,48 @@ Swedish örtug of the union kings; Christian II's skilling 1514–1523 and klipp
 pennies before 1396; Frederik I (21 coins, Galster 55–66). They are in the pool file. Not searched at all: Lübeck, Hamburg, Wismar, Lüneburg and
 the other wittens of the Wendish towns.
 
-## Before the harvest of the candidates — known gaps in our scripts
+## From the candidates list to the seed
 
-Tested on the real strings; none matters for the two records already in.
+The nine gaps listed here on 2026-12-02 are closed (checked on 94 varied records of the list, read into a temporary
+folder, not seeded). What the scripts now do, and why:
 
-1. `fetch_shm.py` reads `OBJECTS`; for hundreds of records let it read a candidates file. 2 632 records at
-   2.5–3.5 s each take about two hours.
-2. `parse_shm.py::_DATES_RE` does not read «1448 (Cirka) – 1481 (Cirka)» / «(cirka)»: the years are lost.
-   «Cirka» is the source's own reservation → `Coin.uncertainty` (hedged).
-3. Literature: `G:31` and `Glaster 31` give no number; «Jfr. Galster 37B» lands in `others` (forbidden, a cf. is no
-   catalogue reference). `search_shm.py::galster_number` and `cited` already handle them: reuse.
-4. `build_shm_seed.py` writes «20/23» and «5?» as if they were numbers. An open alternative must not act as
-   a merge key; decide with the curator (leave out, or `catalog_marks`).
-5. `galster` is written without `galster_volume`, which the finals carry.
-6. Mints: the registry does not know «Köpenhamn» and «Lund (Skåne)»; «Köpenhamn, Malmö» therefore becomes Malmø alone,
-   and «Danmark» with no town gives no entity, so the coin is skipped.
-7. `_nominal`: bare «hvid» stays without the number 1; «rhensk gyllen» becomes «rhensk Gyllen».
-8. `ruler` is always None although `creators` gives the issuer «(Myntherre)»; `parse_shm.py` does not keep `creators`.
-9. Ids follow the object number: a cabinet coin would be `shm-302226_KMK`. Settle the form before the first one is seeded.
+```
+.venv/bin/python scripts/fetch_shm.py --candidates lybsk_guldgylden_nobel --tier review    # one process only, background
+.venv/bin/python scripts/fetch_shm.py --candidates lybsk_guldgylden_nobel --limit 300      # portions; repeat to go on
+.venv/bin/python scripts/parse_shm.py && .venv/bin/python scripts/maintenance/build_shm_seed.py --dry-run
+```
+
+| In the record | In the seed |
+|---|---|
+| «1448 (Cirka) – 1481 (Cirka)» | years 1448–1481, `year_verified: false`, `uncertainty.year` circa with the museum's text |
+| «1448 (januari) – 1448 (september)» | year 1448; any other bracket is reported and not read |
+| «G:31», «Glaster 31», «Galster 23c» | `galster: 31`, `31`, `23C`; «23c-d» / «23c/d» → the base `23` |
+| «Jfr. Galster 37B» | nothing: a comparison is no reference |
+| «20/23», «31/34/36», «5?», «155, 157-160» | **no index**; the citation says `cites «Galster 20/23»`. An open alternative written as an index would merge the coin into whichever type came first; KMM's «eller» lists are treated the same way. Such a coin stays in `seed_unsorted` until a decision places it |
+| `creators` with role «Myntherre» or none | `ruler` in our spelling (`_RULERS`); two issuers → no ruler, both in `uncertainty.ruler`. «Okänd» → none |
+| role «Myntmästare» | `mintmaster` |
+| several towns («Lund», «Næstved») | list, `mint_verified: false`, `uncertainty.mint` alternatives — SHM lists the possible mints of one coin |
+| country without a town | entity from the closest country, no mint; no place at all → `_unclassified.yml` |
+| «rhensk gyllen», «kopparsterling», «1/2 skilling» | Rhinsk Gylden, Kobbersterling, Søsling |
+| Erik VII «3 penning», «9 penning» | Sterling, Gros: SHM uses both names on Galster 4 and Galster 16 |
+| object number «302226_KMK» | id `shm-302226-kmk`, sidecar `302226_KMK.json` |
+| `numberOfParts` above 1 | no weight and no diameter |
+
+`galster_volume` is not written: the merger derives the scope from the ruler, as for KMM, Bruun and Numista.
+The town spellings «Köpenhamn» and «Lund (Skåne)» are in the SHM builder, not in the shared mint registry: no other
+source writes them.
+
+Left to the merge, coin by coin:
+
+- an undated Flensburg witten («Jesse 340a», SHM 3222383) goes to `royal_slesvig`, our finals of the type to
+  `flensborg_medieval` — needs a cross-entity entry;
+- SHM names Søren Norby as issuer of the Landskrona skilling 1525 (106014_KMK); our finals have Christian II
+  (`christian_ii_supporters`);
+- «Valdemar III av Danmark» (Rostock / Flensburg witten, 1330–1375) is kept as printed and reported by the builder;
+- **⚠ Galster 22** (Rigsråd hvid, Malmø): of 128 candidates SHM dates 119 to 1448 (one opened record: «1448 (januari) –
+  1448 (september)») and 8 to 1481–83; our final has 1481–83 (from Galster). Decide the year before merging, or the
+  class takes both;
+- Hans' hvid at Visby goes to `gotland` by its mint; Galster 141 sits in `danish_realm` by decision.
 
 ## Searching for another Fuß
 

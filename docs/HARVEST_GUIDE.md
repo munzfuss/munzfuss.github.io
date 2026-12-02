@@ -239,7 +239,7 @@ See PB-10 for full diagnosis when `git status` shows `modified: scripts/cache (n
 
 ### SHM Stockholm — open JSON API (since 2026-12-01)
 
-Playbook with API traps, candidate lists and open gaps: `docs/SHM_HARVEST.md`.
+Playbook with API traps, candidate lists and field rules: `docs/SHM_HARVEST.md`.
 Scripts: `search_shm.py` → `fetch_shm.py` → `parse_shm.py` →
 `maintenance/build_shm_seed.py`; cache `scripts/cache/shm/`.
 

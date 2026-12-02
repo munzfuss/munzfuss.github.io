@@ -10,11 +10,17 @@ in the record's own words, next to the values read from them:
 * ``materials``     «Silver»
 * ``weight_g``      from «Vikt 1.38 g»; ``diameter_mm`` from «Diameter … mm»
                     when the record gives one; ``dimensions_raw`` as printed
-* ``dates_raw``     «1359 – 1378» → ``year_first`` / ``year_last``
+* ``dates_raw``     «1359 – 1378» → ``year_first`` / ``year_last``; «1448
+                    (Cirka) – 1481 (Cirka)» likewise, with ``year_circa``
+* ``creators``      the persons with the record's own role («Hans (Johan II)»,
+                    «Myntherre»; a second issuer often has no role)
 * ``places``        production places in order («Tyskland», «Flensburg»)
 * ``literature``    each «Litteratur» line as printed, and parsed into title,
                     year, author and locator («Jesse 339» → register «Jesse»,
-                    number «339»)
+                    number «339»). A locator that does not settle one number
+                    («20/23», «5?», «155, 157-160») has ``open_number`` instead
+                    of ``number``; «23c-d» gives the base number «23»; a «Jfr.»
+                    (cf.) reference gives neither
 * ``accession``     förvärvsnummer, ``sub_number`` from «Undernummer: 53»
 * ``find_place``    the fieldCollectionPlaces text
 * ``images``        image URLs with credits and licence
@@ -36,6 +42,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib.paths import SHM_CACHE  # noqa: E402
+from search_shm import cited  # noqa: E402
 
 RAW = SHM_CACHE / "raw"
 INDEX = SHM_CACHE / "_parsed_index.json"
@@ -43,12 +50,20 @@ INDEX = SHM_CACHE / "_parsed_index.json"
 _NUM = r"(\d+(?:[.,]\d+)?)"
 _WEIGHT_RE = re.compile(rf"^Vikt\s+{_NUM}\s*g$", re.I)
 _DIAM_RE = re.compile(rf"^Diameter\s+{_NUM}\s*mm$", re.I)
-_DATES_RE = re.compile(r"^(\d{3,4})(?:\s*[–-]\s*(\d{3,4}))?$")
+# a year may carry «(Cirka)» or a month: «1448 (januari) – 1448 (september)»
+_QUAL = (r"(?:\s*\((cirka|januari|februari|mars|april|maj|juni|juli|augusti|"
+         r"september|oktober|november|december)\))?")
+_DATES_RE = re.compile(rf"^(\d{{3,4}}){_QUAL}(?:\s*[–-]\s*(\d{{3,4}}){_QUAL})?$", re.I)
 _SUBNUM_RE = re.compile(r"^Undernummer:\s*(\S+)$", re.I)
 # «Der wendische Münzverein, 1928, Jesse 339 (Jesse, Wilhelm)»
 _LIT_RE = re.compile(r"^(?P<title>.+?),\s*(?P<year>\d{4}),\s*(?P<locator>.+?)"
                      r"(?:\s*\((?P<author>[^()]+)\))?$")
-_LOCATOR_RE = re.compile(r"^(?P<register>[^\d]+?)\s+(?P<number>\d+\S*)$")
+_LOCATOR_RE = re.compile(r"^(?P<register>[^\d]+?)[\s:]+(?P<number>\d.*)$")
+# SHM's other spellings of a register: «G:31», «Glaster 31» (both Galster 1972)
+_REGISTER = {"g": "Galster", "glaster": "Galster"}
+# «23c» — one number; «23a-d», «23c/d» — one number, its letter left open
+_ONE_NUMBER_RE = re.compile(r"^\d+[A-Za-z]?$")
+_OPEN_LETTER_RE = re.compile(r"^(\d+)[A-Za-z]\s*[-/]\s*[A-Za-z]$")
 
 
 def _num(s: str) -> float:
@@ -70,9 +85,16 @@ def parse_literature(line: str) -> dict:
         return out
     out.update(title=m["title"], year=int(m["year"]), locator=m["locator"],
                author=m["author"])
-    lm = _LOCATOR_RE.match(m["locator"])
+    lm = _LOCATOR_RE.match(cited(m["locator"]))
     if lm:
-        out.update(register=lm["register"].strip(), number=lm["number"])
+        reg, num = lm["register"].strip(), lm["number"].strip()
+        out["register"] = _REGISTER.get(reg.lower(), reg)
+        if _ONE_NUMBER_RE.match(num):
+            out["number"] = num
+        elif (om := _OPEN_LETTER_RE.match(num)):
+            out["number"] = om[1]
+        else:
+            out["open_number"] = num
     return out
 
 
@@ -87,9 +109,13 @@ def parse_record(rec: dict) -> dict:
             diameter = _num(m[1])
     dates = (_value(f, "productionDates") or {}).get("dates") or []
     y0 = y1 = None
+    circa = False
     if len(dates) == 1 and (m := _DATES_RE.match(dates[0].strip())):
         y0 = int(m[1])
-        y1 = int(m[2]) if m[2] else y0
+        y1 = int(m[3]) if m[3] else y0
+        circa = "cirka" in ((m[2] or "").lower(), (m[4] or "").lower())
+    elif dates:
+        print(f"  SHM {_value(f, 'objectNumber')}: dating not read: {dates}", file=sys.stderr)
     sub = None
     for a in _value(f, "alternativeNumbers") or []:
         if (m := _SUBNUM_RE.match(a.strip())):
@@ -116,6 +142,9 @@ def parse_record(rec: dict) -> dict:
         "dates_notes": (_value(f, "productionDates") or {}).get("notes"),
         "year_first": y0,
         "year_last": y1,
+        "year_circa": circa,
+        "creators": [{"name": c["value"], "role": c.get("category")}
+                     for c in _value(f, "creators") or [] if c.get("value")],
         "periods": _terms(_value(f, "productionPeriods")),
         "places": _terms(_value(f, "productionPlaces")),
         "literature": [parse_literature(x) for x in _value(f, "documentation") or []],
