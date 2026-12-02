@@ -1140,25 +1140,16 @@ Sampled records are genuinely in scope, e.g. «1/16 thaler, 1596/1597, **Johan A
 Statens historiska museer, Stockholm. The portal holds the coins of
 Ekonomiska museet – Kungliga myntkabinettet, including find coins from
 Swedish hoards (Danish, Hanseatic and North German issues among them).
-Object pages are licensed CC BY 4.0 (images credited to the photographer).
+The images of the records seen are CC BY 4.0, credited to the photographer.
 
-**Access — open JSON API, no key.** The portal page renders in the browser
-(its HTML carries no data); the data come from
-`https://samlingar.shm.se/api/v1/object/<uuid>` (one record) and
-`https://samlingar.shm.se/api/v1/search?query=<q>&type=object&offset=<n>`
-(50 per page; `offset` pages, `page` is ignored; `totalResults` in the
-answer). The API refuses bursts of parallel requests (HTTP 429, 2026-11-30):
-fetch serially with a pause. The CSV export offered by the portal has no
-dating or place columns — do not use it.
+**Read `docs/SHM_HARVEST.md` before any request**: the API, its traps (a space
+must be `%20`, `rows` ≤ 500, the year filter drops undated coins, 429 for two
+processes), the two kinds of record, how to search a catalogue number, the
+candidates found so far and the gaps in our scripts.
 
-**Record fields.** `objectNumber` (the SHM number, e.g. 3395589),
-`nominalValues` («1 witten»), `materials` («Silver»), `dimensions`
-(«Vikt 1.38 g»; diameter not seen so far), `productionDates`
-(«1359 – 1378»), `productionPlaces` (country, then town: «Tyskland»,
-«Flensburg»), `documentation` = literature («Der wendische Münzverein, 1928,
-Jesse 339 (Jesse, Wilhelm)»), `relatedAccession` (förvärvsnummer 6550),
-`alternativeNumbers` («Undernummer: 53»), `fieldCollectionPlaces` (find
-place), `uri`.
+**Candidates (2026-12-02):** `scripts/search_shm.py` →
+`scripts/cache/shm/candidates/lybsk_guldgylden_nobel.json`, 2 923 coins with
+links for Lybsk Møntfod, Guldgyldenfod and Nobelfod; not fetched yet.
 
 **Datings carry no stated basis.** The record gives a range without saying
 where it comes from; for the pre-1379 wittens the ranges differ from mint to

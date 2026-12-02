@@ -237,6 +237,12 @@ See PB-10 for full diagnosis when `git status` shows `modified: scripts/cache (n
 - URL pattern: `https://ikmk.smb.museum/object?id=18205NNNN` returns JSON
 - Cache: `scripts/cache/ikmk/<id>.json`
 
+### SHM Stockholm — open JSON API (since 2026-12-01)
+
+Playbook with API traps, candidate lists and open gaps: `docs/SHM_HARVEST.md`.
+Scripts: `search_shm.py` → `fetch_shm.py` → `parse_shm.py` →
+`maintenance/build_shm_seed.py`; cache `scripts/cache/shm/`.
+
 ### danskmoent.dk Galster page series (added 2026-05-16)
 
 **Scope**: pre-Christian-III rulers (Hans 1497+, Christian II 1513-1523, Frederik I 1523-1533, Christian III pre-1541). Fills the gap Hede 1957 doesn't cover.

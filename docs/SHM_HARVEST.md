@@ -1,0 +1,190 @@
+# SHM Stockholm harvest — how `samlingar.shm.se` works
+
+> **Audience: AI (future-me).** Read this before any request to SHM. Everything
+> below was tried on the live API on 2026-12-02 unless another date is given.
+> Summary and source policy: `docs/SOURCES.md` §8.4. Companions:
+> `KMK_HARVEST.md` (Copenhagen), `IKMK_HARVEST.md` (Berlin).
+
+## State
+
+| Step | Script | State |
+|---|---|---|
+| Find candidates | `scripts/search_shm.py` | done for Lybsk Møntfod, Guldgyldenfod, Nobelfod (2026-12-02) |
+| Fetch records | `scripts/fetch_shm.py` (`OBJECTS`, `--uuid`) | 2 records (Jesse 339) |
+| Parse | `scripts/parse_shm.py` | works for those two; gaps below |
+| Seed | `scripts/maintenance/build_shm_seed.py` | same |
+
+The museum holds 157 571 objects named «Mynt». The coins are those of
+Ekonomiska museet – Kungliga myntkabinettet.
+
+## Two kinds of record — tell them apart first
+
+| | object number | literature | size | typical content |
+|---|---|---|---|---|
+| **Find coins** | bare number, `3395589` | usually a locator: «…1972, Galster 23 (Galster, Georg)», «Jesse 339», «Hede 6B» | weight | hoards and excavations; hundreds of one type |
+| **Cabinet series** | `302226_KMK` | none seen | weight, often diameter | one or a few per type, **the gold is here** |
+
+A search by catalogue number therefore finds only the find coins. The cabinet
+series has to be reached by issuer and denomination, and each coin identified
+from its image. Rare other suffixes: `_HST`, `_SKO`.
+
+## API
+
+Open, no key. The portal page itself carries no data.
+
+| What | URL |
+|---|---|
+| one record | `https://samlingar.shm.se/api/v1/object/<uuid>` |
+| search | `https://samlingar.shm.se/api/v1/search?type=object&…` → `totalResults`, `items` |
+| filter values with counts | `https://samlingar.shm.se/api/v1/facet?type=object&…&facet=<name>[&facetQuery=<part of the name>]` |
+| the same search for a human | `https://samlingar.shm.se/sok?type=object&…` (same parameters) |
+
+### Traps (each one gave a wrong count before it was understood)
+
+1. **A space is `%20`, never `+`.** With `+` a filter silently answers 0 hits and
+   a two-word query returns something else (`mynt+Danmark` 156 991, `mynt%20Danmark`
+   9 295). In Python: `urlencode(…, quote_via=urllib.parse.quote)`.
+2. **Page size is `rows`, at most 500** (`rows=2000` still gives 500); the default
+   is 50. `limit`, `size`, `count`, `perPage` are ignored. `offset` pages without a
+   10 000 ceiling (read to 157 550); `page` is ignored.
+3. **Filter values are exact and case-sensitive**: `hvid`, not `Hvid`; `Søsling`, but
+   `sechsling`; both `Schilling` and `schilling` exist. Take the spelling from `facet`.
+4. **Two values of one filter mean AND**, not OR: run one query per value.
+5. **`fromYear` / `toYear` select by overlap and drop every undated record.** The cabinet
+   series is largely undated: Hans has 1 295 coins, 1 165 of them within 1481–1513.
+6. **`location` matches the find place too.** Norge finds 1 594 coins, of which 351 are
+   struck there within 1350–1571. Filter the rows by their own `productionPlaces`.
+   The places are nested by modern geography only in part: a Malmö coin
+   has «Danmark, Malmö», some have only «Malmö» or «Sverige, Visby».
+7. **429.** One process with a 2.5 s pause ran through hundreds of requests with one
+   429; two processes at once get it quickly. Wait 20 s and more, then repeat. Never run two
+   SHM scripts in parallel.
+8. **Some uuids are upper-case** (`F6EABA85-…`, mostly `_KMK`), and the API answers in its own case
+   whatever was asked. Compare lower-cased.
+9. A facet returns at most 100 values; narrow it with `facetQuery`.
+10. The portal's CSV export has no dating or place columns; do not use it.
+
+### Filters that matter for coins
+
+`objectName=Mynt` · `person` (issuer, mint-master, but also finders and excavators) ·
+`nominalValueUnit` · `location` · `material` · `fromYear` / `toYear` · `accessionNumber`
+(a whole hoard: 6550 → 400 coins) · `hasImage=1` · `query`.
+
+Issuers as SHM spells them: `Erik av Pommern`, `Kristofer av Bayern`, `Kristian I`,
+`Hans (Johan II)`, `Kristian II av Danmark`, `Fredrik I av Danmark`, `Christian III av Danmark`,
+`Fredrik II av Danmark`, `Kristian IV av Danmark`, `Fredrik III av Danmark`, `Riksrådet i Danmark`,
+`Norby, Sören Severin`, `Ivarsson, Gaute`. Dukes: `Fredrik III av Holstein-Gottorp`,
+`Christian Albert av Schleswig-Holstein-Gottorp`, `Johan den yngre`.
+Christian II's partisans and the city coinages have no common name: use place and year.
+
+### `query` — how to find a catalogue number
+
+Search rows carry no literature, weight or denomination, but `query` searches the
+record's literature:
+
+- `query="Galster 99"` **with the quotation marks** → the records citing that number (7).
+  Without them the words are only AND-ed («99» may stand anywhere; 13).
+- The phrase matches whole tokens: `"Galster 20"` misses «Galster 20B» and «Galster 20/23».
+  Of 3 188 records citing the work, 233 were missed by the plain numbers 1–181 for this reason.
+- All records citing Galster: `query="Unionstidens udmøntninger"`.
+- Variants in the records: `G:31`, `Glaster 31`, `Galster 5?`, `Galster 31/34/36`,
+  `Galster 42/ jfr. Ahlström…`, **`Jfr. Galster 37B` (a comparison, not the coin's number)**, and
+  the work named with no number at all (the coin is not determined).
+
+### Record fields
+
+`objectNumber`, `nominalValues` («1 witten», also bare «hvid»), `materials`, `dimensions`
+(«Vikt 1.38 g», «Diameter 26 mm»; klippings «Bredd 17 mm», «Höjd 14 mm»), `productionDates`
+(«1359 – 1378», «1448 (Cirka) – 1481 (Cirka)», often none), `productionPlaces`, `creators`,
+`documentation` (literature), `relatedAccession`, `alternativeNumbers`, `fieldCollectionPlaces`
+(find place), `uri`, images. There is no fineness and no legend.
+The images seen are CC BY 4.0, credited to the photographer.
+
+**Datings carry no stated basis** (checked on ~530 witten records 2026-11-30,
+`docs/research/luebischer_muenzfuss.md` §3.13b): usually the reign, or the literature's frame.
+The museum attests the object: weight, find, literature locator.
+
+## Candidates for our three Füße (2026-12-02)
+
+Files in the cache submodule, **every record with its link**:
+
+- `scripts/cache/shm/candidates/lybsk_guldgylden_nobel.json` — 2 923 candidates
+- `…/lybsk_guldgylden_nobel_pool.json` — all 7 067 coins the search returned. A wider or different scope
+  is cut from it with `search_shm.py --from-pool`, without a new search (a full search takes about 40 minutes).
+
+### `tier: number` — 2 632, the Galster / Jesse number is that of a Lybsk Møntfod final
+
+2 601 of them have an image. By Galster number (`20/23` = the museum leaves it open):
+
+4: 576 · 31: 553 · 23: 306 · 34: 271 · 36: 243 · 5: 156 · 22: 128 · 16: 48 · 13: 43 · 20/23: 35 · 9: 33 ·
+20: 32 · 8: 28 · 31/34/36: 24 · 105: 22 · 32: 12 · 10: 11 · 7/10/14/15: 10 · 153: 10 · 7: 8 · 99: 7 · 155: 6 ·
+106: 6 · 8/12: 5 · 30: 5 · 7/10: 5 · 43: 4 · 19, 159, 149, 161, 95, 2: 3 each · 13/16, 18, 10/14, 157: 2 each ·
+17, 6, 10/15, 155/157/160, 94, 15, 20/23/31, 177, 12, 20/21/23, 35, 150, 152, 30/33, 158, 156: 1 each ·
+Jesse 339: 2 (harvested), Jesse 340a: 1.
+
+45 of the 103 Galster numbers of our finals occur. One accession, 10252, supplies 1 258 of the coins.
+Expect §9a thinning (lightest, middle, heaviest per sub-variant): about 26 groups have five or more.
+
+### `tier: review` — 291, no number, but issuer, denomination, place and dating fit
+
+Each was opened; weight and literature are in the file. The Fuß is NOT decided.
+
+| Group | n | Note |
+|---|---:|---|
+| Hans, silver | 155 | 134 cabinet coins: skilling, hvid, søsling, of Malmø, København, Aalborg, Bergen, Nidaros, Visby |
+| no issuer, «hvid» | 68 | mostly «Danmark, 1400 – 1500», Galster named without a number: undetermined, low value |
+| Erik VII | 21 | |
+| Christian I | 15 | |
+| Christian III, Flensburg | 13 | all «Hede 23» = the Blaffert `dk-hede-c3h23`, which we keep in `seed_unsorted` |
+| **gold** | 5 | below |
+| Gaute Ivarsson | 5 | Nidaros |
+| Christian II | 4 | 2 hvid Malmø 1513, 2 skilling Oslo |
+| Flensburg / Rostock | 2 | witten fragments, «Valdemar III» |
+| Landskrona 1525, Roskilde 1535, Christoffer III | 1 each | |
+
+The gold, all cabinet coins without literature. No other gold of the gulden or nobel line was found for our issuers,
+the dukes and Christian IV included:
+
+| Object | Denomination as given | Weight | Date | Link |
+|---|---|---:|---|---|
+| 302226_KMK | Hans, nobel | none | 1502 | <https://samlingar.shm.se/object/F6EABA85-31C5-448E-A1E3-E6F35E6F1852> |
+| 302237_KMK | Hans, rhensk gyllen | 3.26 g | none | <https://samlingar.shm.se/object/BD46A0F1-0B54-4620-ADB6-E57C9211E03B> |
+| 302238_KMK | Hans, rhensk gyllen | 3.1 g, 22 mm | none | <https://samlingar.shm.se/object/8129ECFC-6ED1-425B-9049-9AB7EB064D8C> |
+| 302380_KMK | Christian II, 1 nobel, Malmø | 13 g | 1516 | <https://samlingar.shm.se/object/8BBDC668-8130-4B2A-96DB-5E6FCEC19837> |
+| 302381_KMK | Christian II, 1 nobel, Malmø | 16.06 g | 1516 | <https://samlingar.shm.se/object/D7088445-51CE-436A-82F2-F5E4CEC6F1AF> |
+
+The two nobles of 1516 differ by 3 g; look at the images before either weight is used.
+
+### What the search left out on purpose
+
+Swedish örtug of the union kings; Christian II's skilling 1514–1523 and klippings (Galster 38–42; Galster 42 alone
+418 coins); Norby's Visby coinage (about 270); gote and hvid of Visby; Christian III from 1541;
+pennies before 1396; Frederik I (21 coins, Galster 55–66). They are in the pool file. Not searched at all: Lübeck, Hamburg, Wismar, Lüneburg and
+the other wittens of the Wendish towns.
+
+## Before the harvest of the candidates — known gaps in our scripts
+
+Tested on the real strings; none matters for the two records already in.
+
+1. `fetch_shm.py` reads `OBJECTS`; for hundreds of records let it read a candidates file. 2 632 records at
+   2.5–3.5 s each take about two hours.
+2. `parse_shm.py::_DATES_RE` does not read «1448 (Cirka) – 1481 (Cirka)» / «(cirka)»: the years are lost.
+   «Cirka» is the source's own reservation → `Coin.uncertainty` (hedged).
+3. Literature: `G:31` and `Glaster 31` give no number; «Jfr. Galster 37B» lands in `others` (forbidden, a cf. is no
+   catalogue reference). `search_shm.py::galster_number` and `cited` already handle them: reuse.
+4. `build_shm_seed.py` writes «20/23» and «5?» as if they were numbers. An open alternative must not act as
+   a merge key; decide with the curator (leave out, or `catalog_marks`).
+5. `galster` is written without `galster_volume`, which the finals carry.
+6. Mints: the registry does not know «Köpenhamn» and «Lund (Skåne)»; «Köpenhamn, Malmö» therefore becomes Malmø alone,
+   and «Danmark» with no town gives no entity, so the coin is skipped.
+7. `_nominal`: bare «hvid» stays without the number 1; «rhensk gyllen» becomes «rhensk Gyllen».
+8. `ruler` is always None although `creators` gives the issuer «(Myntherre)»; `parse_shm.py` does not keep `creators`.
+9. Ids follow the object number: a cabinet coin would be `shm-302226_KMK`. Settle the form before the first one is seeded.
+
+## Searching for another Fuß
+
+1. Adapt `FUESSE`, `YEARS`, `PERSONS`, `PLACES`, `UNITS` and the rules of `to_review` in `scripts/search_shm.py`;
+   take SHM's spellings from `facet`. For Hede, Schou or Jesse the number passes work the same way, but **Hede numbers
+   restart with each king**: combine the phrase with `person`.
+2. Run in the background: `.venv/bin/python scripts/search_shm.py --name <name>`.
+3. Commit the files in the submodule, then the pointer (PLAYBOOKS PB-10), and add the counts here.

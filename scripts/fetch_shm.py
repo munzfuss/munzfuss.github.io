@@ -19,7 +19,9 @@ The harvest is the list ``OBJECTS`` below (object uuid → why it is here): a
 new candidate is one line, or ``--uuid <uuid|object URL>`` for a one-off. Each
 record is written whole to ``scripts/cache/shm/raw/<uuid>.json``; a cached
 record is skipped unless ``--refresh``. Requests are serial with a pause: the
-API refuses bursts of parallel requests (HTTP 429, 2026-11-30).
+API answers HTTP 429 to two processes at once (seen 2026-12-02), and the
+request is repeated after a wait. How the API behaves: ``docs/SHM_HARVEST.md``;
+finding candidates: ``scripts/search_shm.py``.
 
 Next phase: ``scripts/parse_shm.py``.
 
@@ -42,8 +44,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib.paths import SHM_CACHE  # noqa: E402
 
 API = "https://samlingar.shm.se/api/v1/object/{uuid}"
-USER_AGENT = "Mozilla/5.0 (research; muentzfuesse numismatic register)"
-SLEEP_SECS = 2.0
+USER_AGENT = "Mozilla/5.0 (research; numismatic register)"
+SLEEP_SECS = 2.5
 RAW = SHM_CACHE / "raw"
 
 # uuid → why it is harvested (curator 2026-12-01: these two first; more
@@ -70,8 +72,15 @@ def fetch(uuid: str) -> dict:
     req = urllib.request.Request(API.format(uuid=uuid),
                                  headers={"User-Agent": USER_AGENT,
                                           "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    for wait in (20, 40, 60, None):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait is None:
+                raise
+            time.sleep(wait)
+    raise AssertionError("unreachable")
 
 
 def main() -> int:
@@ -97,7 +106,7 @@ def main() -> int:
             print(f"  FAILED   {uuid}: {e}", file=sys.stderr)
             failed += 1
             continue
-        if rec.get("id") != uuid:
+        if (rec.get("id") or "").lower() != uuid:   # some ids are upper-case
             print(f"  FAILED   {uuid}: API returned id {rec.get('id')!r}", file=sys.stderr)
             failed += 1
             continue
