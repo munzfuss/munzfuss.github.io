@@ -9,7 +9,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from .compute import ComputedCoin
-from .fraction_infer import _parse_nominal_head
+from .fraction_infer import _denom_head_token, _parse_nominal_head
 from .schema import Location, Phase, Fuss, FussPeriod, Grundwerte
 
 
@@ -52,6 +52,39 @@ def _nominal_magnitude(nominal: str | None) -> float | None:
         if num.isdigit() and den.isdigit() and int(den):
             return int(num) / int(den)
     return None
+
+
+# Small-silver denominations in pfennigs, on the one grid the Lübeck and the
+# Danish set share (12 to the Schilling / Skilling, 16 of those to the Mark);
+# docs/research/danish_denomination_grids_1403_1914.md.
+# For ROW ORDER only, never for arithmetic: the gros stands at its issue value
+# of 9 (later tariffed down to 2), the Danish hvid at 4 (3 in 1523).
+_PFENNIG_VALUE: dict[str, float] = {
+    "skærv": 0.5,
+    "penning": 1, "pfennig": 1,
+    "blaffert": 2,
+    "sterling": 3, "dreiling": 3,
+    "hvid": 4, "witten": 4,
+    "søsling": 6, "sechsling": 6,
+    "gros": 9,
+    "skilling": 12, "schilling": 12,
+    "mark": 192, "marck": 192,
+}
+
+
+def _nominal_pfennigs(nominal: str | None) -> float | None:
+    """The nominal's value in pfennigs — «1 Witten» → 4, «2 Skilling» → 24.
+
+    Compares across denominations where `fraction` is not filled in. None for
+    a denomination outside the pfennig grid (Daler, Gylden, Dukat …).
+    """
+    if not nominal:
+        return None
+    unit = _PFENNIG_VALUE.get(_denom_head_token(_parse_nominal_head(nominal)[2]))
+    if unit is None:
+        return None
+    mag = _nominal_magnitude(nominal)
+    return unit * (mag if mag is not None else 1.0)
 
 
 def _resolve_fuss_with_overrides(base: Fuss, override: FussPeriod | None) -> Fuss:
@@ -348,7 +381,9 @@ def categorize(
             #
             # `fraction` is filled in as each standard is worked through, so
             # coins that do not carry one yet sort after those that do, ordered
-            # among themselves by the quantity their nominal displays. That
+            # among themselves by their value in pfennigs (Penning < Witten <
+            # Skilling, curator 2026-12-02), and outside that grid by the
+            # quantity their nominal displays. That
             # keeps an unprocessed group readable without letting its numbers —
             # which mean «4 Skilling», not «4 units of the fuss» — interleave
             # with the processed ones, where they would compare against a
@@ -356,6 +391,7 @@ def categorize(
             def _row_order(c):
                 frac = _fraction_value(getattr(c.raw, "fraction", None))
                 mag = _nominal_magnitude(c.raw.nominal)
+                pf = _nominal_pfennigs(c.raw.nominal)
                 # Same first year → the shorter span first (1481-1483 before
                 # 1481-1513); a single year counts as ending in that year.
                 yl = c.raw.year_last if c.raw.year_last is not None else c.raw.year_first
@@ -364,6 +400,8 @@ def categorize(
                         yl or 0,
                         frac is None,
                         frac if frac is not None else 0.0,
+                        pf is None,
+                        pf if pf is not None else 0.0,
                         mag is None,
                         mag if mag is not None else 0.0,
                         # D49: tie-break on the readable name, not the opaque

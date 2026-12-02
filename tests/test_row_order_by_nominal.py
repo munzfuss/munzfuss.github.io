@@ -21,7 +21,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from lib.categorize import _fraction_value, _nominal_magnitude  # noqa: E402
+from lib.categorize import (  # noqa: E402
+    _fraction_value, _nominal_magnitude, _nominal_pfennigs)
 
 
 class TestFractionValue(unittest.TestCase):
@@ -65,11 +66,33 @@ class TestMagnitude(unittest.TestCase):
         self.assertIsNone(_nominal_magnitude(None))
 
 
+class TestPfennigValue(unittest.TestCase):
+    """Same dating, no `fraction`: «1 Penning» goes above «1 Witten»."""
+
+    def test_the_luebeck_set_ascends(self):
+        rows = ["2 Mark", "1 Skilling", "1 Witten", "1 Penning", "1 Søsling",
+                "1 Sterling", "1 Blaffert lybsk", "4 Skilling", "1 Skærv"]
+        self.assertEqual(sorted(rows, key=_nominal_pfennigs),
+                         ["1 Skærv", "1 Penning", "1 Blaffert lybsk",
+                          "1 Sterling", "1 Witten", "1 Søsling",
+                          "1 Skilling", "4 Skilling", "2 Mark"])
+
+    def test_suffixes_and_double_names(self):
+        self.assertEqual(_nominal_pfennigs("6 Pfennig, Sechsling"), 6)
+        self.assertEqual(_nominal_pfennigs("½ Skilling"), 6)
+
+    def test_outside_the_grid_is_none(self):
+        for n in ("1 Speciedaler", "¼ Sølvgylden", "(?)", "", None):
+            self.assertIsNone(_nominal_pfennigs(n), repr(n))
+
+
 def _key(frac, nominal, cid):
     """The row-order key, minus the year — mirrors categorize._row_order."""
     f = _fraction_value(frac)
     m = _nominal_magnitude(nominal)
+    p = _nominal_pfennigs(nominal)
     return (f is None, f if f is not None else 0.0,
+            p is None, p if p is not None else 0.0,
             m is None, m if m is not None else 0.0, cid)
 
 
