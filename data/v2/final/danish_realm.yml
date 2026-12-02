@@ -99557,41 +99557,6 @@ coins:
     phase: II
     kind: kurant
     nominal: 1 Hvid
-    ruler: Interregnum
-    issuing_entity: danish_realm
-    id: c-8d3fd2f4
-    year_first: 1448
-    year_last: 1448
-    year_label: '1448'
-    mint: Malmø
-    catalog:
-      numista: '142836'
-    metal: silver
-    metal_verified: true
-    fineness_verified: false
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.8
-        source: numista
-    diameter_mm:
-      - value: 16.3
-        source: numista
-    sources:
-      - type: literature
-        url: https://en.numista.com/142836
-        ref: Numista N#142836 — 1 Hvid - Interregnum of 1448 (Malmö) - Denmark
-    composed_of:
-      - c-8d3fd2f4
-    label: unified-dk-numista-142836
-    origin: promoted
-    nominal_equiv: 4 Penning
-  - fuss: luebischer_muenzfuss
-    phase: II
-    kind: kurant
-    nominal: 1 Hvid
     ruler: Christian I
     issuing_entity: danish_realm
     id: c-5be595df
@@ -149674,6 +149639,7 @@ coins:
     mint: Malmø
     catalog:
       galster: '22'
+      numista: '142836'
       schou: '13'
     metal: billon
     metal_verified: true
@@ -149691,6 +149657,8 @@ coins:
     weight_rough_g:
       - value: 0.68
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 25
+      - value: 0.8
+        source: numista
       - value: 0.84
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 24
       - value: 0.86
@@ -149702,12 +149670,17 @@ coins:
         source: danskmoent.dk rigsraad.htm
         url: https://www.danskmoent.dk/gif/rigsr_48.gif
     diameter_mm:
+      - value: 16.3
+        source: numista
       - value: 16.5
         source: danskmoent.dk rigsraad.htm
     sources:
       - type: literature
         url: https://www.danskmoent.dk/rigsraad.htm
         ref: Galster 22 — danskmoent.dk rigsraad.htm
+      - type: literature
+        url: https://en.numista.com/142836
+        ref: Numista N#142836 — 1 Hvid - Interregnum of 1448 (Malmö) - Denmark
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/157278
         ref: KMM 157278 (Inv. FP 2491.16)
@@ -149747,6 +149720,23 @@ coins:
           as_printed: Hvid
           value: billon
           seed: dk-galster-rigsraad-22
+    year_alts:
+      - value: '1448'
+        source: numista
+        kind: erroneous
+        reason:
+          de: "Ältere Datierung.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (dt.: «Dieser Hvid
+            wurde lange dem Interregnum 1448 zugewiesen, scheint nun aber vom Reichsrat in der Zeit 1481–1483 vor König Hans geprägt.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge
+            skillinge og 1481-83 kun hvide»[/i] (dt.: «Der dänische Reichsrat hat 1448 nur Skillinge und 1481–83 nur Hvide prägen lassen»)."
+          en: "Older dating.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (transl.: «This hvid
+            was long assigned to the interregnum of 1448, but now appears to have been struck by the Council of the Realm in the period 1481–1483, before King Hans.»)\n[b]Stefke 1995[/b]: [i]«Det danske
+            rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (transl.: «The Danish Council of the Realm had only skillings struck in 1448 and only hvide in 1481–83»)."
+          uk: "Старе датування.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (перекл.: «Цей гвід
+            довго відносили до міжкоролів’я 1448 року, але тепер видається, що його карбувала державна рада в період 1481–1483 років, до короля Ганса.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i
+            1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (перекл.: «Данська державна рада в 1448 році карбувала лише скілінги, а в 1481–83 роках — лише гвіди»)."
+          da: "Ældre datering.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i]\n[b]Stefke 1995[/b]:
+            [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i]."
+    diameter_mm_verified: true
   - fuss: seed_unsorted
     phase: kmk
     kind: kurant

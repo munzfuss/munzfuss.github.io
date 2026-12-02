@@ -3,7 +3,7 @@
 # One record per cross-source class: an opaque immutable id, the class's
 # specimens (seed ids incl. those folded by §9a thinning), its lineage
 # (merged_into / split_into) and the mutable `label` (the unified id).
-# 1407 active, 5014 retired.
+# 1406 active, 5015 retired.
 
 id: danish_realm
 classes:
@@ -10849,6 +10849,7 @@ classes:
       - c-bbbaf1b0
     members:
       - dk-galster-rigsraad-22
+      - dk-numista-142836
       - kmk-157278
       - metallanalyser-2017-1-g22
   - id: c-7171dd7d
@@ -14759,13 +14760,6 @@ classes:
     legacy_id: unified-ngc-1069947
     members:
       - ngc-1069947
-  - id: c-8d3fd2f4
-    status: active
-    created: '2026-10-22'
-    label: unified-dk-numista-142836
-    legacy_id: unified-dk-numista-142836
-    members:
-      - dk-numista-142836
   - id: c-8d536375
     status: active
     created: '2026-10-22'
@@ -51703,6 +51697,15 @@ classes:
     retired: '2026-11-05'
     members:
       - kmk-149619
+  - id: c-8d3fd2f4
+    status: retired
+    created: '2026-10-22'
+    label: unified-dk-numista-142836
+    legacy_id: unified-dk-numista-142836
+    merged_into: c-715646fe
+    retired: '2026-12-02'
+    members:
+      - dk-numista-142836
   - id: c-8d53783b
     status: retired
     created: '2026-10-22'
