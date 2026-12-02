@@ -21,6 +21,9 @@ fine weight, fine mark in ℳ lüb. — from the earliest dated value (1226) to 
 Gulden to the Mark; the sundish (Rostock / Stralsund) system beyond its assays; 1622–1726 (Bobzin page, not
 researched here).
 
+Per-denomination tables with every parameter recomputed: [`luebeck_coins_1225_1572.md`](luebeck_coins_1225_1572.md);
+gold-coin rates: [`luebeck_gold_rates_1343_1553.md`](luebeck_gold_rates_1343_1553.md) (both in Ukrainian).
+
 ## §1. Sources and provenance
 
 | Tag | Work | Status | Cache / corpus id |

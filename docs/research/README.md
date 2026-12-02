@@ -46,6 +46,9 @@ Every new dossier gets a row here in the same commit (`tests/test_research_index
 | File | Covers |
 |---|---|
 | [`luebeck_standard_chronology_1226_1622.md`](luebeck_standard_chronology_1226_1622.md) | Lübeck / Wendish coin formulas 1226–1622, denomination × act table, levels per fine mark |
+| [`luebeck_coins_1225_1572.md`](luebeck_coins_1225_1572.md) | (in Ukrainian) one table per Lübeck / Wendish denomination, 1225–1572: pieces per mark, fineness, rough / fine weight, fine silver per ₰, fine mark, town, source; silver prices; summary and where a gap means «unchanged» or «unknown» |
+| [`luebeck_gold_rates_1343_1553.md`](luebeck_gold_rates_1343_1553.md) | (in Ukrainian) Rhenish and Lübeck Gulden, Nobel and lesser Gulden in Lübeck ß, 1343–1553 (Jesse Tab. VII), their silver and the gold : silver ratio recomputed on the standards in force |
+| [`luebeck_coins_1346_1403.md`](luebeck_coins_1346_1403.md) | (in Ukrainian) superseded earlier version (1340–1424) of `luebeck_coins_1225_1572.md`, kept for the trail |
 | [`danish_standard_chronology_1396_1541.md`](danish_standard_chronology_1396_1541.md) | Danish coin formulas under the Lübeck orientation 1396–1541: acts, assays, rates, the three kinds of tie, end-point candidates (§5, curator decision pending); §2i fineness spread within a type; §2j Erik VII's sterling — Lübeck system, not English (with the 1406 «V̶ = 4½» emendation) |
 
 ### Danish and Lübeck silver before 1541
