@@ -83,6 +83,7 @@ carried out (Jesse). A row marked «plan» did not govern any coinage.
 | c. 1365–1370 | Schilling 57 / 15 | 4,10 / 3,84 | 3-12-9 | Chronik and Lüb. UB III 529 |
 | 1366–1369 | Witten 15 → 14¼ lot (Münzbuch); silver 3 ℳ 9 ß – 3 ℳ 10 ß 10 ₰ | — | — | Münzbuch |
 | 1367 | Pfennig 8-lot | — | — | Münzbuch |
+| 1370–1374 | Witten 14¼ lot (?) («*ghespiset mit VII quentinen*», «überall») | — | 1372: Gr 4-2-4 (silver 3-14-0) | Münzbuch via Gr S. 126–129; ⚠ J's gain of 13 ß contradicts Gr's 4 ß 4 ₰ — `luebischer_muenzfuss.md` §3.13 |
 | **1373** | **Recess Rostock, 29 Jun 1373** (8 towns: Lübeck, Hamburg, Rostock, Stralsund, Wismar, Greifswald, Stettin, Anklam, Demmin — the editor’s «erste uns erhaltene Münzrecess der wendischen Städte»): two years without striking, then «*de munte uppe ere olden pünte brechte, unde na der olden wonheid gude penninghe sloghe, alse de lodige mark uppe dre Lubesche mark, unde de Sundeschen uppe vôftehalve*» (HR I 2 Nr. 63 § 4, S. 74, image read 2026-11-29). A RATE — the lødig mark struck into 3 ℳ lüb. (= 576 ₰), the sundish into 4½ ℳ — no piece count, no fineness, pennies only (J S. 86–87: «Um die Wittenprägung hat es sich offenbar 1373 noch nicht gehandelt»). J Tab. I turns it into «Pfennig 576» | 0,405 / — (J) | 3 ℳ per lødig mark (text) | **R** + J Tab. I |
 | 1376 | Witten 13-lot (Lübeck), count not given | — | — | J Tab. II n. 1 |
 | 1372 / 1374 / 1376 | average reckonings (Gr S. 128–130) | — | Gr 4-2-4; 4-1-3*; 4-2-6* | Münzbuch |

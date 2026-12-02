@@ -1878,12 +1878,45 @@ weights of worn hoard coins (233,856 g): ≈ 181 / 688 / 192 / 260 / 197 [C] —
     orlove wy … dat se ore munte unde penninghe in sulker weringe na deme slage der stad to Lubeke moghen richten unde
     holden*». So: parity with Lübeck in earlier years; Lübeck had changed its coinage; Lüneburg may follow the CHANGED
     Lübeck standard (Volger's heading: «*nach dem neuen Lübecker Fuße*»). No numbers; the charter permits, it does not say
-    that or when Lüneburg did so. The change meant is not named — hypothesis: Lübeck's lowering of 1366–1369 (15–14½ → 14¼
-    Lot, Münzbuch via Jesse S. 79–80). Lübeck's own Witten norm is
+    that or when Lüneburg did so. The change meant is not named — see the year analysis
+    below (hypothesis: Lübeck's lowering of 1366–1367, 15–14¾ → 14½ → 14¼ Lot, Münzbuch via Jesse S. 79–80, images). Lübeck's own Witten norm is
     known from 1375 (176 / 13 = 1,32873 / 1,07959 g); before 1366 not even for Lübeck. Coins: Jesse 305 (Bahrfeldt 5) mean
     1,28 g from 27 ex. (S. 79); the oldest Witten 12⅓ Lot in the Valvationsbuch of 1445 (S. 80), i.e. c. 0,987 g fine.
     Jesse 306 (Bahrfeldt 16, four lions in the angles; the Ribe model): 1,34 and 1,3 g, «*dürfte vielmehr vor 1381 geprägt
     sein*» (S. 96).
+  - *Before and after the charter, year by year* (curator question 2026-12-02; figures read on the page images):
+    - **The town did not need the charter to change its coinage.** Duke Otto's sale of the mint, 6 Jan 1293 (Volger, UB
+      Stadt Lüneburg I Nr. 193, S. 109–113, archive.org `bub_gb_QqoKAAAAIAAJ`, image of S. 112 read, not in the corpus):
+      knights and councillors may «*einen muntemestere to settende, einerleye munte to holdende, de to vormerende unde to
+      wandelende, so vaken unde wannere ene dat gudt duncket*». So 1371 confirms (new dukes) rather than creates the right.
+    - *Before 1319:* Ölsdorf lion pennies 0,42–0,5 g, 798 ‰ = 12¾ Lot (Jesse S. 72; Fiala 400: 833 ‰, printed «13½ Lot» ⚠
+      833 ‰ is 13⅓). Lübeck rule 1304/05–1325: 498 / 14 (0,469 / 0,41 g).
+    - *1345–1372:* documents equate Lüneburg and Lübeck money (Jesse S. 72 n. 256: Heineken S. 119 f.; UB II 668; Berl. Mbl.
+      1884 S. 451 — the first and third not seen). Sums in «*Luneborgher penninghe*» run through UB I 1348–1369.
+    - *Lübeck norm in those years:* 1350 Pfennig 576 / 13¼; 1353 Viertelwitten 486 / 11; Witten 1365 174 (disputed), 1366
+      15–14¾, 1367 to June 14½, from June 1367 14¼ Lot; 1375 176 / 13.
+    - *1370–1374 is not a blank:* Grautoff S. 129 n. 122 on the Münzbuch of mid-1365–1374: «*de marca was ghespiset mit VII
+      quentinen*», «*Dies wiederholt sich überall, und nur selten steht noch statt dessen VI quentinen*» = 14¼, seldom 14½
+      Lot. His 1372 average (S. 127 n. 118: silver 3 ℳ 14 ß, gain 4 ß 4 ₰, fine mark 4-2-4 = 796 ₰) implies 14,0–14,15 Lot at
+      174–176 Witten [C]. Grautoff reads the 14¼ Lot as the fineness of the Lübeck bar silver, Jesse as that of the Witten.
+    - ⚠ **Gain 1370–72 contradictory.** Jesse S. 168: «*12 s = 20 %*», 1372 «*13 s*»; his Tab. VI (S. 212): 13 ß for both;
+      Grautoff quotes 4 ß 4 ₰ for 1372; Jesse's own totals (2973 mr 9 s on 45 008 mr, S. 166, 168) give 12,7 ₰ per mark [C],
+      so «13 ß» may be a misread 13 ₰ (hypothesis). Were 13 ß right, the fine mark would be 4-11-0 and the Witten c. 12½
+      Lot [C] — a sharp lowering exactly around the charter. The Münzbuch itself (Archiv Lübeck) would settle it. Also ⚠
+      S. 166: 45 008 mr = 7 526 400 Witten, but every other year there is × 175, which needs 43 008.
+    - **Reading (hypothesis):** before = Lübeck's older Witten, 15–14½ Lot (174: 1,34400 g; 1,26000–1,21800 g fine); allowed
+      = the current Lübeck one, 14¼ Lot (1,19700 g fine), not 13 Lot, first attested 1375. The charter binds to Lübeck's
+      «slach», not to a number, so it covers later changes too; «muente unde penninghe» may mean the pennies as well
+      (Lübeck Pfennig 8 Lot 1367).
+    - *13 Apr 1371*, three months later: the council guarantees 2000 lodige mark «*in redem lodighem sulvere edder vor de
+      lodighen mark dre mark Lubischer penninghe*» (`lueneburg-ub-2` S. 73 Nr. 694, image) = 576 ₰, the rate of the 1373
+      recess; Lübeck's mint paid 744 ₰ for the mark of silver in 1372. So a reckoning value (Grautoff S. 128 warns of it), no
+      coin standard.
+    - *Dated strikings:* none. No mint account, mintmaster contract or striking year of Lüneburg before 1381 was found; the
+      Witten type (Jesse 305) did not change c. 1340s–1381 and Jesse S. 80 calls grouping by date impossible. The coins
+      (1,28 g; 12⅓ Lot, Valvationsbuch 1445) lie below every Lübeck norm of the period, so they do not separate 14½ from 14¼
+      either. Wistedt hoard (c. 1350–75, undated): 141 Lüneburg pennies, mean 0,392 g (Jesse S. 75).
+    - *1376:* Lüneburg money accepted in Skåne beside Lübeck's (Jesse S. 85).
   - *6 Apr 1381* recess: 176 / 13½ = 1,32873 / 1,12111 g. Coins (Jesse 367) mean 1,30 g, Valvationsbuch 12⅓ Lot = 1,00208 g.
   - *1384* assay (HR I 2 Nr. 288, S. 341): «*De schrodinghe van Luneborch holt 44 worpe unde 2 witte; de holt in deme vure
     1 marcam puri preter unum solidum*» = 178 Witten, one ß short of the fine mark.
@@ -1891,8 +1924,9 @@ weights of worn hoard coins (233,856 g): ≈ 181 / 688 / 192 / 260 / 197 [C] —
     whitening, 45 Wurf = 180 after = 1,29920 g; the Lot figure is not given (13½ would give 1,09620 g — hypothesis).
   - *1389* (17 May) again «as Lübeck», no figures; *1392* (10 March) no Witten (Sechsling 114 / 12, Dreiling 230 / 12).
   - *1398* recess: 193 / 13 = 1,21169 / 0,98450 g (Jesse S. 93).
-  - Would settle the pre-1381 gap: M. Bahrfeldt, *Die Münzen der Stadt Lüneburg* (Berliner Münzblätter 1884); H. Mader
-    2012; the Lüneburg Valvationsbuch of 1445 itself. None found online.
+  - Would settle the pre-1381 gap: M. Bahrfeldt, *Die Münzen der Stadt Lüneburg* (Berliner Münzblätter 1883–1885;
+    scanned as archive.org `lneburg00bahr`, access restricted / lending only, not read); W. Heineken, *Der Salzhandel
+    Lüneburgs mit Lübeck* S. 119 f.; H. Mader 2012; the Lüneburg Valvationsbuch of 1445 itself.
 - **Galster, NNÅ 1942 (Aarhus hoard 1908), read in danskmoent's abridged text** (`galster-1942-aarhus`): Flensborg
   struck «*efter den holstenske Møntfod, der ikke nøjagtig kendes, men som antagelig maa være lidt ringere end den
   lybske*» — an assumption, no numbers; Lindahl's n. 3 repeats it. Hoard weights: Ribe 1,13–1,30, mean 1,21 g; Jesse 339
