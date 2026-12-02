@@ -1816,7 +1816,7 @@ themselves; but a Holstein norm exists — Kiel 1379, next paragraph.
 **The Kiel mint contract of 25 July 1379 — the one Holstein norm with numbers.** Tydeke Rekelinghusen, «*muntmester to
 dem Kyle*», takes the mint from the council until the coming Shrovetide. *Urkundensammlung der
 Schleswig-Holstein-Lauenburgischen Gesellschaft* I (Kiel 1839) S. 490–491 nr XXI, «Aus Bremers Chronik» (a chronicle
-copy, not the original; also Falck, N. Staatsb. Mag. VII p. 229); read on the page images, BSB `bsb10363189` scans 530–531
+copy, not the original; also Falck, N. Staatsb. Mag. VII p. 229); read on the page images, corpus `urkundensammlung-shl-1`, BSB `bsb10363189` scans 530–531
 (<https://www.digitale-sammlungen.de/de/view/bsb10363189?page=530>); found through Reuter 1891 S. XCIX n. 9.
 - «*Dat grote gheld de weghene mark scal holden in wychte vere mark vere scyllinghe myn und twe wytte penninghe
   unthovarne, und in stykene des sulvers drutteyn half loot na Lubescheme tekene und ein quentyn unthovarne.*»
@@ -1872,9 +1872,14 @@ weights of worn hoard coins (233,856 g): ≈ 181 / 688 / 192 / 260 / 197 [C] —
   na deme slage der stad to Lubeke*», 1371). That Ribe aimed at the Lübeck norm is a hypothesis; a Ribe act would
   settle it.
 - **Lüneburg Witten 1340–1400, the model's own standard** (curator question 2026-12-02; per mark of 233,856 g, weights [C]):
-  - *Before 1381: no act with numbers found.* Parity with Lübeck is attested: the dukes' charter of 6 Jan 1371, «*in
-    vorjaren de muente unde penninghe to Lunemborch und to Lubeke in ener weringe unde gude sint gewesen*» (Volger, UB der
-    Stadt Lüneburg II Nr. 668, archive.org `11315191bsb`; read in OCR, image not checked). Lübeck's own Witten norm is
+  - *Before 1381: no act with numbers found.* The dukes' charter of Wittenberg, 6 Jan 1371 (`lueneburg-ub-2` S. 52 Nr. 668,
+    read on the page image 2026-12-02): «*dat in vorjaren de muente unde penninghe to Lunemborch und to Lubeke in ener
+    weringe unde gude sint gewesen und nue van etleken saken sik de munte to Lubeke heft vorkeret und vorwandelt, darumme
+    orlove wy … dat se ore munte unde penninghe in sulker weringe na deme slage der stad to Lubeke moghen richten unde
+    holden*». So: parity with Lübeck in earlier years; Lübeck had changed its coinage; Lüneburg may follow the CHANGED
+    Lübeck standard (Volger's heading: «*nach dem neuen Lübecker Fuße*»). No numbers; the charter permits, it does not say
+    that or when Lüneburg did so. The change meant is not named — hypothesis: Lübeck's lowering of 1366–1369 (15–14½ → 14¼
+    Lot, Münzbuch via Jesse S. 79–80). Lübeck's own Witten norm is
     known from 1375 (176 / 13 = 1,32873 / 1,07959 g); before 1366 not even for Lübeck. Coins: Jesse 305 (Bahrfeldt 5) mean
     1,28 g from 27 ex. (S. 79); the oldest Witten 12⅓ Lot in the Valvationsbuch of 1445 (S. 80), i.e. c. 0,987 g fine.
     Jesse 306 (Bahrfeldt 16, four lions in the angles; the Ribe model): 1,34 and 1,3 g, «*dürfte vielmehr vor 1381 geprägt
@@ -1882,7 +1887,7 @@ weights of worn hoard coins (233,856 g): ≈ 181 / 688 / 192 / 260 / 197 [C] —
   - *6 Apr 1381* recess: 176 / 13½ = 1,32873 / 1,12111 g. Coins (Jesse 367) mean 1,30 g, Valvationsbuch 12⅓ Lot = 1,00208 g.
   - *1384* assay (HR I 2 Nr. 288, S. 341): «*De schrodinghe van Luneborch holt 44 worpe unde 2 witte; de holt in deme vure
     1 marcam puri preter unum solidum*» = 178 Witten, one ß short of the fine mark.
-  - *1387* Mölln recess (1 May) and the letter of 25 May (HR I 2 Nr. 340, 341): fineness as Lübeck's; 44½ Wurf = 178 before
+  - *1387* Mölln recess (1 May) and the letter of 25 May (HR I 2 Nr. 340, 341): fineness as Lübeck's (Mölln text also `lueneburg-ub-2` S. 434 Nr. 1063); 44½ Wurf = 178 before
     whitening, 45 Wurf = 180 after = 1,29920 g; the Lot figure is not given (13½ would give 1,09620 g — hypothesis).
   - *1389* (17 May) again «as Lübeck», no figures; *1392* (10 March) no Witten (Sechsling 114 / 12, Dreiling 230 / 12).
   - *1398* recess: 193 / 13 = 1,21169 / 0,98450 g (Jesse S. 93).
