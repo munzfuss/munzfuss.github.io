@@ -644,7 +644,8 @@ class ComputedCoin:
     # (kind, reason): «suspect» / «erroneous» for a member source's marked
     # number shown beside the class's own (Coin.catalog_alts, reason = I18nText),
     # «unverified» for a class number only a «(?)» mark supplies
-    # (Coin.catalog_unverified, reason None → the generic «(?)» tooltip).
+    # (Coin.catalog_unverified; reason = [(source, its own text), …], None →
+    # the generic «(?)» tooltip).
     catalog_marks: dict[str, tuple[str, object]] = field(default_factory=dict)
     # True if any input (weight_rough or fineness) is unverified, in which case
     # ALL derived values (weight_fein, delta, implied_fuss) inherit the (?)
@@ -1073,7 +1074,15 @@ def _apply_catalog_value_marks(
         label, vals = group_for(u.register)
         if u.value not in vals:
             vals.append(u.value)
-        marks.setdefault(f"{label}|{u.value}", ("unverified", None))
+        # What each source prints («Galster 20/23»), for the tooltip; nothing
+        # for a curator's attribution → the generic «(?)» tooltip.
+        key = f"{label}|{u.value}"
+        kind, said = marks.setdefault(key, ("unverified", None))
+        printed = getattr(u, "as_printed", None)
+        if kind == "unverified" and printed:
+            item = (getattr(u, "source", None) or str(coin.id).split("-")[0], printed)
+            if item not in (said or []):
+                marks[key] = (kind, [*(said or []), item])
     return marks
 
 

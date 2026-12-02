@@ -135,7 +135,7 @@
 {%- macro catval(prefix, v, cmarks) -%}
   {%- set m = (cmarks or {}).get(prefix ~ '|' ~ v) -%}
   {%- if not m -%}{{ v }}
-  {%- elif m[0] == 'unverified' -%}{{ v }}&nbsp;<span class="unverified" data-tooltip="{{ ui_get('marker.unverified') }}">(?)</span>
+  {%- elif m[0] == 'unverified' -%}{{ v }}&nbsp;<span class="unverified" data-tooltip="{{ (catalog_query_tip(m[1]) if m[1] else ui_get('marker.unverified'))|replace('"', '&quot;') }}">(?)</span>
   {%- else -%}<span class="cat-alt"><span{% if m[0] == 'erroneous' %} class="erroneous"{% endif %}>{{ v }}</span>&nbsp;<span class="{{ m[0] }}-mark" data-tooltip="{{ m[1]|t(lang) }}">{{ msign[m[0]] }}</span></span>
   {%- endif -%}
 {%- endmacro -%}

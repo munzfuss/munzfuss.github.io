@@ -119,6 +119,7 @@ RECORDED_REMOVALS_REL = "data/v2/_recorded_removals.yml"
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from lib.catalog_codes import normalise_catalog as _normalise_catalog  # noqa: E402
+from lib.seed_merge import attested_catalog, query_settled  # noqa: E402
 
 # Fields whose disappearance or shrinkage is a real regression. `note` and the
 # prose fields are excluded on purpose — they are curator-edited and a rewrite
@@ -1729,6 +1730,17 @@ def compare_coins(entity: str, head: dict[str, dict], cur: dict[str, dict],
                 gone = {v for v in dropped if f"{reg}={v}" not in attested["catalog"]
                         and f"{reg}={_EDITION_PREFIX.sub('', str(v))}"
                         not in attested["catalog_bare"]}
+                # One of several numbers a source left open («Galster 20/23»),
+                # shown «(?)» until another of them was attested: settled, not
+                # lost (seed_merge.query_settled; the seed keeps the mark).
+                _now = attested_catalog(c).get(reg)
+                _now = [x for x in (_now if isinstance(_now, list) else [_now]) if x]
+                _open = {_catalog_key(u["value"]) for u in _as_list(h.get("catalog_unverified"))
+                         if u.get("register") == reg and query_settled(u, _now)}
+                if gone & _open:
+                    changes.extend(f"{cid}.catalog.{reg}: open number {v} settled"
+                                   for v in sorted(gone & _open))
+                    gone -= _open
                 # A value the parser retracted is a recorded removal, not a
                 # loss — but ONLY that value of ONLY that register. Anything
                 # else in the same shrink still blocks, so a ledger entry can

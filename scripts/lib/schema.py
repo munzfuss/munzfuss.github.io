@@ -178,12 +178,21 @@ class CatalogMark(_StrictBase):
       prints it for this coin; it is shown with «(?)» until another member of
       the class carries the same number unmarked. It too stays out of
       matching (the merge comes from a curator decision, not from the guess).
+      The same kind carries a number the source itself prints with a
+      reservation (`as_printed`, curator 2026-12-02): «Galster 23?» is one
+      number in doubt and stays shown whatever the class turns out to be;
+      «Galster 20/23» gives one mark per number, each listing all of them in
+      `options` — once another member attests one of the options, the source's
+      question is answered and the other options are no longer shown.
     """
     register: str = Field(..., min_length=1)
     value: str = Field(..., min_length=1)
     kind: Literal["suspect", "erroneous", "unverified"]
     # Reader-facing reason (§0z); required for suspect / erroneous.
     reason: I18nText | None = None
+    # «unverified» only: the source's own text, and the numbers it leaves open.
+    as_printed: str | None = None
+    options: list[str] | None = None
 
 
 class CatalogAlt(_StrictBase):
@@ -198,10 +207,13 @@ class CatalogAlt(_StrictBase):
 
 class CatalogUnverified(_StrictBase):
     """A catalogue number of the class that only an «unverified» mark
-    supplies — rendered with «(?)» (see Coin.catalog_unverified)."""
+    supplies — rendered with «(?)» (see Coin.catalog_unverified).
+    `as_printed` / `options` as on CatalogMark."""
     register: str = Field(..., min_length=1)
     value: str = Field(..., min_length=1)
     source: str = Field(..., min_length=1)
+    as_printed: str | None = None
+    options: list[str] | None = None
 
 
 class FieldValue(_StrictBase):

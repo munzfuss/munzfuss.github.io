@@ -265,6 +265,96 @@ def apply_ruler_mark(entry) -> None:
         entry["ruler"] = None
 
 
+def _catalog_tokens(cat, register: str) -> set[str]:
+    v = cat.get(register) if isinstance(cat, dict) else None
+    return {str(x).strip() for x in (v if isinstance(v, list) else [v]) if x is not None}
+
+
+def attested_catalog(coin: dict) -> dict:
+    """The coin's catalog without its «(?)» numbers (Coin.catalog_unverified):
+    what may justify or refute a match. The catalog itself when it has none."""
+    cat = coin.get("catalog") or {}
+    unver = coin.get("catalog_unverified")
+    if not unver:
+        return cat
+    out = dict(cat)
+    drop_catalog_numbers(out, [(u["register"], str(u["value"]).strip()) for u in unver])
+    return out
+
+
+def query_settled(mark: dict, attested) -> bool:
+    """True when the class's attested numbers of the register answer a source's
+    «(?)» number: they carry the number itself — as printed, with a sub-letter
+    («23A», «23A-D» for «23») or inside a range («8-13» for «9») — or, when the
+    source left several open («20/23», mark `options`), any one of those. A
+    number in doubt on its own («23?») is never settled by a different number:
+    the reader would miss the discrepancy (curator 2026-12-02)."""
+    have = {str(a).strip().upper() for a in attested}
+    have |= {m[1] for a in have if (m := re.match(r"^(\d+)[A-Z]", a))}
+    spans = [(int(m[1]), int(m[2])) for a in have
+             if (m := re.match(r"^(\d+)\s*-\s*(\d+)$", a))]
+    return any(
+        (n := str(o).strip().upper()) in have
+        or (n.isdigit() and any(lo <= int(n) <= hi for lo, hi in spans))
+        for o in mark.get("options") or [mark["value"]])
+
+
+def drop_catalog_numbers(cat: dict, numbers) -> None:
+    """Take the (register, number) pairs out of a catalog, in place."""
+    for reg, val in numbers:
+        cur = cat.get(reg)
+        if cur is None or isinstance(cur, dict):
+            continue
+        kept = [x for x in (cur if isinstance(cur, list) else [cur])
+                if str(x).strip() != val]
+        if kept:
+            cat[reg] = kept[0] if len(kept) == 1 else kept
+        else:
+            del cat[reg]
+
+
+def collect_catalog_unverified(members: list[dict], source_of) -> tuple[list[dict], list[tuple[str, str]]]:
+    """(the class's `catalog_unverified`, the «(?)» numbers it does not show).
+
+    A number goes when another member attests it, or when it is one of several
+    a source left open and another is attested (`query_settled`). Reads both
+    the marks of a seed and the `catalog_unverified` of a class; every source's
+    entry is kept, one per (register, number, source, printed text).
+    `source_of(member)` names the source of a seed's own mark."""
+    attested: dict[str, set[str]] = {}
+    unver: list[dict] = []
+    for m in members:
+        if not isinstance(m, dict):
+            continue
+        cat = attested_catalog(m)
+        for mk in m.get("catalog_marks") or []:
+            if isinstance(mk, dict) and mk.get("kind") == "unverified" \
+                    and mk.get("register") and mk.get("value") is not None:
+                unver.append({**mk, "source": source_of(m)})
+        unver += [u for u in m.get("catalog_unverified") or []
+                  if isinstance(u, dict) and u.get("register") and u.get("value")
+                  and u.get("source")]
+        for reg in cat:
+            if not isinstance(cat[reg], dict):
+                attested.setdefault(reg, set()).update(_catalog_tokens(cat, reg))
+    kept: list[dict] = []
+    for u in unver:
+        reg, val = u["register"], str(u["value"]).strip()
+        if query_settled(u, attested.get(reg, ())):
+            continue
+        item = {"register": reg, "value": val, "source": u["source"]}
+        if u.get("as_printed"):
+            item["as_printed"] = u["as_printed"]
+        if u.get("options"):
+            item["options"] = list(u["options"])
+        if item not in kept:
+            kept.append(item)
+    shown = {(k["register"], k["value"]) for k in kept}
+    gone = [k for k in dict.fromkeys((u["register"], str(u["value"]).strip()) for u in unver)
+            if k not in shown and k[1] not in attested.get(k[0], set())]
+    return kept, gone
+
+
 def apply_catalog_marks(entry) -> None:
     """Take every catalogue number the curator marked (schema Coin.catalog_marks)
     out of the entry's `catalog`, so it neither justifies nor refutes a merge.

@@ -179,7 +179,7 @@ folder, not seeded). What the scripts now do, and why:
 | «1448 (januari) – 1448 (september)» | year 1448; any other bracket is reported and not read |
 | «G:31», «Glaster 31», «Galster 23c» | `galster: 31`, `31`, `23C`; «23c-d» / «23c/d» → the base `23` |
 | «Jfr. Galster 37B» | nothing: a comparison is no reference |
-| «20/23», «31/34/36», «5?», «155, 157-160» | **no index**; the citation says `cites «Galster 20/23»`. An open alternative written as an index would merge the coin into whichever type came first; KMM's «eller» lists are treated the same way. Such a coin stays in `seed_unsorted` until a decision places it |
+| «20/23», «31/34/36», «5?», «155, 157-160» | **no index to match on**: each number is a `catalog_marks` entry, kind `unverified`, with the museum's text (`as_printed`) and, for several, all of them (`options`). The page shows «20 (?), 23 (?)», tooltip «SHM Stockholm: Galster 20/23». Once another source attests one of the options, the rest are no longer shown; a single doubted number («5?») that disagrees with the class stays shown (curator 2026-12-02). The citation keeps `cites «Galster 20/23»`. Such a coin stays in `seed_unsorted` until a decision places it. KMM's «eller» lists are not yet on this mechanism |
 | `creators` with role «Myntherre» or none | `ruler` in our spelling (`_RULERS`); two issuers → no ruler, both in `uncertainty.ruler`. «Okänd» → none |
 | role «Myntmästare» | `mintmaster` |
 | several towns («Lund», «Næstved») | list, `mint_verified: false`, `uncertainty.mint` alternatives — SHM lists the possible mints of one coin |

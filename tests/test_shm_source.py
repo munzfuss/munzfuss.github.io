@@ -134,6 +134,18 @@ class SeedForms(unittest.TestCase):
         self.assertEqual(e["uncertainty"]["mint"][0]["as_printed"],
                          "Danmark, Lund (Skåne), Malmö")
         self.assertIn("cites «Galster 20/23»", e["sources"][0]["ref"])
+        self.assertEqual(e["catalog_marks"], [
+            {"register": "galster", "value": n, "kind": "unverified",
+             "as_printed": "Galster 20/23", "options": ["20", "23"]} for n in ("20", "23")])
+
+    def test_open_numbers(self):
+        for printed, want in (("20/23?", ["20", "23"]), ("5?", ["5"]),
+                              ("155, 157-160", ["155", "157", "158", "159", "160"]),
+                              ('19B? treklöver "...S  N")', ["19B"])):
+            self.assertEqual(bs._open_numbers(printed), want)
+        e = self.entry(documentation={"value": [_GALSTER.format("Galster 5?")]})
+        self.assertEqual(e["catalog_marks"], [{"register": "galster", "value": "5",
+                         "kind": "unverified", "as_printed": "Galster 5?"}])
 
     def test_mintmaster(self):
         e = self.entry(creators=_creators(("Kristian II av Danmark", "Myntherre"),

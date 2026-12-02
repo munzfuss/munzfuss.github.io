@@ -25,6 +25,7 @@ sys.path.insert(0, str(PROJECT_ROOT / "scripts" / "maintenance"))
 import merge_seeds_cross_source as merger  # noqa: E402
 from lib import schema  # noqa: E402
 from lib.compute import _apply_catalog_value_marks  # noqa: E402
+from lib.render import catalog_query_tip  # noqa: E402
 from lib.seed_merge import CURATED_FIELDS, apply_catalog_marks  # noqa: E402
 
 REASON = {"de": "Grund.", "en": "Reason.", "uk": "Причина.", "da": "Grund."}
@@ -86,6 +87,77 @@ class ClassSynthesis(unittest.TestCase):
         out = {"catalog": {"galster": "49"}}
         merger._apply_catalog_marks_to_class([prior], out)
         self.assertEqual(len(out["catalog_unverified"]), 1)
+
+
+def _open(text, *numbers, sid="shm-1"):
+    """A seed whose museum prints `text` («Galster 20/23», «Galster 23?»)."""
+    marks = [{"register": "galster", "value": n, "kind": "unverified", "as_printed": text,
+              **({"options": list(numbers)} if len(numbers) > 1 else {})} for n in numbers]
+    for m in marks:
+        schema.CatalogMark.model_validate(m)
+    return {"id": sid, "catalog": {}, "catalog_marks": marks}
+
+
+class SourceLeavesNumberOpen(unittest.TestCase):
+    """Curator 2026-12-02: once one of several numbers is confirmed, the others
+    are not shown; a single doubted number that disagrees always is."""
+
+    def classed(self, *members, catalog=None):
+        out = {"catalog": dict(catalog or {})}
+        merger._apply_catalog_marks_to_class(list(members), out)
+        return out
+
+    def shown(self, out):
+        return [u["value"] for u in out.get("catalog_unverified") or []]
+
+    def test_alone_all_are_shown(self):
+        out = self.classed(_open("Galster 20/23", "20", "23"))
+        self.assertEqual(out["catalog"]["galster"], ["20", "23"])
+        self.assertEqual(out["catalog_unverified"][0],
+                         {"register": "galster", "value": "20", "source": "shm",
+                          "as_printed": "Galster 20/23", "options": ["20", "23"]})
+
+    def test_one_confirmed_hides_the_others(self):
+        for attested in ("20", "20B", "20A-C"):
+            page = {"id": "dk-galster-x", "catalog": {"galster": attested}}
+            out = self.classed(page, _open("Galster 20/23", "20", "23"),
+                               catalog=page["catalog"])
+            self.assertEqual(out, {"catalog": {"galster": attested}})
+
+    def test_none_confirmed_all_stay(self):
+        page = {"id": "dk-galster-x", "catalog": {"galster": "31"}}
+        out = self.classed(page, _open("Galster 20/23", "20", "23"), catalog=page["catalog"])
+        self.assertEqual(self.shown(out), ["20", "23"])
+
+    def test_a_single_wrong_number_stays(self):
+        page = {"id": "dk-galster-x", "catalog": {"galster": "20"}}
+        out = self.classed(page, _open("Galster 23?", "23"),
+                           _open("Galster 20/23", "20", "23", sid="shm-2"),
+                           catalog=page["catalog"])
+        self.assertEqual(self.shown(out), ["23"])
+        self.assertEqual(out["catalog"]["galster"], ["20", "23"])
+        self.assertNotIn("options", out["catalog_unverified"][0])
+
+    def test_merging_classes_takes_the_settled_number_out(self):
+        lone = {"id": "c-1", "label": "unified-shm-1",
+                **self.classed(_open("Galster 20/23", "20", "23"))}
+        page = {"id": "c-2", "catalog": {"galster": "20"}}
+        out = self.classed(page, lone, catalog={"galster": ["20", "23"]})
+        self.assertEqual(out, {"catalog": {"galster": "20"}})
+
+    def test_open_numbers_do_not_match(self):
+        lone = {"id": "c-1", **self.classed(_open("Galster 20/23", "20", "23"))}
+        self.assertEqual(merger._catalog_refs(lone, "danish_realm", fresh=True), {})
+
+    def test_tooltip_names_the_source_and_its_text(self):
+        coin = schema.Coin.model_construct(id="c-1", catalog_alts=None, catalog_marks=None,
+            catalog_unverified=[schema.CatalogUnverified(
+                register="galster", value=v, source="shm", as_printed="Galster 20/23",
+                options=["20", "23"]) for v in ("20", "23")])
+        marks = _apply_catalog_value_marks(coin, [("Galster", ["20", "23"], None)])
+        self.assertEqual(marks["Galster|23"], ("unverified", [("shm", "Galster 20/23")]))
+        self.assertEqual(catalog_query_tip(marks["Galster|23"][1]),
+                         "[b]SHM Stockholm[/b]\n[i]«Galster 20/23»[/i]")
 
 
 class AuditCheck10(unittest.TestCase):

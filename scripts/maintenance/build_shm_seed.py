@@ -30,8 +30,9 @@ Fields as the record gives them:
   field («Jesse 339» → ``jesse: '339'``, «Galster 23c» → ``galster: 23C``),
   any other as «Name# N» in ``others``. A locator that names several numbers
   or doubts its one («20/23», «5?») is no index of this coin — written, it
-  would merge the coin into whichever type came first. It stays in the
-  citation («cites «Galster 20/23»»), as with KMM's «eller» lists
+  would merge the coin into whichever type came first. Each number becomes an
+  «unverified» `catalog_marks` entry with the museum's text: shown «(?)», never
+  matched on; the citation keeps the text too («cites «Galster 20/23»»)
 * entity   — from the mint and the first year (``classify_mint_to_entity``:
   Flensburg before 1448 → ``flensborg_medieval``), without a town from the
   country; with neither, the writer's ``_unclassified`` file
@@ -58,6 +59,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from lib.paths import SHM_CACHE  # noqa: E402
+from lib.seed_merge import query_settled  # noqa: E402
 from lib import uncertainty as unc  # noqa: E402
 from lib.mint_registry import (classify_nation_to_entity,  # noqa: E402
                                display_for_alias)
@@ -179,6 +181,45 @@ def _catalog(literature: list[dict]) -> dict:
     return cat
 
 
+# «20/23», «155, 157-160», «5?», «20/23?», «19B? treklöver …» (what follows the
+# numbers is the cataloguer's remark)
+_OPEN_PART = r"(\d+[A-Za-z]?)(?:\s*-\s*(\d+))?\s*\??"
+_OPEN_RE = re.compile(rf"{_OPEN_PART}(?:\s*[/,]\s*{_OPEN_PART})*")
+
+
+def _open_numbers(text: str) -> list[str]:
+    """The single numbers an open locator offers, ranges written out."""
+    m = _OPEN_RE.match(text)
+    out: list[str] = []
+    for a, b in re.findall(_OPEN_PART, m[0] if m else ""):
+        out += ([str(n) for n in range(int(a), int(b) + 1)]
+                if b and a.isdigit() else [a.upper()])
+    return list(dict.fromkeys(out))
+
+
+def _open_marks(literature: list[dict], cat: dict) -> list[dict]:
+    """«Galster 20/23» → one «unverified» mark per number, each naming both;
+    «Galster 5?» → one mark without alternatives (schema CatalogMark). Only for
+    a register with its own field; a number the record also cites without
+    doubt is left to that citation."""
+    marks = []
+    for lit in literature:
+        field = _TYPED.get((lit.get("register") or "").lower())
+        if not field or not lit.get("open_number"):
+            continue
+        nums = _open_numbers(lit["open_number"])
+        have = cat.get(field)
+        if query_settled({"options": nums}, have if isinstance(have, list) else [have or ""]):
+            continue
+        for n in nums:
+            mk = {"register": field, "value": n, "kind": "unverified",
+                  "as_printed": lit["locator"].strip()}
+            if len(nums) > 1:
+                mk["options"] = list(nums)
+            marks.append(mk)
+    return marks
+
+
 def _ref(side: dict) -> str:
     bits = [f"acc. {side['accession']}"] if side.get("accession") else []
     if side.get("sub_number") not in (None, "?"):
@@ -235,6 +276,9 @@ def entry_for(side: dict) -> dict:
         "verified": False,
         "sources": [{"type": "museum", "url": side["url"], "ref": _ref(side)}],
     }
+    marks = _open_marks(side.get("literature") or [], e["catalog"])
+    if marks:
+        e["catalog_marks"] = marks
     if via == "nation":
         e["entity_classified_via"] = via
     if masters:

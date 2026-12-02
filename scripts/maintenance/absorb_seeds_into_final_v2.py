@@ -70,7 +70,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from lib.fraction_infer import infer_fraction, load_fuss_fractions  # noqa: E402
 from lib.gen_stamp import resolve_generated_at  # noqa: E402
 from lib.weight_range import collect_fineness_traces, collect_weight_ranges  # noqa: E402
-from lib.seed_merge import merge_seed  # noqa: E402
+from lib.seed_merge import (  # noqa: E402
+    collect_catalog_unverified, drop_catalog_numbers, merge_seed)
 from lib.specimen_exclusions import (  # noqa: E402
     load_excluded_specimens, strip_excluded_specimens)
 from lib.yaml_io import dump_v2_canonical  # noqa: E402
@@ -1689,7 +1690,8 @@ def _enrich_final_entry(final_entry: dict, members: list[dict],
     # carried only from the live seed_unified side, like year/ruler/mint alts,
     # so a mark removed on the seed disappears from the final on the next
     # absorb. A «(?)» number is dropped once any other live member carries
-    # the same number unmarked (§4 verified-wins on catalogue numbers).
+    # the same number unmarked (§4 verified-wins on catalogue numbers), or
+    # attests another of the numbers its source left open («20/23»).
     _live_members = members[1:] if len(members) > 1 else members
     _calts: list[dict] = []
     _calt_seen: set[tuple[str, str, str]] = set()
@@ -1704,25 +1706,9 @@ def _enrich_final_entry(final_entry: dict, members: list[dict],
         out["catalog_alts"] = _calts
     else:
         out.pop("catalog_alts", None)
-    _cunv: list[dict] = []
-    for _i, _m in enumerate(_live_members):
-        for _u in (_m.get("catalog_unverified") or []):
-            if not (isinstance(_u, dict) and _u.get("register") and _u.get("value")):
-                continue
-            _reg, _val = str(_u["register"]), str(_u["value"]).strip()
-            _attested = False
-            for _j, _o in enumerate(_live_members):
-                if _j == _i:
-                    continue
-                _own = {(str(x.get("register")), str(x.get("value")).strip())
-                        for x in (_o.get("catalog_unverified") or []) if isinstance(x, dict)}
-                _v = (_o.get("catalog") or {}).get(_reg)
-                _vals = {str(x).strip() for x in (_v if isinstance(_v, list) else [_v]) if x is not None}
-                if _val in _vals and (_reg, _val) not in _own:
-                    _attested = True
-                    break
-            if not _attested and not any((d["register"], d["value"]) == (_reg, _val) for d in _cunv):
-                _cunv.append(dict(_u))
+    _cunv, _cgone = collect_catalog_unverified(_live_members, _source_label_of)
+    if isinstance(out.get("catalog"), dict):
+        drop_catalog_numbers(out["catalog"], _cgone)
     if _cunv:
         out["catalog_unverified"] = _cunv
     else:

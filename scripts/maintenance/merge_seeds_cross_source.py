@@ -322,7 +322,8 @@ from lib.v2_entity_classify import classify_mint_to_entity
 from lib.gen_stamp import resolve_generated_at
 from lib.seed_merge import _CURATION_MARK_KEYS
 from lib.seed_merge import (apply_catalog_marks, apply_metal_mark, apply_mint_mark,
-                            apply_nominal_mark, apply_ruler_mark)
+                            apply_nominal_mark, apply_ruler_mark, attested_catalog,
+                            collect_catalog_unverified, drop_catalog_numbers)
 
 
 # The Danish Krone is 4 Mark Danske: Hede names the same coin «4 Mark» where
@@ -933,7 +934,9 @@ def _catalog_refs(coin: dict, entity_id: str | None = None, *,
         _cached = _CATALOG_REFS_MEMO.get(id(coin))
         if _cached is not None:
             return _cached
-    cat = coin.get("catalog") or {}
+    # A «(?)» number of a class is no index to match on (absorb compares
+    # classes with finals; a seed's own marks never enter its catalog).
+    cat = attested_catalog(coin)
     refs: dict[str, str] = {}
 
     km = cat.get("km")
@@ -3724,12 +3727,13 @@ def _apply_catalog_marks_to_class(members: list[dict], out: dict) -> None:
     class's own catalog. An «unverified» number is put into the class's
     catalog and listed in `catalog_unverified` («(?)»), unless another member
     carries the same number unmarked — then the attested number wins and the
-    «(?)» goes (§4 verified-wins, applied to catalogue numbers). Alts and
+    «(?)» goes (§4 verified-wins, applied to catalogue numbers), or unless it
+    is one of several a source left open («20/23») and another of them is
+    attested (`seed_merge.collect_catalog_unverified`). Alts and
     unverified entries a seed_unified member already carries pass through
     under the same rule."""
     alts: list[dict] = []
     alt_seen: set[tuple[str, str, str]] = set()
-    unver: list[tuple[str, str, str]] = []
     for m in members:
         if not isinstance(m, dict):
             continue
@@ -3744,48 +3748,25 @@ def _apply_catalog_marks_to_class(members: list[dict], out: dict) -> None:
                     alt_seen.add(k)
                     alts.append({"register": reg, "value": val, "source": src,
                                  "kind": kind, "reason": dict(mk["reason"])})
-            elif kind == "unverified":
-                unver.append((reg, val, src))
         for a in m.get("catalog_alts") or []:
             if isinstance(a, dict) and a.get("register") and a.get("value") and a.get("source"):
                 k = (a["register"], str(a["value"]), a["source"])
                 if k not in alt_seen:
                     alt_seen.add(k)
                     alts.append(dict(a))
-        for u in m.get("catalog_unverified") or []:
-            if isinstance(u, dict) and u.get("register") and u.get("value") and u.get("source"):
-                unver.append((u["register"], str(u["value"]), u["source"]))
     if alts:
         out["catalog_alts"] = alts
-    if not unver:
+    kept, gone = collect_catalog_unverified(members, _source_label_of)
+    if not kept and not gone:
         return
-    # A member attests the number when its own catalog carries it and the
-    # number is not merely its own «(?)» (a seed_unified member re-merged
-    # carries its «(?)» number inside its catalog).
-    own_unver: dict[int, set[tuple[str, str]]] = {}
-    for i, m in enumerate(members):
-        if isinstance(m, dict):
-            own_unver[i] = {(u["register"], str(u["value"]))
-                            for u in (m.get("catalog_unverified") or [])
-                            if isinstance(u, dict) and u.get("register")}
     cat = out.setdefault("catalog", {})
-    kept: list[dict] = []
-    seen_u: set[tuple[str, str]] = set()
-    for reg, val, src in unver:
-        if (reg, val) in seen_u:
-            continue
-        seen_u.add((reg, val))
-        attested = any(
-            val in _catalog_values(m.get("catalog"), reg) and (reg, val) not in own_unver.get(i, set())
-            for i, m in enumerate(members) if isinstance(m, dict))
-        if attested:
-            continue
-        cur = cat.get(reg)
+    drop_catalog_numbers(cat, gone)
+    for u in kept:
+        cur = cat.get(u["register"])
         vals = [] if cur is None else (list(cur) if isinstance(cur, list) else [cur])
-        if val not in {str(x).strip() for x in vals}:
-            vals.append(val)
-        cat[reg] = vals[0] if len(vals) == 1 else vals
-        kept.append({"register": reg, "value": val, "source": src})
+        if u["value"] not in {str(x).strip() for x in vals}:
+            vals.append(u["value"])
+        cat[u["register"]] = vals[0] if len(vals) == 1 else vals
     if kept:
         out["catalog_unverified"] = kept
     if not cat:

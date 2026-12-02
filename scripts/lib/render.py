@@ -782,6 +782,12 @@ def _printed_tr(ui: dict, q: str, lang: str) -> str:
     return f" («{txt}»)" if txt else ""
 
 
+def catalog_query_tip(said) -> str:
+    """Tooltip of a «(?)» catalogue number a source prints with a reservation:
+    each source in bold, its own text («Galster 20/23») in italics."""
+    return "\n".join(f"[b]{_UNC_SOURCE.get(s, s)}[/b]\n[i]«{q}»[/i]" for s, q in said)
+
+
 def uncertainty_mark(raw: dict, field: str, ui: dict, lang: str) -> dict | None:
     """How the page marks an unverified value from Coin.uncertainty
     (docs/plans/uncertainty_markers.md, curator 2026-10-29).

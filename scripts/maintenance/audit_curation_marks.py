@@ -37,7 +37,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from lib.seed_merge import _CURATION_MARK_KEYS  # noqa: E402
+from lib.seed_merge import _CURATION_MARK_KEYS, query_settled  # noqa: E402
 from maintenance.thin_final_weight_lists import thin_coin  # noqa: E402
 
 V2 = ROOT / "data" / "v2"
@@ -75,7 +75,13 @@ def _marked_readings(coin: dict, final: bool = False):
     # leave it in the final's catalog, so presence there is what is checked.
     for mk in coin.get("catalog_marks") or []:
         if isinstance(mk, dict) and mk.get("register") and mk.get("value") is not None:
-            yield (f"catalog.{mk['register']}", str(mk["value"]).strip(), None, mk.get("kind"))
+            # An «unverified» number is yielded as the tuple of numbers that
+            # answer for it: one a source left open («20/23») is not shown once
+            # another of them is attested (seed_merge.query_settled).
+            v = str(mk["value"]).strip()
+            if mk.get("kind") == "unverified":
+                v = tuple(mk.get("options") or (v,))
+            yield (f"catalog.{mk['register']}", v, None, mk.get("kind"))
     for a in coin.get("catalog_alts") or []:
         if isinstance(a, dict) and a.get("register") and a.get("value") is not None:
             yield (f"catalog.{a['register']}", str(a["value"]).strip(), None, a.get("kind"))
@@ -129,8 +135,13 @@ def check_marks() -> list[str]:
             continue
         fid, have = final_for[sid]
         for r in sorted(rs, key=str):
-            if r not in have:
-                f, v, src, k = r
+            f, v, src, k = r
+            if isinstance(v, tuple):
+                ok = query_settled({"options": v}, {h[1] for h in have
+                                                     if h[0] == f and h[3] == k})
+            else:
+                ok = r in have
+            if not ok:
                 errors.append(f"{sid} → {fid}: {f} {v} ({src}) lost its «{k}» mark")
     print(f"marks: {sum(len(r) for r in marked.values())} marked seed reading(s) "
           f"on {len(marked)} seed(s); {unplaced} seed(s) not in final (skipped)")

@@ -177,6 +177,12 @@ the value replaced rather than shown.
   `merge_decision`); the merger puts it into the class catalog and lists it in
   `catalog_unverified` — UNLESS another member carries the same number unmarked,
   in which case the attested number wins and the «(?)» goes (§4).
+- `unverified` with `as_printed` (2026-12-02): a number the source itself
+  prints with a reservation; the tooltip shows its text. «Galster 20/23» is one
+  mark per number, each with `options: ['20', '23']`: once another member
+  attests one of them, the others are not shown (the seed and the citation keep
+  them). «Galster 23?» has no `options` and stays shown beside a different
+  attested number. `build_shm_seed.py` writes these itself.
 
 Check 10 verifies the marked number reaches final (as an alt, or in the
 catalog); verify_reflow counts a number moved into `catalog_alts` as attested,
