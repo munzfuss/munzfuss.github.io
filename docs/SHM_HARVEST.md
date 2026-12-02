@@ -200,9 +200,12 @@ Left to the merge, coin by coin:
 - SHM names Søren Norby as issuer of the Landskrona skilling 1525 (106014_KMK); our finals have Christian II
   (`christian_ii_supporters`);
 - «Valdemar III av Danmark» (Rostock / Flensburg witten, 1330–1375) is kept as printed and reported by the builder;
-- **⚠ Galster 22** (Rigsråd hvid, Malmø): of 128 candidates SHM dates 119 to 1448 (one opened record: «1448 (januari) –
-  1448 (september)») and 8 to 1481–83; our final has 1481–83 (from Galster). Decide the year before merging, or the
-  class takes both;
+- **Galster 22** (Rigsråd hvid, Malmø) — settled (curator 2026-12-02): 119 of SHM's 128 have «1448», the dating before
+  Østergaard 1995; 8 have 1481–83, one none. The coin stays 1481–1483; the builder writes «1448» as `year_mark` «(!)» with
+  the reason and no year of its own (`_OLD_DATINGS`). The skilling Galster 21 IS of 1448 (Stefke 1995). Size tells them
+  apart: 16,5 mm against 25 mm.
+- **The scale on SHM's photographs is in millimetres** (measured on two hvide: 16,0 and 15,8 mm). A diameter read from it
+  is our measurement, not the museum's: none is written without the curator's word.
 - Hans' hvid at Visby goes to `gotland` by its mint; Galster 141 sits in `danish_realm` by decision.
 
 ## Searching for another Fuß

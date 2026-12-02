@@ -147,6 +147,19 @@ class SeedForms(unittest.TestCase):
         self.assertEqual(e["catalog_marks"], [{"register": "galster", "value": "5",
                          "kind": "unverified", "as_printed": "Galster 5?"}])
 
+    def test_old_dating_is_marked(self):
+        def coin(number, dating):
+            return self.entry(productionPlaces=_places("Danmark", "Malmö"),
+                              productionDates={"value": {"dates": [dating]}},
+                              creators=_creators(("Riksrådet i Danmark", "Myntherre")),
+                              documentation={"value": [_GALSTER.format(f"Galster {number}")]})
+        e = coin(22, "1448")
+        self.assertEqual((e["year_mark"]["kind"], e["year_mark"]["value"]), ("erroneous", "1448"))
+        self.assertEqual(set(e["year_mark"]["reason"]), {"de", "en", "uk", "da"})
+        self.assertNotIn("year_first", e)
+        self.assertEqual(coin(22, "1481 – 1483")["year_label"], "1481-1483")
+        self.assertEqual(coin(21, "1448")["year_label"], "1448")
+
     def test_mintmaster(self):
         e = self.entry(creators=_creators(("Kristian II av Danmark", "Myntherre"),
                                           ("Blicher, Dines", "Myntmästare")))

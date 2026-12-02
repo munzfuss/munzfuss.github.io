@@ -37,8 +37,8 @@ Fields as the record gives them:
   Flensburg before 1448 → ``flensborg_medieval``), without a town from the
   country; with neither, the writer's ``_unclassified`` file
 
-The dating carries no stated basis in the record; it is written as printed,
-like every museum year, and the class's year is settled by the merge (and
+The dating carries no stated basis in the record; it is written as printed
+(a dating the literature has given up: ``_OLD_DATINGS``), like every museum year, and the class's year is settled by the merge (and
 by a curated attribution where one exists).
 
 First objects (curator 2026-12-01): SHM 3395588 and 3395589, two Flensburg
@@ -181,6 +181,21 @@ def _catalog(literature: list[dict]) -> dict:
     return cat
 
 
+# A dating SHM prints that the literature has given up: (Galster number, dating
+# as printed) → the reason. The seed then carries no year (the class's comes
+# from the other sources) and shows the printed one as `year_mark` «(!)».
+# Galster 22, the Council's hvid of Malmø: 119 of SHM's 128 have «1448», the
+# dating before Østergaard 1995, 8 have «1481 – 1483» (curator 2026-12-02).
+# Galster 21, the skilling, IS of 1448 (Stefke 1995): not listed here.
+_OLD_DATINGS = {
+    ("22", "1448"): {
+        "de": "Ältere Datierung.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (dt.: «Dieser Hvid wurde lange dem Interregnum 1448 zugewiesen, scheint nun aber vom Reichsrat in der Zeit 1481–1483 vor König Hans geprägt.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (dt.: «Der dänische Reichsrat hat 1448 nur Skillinge und 1481–83 nur Hvide prägen lassen»).",
+        "en": "Older dating.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (transl.: «This hvid was long assigned to the interregnum of 1448, but now appears to have been struck by the Council of the Realm in the period 1481–1483, before King Hans.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (transl.: «The Danish Council of the Realm had only skillings struck in 1448 and only hvide in 1481–83»).",
+        "uk": "Старе датування.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (перекл.: «Цей гвід довго відносили до міжкоролів’я 1448 року, але тепер видається, що його карбувала державна рада в період 1481–1483 років, до короля Ганса.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (перекл.: «Данська державна рада в 1448 році карбувала лише скілінги, а в 1481–83 роках — лише гвіди»).",
+        "da": "Ældre datering.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i]\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i].",
+    },
+}
+
 # «20/23», «155, 157-160», «5?», «20/23?», «19B? treklöver …» (what follows the
 # numbers is the cataloguer's remark)
 _OPEN_PART = r"(\d+[A-Za-z]?)(?:\s*-\s*(\d+))?\s*\??"
@@ -283,7 +298,13 @@ def entry_for(side: dict) -> dict:
         e["entity_classified_via"] = via
     if masters:
         e["mintmaster"] = ", ".join(masters)
-    if y0:
+    old = None
+    if y0 and len(side.get("dates_raw") or []) == 1:
+        old = _OLD_DATINGS.get((e["catalog"].get("galster"), str(y0) if y0 == y1 else f"{y0}-{y1}"))
+    if old:
+        e["year_mark"] = {"kind": "erroneous", "value": side["dates_raw"][0],
+                          "reason": dict(old)}
+    elif y0:
         e.update(year_first=y0, year_last=y1,
                  year_label=f"{y0}" if y0 == y1 else f"{y0}-{y1}",
                  year_ranges=[[y0, y1]])
