@@ -188,6 +188,10 @@ folder, not seeded). What the scripts now do, and why:
 | Erik VII «3 penning», «9 penning» | Sterling, Gros: SHM uses both names on Galster 4 and Galster 16 |
 | object number «302226_KMK» | id `shm-302226-kmk`, sidecar `302226_KMK.json` |
 | `numberOfParts` above 1 | no weight and no diameter |
+| `featuredImage` / `images` | `has_image` in the sidecar and `_parsed_index.json`; `image: true / false` on the citation, kept through merge and absorb, not rendered (curator 2026-12-02) |
+
+**Hundreds of citations on one coin** (Galster 4: 576): absorb (`_suppress_shm_overcollection`) shows one SHM citation per
+SHM weight shown after the §9a thinning, a photographed specimen first; the rest get `display: false` and stay in the data.
 
 `galster_volume` is not written: the merger derives the scope from the ruler, as for KMM, Bruun and Numista.
 The town spellings «Köpenhamn» and «Lund (Skåne)» are in the SHM builder, not in the shared mint registry: no other

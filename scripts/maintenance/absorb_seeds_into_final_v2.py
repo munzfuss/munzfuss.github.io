@@ -71,7 +71,7 @@ from lib.fraction_infer import infer_fraction, load_fuss_fractions  # noqa: E402
 from lib.gen_stamp import resolve_generated_at  # noqa: E402
 from lib.weight_range import collect_fineness_traces, collect_weight_ranges  # noqa: E402
 from lib.seed_merge import (  # noqa: E402
-    collect_catalog_unverified, drop_catalog_numbers, merge_seed)
+    _CURATION_MARK_KEYS, collect_catalog_unverified, drop_catalog_numbers, merge_seed)
 from lib.specimen_exclusions import (  # noqa: E402
     load_excluded_specimens, strip_excluded_specimens)
 from lib.yaml_io import dump_v2_canonical  # noqa: E402
@@ -541,6 +541,82 @@ def _suppress_weightless_museum_overcollection(coin: dict) -> int:
                     fv.pop("display", None)
                 else:
                     fv["display"] = False
+    return n
+
+
+# SHM Stockholm (`shm-*`): hundreds of hoard coins of one type, one citation
+# each (Galster 4: 576). The same rule as for KMM — §9a lightest / middle /
+# heaviest, the rest hidden, nothing deleted — but computed AFTER the weight
+# thinning, so the citations shown are those of the readings shown.
+_SHM_KEEP_IMAGE_ONLY = 3
+_SHM_WEIGHTS: dict[str, float] | None = None
+
+
+def _shm_weights() -> dict[str, float]:
+    """Object uuid (lower case) → weight, from `shm/_parsed_index.json`."""
+    global _SHM_WEIGHTS
+    if _SHM_WEIGHTS is None:
+        from lib.paths import SHM_CACHE
+        try:
+            idx = _json.loads((SHM_CACHE / "_parsed_index.json").read_text(encoding="utf-8"))
+        except FileNotFoundError:
+            idx = {}
+        _SHM_WEIGHTS = {r["uuid"].lower(): r["weight_g"] for r in idx.values()
+                        if r.get("weight_g") is not None}
+    return _SHM_WEIGHTS
+
+
+def _suppress_shm_overcollection(coin: dict) -> int:
+    """Hide surplus SHM citations (and, where the §9a thinner left five or more
+    readings because the coin's fineness readings differ, surplus SHM weights:
+    SHM gives no fineness, so its own readings are one bucket). Kept: per
+    weight shown one citation, a photographed specimen first; without any
+    weight, three with a photograph, else one unless another resource attests
+    the coin. Recomputed from scratch on every run. Returns the count hidden."""
+    cites = [s for s in coin.get("sources") or [] if isinstance(s, dict)
+             and "samlingar.shm.se/object/" in (s.get("url") or "")]
+    if not cites:
+        return 0
+    weights = _shm_weights()
+    by_value: dict[float, list[dict]] = {}
+    bare: list[dict] = []
+    for s in sorted(cites, key=lambda s: (not s.get("image"), str(s.get("ref")))):
+        s.pop("display", None)
+        w = weights.get(s["url"].rsplit("/", 1)[1].lower())
+        if w is None:
+            bare.append(s)
+        else:
+            by_value.setdefault(round(float(w), 5), []).append(s)
+
+    field = coin.get("weight_rough_g")
+    readings = [fv for fv in (field if isinstance(field, list) else [])
+                if isinstance(fv, dict) and fv.get("source") == "shm"
+                and isinstance(fv.get("value"), (int, float))]
+    for fv in readings:
+        fv.pop("display", None)
+    shown = {round(float(fv["value"]), 5) for fv in readings}
+    plain = sorted((fv for fv in readings
+                    if not any(fv.get(k) for k in _CURATION_MARK_KEYS)),
+                   key=lambda fv: fv["value"])
+    if len(plain) >= 5:
+        keep = {0, len(plain) // 2, len(plain) - 1}
+        for i, fv in enumerate(plain):
+            if i not in keep:
+                fv["display"] = False
+        shown = {round(float(fv["value"]), 5) for fv in readings
+                 if fv.get("display") is not False}
+
+    visible = [group[0] for value, group in by_value.items() if value in shown]
+    if not visible:
+        imaged = [s for s in bare if s.get("image")]
+        other = any(isinstance(s, dict) and all(s is not c for c in cites)
+                    for s in coin["sources"])
+        visible = imaged[:_SHM_KEEP_IMAGE_ONLY] or ([] if other else cites[:1])
+    n = 0
+    for s in cites:
+        if all(s is not v for v in visible):
+            s["display"] = False
+            n += 1
     return n
 
 
@@ -5489,6 +5565,7 @@ def main() -> int:
                     # separate step that has been forgotten three times.
                     if THIN_ENABLED:
                         _thin_weights(_fc)
+                    _suppress_shm_overcollection(_fc)
                 final_path.write_text(
                     _emit_final_yaml(ent, result["enriched_final_entries"],
                                       prior_doc),

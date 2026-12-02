@@ -23,7 +23,8 @@ in the record's own words, next to the values read from them:
                     (cf.) reference gives neither
 * ``accession``     förvärvsnummer, ``sub_number`` from «Undernummer: 53»
 * ``find_place``    the fieldCollectionPlaces text
-* ``images``        image URLs with credits and licence
+* ``images``        image URLs with credits and licence; ``has_image`` says whether
+                    there is one (also in ``_parsed_index.json``)
 
 No interpretation happens here: which register a locator belongs to and
 which entity the coin goes to is the seed builder's question
@@ -152,6 +153,7 @@ def parse_record(rec: dict) -> dict:
         "accession_url": acc.get("url"),
         "sub_number": sub,
         "find_place": _terms(_value(f, "fieldCollectionPlaces")),
+        "has_image": bool(images),
         "images": images,
     }
 
@@ -169,7 +171,7 @@ def main() -> int:
             json.dumps(side, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         index[num] = {"uuid": side["uuid"], "nominal_raw": side["nominal_raw"],
                       "places": side["places"], "dates_raw": side["dates_raw"],
-                      "weight_g": side["weight_g"]}
+                      "weight_g": side["weight_g"], "has_image": side["has_image"]}
         print(f"  {num}  {side['nominal_raw']}  {side['places']}  "
               f"{side['dates_raw']}  {side['weight_g']} g")
     INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True) + "\n",

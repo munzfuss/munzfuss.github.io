@@ -1059,6 +1059,10 @@ class Source(_StrictBase):
     url: str | None = None
     ref: str | None = None
     note: str | None = None
+    image: bool | None = None
+    """Whether the cited record shows a photograph of the coin (curator
+    2026-12-02, written by the SHM builder); None = not recorded. Not rendered;
+    absorb prefers a photographed specimen among equals."""
     display: bool = True
     """When False the citation is SUPPRESSED from the rendered table but kept in
     the data (data-accumulation principle — nothing is lost). Set by the

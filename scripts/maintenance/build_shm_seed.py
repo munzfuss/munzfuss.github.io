@@ -33,6 +33,8 @@ Fields as the record gives them:
   would merge the coin into whichever type came first. Each number becomes an
   «unverified» `catalog_marks` entry with the museum's text: shown «(?)», never
   matched on; the citation keeps the text too («cites «Galster 20/23»»)
+* image    — the citation says whether the record has a photograph
+  (``sources[].image``)
 * entity   — from the mint and the first year (``classify_mint_to_entity``:
   Flensburg before 1448 → ``flensborg_medieval``), without a town from the
   country; with neither, the writer's ``_unclassified`` file
@@ -289,7 +291,8 @@ def entry_for(side: dict) -> dict:
         "diameter_mm_verified": d is not None,
         "issuing_entity": entity,
         "verified": False,
-        "sources": [{"type": "museum", "url": side["url"], "ref": _ref(side)}],
+        "sources": [{"type": "museum", "url": side["url"], "ref": _ref(side),
+                     "image": bool(side.get("images"))}],
     }
     marks = _open_marks(side.get("literature") or [], e["catalog"])
     if marks:

@@ -164,6 +164,7 @@ def _post(ab, e: dict) -> dict:
     ab._suppress_weightless_museum_overcollection(e)
     if ab.THIN_ENABLED:
         ab._thin_weights(e)
+    ab._suppress_shm_overcollection(e)
     return e
 
 

@@ -4140,6 +4140,7 @@ def _collect_sources(members: list[dict],
         "en.ucoin.net",
         "numismaster.com",
         "ikmk.smb.museum",
+        "samlingar.shm.se",
     )
     galster_bases: dict[str, set[str]] = {}
     for idx, m in enumerate(members):

@@ -15,6 +15,7 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -22,6 +23,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "maintenance"))
 
 import parse_shm as ps  # noqa: E402
 import build_shm_seed as bs  # noqa: E402
+import absorb_seeds_into_final_v2 as absorb  # noqa: E402
 
 
 def _record(**fields):
@@ -202,6 +204,14 @@ class Seed(unittest.TestCase):
         self.assertEqual(e["weight_rough_g"], [{"value": 1.38, "source": "shm"}])
         self.assertEqual(e["sources"][0]["ref"], "SHM 3395589 (acc. 6550, sub-no. 53)")
 
+    def test_image_is_recorded(self):
+        self.assertFalse(bs.entry_for(ps.parse_record(_record()))["sources"][0]["image"])
+        rec = _record()
+        rec["images"] = [{"url": "https://x/1.jpg"}]
+        side = ps.parse_record(rec)
+        self.assertTrue(side["has_image"])
+        self.assertTrue(bs.entry_for(side)["sources"][0]["image"])
+
     def test_unknown_register_goes_to_others(self):
         e = bs.entry_for(ps.parse_record(_record(documentation={"value": [
             "Sveriges mynt, 1990, Ahlström 12 (Ahlström, B.)"]})))
@@ -215,6 +225,37 @@ class Seed(unittest.TestCase):
         self.assertEqual(ids["shm-3395589"]["weight_rough_g"][0]["value"], 1.38)
         side = json.loads((bs.SHM_CACHE / "3395589.json").read_text(encoding="utf-8"))
         self.assertEqual(side["find_place"][0][:15], "Plats: Ven, Tun")
+
+
+class SurplusCitations(unittest.TestCase):
+    """Hundreds of hoard coins of one type: the page shows the citations of the
+    weights it shows, a photographed specimen first; nothing is deleted."""
+
+    def run_on(self, specimens, weights, other=True):
+        srcs = [{"type": "museum", "ref": f"SHM {i}", "image": img,
+                 "url": f"https://samlingar.shm.se/object/U{i}"}
+                for i, (_, img) in enumerate(specimens)]
+        coin = {"sources": srcs + ([{"url": "https://x/1", "type": "web"}] if other else []),
+                "weight_rough_g": [{"value": w, "source": "shm"} for w in weights]}
+        table = {f"u{i}": w for i, (w, _) in enumerate(specimens) if w is not None}
+        with mock.patch.object(absorb, "_shm_weights", lambda: table):
+            for _ in range(2):          # a second run changes nothing
+                absorb._suppress_shm_overcollection(coin)
+        return ([i for i, s in enumerate(srcs) if s.get("display") is not False],
+                [w["value"] for w in coin["weight_rough_g"] if w.get("display") is not False])
+
+    def test_one_photographed_citation_per_weight_shown(self):
+        spec = [(1.0, False), (1.0, True), (1.1, True), (1.2, True), (1.3, True), (1.4, False)]
+        self.assertEqual(self.run_on(spec, [1.0, 1.2, 1.4]), ([1, 3, 5], [1.0, 1.2, 1.4]))
+
+    def test_unthinned_list_is_cut_to_three(self):
+        spec = [(w, True) for w in (1.0, 1.1, 1.2, 1.3, 1.4)]
+        self.assertEqual(self.run_on(spec, [w for w, _ in spec]), ([0, 2, 4], [1.0, 1.2, 1.4]))
+
+    def test_without_weight(self):
+        self.assertEqual(self.run_on([(None, True)] * 5, [])[0], [0, 1, 2])
+        self.assertEqual(self.run_on([(None, False)] * 2, [])[0], [])
+        self.assertEqual(self.run_on([(None, False)] * 2, [], other=False)[0], [0])
 
 
 if __name__ == "__main__":
