@@ -61,7 +61,7 @@ def _nominal_magnitude(nominal: str | None) -> float | None:
 # of 9 (later tariffed down to 2), the Danish hvid at 4 (3 in 1523).
 _PFENNIG_VALUE: dict[str, float] = {
     "skærv": 0.5,
-    "penning": 1, "pfennig": 1,
+    "penning": 1, "pfennig": 1, "penny": 1,
     "blaffert": 2,
     "sterling": 3, "dreiling": 3,
     "hvid": 4, "witten": 4,
@@ -391,7 +391,9 @@ def categorize(
             def _row_order(c):
                 frac = _fraction_value(getattr(c.raw, "fraction", None))
                 mag = _nominal_magnitude(c.raw.nominal)
-                pf = _nominal_pfennigs(c.raw.nominal)
+                # Only where `fraction` is missing: coins of equal fraction
+                # («1 Krone» / «4 Mark») are equal and keep their order.
+                pf = _nominal_pfennigs(c.raw.nominal) if frac is None else None
                 # Same first year → the shorter span first (1481-1483 before
                 # 1481-1513); a single year counts as ending in that year.
                 yl = c.raw.year_last if c.raw.year_last is not None else c.raw.year_first

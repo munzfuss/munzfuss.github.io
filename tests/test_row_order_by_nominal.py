@@ -90,7 +90,7 @@ def _key(frac, nominal, cid):
     """The row-order key, minus the year — mirrors categorize._row_order."""
     f = _fraction_value(frac)
     m = _nominal_magnitude(nominal)
-    p = _nominal_pfennigs(nominal)
+    p = _nominal_pfennigs(nominal) if f is None else None
     return (f is None, f if f is not None else 0.0,
             p is None, p if p is not None else 0.0,
             m is None, m if m is not None else 0.0, cid)
