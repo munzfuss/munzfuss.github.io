@@ -66,7 +66,7 @@ carried out (Jesse). A row marked «plan» did not govern any coinage.
 | Year | Coin: formula | Rough / fine g (J) | Fine mark J | Source of the line (J Tab. VI) |
 |---|---|---|---|---|
 | c. 1225 | Pfennig 408–412 / (15) | 0,573 / 0,537 | 2 ℳ 4 ß 3–8 ₰ | — |
-| 1255 | Pfennig 466 / 15¾ | 0,501 / 0,474 | 2-9-2 | Lübeck–Hamburg treaty (B: 34 ß from the mark) |
+| 1255 | Pfennig 466 / 15½ ⚠ | 0,501 / 0,474 | 2-9-2 | Lübeck–Hamburg treaty (B: 34 ß from the mark) |
 | 1293 | Pfennig 480 / 15½ | 0,477 / 0,47 | 2-9-3 | — |
 | 1304/05 | Pfennig 498 / 14 | 0,469 / 0,41 | 2-15-5 | treaty Lübeck–Hamburg (B; HUB II 62) |
 | 1323 / 1325 | Hohlpfennig 498 / 14 (1324: 508 / 14, uncertain) | 0,469 / 0,41 | 2-15-5 (silver 2 ℳ 15 ß) | Grautoff; Chronik |
@@ -76,7 +76,7 @@ carried out (Jesse). A row marked «plan» did not govern any coinage.
 | 1350 | Pfennig 576 / 13¼ | 0,405 / 0,335 | 3-9-11 (silver 3 ℳ 2 ß) | Chronik |
 | 1353 | Viertelwitten (1 Pf) 486 / 11 | 0,48 / 0,33 | 3-10-11 | Lübeck notice (J: «falls … richtig») |
 | (1364) | Pfennig 408 / 9 | — | Gd 3-12-5 | Grautoff / Gd S. 168; J S. 74: «Sehr unwahrscheinlich» — not a governing value |
-| 1365 | Witten «174 dn. debent ponderare 1 mr. lodich» (J S. 80); silver 3 ℳ 8 ß | — | 3 ℳ 8 ß 1½ ₰ (profit 18 ₰) | Lübeckisches Münzbuch |
+| 1365 | Witten «174 dn. debent ponderare 1 mr. lodich» (J S. 80); silver 3 ℳ 8 ß | — | 3 ℳ 8 ß 15 ₰ (= 3-9-3) ⚠ (profit 18 ₰) | Lübeckisches Münzbuch |
 | c. 1365–1370 | Schilling 57 / 15 | 4,10 / 3,84 | 3-12-9 | Chronik and Lüb. UB III 529 |
 | 1366–1369 | Witten 15 → 14¼ lot (Münzbuch); silver 3 ℳ 9 ß – 3 ℳ 10 ß 10 ₰ | — | — | Münzbuch |
 | 1367 | Pfennig 8-lot | — | — | Münzbuch |
@@ -436,6 +436,44 @@ fine), between 1392 (penny 0,254 g) and 1403 (0,952 g). Hans' Skilling of c. 149
 (103½ / 9-lot, 1,271 g); the 13-Mark step is the 1504/1506 Markpfennig.
 
 ## §4. Discrepancies — resolved and remaining
+
+> ⚠ **Jesse's tables — two misreadings of ours corrected, and figures of his that do not follow from his own
+> formulae (2026-12-02; page images S. 209 and 212, the other tables as read for §2).** Everything marked [C]
+> is recomputed on 233,856 g; Jesse's printed values stay in §2 as printed.
+>
+> **Corrected here:** (a) **1255** — this file had 15¾ lot; Tab. I (S. 209) and the text (S. 62, «*wit bi satine*»)
+> have **15½**. (b) **1365** — this file had a fine mark of «3 ℳ 8 ß 1½ ₰»; Tab. VI (S. 212) prints
+> «3 M 8 ß 15 ₰» = **3-9-3** = 687 ₰, and the silver price in that row is a range, 3 ℳ 8 ß 6 ₰ – 3 ℳ 10 ß (text: 3 ℳ 8 ß).
+> 687 ₰ does not equal 174 × 4 = 696 ₰ = 3-10-0; the lower silver price plus the profit does
+> (3-8-6 + 18 ₰ = 3-10-0) [C]. That favours 174 per FINE mark, the coin weights (1,25–1,31 g rough, S. 79) speak
+> against it; unresolved. Would be settled by Grautoff's full text of the 1365 entry.
+>
+> | Line | Jesse prints | From his formula [C] | Reading |
+> |---|---|---|---|
+> | Pfennig 1255, 466 / 15½ | fine 0,474; fine mark 2-9-2 | 0,486; 2-8-1 | both printed values fit c. 15⅛ lot; cause unknown |
+> | Pfennig 1293, 480 / 15½ | rough 0,477 | 0,487 | probably a misprint |
+> | Pfennig 1398 / 1403 / 1406, 576 / 9 | fine mark 5-7-2 | 5-5-4 | cause unknown |
+> | Pfennig 1572, 654 / 2 L 15½ gr | 0,388 / 0,069 | 0,358 / 0,064 | weights wrong, fine mark 19 ℳ right |
+> | Sechsling 1424, 168 / 11¼ | 1,35–1,356 / 0,953; 7-7-0 | 1,392 / 0,979; 7-7-5,6 | cause unknown |
+> | Sechsling 1492, 190 / 8 | rough 1,123 | 1,231 | misprint (fine 0,615 right) |
+> | Sechsling «1560», 180 / 5¾ | 1,20 / 0,421 | 1,299 / 0,467 | the 1556 assay (text S. 142); fine mark right |
+> | Sechsling 1572, 187½ / 5 L 2½ gr | fine mark 18-12 | 18-3-11 | fine weight 0,399 right |
+> | Schilling 1560 Wismar, 120 / 6 L 1¼ q | fine 1,768; 19 M 4 ß (Tab. IV), 19 M 1 ₰ (Tab. VI) | 0,769; 19-0-2 | Tab. IV wrong, Tab. VI right |
+> | Doppelschilling 1541, 63 / 7 | 18 M 6 ß (Tab. IV), 18 M (S. 138) | 18-0-0 | text right |
+> | Doppelschilling (1567), 61½ / 7 | 15 M 12 ß | 17-9-2 | not from this formula |
+> | Doppelschilling 1572, 114 / 12 L 13½ gr | rough 2,95 | 2,051 | probably a misprint for 2,05 |
+> | ⅔ Mark 1501 | 17½ per fine mark | 17¼ | text S. 127 has 17¼ |
+> | (1501) ⅓ and ⅔ Mark, Tab. VI | 12-3 | 11-8 (Tab. V) | bracketed by Jesse |
+> | c. 1450, Tab. VI | fine mark 8 M 7 ₰, silver 8 M 13 ß | Schilling 100 / 10 gives 10-0-0 | below the silver price, impossible |
+>
+> **Tab. VII (gold coins in Lübeck ß, S. 214–219, images) — for use as a check on the silver:** the column
+> «Silberwert des rheinischen Guldens» is reckoned on formulae Jesse himself calls not carried out: Hohlpfennig
+> 1422 for 1418–1423, Schilling 1461 for 1458–1466, Schilling 1467 for 1467, Schilling 1515 for 1515. The drop
+> from 33,6 to 29,1 g in 1458 is that choice, not an event; on the Schilling 1450/51 the Gulden at 23 ß is 33,6 g
+> until 1467 and 29,2 g from the coin of 1468 [C]. He also took pence as decimals (1441: 20 ß 9 as 20,9; 1449:
+> 22 ß 7 as 22,7), and the silver figures of 1435, 1452, 1454–55 and 1473–78 do not match the rate of their row.
+> The Lübeck Gulden (65 / 23½ kt, S. 121) went from 8 ß in 1347 to 44 ß in 1542, at almost the same silver: c. 35,3 g
+> (on the Pfennig 1346, hypothesis 576 / 14½) and 35,7 g (Doppelschilling 1541) [C].
 
 > ⚠ **Luxdorph 1765, Table I «Lybsk Mynt» (s. 649) — a second series kept beside ours (2026-11-06).** Taken
 > «*fornemmelig af Notitia rei nummariæ hos Leibnitz*», it gives the fine mark as 1325 49 ß 9½, 1350 60 ß 9⅗
