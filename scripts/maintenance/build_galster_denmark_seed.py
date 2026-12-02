@@ -208,7 +208,8 @@ _GREVENS_FEJDE_WINDOW = (1534, 1536)
 # und 1422/23» (1422/23 = copper sterlings); Märcher 2018 (Denar til daler,
 # p. 368) has the hvide «kun i Næstved» and Næstved starting «ca. 1403», and
 # p. 380 the Næstved mint closing as Lund opened «omkring 1412-1413».
-# Window 1403-1413, as data/v2/attributions/danish_realm.yml.
+# Windows 1397-1403 (Galster 3, crozier) and 1403-1405 (Galster 2, cross),
+# curator 2026-11-28, as data/v2/attributions/danish_realm.yml.
 _NAESTVED_HVID_REASON = {
     "de": "Das Jahr widerspricht der Tätigkeit der Münzstätte.\nDie Münzseite bei [b]danskmoent.dk[/b] gibt [i]«ca. 1424»[/i], die Übersichten derselben Website [i]«ca. 1400»[/i], ebenso der Katalog [b]Bruun[/b].\n[b]Stefke 1995[/b]: die Münzstätte Næstved bestand nur [i]«1403-1412/13 und 1422/23»[/i]; 1422/23 wurden dort nur Kupfersterlinge geprägt.\n[b]Märcher 2018 (Denar til daler, Kap. 6, S. 368)[/b]: Hvide wurden [i]«kun i Næstved»[/i] (dt.: «nur in Næstved») geprägt; nach [b]S. 380[/b] wurde die Münzstätte Næstved geschlossen, als um 1412–1413 die Münzstätte Lund eröffnet wurde.",
     "en": "The year contradicts the period in which the mint worked.\nThe coin page at [b]danskmoent.dk[/b] gives [i]«ca. 1424»[/i], the overviews of the same website [i]«ca. 1400»[/i], as does the [b]Bruun[/b] catalogue.\n[b]Stefke 1995[/b]: the Næstved mint existed only [i]«1403-1412/13 und 1422/23»[/i] (transl.: «1403–1412/13 and 1422/23»); in 1422/23 only copper sterlings were struck there.\n[b]Märcher 2018 (Denar til daler, ch. 6, p. 368)[/b]: hvide were struck [i]«kun i Næstved»[/i] (transl.: «only in Næstved»); according to [b]p. 380[/b] the Næstved mint was closed when the Lund mint opened around 1412–1413.",

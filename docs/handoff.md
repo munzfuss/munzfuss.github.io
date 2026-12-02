@@ -24,8 +24,6 @@
 - **Numbers a source leaves open** («Galster 20/23», «5?»): `catalog_marks` kind `unverified` with `as_printed` /
   `options`, shown «(?)», never matched on; the other options go once one is attested, a single doubted number stays
   (`seed_merge.query_settled`). Only SHM writes them; KMM's «eller» lists could follow (changes existing coins).
-- Known stale test, not from this work: `test_galster_erik_pommgals` expects 1403-1413 for the Næstved hvid; the
-  builder has had 1403-1405 since `a51b95d`.
 - **Waits for the curator:** which of them to harvest. The scripts are ready for it (nine gaps closed
   2026-12-02); commands and field rules: that file, «From the candidates list to the seed».
 

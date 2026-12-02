@@ -86,16 +86,17 @@ class GalsterMetalGuess(unittest.TestCase):
 @unittest.skipUnless(GALSTER_CACHE.is_dir(), _NO_CACHE)
 class NaestvedHvidYear(unittest.TestCase):
     """Galster 2 / 3: the coin pages' «ca. 1424» is marked erroneous «(!)» and
-    the seed carries the Næstved window 1403-1413 (?) after Stefke 1995 and
-    Märcher 2018 (curator 2026-11-02, b6797c0; was suspect / 1396-1413)."""
+    the seed carries the curator's window (?): the crozier piece, Galster 3,
+    1397-1403, the cross piece, Galster 2, 1403-1405 (curator 2026-11-28,
+    a51b95d; 1403-1413 for both before)."""
 
     def test_window_and_mark(self):
         sys.path.insert(0, str(ROOT / "scripts" / "maintenance"))
         import build_galster_denmark_seed as bg
-        for page in ("epomg2", "epomg3"):
+        for page, years in (("epomg2", "1403-1405"), ("epomg3", "1397-1403")):
             d = json.loads((GALSTER_CACHE / f"{page}.json").read_text(encoding="utf-8"))
             e = bg.build_entry(d)
-            self.assertEqual((e["year_label"], e["year_verified"]), ("1403-1413", False))
+            self.assertEqual((e["year_label"], e["year_verified"]), (years, False))
             self.assertEqual((e["year_mark"]["kind"], e["year_mark"]["value"]),
                              ("erroneous", "1424"))
 
