@@ -1904,10 +1904,28 @@ weights of worn hoard coins (233,856 g): ≈ 181 / 688 / 192 / 260 / 197 [C] —
       so «13 ß» may be a misread 13 ₰ (hypothesis). Were 13 ß right, the fine mark would be 4-11-0 and the Witten c. 12½
       Lot [C] — a sharp lowering exactly around the charter. The Münzbuch itself (Archiv Lübeck) would settle it. Also ⚠
       S. 166: 45 008 mr = 7 526 400 Witten, but every other year there is × 175, which needs 43 008.
-    - **Reading (hypothesis):** before = Lübeck's older Witten, 15–14½ Lot (174: 1,34400 g; 1,26000–1,21800 g fine); allowed
+    - **Reading (hypothesis; ⚠ the «before» is revised in the addendum of 2026-12-03 below):** before = Lübeck's older Witten, 15–14½ Lot (174: 1,34400 g; 1,26000–1,21800 g fine); allowed
       = the current Lübeck one, 14¼ Lot (1,19700 g fine), not 13 Lot, first attested 1375. The charter binds to Lübeck's
       «slach», not to a number, so it covers later changes too; «muente unde penninghe» may mean the pennies as well
       (Lübeck Pfennig 8 Lot 1367).
+    - **Addendum 2026-12-03 (curator: a step 15–14½ → 14¼ is too small to be the charter's «vorkeret und vorwandelt»; the
+      Ribe Witten, 800 ‰ = 12,8 Lot, copies the Lüneburg one and may confirm the lower fineness).**
+      - *Agreed: the last step alone (14½ → 14¼ = −1,7 %) is no likely occasion.* The «Reading» above compares the wrong
+        pair. Against the coinage of «vorjaren» the change is large: fine mark 1350 = 3-9-11 = 695 ₰, 1372 = 4-2-4 = 796 ₰, i.e.
+        −12,7 % silver per ₰ [C]. Grautoff S. 126 (image): in 1364 or the next year «*mußte jedoch eine bedeutende Veränderung
+        im Münzfuße eintreten*»; mid-1365–1374 the fine mark stands at 4-1 to 4-5 (780–828 ₰), in 1364 at 3-12-5 (725 ₰; ⚠
+        Jesse S. 74 rejects the 1364 figure). At 174 Witten that range is 14,3–13,4 Lot [C]. Hypothesis: the charter means this
+        change of c. 1364/65–1370 as a whole.
+      - *The 13 ß that would give 12½ Lot is weaker than stated above.* The account itself for 1372 (Grautoff n. 118, image):
+        «*dat sulver gherekent uppe IIII mrc min II sc … dar wunnen wi ane IIII sol unde IIII denar*». 3 × 4 ß 4 ₰ = 13 ß exactly,
+        and 3 × 4 ß (Jesse's 1370 rate) = 12 ß, his figure for «1370–72»: his 12 / 13 ß may be sums of three items
+        (hypothesis; would be settled by the Münzbuch).
+      - *Ribe supports c. 13 Lot for the years of the Ribe coin, not a lowering by 1371.* 12,8 Lot is 1,5 % below 13 Lot
+        (Lübeck, dated 1375) and 2,4 % above 12½; 14¼ is 10 % off. But the coin is of 1373–80, after the charter; Lüneburg,
+        bound to Lübeck's «slach», could itself be at 13 Lot by then. Limits: one assay; the design was copied, the fineness
+        need not be (1,19 g against 1,33 g); real coins assay below the norm (Lüneburg 1381: norm 13½, Valvationsbuch 12⅓).
+      - *Consequence for Ribe (hypothesis):* if it followed the Lüneburg fineness, 13 Lot fits a start c. 1374/75 rather than 1373.
+      - Revised reading: «vorjaren» = the Lübeck coin before c. 1365; allowed 1371 = the current 14¼ Lot (?); 13 Lot by 1375.
     - *13 Apr 1371*, three months later: the council guarantees 2000 lodige mark «*in redem lodighem sulvere edder vor de
       lodighen mark dre mark Lubischer penninghe*» (`lueneburg-ub-2` S. 73 Nr. 694, image) = 576 ₰, the rate of the 1373
       recess; Lübeck's mint paid 744 ₰ for the mark of silver in 1372. So a reckoning value (Grautoff S. 128 warns of it), no
