@@ -2371,8 +2371,11 @@ keys exist for the 1365–1376 Witten, the 1373 / 1375 Viertelwitten fineness an
 
 **Buchenau 1925 - where it was looked for (2026-12-03).** Not in the corpus. archive.org has Band XVI (catalogued 1927,
 `bltterfrmnzfreun00unse_2`, 706 images; that it holds the year 1925 is a hypothesis, contents not seen), but PDF, text and
-search inside are restricted. SLUB Dresden's digital set ends with the volume starting 1909. HathiTrust: not checked, the
-catalogue asks for a human check. Would be settled by S. 287 itself (a scan from a library or HathiTrust).
+search inside are restricted. SLUB Dresden's digital set ends with the volume starting 1909. HathiTrust holds the year:
+`nyp.33433002974727`, Jahrg. 59-61 (1924-1926), New York Public Library, 704 scans, rights «Public Domain in the United
+States, Google-digitized», shown here as search only. Its word search confirms Jesse's page: «Dreilinge» + «Sechslinge»,
+«Sechslinge» + «1388» and «Dreilinge» + «Lübeck» each give one page, S. 287 (scan 361). The text itself was NOT read, so
+the document behind the norm stays unidentified. Would be settled by scan 361 and its neighbours.
 
 - The contract of 29 Mar 1388 with the mintmaster Peter Huk (Lüb. UB IV S. 543, cited by J n. 340 and 610) sets no parameters: he holds
   the mint «*in deme werde, also em de raed het*». It is not the source of the 12 lot.
