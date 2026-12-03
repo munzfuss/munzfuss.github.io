@@ -89,7 +89,7 @@ Blafferte, Dreilinge, Wittenpfennige, Sechslinge og Schillinge*».
   lodiges suluers» (12½ lot) + 3½ lot copper, «van der wegenen mark veir mark» (192); Hohlpfennig 9-lot, 3 ℳ per mark;
   Scherf («hellinge») 8-lot, 3 ℳ; Rostock / Stralsund Hohlpfennig 9-lot, 4½ ℳ 9 ₰ sund.; silver «vif mark myn enen
   Schilling», mintmaster 27 ₰; ten years from Mittfasten. ⚠ the same sentence prints «negen penninge fyner zaye» before
-  «dat is drutteindehalf loet» — quoted, not resolved. The editor's note to 1406 (Bd. 5 S. 230): «*1403 hatte man vereinbart, dass die Witten 12½ löthig gemünzt und von
+  «dat is drutteindehalf loet»: 12 lot fine = 12½ lot of «lodich» silver (.960), reading after Dittmer 1860 S. 29 n. 19, see `luebischer_muenzfuss.md` «Dittmer 1860». The editor's note to 1406 (Bd. 5 S. 230): «*1403 hatte man vereinbart, dass die Witten 12½ löthig gemünzt und von
   der gewogenen Mark von 16 Loth 4 ℳ (= 192 Witten) geschrotet werden*» — fine mark 5 3/25 ℳ.
 - **Münzrecess, 31 Mar 1406** (Lübeck, Hamburg, Lüneburg, Wismar, Hannover; HR I Bd. 5 Nr. 310, S. 230–231;
   after Grautoff 3 S. 192 = Lüb. UB 5 Nr. 141): «*to slande enen

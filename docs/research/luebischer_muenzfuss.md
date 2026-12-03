@@ -2392,11 +2392,21 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
   reading, not a second witness.
 - **Contract with Rolff Ghude for the silver coin, 1365, S. 42:** wage 1 ß for whole Schilling pieces, 1½ ß for 4- and 2-Pfennig pieces «*für jede
   ausgemünzte löthige Mark Silber*»; the city bears the loss in the fire. No count, no fineness. (The contract in print, S. 75, 7 Jun 1365, is the gold one.)
-- **Lübeck-sign silver, S. 29 and n. 19:** 12½ Lot of «*Silber Lübschen Zeichens*» = 12 Lot fine (after Dreyer, *Einleitung*, S. 593; Dreyer not read,
-  date of the rule not given), i.e. .960 = 15,36 Lot [C]. Price in 1365: 3 ℳ 8½ ß.
+- **Lübeck-sign silver, S. 29 and n. 19:** 12½ Lot of «*Silber Lübschen Zeichens*» = 12 Lot fine (after Dreyer, *Einleitung*, S. 593; his
+  source found, see the next point), i.e. .960 = 15,36 Lot [C]. Price in 1365: 3 ℳ 8½ ß.
   ⚠ **Hypothesis for 1379:** the recess's 16 Lot «*Lubesches tekens*» + 3 Lot copper would then give 16 × 0,96 / 19 = .80842 = 12,93 Lot,
   1,07417 g fine, against 13 9/19 Lot, .84211, 1,11893 g with Grote and Jesse (silver taken as 16-lot). The assay of a Hamburg Witten, 798 ‰ (J S. 88,
-  n. 328), is nearer the first; one piece, and Jesse knew it and kept Grote. Settled by: the date and text of the rule in Dreyer.
+  n. 328), is nearer the first; one piece, and Jesse knew it and kept Grote. Dated and weighed in the next point.
+- **The rule is from the recess of 6 Feb 1403** (found 2026-12-03). Dreyer 1769 S. 593-594 (archive.org `10509315bsb`, OCR read) prints that recess;
+  we hold it in Lüb. UB 5 Nr. 66, S. 65 (image): the weighed mark of Witten «*schal holden negen penninge fyner zaye, dat is drutteindehalf loet
+  fynes lodiges suluers, dar schalmen in spisen veirdehalf loet coppers*». 9 of 12 ₰ fine = 12 Lot; 12½ + 3½ = 16 Lot charge [C]. So 12½ Lot of
+  «lodich» silver held 12 Lot fine. Dittmer's carrying it to the «Lübeck sign» and to 1365 is his own step; the recess says neither.
+  - *For 1379:* same towns, 24 years earlier, other words («*Lubesches tekens*»). That the two silvers are one is a hypothesis.
+  - *Against a general rule:* the hollow pennies and Scherfe of the same recess are given as 9 + 7 and 8 + 8 Lot «*na der zaye*», i.e. there the silver charged is counted as fine.
+  - *Assays do not decide [C]:* Lüneburg table 12½ Lot for the 1379 Witten = 0,928 of 13 9/19, 0,967 of 12,93; the same table has 11⅓ for the Witten of
+    1403 and 1410 = 0,944 of 12 Lot (J S. 164 himself takes 12 there). The usual shortfall lies between the two readings.
+  - *Result:* 13 9/19 Lot (Grote, Jesse) stays the main reading for 1379 and 1381; 12,93 Lot / 1,07417 g the alternative. A text between 1379 and 1403
+    that gives «Lubesches teken» in fine Lot would settle it. The 1392 Dreiling (12 Lot + 4 copper) has the same question: 11,52 Lot if its silver was .960.
 - **Weight, S. 27-30:** gold was weighed by the «Ludwigs-Mark» (he: 620 Dutch As per ounce; Cologne 608). For silver the books name no weight; he thinks
   the same one likelier. Jesse (S. 51, 64) has the passage and rejects it: the Ludwigsmark «*lediglich für Gold*», Cologne and Lübeck mark
   identical for silver, 233,8 g. With Dittmer's weight 620 / 608 × 233,856 = 238,472 g the 174 would weigh 1,37053 g [C]. We keep 233,856 g.
