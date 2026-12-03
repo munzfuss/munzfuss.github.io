@@ -2449,6 +2449,30 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
     16 × 15 / 19 = 12,63 Lot, .78947, 1,04899 g fine [C]. It lies between 12,93 (.960) and 12 (14¼); the assay of 798 ‰ is nearest to it. The texts are
     60 to 113 years younger than the recess and none speaks of mint bars with the Lübeck sign, so this does not replace 13 9/19 as the main reading.
   - So 13 9/19 Lot is the figure if the silver was pure, i.e. an upper limit [C]; 12,93 and 12 Lot are the alternatives.
+- **Norm as counted then, and the silver behind it (curator's proposal, 2026-12-03).** The card draft gives the fineness in the acts' own count: silver charged
+  counts as 16 Lot («pure» / «lodich»), even if it was in fact about 15. This is how the draft was computed already; no figure changes.
+  - *Jesse makes the same split* (n. 328, OCR): «*Der „virtuelle“ Feingehalt der Witten ist 842,1, der heutige Befund 798 Tausendteile*»; S. 80 (image): «*Differenz
+    zwischen dem ideellen und wirklichen (heute erkennbaren) Feingehalt*».
+  - *1384 trial* (HR I 2 Nr. 288, S. 341, image): the towns' coin is measured against one «*marca puri*», yet § 7 ranks their silver: «*De Wismerschen hadden dat beste
+    sulver*», then Hamburg, Rostock, Lübeck, Stralsund. So silver counted alike was not equally good.
+  - *Silver implied by assays* = found / norm × 16 [C] (Jesse S. 88, 92, images):
+
+    | Coin, norm | Found | Silver, Lot |
+    |---|---|---|
+    | Witten 1379, 13 9/19 | Hamburg piece, modern, 798 ‰ | 15,16 |
+    | | Lüneburg Valvationstabelle 12½ | 14,84 |
+    | | Valvationsbuch 1445, 12⅓ | 14,65 |
+    | Sechsling 1392, 12 | Lüneburg piece, Elmenhorst hoard, modern, 728 ‰ | 15,53 |
+    | Dreiling 1392, 12 | Lüneburg trial c. 1403, Lübeck pieces, 12 | 16,00 |
+    | | Valvationstabelle 11⅓ | 15,11 |
+    | | Valvationsbuch 1445, 11 | 14,67 |
+
+    Mean 15,14; the two modern assays 15,16 and 15,53. Best fit c. 15-15½ Lot: the 15 Lot of 1441 and the 15,36 of 1403 both fit, and cannot be told apart.
+    14¼ (Grautoff) lies under every value. Limits: two modern assays only; mint tolerance, surface enrichment and losses in old fire assays shift single values; the trial c. 1403 may count its silver in the norm's way.
+    The oldest Witten (858 ‰; 12⅓ Lot) cannot be tied to one norm between 1365 and 1376 (Jesse S. 80) and are left out.
+  - *Norm against probable content [C]* (fine g at 16 / 15,36 / 15 Lot silver): Witten 1366 1,26-1,239 / 1,2096-1,18944 / 1,18125-1,16156; 1367 1,218 / 1,16928 / 1,14187;
+    1367-69 1,197 / 1,14912 / 1,12219; 1375-76 1,07959 / 1,03641 / 1,01212; 1379, 1381 1,11893 / 1,07417 / 1,049. Viertelwitten 1375 0,26309 / 0,25256 / 0,24665;
+    1379, 1381 0,25493 / 0,24473 / 0,239. Dreiling 1392 0,76257 / 0,73207 / 0,71491. Carrying it to 1366-1376 and to the small coin is a hypothesis.
 - **Weight, S. 27-30:** gold was weighed by the «Ludwigs-Mark» (he: 620 Dutch As per ounce; Cologne 608). For silver the books name no weight; he thinks
   the same one likelier. Jesse (S. 51, 64) has the passage and rejects it: the Ludwigsmark «*lediglich für Gold*», Cologne and Lübeck mark
   identical for silver, 233,8 g. With Dittmer's weight 620 / 608 × 233,856 = 238,472 g the 174 would weigh 1,37053 g [C]. We keep 233,856 g.
