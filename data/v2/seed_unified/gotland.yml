@@ -3,7 +3,7 @@
 # from data/v2/seed/<source>/gotland.yml across all sources.
 #
 # Input: 41 per-source seed entries.
-# Output: 23 unified entries (one per physical coin).
+# Output: 20 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
 # it absorbed via the §5.2 match hierarchy. `weight_rough_g[]`,
@@ -195,6 +195,7 @@ coins:
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
+    diameter_mm_verified: true
     mint_verified: true
     verified: false
     year_verified: false
@@ -282,6 +283,8 @@ coins:
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 109
       - value: 0.68
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 110
+      - value: 0.68
+        source: shm
       - value: 0.69
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 106
       - value: 0.7
@@ -317,6 +320,8 @@ coins:
         source: danskmoent.dk gotlg139.htm
         url: https://www.danskmoent.dk/gif/gotc1_g139.gif
     diameter_mm:
+      - value: 16.0
+        source: shm
       - value: 16.5
         source: danskmoent.dk gotlg139.htm
     uncertainty:
@@ -467,6 +472,10 @@ coins:
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247c7/1759930030292/Metallanalyser%20av%20mynt%202017:3_APPENDIXMetallanalyser%20av%20mynt_2017_3_APPENDIX.pdf
         ref: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 106, Appendix (XRF)
+      - type: museum
+        url: https://samlingar.shm.se/object/CE2606C7-8001-46CE-AE4A-094D569D0B30
+        ref: SHM 302218_KMK
+        image: true
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -489,6 +498,7 @@ coins:
       - metallanalyser-2017-3-ll4b-gotland
       - metallanalyser-2017-3-ll4c-gotland
       - metallanalyser-2017-3-ll4d-gotland
+      - shm-302218-kmk
   - id: c-11338096
     class_id: c-11338096
     label: unified-dk-galster-hg-140
@@ -654,6 +664,7 @@ coins:
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
+    diameter_mm_verified: true
     mint_verified: true
     verified: false
     year_verified: false
@@ -707,6 +718,8 @@ coins:
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 129
       - value: 0.7
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 130
+      - value: 0.79
+        source: shm
     weight_range_g:
       - min: 0.65
         max: 0.8
@@ -716,6 +729,8 @@ coins:
     diameter_mm:
       - value: 15.0
         source: danskmoent.dk gotlg142.htm
+      - value: 15.0
+        source: shm
     uncertainty:
       year:
         - kind: hedged
@@ -800,6 +815,10 @@ coins:
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247c7/1759930030292/Metallanalyser%20av%20mynt%202017:3_APPENDIXMetallanalyser%20av%20mynt_2017_3_APPENDIX.pdf
         ref: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 131, Appendix (XRF)
+      - type: museum
+        url: https://samlingar.shm.se/object/110CA117-0428-4203-81C2-A8F4273B13F9
+        ref: SHM 302225_KMK
+        image: true
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -815,6 +834,7 @@ coins:
       - metallanalyser-2017-3-g142-gotland
       - metallanalyser-2017-3-ll7-gotland
       - metallanalyser-2017-3-ll7a-gotland
+      - shm-302225-kmk
     year_note:
       de: "Das Jahr nach [b]Hauberg 1891, S. 66[/b]: [i]«c. 1510»[/i]. Ebenda, [b]S. 47–48[/b], wird der Typ der Zeit König Hans' zugewiesen: [i]«Formentlig i Begyndelsen af det 16de Aarhundrede, under
         Kong Hans, gjenoptoges atter den gamle Typ med Lilien og Lammet»[/i] (dt.: «Vermutlich zu Beginn des 16. Jahrhunderts, unter König Hans, wurde der alte Typ mit der Lilie und dem Lamm wieder aufgenommen»);
@@ -858,6 +878,7 @@ coins:
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
+    diameter_mm_verified: true
     mint_verified: true
     verified: false
     year_verified: false
@@ -869,6 +890,8 @@ coins:
     weight_rough_g:
       - value: 0.54
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 153
+      - value: 0.75
+        source: shm
       - value: 0.76
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 154
     weight_range_g:
@@ -880,6 +903,8 @@ coins:
     diameter_mm:
       - value: 16.0
         source: danskmoent.dk gotlg146.htm
+      - value: 17.0
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -905,6 +930,10 @@ coins:
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247c7/1759930030292/Metallanalyser%20av%20mynt%202017:3_APPENDIXMetallanalyser%20av%20mynt_2017_3_APPENDIX.pdf
         ref: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 154, Appendix (XRF); Lagerqvist 5a
+      - type: museum
+        url: https://samlingar.shm.se/object/708AFABF-3E8A-4CAA-8EEA-CACFD8C7305B
+        ref: SHM 302219_KMK
+        image: true
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -918,6 +947,7 @@ coins:
     composed_of:
       - dk-galster-hg-146
       - metallanalyser-2017-3-g146-gotland
+      - shm-302219-kmk
   - id: c-6d7206e9
     class_id: c-6d7206e9
     label: unified-dk-galster-hg-147
@@ -1082,107 +1112,6 @@ coins:
     composed_of:
       - dk-bruun-4503
       - dk-hede-f2h35
-  - id: c-503e5afc
-    class_id: c-503e5afc
-    label: unified-shm-302218-kmk
-    fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    year_first: 1455
-    year_last: 1480
-    year_ranges:
-      -   - 1455
-          - 1480
-    year_label: 1455-1480
-    mint: Visby
-    metal: silver
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.68
-        source: shm
-    diameter_mm:
-      - value: 16.0
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/CE2606C7-8001-46CE-AE4A-094D569D0B30
-        ref: SHM 302218_KMK
-        image: true
-    issuing_entity: gotland
-    composed_of:
-      - shm-302218-kmk
-  - id: c-ed017608
-    class_id: c-ed017608
-    label: unified-shm-302219-kmk
-    fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    year_first: 1520
-    year_last: 1530
-    year_ranges:
-      -   - 1520
-          - 1530
-    year_label: 1520-1530
-    mint: Visby
-    metal_verified: false
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.75
-        source: shm
-    diameter_mm:
-      - value: 17.0
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/708AFABF-3E8A-4CAA-8EEA-CACFD8C7305B
-        ref: SHM 302219_KMK
-        image: true
-    issuing_entity: gotland
-    composed_of:
-      - shm-302219-kmk
-  - id: c-2d5b9db3
-    class_id: c-2d5b9db3
-    label: unified-shm-302225-kmk
-    fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    year_first: 1500
-    year_last: 1520
-    year_ranges:
-      -   - 1500
-          - 1520
-    year_label: 1500-1520
-    mint: Visby
-    metal: copper
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.79
-        source: shm
-    diameter_mm:
-      - value: 15.0
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/110CA117-0428-4203-81C2-A8F4273B13F9
-        ref: SHM 302225_KMK
-        image: true
-    issuing_entity: gotland
-    composed_of:
-      - shm-302225-kmk
   - id: c-5f97a4e8
     class_id: c-5f97a4e8
     label: unified-shm-302276-kmk

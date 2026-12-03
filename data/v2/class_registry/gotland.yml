@@ -3,7 +3,7 @@
 # One record per cross-source class: an opaque immutable id, the class's
 # specimens (seed ids incl. those folded by §9a thinning), its lineage
 # (merged_into / split_into) and the mutable `label` (the unified id).
-# 23 active, 29 retired.
+# 20 active, 32 retired.
 
 id: gotland
 classes:
@@ -28,12 +28,6 @@ classes:
     label: unified-shm-302282-kmk
     members:
       - shm-302282-kmk
-  - id: c-2d5b9db3
-    status: active
-    created: '2026-12-03'
-    label: unified-shm-302225-kmk
-    members:
-      - shm-302225-kmk
   - id: c-315b7b2a
     status: active
     created: '2026-12-03'
@@ -48,6 +42,7 @@ classes:
     members:
       - dk-galster-hg-146
       - metallanalyser-2017-3-g146-gotland
+      - shm-302219-kmk
   - id: c-35c7fb0a
     status: active
     created: '2026-12-03'
@@ -74,12 +69,6 @@ classes:
     members:
       - dk-bruun-4503
       - dk-hede-f2h35
-  - id: c-503e5afc
-    status: active
-    created: '2026-12-03'
-    label: unified-shm-302218-kmk
-    members:
-      - shm-302218-kmk
   - id: c-5f97a4e8
     status: active
     created: '2026-12-03'
@@ -140,18 +129,13 @@ classes:
       - metallanalyser-2017-3-g142-gotland
       - metallanalyser-2017-3-ll7-gotland
       - metallanalyser-2017-3-ll7a-gotland
+      - shm-302225-kmk
   - id: c-eca6e37c
     status: active
     created: '2026-12-03'
     label: unified-shm-3281964
     members:
       - shm-3281964
-  - id: c-ed017608
-    status: active
-    created: '2026-12-03'
-    label: unified-shm-302219-kmk
-    members:
-      - shm-302219-kmk
   - id: c-f729eba8
     status: active
     created: '2026-10-22'
@@ -169,6 +153,7 @@ classes:
       - metallanalyser-2017-3-ll4b-gotland
       - metallanalyser-2017-3-ll4c-gotland
       - metallanalyser-2017-3-ll4d-gotland
+      - shm-302218-kmk
   - id: c-01ea19f8
     status: retired
     created: '2026-10-22'
@@ -193,6 +178,14 @@ classes:
     retired: '2026-11-05'
     members:
       - kmk-150102
+  - id: c-2d5b9db3
+    status: retired
+    created: '2026-12-03'
+    label: unified-shm-302225-kmk
+    merged_into: c-e673d91b
+    retired: '2026-12-03'
+    members:
+      - shm-302225-kmk
   - id: c-30c8ff86
     status: retired
     created: '2026-10-22'
@@ -225,6 +218,14 @@ classes:
     retired: '2026-11-05'
     members:
       - kmk-150105
+  - id: c-503e5afc
+    status: retired
+    created: '2026-12-03'
+    label: unified-shm-302218-kmk
+    merged_into: c-f729eba8
+    retired: '2026-12-03'
+    members:
+      - shm-302218-kmk
   - id: c-52e5b83f
     status: retired
     created: '2026-10-22'
@@ -380,6 +381,14 @@ classes:
     retired: '2026-11-05'
     members:
       - kmk-150099
+  - id: c-ed017608
+    status: retired
+    created: '2026-12-03'
+    label: unified-shm-302219-kmk
+    merged_into: c-335589dd
+    retired: '2026-12-03'
+    members:
+      - shm-302219-kmk
   - id: c-f30d9f68
     status: retired
     created: '2026-10-22'

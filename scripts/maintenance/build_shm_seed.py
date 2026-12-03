@@ -84,8 +84,9 @@ _OTHERS = {"ll": "Lagerqvist"}          # «LL 7b», Lagerqvist 1970
 
 # Records whose metal cannot stand beside the type they cite. SHM 3259348 has
 # «Koppar» on a «Galster 5», the silver penny; its 148 other records of the type
-# have «Silver» → no metal, the type's own stands. (A «kopparsterling» of «Silver», 3 records, is caught by name.)
-_DOUBTED_METAL = {"3259348"}
+# have «Silver» → no metal, the type's own stands. SHM 302225 has «Koppar» on the
+# hvid Galster 142, whose assayed specimens (Lindblad 2017) are billon → the same. (A «kopparsterling» of «Silver», 3 records, is caught by name.)
+_DOUBTED_METAL = {"3259348", "302225_KMK"}
 
 # Weights no hvid can have (368, 85 and 7 g; the museum's other hvide weigh
 # 0.07–1.8 g): kept as printed, marked «(!)» and out of all arithmetic.

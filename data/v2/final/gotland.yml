@@ -246,6 +246,7 @@ coins:
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
+    diameter_mm_verified: true
     mint_verified: true
     verified: false
     fineness:
@@ -332,6 +333,8 @@ coins:
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 109
       - value: 0.68
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 110
+      - value: 0.68
+        source: shm
       - value: 0.69
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 106
       - value: 0.7
@@ -367,6 +370,8 @@ coins:
         source: danskmoent.dk gotlg139.htm
         url: https://www.danskmoent.dk/gif/gotc1_g139.gif
     diameter_mm:
+      - value: 16.0
+        source: shm
       - value: 16.5
         source: danskmoent.dk gotlg139.htm
     sources:
@@ -457,6 +462,10 @@ coins:
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247c7/1759930030292/Metallanalyser%20av%20mynt%202017:3_APPENDIXMetallanalyser%20av%20mynt_2017_3_APPENDIX.pdf
         ref: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 106, Appendix (XRF)
+      - type: museum
+        url: https://samlingar.shm.se/object/CE2606C7-8001-46CE-AE4A-094D569D0B30
+        ref: SHM 302218_KMK
+        image: true
     note:
       de: 'Bei danskmoent.dk als «Gote» geführt. Unter Christian I. wurde auf Gotland die dänische Müntzrechnung eingeführt: «Der blev samtidig indført dansk møntregning, således at goten blev til en hvid
         (4-penning)» («Zugleich wurde die dänische Müntzrechnung eingeführt, so daß die Gote zu einem Hvid (4-Penning) wurde»)<sup>[ref:horsnaes-moesgaard-maercher-2018-s398-gote-hvid]</sup>.'
@@ -709,6 +718,7 @@ coins:
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
+    diameter_mm_verified: true
     mint_verified: true
     verified: false
     fineness:
@@ -761,6 +771,8 @@ coins:
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 129
       - value: 0.7
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 130
+      - value: 0.79
+        source: shm
     weight_range_g:
       - min: 0.65
         max: 0.8
@@ -770,6 +782,8 @@ coins:
     diameter_mm:
       - value: 15.0
         source: danskmoent.dk gotlg142.htm
+      - value: 15.0
+        source: shm
     sources:
       - type: literature
         url: https://www.danskmoent.dk/gotlg142.htm
@@ -813,6 +827,10 @@ coins:
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247c7/1759930030292/Metallanalyser%20av%20mynt%202017:3_APPENDIXMetallanalyser%20av%20mynt_2017_3_APPENDIX.pdf
         ref: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 131, Appendix (XRF)
+      - type: museum
+        url: https://samlingar.shm.se/object/110CA117-0428-4203-81C2-A8F4273B13F9
+        ref: SHM 302225_KMK
+        image: true
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -867,6 +885,7 @@ coins:
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
+    diameter_mm_verified: true
     mint_verified: true
     verified: false
     fineness:
@@ -877,6 +896,8 @@ coins:
     weight_rough_g:
       - value: 0.54
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 153
+      - value: 0.75
+        source: shm
       - value: 0.76
         source: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 154
     weight_range_g:
@@ -888,6 +909,8 @@ coins:
     diameter_mm:
       - value: 16.0
         source: danskmoent.dk gotlg146.htm
+      - value: 17.0
+        source: shm
     sources:
       - type: literature
         url: https://www.danskmoent.dk/gotlg146.htm
@@ -898,6 +921,10 @@ coins:
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247c7/1759930030292/Metallanalyser%20av%20mynt%202017:3_APPENDIXMetallanalyser%20av%20mynt_2017_3_APPENDIX.pdf
         ref: Lindblad 2017 (Metallanalyser av mynt 2017:3), Nr 154, Appendix (XRF); Lagerqvist 5a
+      - type: museum
+        url: https://samlingar.shm.se/object/708AFABF-3E8A-4CAA-8EEA-CACFD8C7305B
+        ref: SHM 302219_KMK
+        image: true
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -1101,292 +1128,4 @@ coins:
     composed_of:
       - c-3b90e62c
     label: unified-dk-hede-f2h35
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: gotland
-    id: c-503e5afc
-    year_first: 1455
-    year_last: 1480
-    year_ranges:
-      -   - 1455
-          - 1480
-    year_label: 1455-1480
-    mint: Visby
-    metal: silver
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.68
-        source: shm
-    diameter_mm:
-      - value: 16.0
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/CE2606C7-8001-46CE-AE4A-094D569D0B30
-        ref: SHM 302218_KMK
-        image: true
-    composed_of:
-      - c-503e5afc
-    label: unified-shm-302218-kmk
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: gotland
-    id: c-ed017608
-    year_first: 1520
-    year_last: 1530
-    year_ranges:
-      -   - 1520
-          - 1530
-    year_label: 1520-1530
-    mint: Visby
-    metal_verified: false
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.75
-        source: shm
-    diameter_mm:
-      - value: 17.0
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/708AFABF-3E8A-4CAA-8EEA-CACFD8C7305B
-        ref: SHM 302219_KMK
-        image: true
-    composed_of:
-      - c-ed017608
-    label: unified-shm-302219-kmk
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: gotland
-    id: c-2d5b9db3
-    year_first: 1500
-    year_last: 1520
-    year_ranges:
-      -   - 1500
-          - 1520
-    year_label: 1500-1520
-    mint: Visby
-    metal: copper
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.79
-        source: shm
-    diameter_mm:
-      - value: 15.0
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/110CA117-0428-4203-81C2-A8F4273B13F9
-        ref: SHM 302225_KMK
-        image: true
-    composed_of:
-      - c-2d5b9db3
-    label: unified-shm-302225-kmk
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    ruler: Hans
-    issuing_entity: gotland
-    id: c-399d0ec1
-    mint: Visby
-    metal: silver
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.62
-        source: shm
-    diameter_mm:
-      - value: 16.0
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/BAC3AE9A-E021-4687-8AB7-D770531969C7
-        ref: SHM 302281_KMK
-        image: true
-    composed_of:
-      - c-399d0ec1
-    label: unified-shm-302281-kmk
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: gotland
-    id: c-eca6e37c
-    year_first: 1455
-    year_last: 1480
-    year_ranges:
-      -   - 1455
-          - 1480
-    year_label: 1455-1480
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: hedged
-          how: circa
-          source: shm
-          as_printed: 1455 (cirka) – 1480 (cirka)
-          value: 1455-1480
-          seed: shm-3281964
-    mint: Visby
-    catalog:
-      others:
-        - Lagerqvist# 4a
-    metal: silver
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: false
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.54
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/21270129-de7a-49ab-be81-0008c47c3a56
-        ref: SHM 3281964 (acc. 26330, sub-no. 230)
-        image: true
-    composed_of:
-      - c-eca6e37c
-    label: unified-shm-3281964
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: gotland
-    id: c-d27fb9a7
-    year_first: 1500
-    year_last: 1520
-    year_ranges:
-      -   - 1500
-          - 1520
-    year_label: 1500-1520
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: hedged
-          how: circa
-          source: shm
-          as_printed: 1500 (cirka) – 1520 (cirka)
-          value: 1500-1520
-          seed: shm-3338267
-    mint: Visby
-    catalog:
-      others:
-        - Lagerqvist# 7b
-    metal: silver
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: false
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.37
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/3AA5506F-0FC4-44A9-A75C-DC58DBAE4CDF
-        ref: SHM 3338267 (acc. 18393, sub-no. 1649)
-        image: true
-    composed_of:
-      - c-d27fb9a7
-    label: unified-shm-3338267
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    ruler: Hans
-    issuing_entity: gotland
-    id: c-35c7fb0a
-    year_first: 1480
-    year_last: 1489
-    year_ranges:
-      -   - 1480
-          - 1489
-    year_label: 1480-1489
-    mint: Visby
-    metal: silver
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: false
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.72
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/fba49c04-2c4a-4fcf-8b0b-62458a44cc6f
-        ref: SHM 3441048 (acc. 17948, sub-no. 469)
-        image: true
-    composed_of:
-      - c-35c7fb0a
-    label: unified-shm-3441048
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: shm
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: gotland
-    id: c-b0cee47c
-    year_first: 1450
-    year_last: 1520
-    year_ranges:
-      -   - 1450
-          - 1520
-    year_label: 1450-1520
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: hedged
-          how: circa
-          source: shm
-          as_printed: 1450 (Cirka) – 1520 (Cirka)
-          value: 1450-1520
-          seed: shm-3479819
-    mint: Visby
-    metal: silver
-    metal_verified: true
-    weight_rough_verified: true
-    diameter_mm_verified: false
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 0.73
-        source: shm
-    sources:
-      - type: museum
-        url: https://samlingar.shm.se/object/ec8d6c6e-da7b-4899-9164-496b5434ffac
-        ref: SHM 3479819 (acc. 22930, sub-no. 95)
-        image: true
-    composed_of:
-      - c-b0cee47c
-    label: unified-shm-3479819
     origin: promoted

@@ -226,15 +226,21 @@ The museum attests the piece, its weight, its number and its find. Everything el
 | Hede 23 (13 records) joins the type; Flensburg and «1534 – 1559» suspect «(*)», as on the KMM records of the type (curator 2026-12-03) | builder `_SUSPECT_MINTS`, `_OLD_DATINGS` |
 | Galster 4 of 1.43 g (3415368): suspect «(*)» (curator 2026-12-03) | builder `_SUSPECT_WEIGHTS` |
 | a record with neither image nor catalogue number: `undocumented_stub` in `data/v2/exclusions/`, a weight does not save it (curator 2026-12-03; 18 records) | `coin-exclusion` skill |
-| a doubtful piece, poorly preserved, of a type other specimens document: `undocumented_stub`, see «Quality first» below (curator 2026-12-03; 91 records) | `coin-exclusion` skill |
+| a doubtful piece, poorly preserved, of a type other specimens document: `undocumented_stub`, see «Quality first» below (curator 2026-12-03; 201 records) | `coin-exclusion` skill |
 | hvid above 5 g (3420546: 368 g, 3335685: 85 g, 3421290: 7 g): erroneous «(!)» | builder `_wrong_weight` |
-| «Silver» on a kopparsterling: unverified; «Koppar» on the Galster 5 SHM 3259348: no metal | builder |
+| «Silver» on a kopparsterling: unverified; «Koppar» on SHM 3259348 (Galster 5) and 302225 (Galster 142, assayed pieces are billon): no metal, `_DOUBTED_METAL` | builder |
 
 Result for the 2 923:
 
-- 2 539 in 39 coins of Lybsk Møntfod; 13 in the blaffert Hede 23 (`seed_unsorted`); 109 excluded as stubs;
-- 262 stay on their own in `seed_unsorted`: 260 without a number, 2 with an open number (3408418 «30/33», 3229801
-  «155, 157-160»: thinly documented types, legends partly legible);
+- 2 671 in Lybsk Møntfod; 1 in Galster 27 (rhinsk gylden); 13 in the blaffert Hede 23 and 6 in other `seed_unsorted`
+  types (Hede 11, Galster 139, 142, 146, 164); 219 excluded as stubs;
+- 7 stay on their own in `seed_unsorted`: 302366, 3442171, 3444401, 3222383, 3419597 without a number, 3408418 «30/33»
+  and 3229801 «155, 157-160» with an open one (thinly documented types, legends partly legible);
+- 6 worn pieces sit in `_unclassified` and are not rendered;
+- the 260 without a number were read on their photos (2026-12-03): 139 merged, 116 sorted out (110 exclusions, the 6 of
+  `_unclassified`), 5 stay. Wrong museum fields are marked «(!)» on the seed: «Aalborg» on 3441016 / 3441017 (legend
+  MON MAL MOI ENS, Galster 31); issuer, denomination and dating of 3488351, a skilling 1554 for Gotland (Hede 11,
+  struck in København, its first weight), which the museum calls a witten of Christian I;
 - the 93 with an open number were read on their photos (2026-12-03): 4 joined Galster 20, 2 the copper sterling 7/10/14/15,
   85 were excluded, 2 stay;
 - the 16 whose number contradicted the issuer were read on their photos by curator decision (2026-12-03): 9 joined
