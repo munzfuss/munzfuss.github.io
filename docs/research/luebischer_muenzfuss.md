@@ -1952,6 +1952,51 @@ weights of worn hoard coins (233,856 g): ≈ 181 / 688 / 192 / 260 / 197 [C] —
 - **Reuter 1891 S. XCVIII–XCIX** (`reuter-1891-kieler-rentebuch`): Kiel coin in the Rentebuch 1362–1382; in 1376 a loan
   of 60 ℳ is to be repaid in Lübeck pennies while its rent «*potest exsolvere in moneta Kylonensi*».
 
+**Holstein, Lübeck or a standard of its own? — re-examined 2026-12-03 (curator question, ANALYSIS; card not changed).**
+The 2026-11-04 conclusion holds and is now better founded; it is stated per town, with the degree of certainty.
+
+*Three senses of «Holstein standard», kept apart:* (a) money of the Holstein mints, «Holsten ghelt» — attested; (b) a lower
+norm inside the Lübeck system — attested once, for Kiel, 1379; (c) a separate Fuß with its own base — not attested.
+
+New evidence (page images read, except where noted):
+- **Holstein's own norm was the Hamburg–Lübeck one.** Lease of the counts' mint to Hamburg, 5 Apr 1293 (HUB I 868, in
+  `hatz-1952-holstein` S. 99): 2 talenta (480 ₰) weigh the mark, fine but for half a Lot, «*nobiscum et per totam terram
+  holsatie*»; «*nulli denarii in terra holsatie soluent quin habeant in pondere et puritate similitudinem horum denariorum*».
+  480 / 15½ is the Lübeck Pfennig of 1293. Hatz S. 97 (OCR): the Lübeck and Hamburg pennies did not differ in value. Limits: the
+  Kiel line of counts was no party (S. 100, OCR), Flensborg lies in Schleswig, and it is c. 60 years before the Witten.
+- **Kiel was meant to follow Lübeck.** Reuter 1891 S. LXII: «*Die Kieler Münze sollte dem Lübischen Münzfuß entsprechen, that es
+  aber nicht immer, sondern war namentlich um 1370 geringer*» — his judgment; fits the request of 1369 for the towns' silver
+  sample (HR I 1 S. 455 § 6). Buchenau's abstract of the same book (ZfN 27, OCR) is derived, not a second witness.
+- **The legend does not prove a standard.** Galster 1942 and Lindahl n. 3 read «MONETA HOLSACIE» as «struck on the Holstein
+  standard». Jesse S. 240 shows the two words changing places: Flensborg 339, Rendsburg 343, Itzehoe 344 MONETA HOLSACIE +
+  CIVITAS [town]; Kiel 341 MONETA KILENSIS + CIVITAS HOLSACIE; Oldesloe 345 MONETA ODESLO + CIVITAS HOLTZACI. So HOLSACIE can
+  be read as the land: «coin of Holstein» / «town of Holstein», as Ribe has CIVITAS REGNI + MONETA RIPENS and Parchim
+  CIVITAS DNI D WERLE. [C, our reading; against two authors.] Ribe's legend is the counterpart of the Holstein ones
+  (Galster 1942, Lindahl n. 6): it sets the town apart from Holstein.
+- **What a separate Fuß looks like in the same sources.** The slavic / sundish one has its own name in documents (denarii
+  slavicales), a rate fixed at 2 : 1 from 1329 (Jesse S. 70, OCR) and Witten of 0,73–0,85 g, marked «Slav. Fuß» beside «Lüb. Fuß» in
+  Jesse's catalogue (318, 325–328). Holstein coins carry no such mark there and weigh «*ähnliche Gewichte*» (S. 79). Their rate drifts:
+  1360 par, 1372 91 %, 1376 81–85 %, 1380 (older accounts) 83 % — the pattern of one standard kept unevenly.
+- **Coin against coin, not coin against norm** [C]: silver of the Flensborg Witten 339 1,29 g × 779 = 1,005 g; the older
+  Lüneburg Witten 1,28 g × 12⅓ Lot (Valvationsbuch 1445) = 0,987 g; Ribe 1,19 × 800 = 0,952 g; Hamburg 1,28 × 13½ (one assay) =
+  1,080 g. So 339 and Ribe lie in or near the range of the member towns' real coins; the shortfall of 7–12 % is against Lübeck's
+  norm of 1375. One assay per type; the Lüneburg figure is a summary of 1445. The Dreiling's 0,90 g lies inside the towns' 0,82–0,98 g.
+- Hauberg 1886 s. 153 (OCR): the towns' rules on «*fælles Myntpræg og Værdi*» «*bleve ogsaa fulgte ved Myntstederne i Sønderjylland og
+  Holsten*»; s. 155: whether by agreement with Lübeck is not known. His datings are superseded (§3.13b), the statement is his inference from type.
+
+| Coin | Reading | Certainty |
+|---|---|---|
+| Flensborg Witten 339, Penning 340 | Lübeck Fuß in its lower Holstein execution; 339 = Kiel norm 180 / 12½ in numbers, 340 nearer 8 Lot but lighter | system certain; the Kiel norm for Flensborg a hypothesis |
+| Flensborg Witten 371 | same; type of the 1379 recess | weight only (1,22 g), no assay |
+| Flensborg Dreiling 427 | Lübeck / Wendish Dreiling of 1392; no Holstein norm for a Dreiling is known at all | heavy group fits 230 / 12 |
+| Ribe Hvid | Lübeck Fuß through the Lüneburg model; nothing ties it to Holstein | 12,8 Lot nearest 13; 1,19 g is light |
+
+**Conclusion [C, «можна вважати»].** All five belong to the Lübeck Fuß. «Holstein standard» is right for Flensborg only as the
+name of a regional, lower variant (c. 90 % of the recess in the Kiel contract), not as a separate Fuß; for Ribe it is not
+supported. Neither town was a member of the Münzverein or is known to have been bound to its norm: they followed it, they did not
+owe it. Would change this: an act or mint account of Flensborg or Ribe with its own count and fineness; a series of assays of 339
+and of Kiel 341 clustering at 12½ Lot beside contemporary Lübeck Witten at 13–14¼.
+
 **Nominals (curator 2026-11-04).** Flensborg's coins carry «MONETA HOLSACIE» on the Lübeck type, so they keep the
 German names on the Denmark page: Witten, Dreiling (Lindahl «Dreling», Numista «Dreiling»); the Viertelwitten shows as
 1 Penning (its value). Ribe's Witten, «civitas regni» (Lindahl s. 76 n. 6), stays Hvid. Code:
