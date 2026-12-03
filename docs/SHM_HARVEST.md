@@ -218,7 +218,7 @@ The museum attests the piece, its weight, its number and its find. Everything el
 
 | Rule | Where |
 |---|---|
-| SHM's dating and mint are left out of a class where another source gives them (a marked mint or year stays, shown as marked); the seeds stay whole | merger `_shm_yields` |
+| SHM's dating and mint, and its doubt between two issuers, are left out of a class where another source gives them (a marked mint or year stays, shown as marked); the seeds stay whole | merger `_shm_yields` |
 | an SHM record and any other record never match without a catalogue register in common, in the merger and in absorb | merger `match_pair`, `_shm_without_number` |
 | a class of SHM records only, with one ruler-scoped Galster base, joins the class that has it, unless metal or denomination contradict | merger step 4d |
 | its «Silver», written on every alloy, does not confirm a billon the other sources infer | merger `_shm_yields` |
@@ -226,16 +226,38 @@ The museum attests the piece, its weight, its number and its find. Everything el
 | Hede 23 (13 records) joins the type; Flensburg and «1534 – 1559» suspect «(*)», as on the KMM records of the type (curator 2026-12-03) | builder `_SUSPECT_MINTS`, `_OLD_DATINGS` |
 | Galster 4 of 1.43 g (3415368): suspect «(*)» (curator 2026-12-03) | builder `_SUSPECT_WEIGHTS` |
 | a record with neither image nor catalogue number: `undocumented_stub` in `data/v2/exclusions/`, a weight does not save it (curator 2026-12-03; 18 records) | `coin-exclusion` skill |
+| a doubtful piece, poorly preserved, of a type other specimens document: `undocumented_stub`, see «Quality first» below (curator 2026-12-03; 91 records) | `coin-exclusion` skill |
 | hvid above 5 g (3420546: 368 g, 3335685: 85 g, 3421290: 7 g): erroneous «(!)» | builder `_wrong_weight` |
 | «Silver» on a kopparsterling: unverified; «Koppar» on the Galster 5 SHM 3259348: no metal | builder |
 
 Result for the 2 923:
 
-- 2 539 in 39 coins of Lybsk Møntfod; 13 in the blaffert Hede 23 (`seed_unsorted`); 18 excluded as stubs;
-- 353 stay on their own in `seed_unsorted`: 260 without a number, 93 with an open number;
-- the 16 whose number contradicted the issuer were read on their photos and merged by curator decision (2026-12-03): 15 into
-  Galster 23, one into Galster 31. The wrong field is marked on the SHM seed (`catalog_marks` / `ruler_mark`, erroneous).
+- 2 539 in 39 coins of Lybsk Møntfod; 13 in the blaffert Hede 23 (`seed_unsorted`); 109 excluded as stubs;
+- 262 stay on their own in `seed_unsorted`: 260 without a number, 2 with an open number (3408418 «30/33», 3229801
+  «155, 157-160»: thinly documented types, legends partly legible);
+- the 93 with an open number were read on their photos (2026-12-03): 4 joined Galster 20, 2 the copper sterling 7/10/14/15,
+  85 were excluded, 2 stay;
+- the 16 whose number contradicted the issuer were read on their photos by curator decision (2026-12-03): 9 joined
+  Galster 23, one Galster 31, 6 worn Hammarby hvide were excluded. The wrong field is marked on the SHM seed (`catalog_marks` / `ruler_mark`, erroneous).
   Pattern to expect again: the museum's denomination, issuer and dating agree with the coin, one number or name is a slip.
+
+### Quality first (curator 2026-12-03)
+
+The aim is good specimens, not a home for every record. For an SHM record whose type the museum leaves open or does not
+give, look at the photos and ask in this order:
+
+1. Do other specimens document the candidate types? Count the sources and the SHM photos of each class.
+2. Is this piece well enough preserved to read what separates the candidates (the king's name, the mint, the letter)?
+
+| Type documented | Piece | Result |
+|---|---|---|
+| yes | readable, well preserved | merge, by curator decision |
+| yes | doubtful or worn | `undocumented_stub`, even when one number is more probable |
+| thinly or not at all | something legible | stays in `seed_unsorted` |
+| thinly or not at all | nothing legible | `undocumented_stub` |
+
+Never force a doubtful piece into a group. Telling the pairs apart: Galster 20 has an O as the sixth letter of the name
+(CRISTOFER), 23 has none; 31 / 34 / 36 differ only by the mint name on the reverse (MAL|MOI|ENS = 31).
 
 Iterating on the builder: delete the uncommitted SHM seeds first. A re-seed keeps old `*_verified: true` flags.
 

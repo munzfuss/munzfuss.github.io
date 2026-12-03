@@ -2462,6 +2462,8 @@ def _shm_yields(members: list[dict]) -> list[dict]:
     town (Galster 36 Aalborg: 2 of 243 «Malmø»). The museum attests the piece,
     its weight and its number; the rest fills gaps only (2026-12-02). Copies:
     the seeds stay whole. A marked mint or year stays, to be shown as marked.
+    Its doubt between two issuers («Kristofer av Bayern; Kristian I») goes too
+    once the coin sits in a class whose other sources name the issuer.
     Its «Silver», written on every alloy, confirms no billon: a class whose
     other sources say billon only keeps their flag."""
     def shm(m):
@@ -2469,8 +2471,9 @@ def _shm_yields(members: list[dict]) -> list[dict]:
     others = [m for m in members if not shm(m)]
     dated = any(m.get("year_first") for m in others)
     minted = any(m.get("mint") for m in others)
+    ruled = any(m.get("ruler") for m in others)
     billon = {m.get("metal") for m in others if m.get("metal")} == {"billon"}
-    if not (others and (dated or minted or billon)):
+    if not (others and (dated or minted or ruled or billon)):
         return members
     out = []
     for m in members:
@@ -2485,6 +2488,8 @@ def _shm_yields(members: list[dict]) -> list[dict]:
                 m["mint"] = None
                 m["mint_verified"] = False
                 unc.pop("mint", None)
+            if ruled and not m.get("ruler"):
+                unc.pop("ruler", None)
             if billon and m.get("metal") == "silver":
                 m["metal_verified"] = False
             m.pop("uncertainty", None)

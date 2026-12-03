@@ -24,10 +24,11 @@
 - **Numbers a source leaves open** («Galster 20/23», «5?»): `catalog_marks` kind `unverified` with `as_printed` /
   `options`, shown «(?)», never matched on; the other options go once one is attested, a single doubted number stays
   (`seed_merge.query_settled`). Only SHM writes them; KMM's «eller» lists could follow (changes existing coins).
-- **All 2 923 harvested and run through the pipeline:** 2 539 in 39 Lybsk Møntfod coins, 18 excluded as stubs, 353 on
+- **All 2 923 harvested and run through the pipeline:** 2 539 in 39 Lybsk Møntfod coins, 109 excluded as stubs, 262 on
   their own in `seed_unsorted`, 13 in the blaffert Hede 23. Merge rules: `docs/SHM_HARVEST.md` «In the pipeline».
-- **Next:** sort the 353 (260 without a number, 93 open numbers). The 16 with number and issuer in conflict are
-  merged on their photos (15 into Galster 23, one into Galster 31), the wrong field marked «(!)» (curator 2026-12-03).
+- **Open numbers done (curator 2026-12-03):** of 93, 6 merged, 85 excluded, 2 stay. Of the 16 with number and issuer in
+  conflict, 10 merged (wrong field marked «(!)»), 6 excluded. Criterion: `docs/SHM_HARVEST.md` «Quality first».
+- **Next:** the 260 without a number, by the same criterion (verdict table for the curator first).
 - **Galster 80** (Landskrona 1525): ruler now Søren Norby, issuer still `christian_ii_supporters` (curator 2026-12-03).
 - **Hede 23** stays with Christian II (?) / Malmø; the documents of 1544 and 1547 are in the Flensburg tooltip (curator
   2026-12-03). The Veinge hoard (135 coins, closes 1562+) does not decide it: `christian_iii_danish_coinage_1534_1572.md`, ⚠ c3h23.

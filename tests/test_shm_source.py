@@ -276,6 +276,17 @@ class MergeRules(unittest.TestCase):
         shm = _coin("shm-1", mint="Flensburg", mint_mark={"kind": "suspect"})
         self.assertEqual(merge._shm_yields([_coin("kmk-1"), shm])[1]["mint"], "Flensburg")
 
+    def test_issuer_doubt_yields_to_a_named_issuer(self):
+        """Galster 20/23: the museum names two kings; once the coin sits in a
+        class whose sources name one, the doubt is settled."""
+        doubt = {"ruler": [{"kind": "hedged", "source": "shm"}]}
+        shm = _coin("shm-1", ruler=None, uncertainty=doubt)
+        named = _coin("kmk-1", ruler="Christoffer III")
+        self.assertNotIn("uncertainty", merge._shm_yields([named, shm])[1])
+        self.assertEqual(shm["uncertainty"], doubt, "the seed itself stays whole")
+        self.assertEqual(
+            merge._shm_yields([_coin("kmk-1", ruler=None), shm])[1]["uncertainty"], doubt)
+
     def test_silver_does_not_confirm_billon(self):
         billon = {**_coin("kmk-1"), "metal": "billon", "metal_verified": False}
         self.assertFalse(merge._shm_yields([billon, _coin("shm-1")])[1]["metal_verified"])
