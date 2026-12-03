@@ -2355,6 +2355,25 @@ keys exist for the 1365–1376 Witten, the 1373 / 1375 Viertelwitten fineness an
 - **Result:** economically consistent, physically odd, source unnamed. Usable on the card only with (?) and the objection stated, as 1353.
   Would settle it: the mint receipts Grautoff used; a Viertelwitten of c. 0,57 g at 9 Lot.
 
+#### What set or recorded each parameter (2026-12-03, curator question; placement on the card open)
+
+| Date | Document | Parties | What it gives | Nature | Source |
+|---|---|---|---|---|---|
+| 22 Nov 1353 | receipt of the Lübeck mint («*Unter den Quitungen der lüb. Münze 1353 die scte Cecylie*») | Lübeck | Viertelwitten 486 / 11 (?) | record | Gr S. 125–126 n. 117 (image); J n. 267a found no confirmation |
+| 1364 | none named | Lübeck | Viertelwitten 408 / 9 (?) | Grautoff's statement | Gr S. 126 (image) |
+| mid-1365 – 1374 | Lübeck mint book, Grautoff's «Kodex C» | Lübeck | Witten 174 (1365), 15–14¾ … 14¼ lot; Viertelwitten 9 lot (1373) | running accounts | J S. 79–80; Gr S. 126, 129 n. 122 (images) |
+| 1375–1376 | Lübeck mint book | Lübeck | Witten 176 (1375), 13 lot; Viertelwitten 9 lot (1375) | running accounts; J: «*geprägt werden sollen*» of the 176 | J S. 80 |
+| 1375 (J: 1374) | receipt of the Lübeck mint («*lübeckischen Münzquittung dieses Jahres*») | Lübeck | Viertelwitten 500 / 9 | record | Gr S. 130 n. 123 (image); J n. 269 |
+| **9 Feb 1379** | recess at Lübeck — the first common numerical norm | Lübeck, Hamburg, Wismar | Witten 176, 16 lot silver + 3 copper; Viertelwitten 516 / 9; star on both sides | norm | HR I 2 Nr. 172 |
+| **6 Apr 1381** | recess at Lübeck: the pact prolonged «*van paschen negest tho komende dre jar*», «*holden … in aller wys, alse vorscreven steyt*» | the three + Rostock, Stralsund, Lüneburg | no figures of its own: 1379 unchanged; Lübeck's weight for all six | norm | HR I 2 Nr. 229 |
+| 1388 | document not identified; Lübeck outside the union | Lübeck | Dreiling 12 lot | norm by J's wording («*sollten … ausgebracht werden*») | J S. 91 n. 340 → Buchenau, Bl. f. Münzfreunde 1925 S. 287 (not held) |
+| **10 Mar 1392** | recess at Lübeck, six years from Easter | Hamburg, Rostock, Wismar, Lübeck; Lüneburg through Hamburg and Wismar | Dreiling 12 lot + 4 copper, 230 after whitening («*alze id wyt is … 3½ marc und 18 penninge*» = 690 ₰), 226 before (678 ₰); Witten and flat pennies called in by 24 June | norm | HR I 8 Nr. 949 § 1, 7, 9 |
+
+- The contract of 29 Mar 1388 with the mintmaster Peter Huk (Lüb. UB IV S. 543, cited by J n. 340 and 610) sets no parameters: he holds
+  the mint «*in deme werde, also em de raed het*». It is not the source of the 12 lot.
+- ⚠ HR prints Nr. 229 under «1381 Febr. 9» while the meeting's heading, its other references and Jesse have 6 April; the text runs from the coming Easter.
+- Before 1379 no act between towns sets a number for these coins; for those years the card can only name the mint's own records.
+
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
 
 **Circulation — c. 1330 to c. 1580 (both approximate).**
