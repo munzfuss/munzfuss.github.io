@@ -2426,7 +2426,7 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
   - **Hamburg, goldsmiths' roll, 1375, § 4** (Rüdiger, *Die ältesten Hamburgischen Zunftrollen und Brüderschaftsstatuten*, 1874, Nr. 17, S. 97; archive.org
     `dieltestenhambu00hambgoog`, leaf n138; the heading with the year stands on S. 96, read as OCR text): «*eyn jewelik goldsmid de schal vorsmeden und
     vormaken gud sulver, dat also gud is also der stad teken, und gud werkgold, dat beneden 18 grad nicht en sii*». Work silver as good as the town's sign;
-    no Lot. Hamburg, not Lübeck; four years before the recess. Not in our corpus (no download made).
+    no Lot. Hamburg, not Lübeck; four years before the recess. Corpus `ruediger-1874-zunftrollen` (added 2026-12-03).
   - **Rostock recess, 29 Jun 1373, § 5** (HR I 2 S. 74, corpus; OCR text, page image not looked at): «*dat nen goldsmid noch wesseler noch anders jemend scholde
     sulver bernen, wen de rad allene*». Burning silver is the council's alone in nine towns (Lübeck, Hamburg, Rostock, Stralsund, Wismar and others); no fineness.
   - **Recess of 16 May 1439** (HR II 2 Nr. 302, S. 237-238): § 1 «*de mark sulvers de vifftein lod holdet fines sulvers na wane to kopende vor negen mark
@@ -2441,7 +2441,7 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
   - **Recess of 9 Feb 1463, § 20-21** (HR II 5 Nr. 305, S. 209): what a goldsmith works «*schal nicht myn dan vifteyn loet fynes sulvers holden … Unde wes eyn
     goltsmyd von groven werke maket, dar schal he syn unde der stad teken upsetten*».
   - **Lübeck, goldsmiths' roll, 7 Sep 1492** (Wehrmann, *Die älteren Lübeckischen Zunftrollen*, 1864, Nr. 16, S. 215-216; archive.org
-    `dielterenlbecki00wehrgoog`, leaves n240-n241; leaf = S. + 25, checked on S. 203, 215, 216): work is marked «*mit der stadt tekenn, alse mit deme arne*»
+    `dielterenlbecki00wehrgoog`, leaves n240-n241; leaf = S. + 25, checked on S. 203, 215, 216; corpus `wehrmann-1864-zunftrollen`, added 2026-12-03): work is marked «*mit der stadt tekenn, alse mit deme arne*»
     and the maker's own; the sign is kept by the youngest alderman, «*vnde wat he tekent, dat schal blanck vth deme fure komen, also dat id holde XV loedt*»
     (S. 216). The only text found that joins the Lübeck town sign to a figure: 15 Lot, for goldsmiths' work, 113 years after the recess.
     Wehrmann prints no older Lübeck goldsmiths' roll (this one is his Nr. 16; an older text was not looked for beyond the OCR of the volume, which is poor Fraktur).
