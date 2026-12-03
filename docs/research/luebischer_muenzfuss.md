@@ -2369,6 +2369,11 @@ keys exist for the 1365–1376 Witten, the 1373 / 1375 Viertelwitten fineness an
 | 1388 | document not identified; Lübeck outside the union | Lübeck | Dreiling 12 lot | norm by J's wording («*sollten … ausgebracht werden*») | J S. 91 n. 340 → Buchenau, Bl. f. Münzfreunde 1925 S. 287 (not held) |
 | **10 Mar 1392** | recess at Lübeck, six years from Easter | Hamburg, Rostock, Wismar, Lübeck; Lüneburg through Hamburg and Wismar | Dreiling 12 lot + 4 copper, 230 after whitening («*alze id wyt is … 3½ marc und 18 penninge*» = 690 ₰), 226 before (678 ₰); Witten and flat pennies called in by 24 June | norm | HR I 8 Nr. 949 § 1, 7, 9 |
 
+**Buchenau 1925 - where it was looked for (2026-12-03).** Not in the corpus. archive.org has Band XVI (catalogued 1927,
+`bltterfrmnzfreun00unse_2`, 706 images; that it holds the year 1925 is a hypothesis, contents not seen), but PDF, text and
+search inside are restricted. SLUB Dresden's digital set ends with the volume starting 1909. HathiTrust: not checked, the
+catalogue asks for a human check. Would be settled by S. 287 itself (a scan from a library or HathiTrust).
+
 - The contract of 29 Mar 1388 with the mintmaster Peter Huk (Lüb. UB IV S. 543, cited by J n. 340 and 610) sets no parameters: he holds
   the mint «*in deme werde, also em de raed het*». It is not the source of the 12 lot.
 - ⚠ HR prints Nr. 229 under «1381 Febr. 9» while the meeting's heading, its other references and Jesse have 6 April; the text runs from the coming Easter.
