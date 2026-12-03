@@ -197,6 +197,25 @@ definition, Grautoff's contrary reading named — rough weight 1,34400 g and fin
 fineness, computed with the 1365 count of 174 (stated in the card). Keys `jesse-1928-aelteste-witten-1-31-g`,
 `bobzin-gewichte-loetige-mark-rau`, `grautoff-1836-lodighe-mark-fein`.
 
+**Mint-book rows REMOVED from the Lybsk Møntfod card (curator, 2026-12-03: useful information, but not relevant to the
+Fuß).** The two rows «Lübeckisches Münzbuch, 1365–1369» and «… 1373–1376» of
+`fuesse.yml::luebischer_muenzfuss.grundwerte.rows` (above) are gone; their full content is kept here. Cologne mark
+233,856 g; 1 Witten = 4 Pfennig = 1/48 Mark lübisch; 1 Pfennig = 1/192 Mark; weights [C].
+
+| Year | Coin | Count per mark | Rough | Fineness | Fine | Source, pool key |
+|---|---|---|---|---|---|---|
+| 1365 | Witten | 174, «*174 dn. debent ponderare 1 mr. lodich*», read as a rough mark (block above) | 1,344 g | — | — | J S. 80, `jesse-1928-witten-1365-174` |
+| 1366 | Witten | (174 of 1365) | 1,344 g | 15–14¾ lot (.9375–.921875) | 1,26–1,239 g | J S. 79–80, `jesse-1928-witten-muenzbuch-1366-1367` |
+| 1367, to June | Witten | (174 of 1365) | 1,344 g | 14½ lot (.90625) | 1,218 g | same |
+| 1367 (from June) – 1369 | Witten | (174 of 1365) | 1,344 g | 14¼ lot (.890625) | 1,197 g | same |
+| 1367 | Pfennig (Hohlpfennig) | not given | — | 8 lot (.500) | — | J S. 74, `jesse-1928-hohlpfennig-1367-8-lot` |
+| 1373, 1375 | Pfennig (Viertelwitten), «*luttike plate penninghe*» («small flat pennies») | not given | — | 9 lot (.5625) | — | J S. 80, `jesse-1928-viertelwitten-1373-1375-9-lot` |
+| 1375 | Witten | 176 per weighed mark («*3½ mr. 2 ß 2 Witten*») | 1,32873 g | 13 lot (.8125) | 1,07959 g | J S. 80, `jesse-1928-witten-1375-176`, `jesse-1928-witten-1375-13-lot` |
+| 1376 | Witten | not given | — | 13 lot (.8125) | — | J S. 80, `jesse-1928-witten-1375-13-lot` |
+
+The keys above, with `jesse-1928-aelteste-witten-1-31-g`, `bobzin-gewichte-loetige-mark-rau` and
+`grautoff-1836-lodighe-mark-fein` (which mark is meant), stay in `refs_pool.yml`, now cited by no rendered text.
+
 **The 1373 rate under three readings of «lødig mark», checked against prices and coins; forecasts for the
 fineness-only mint-book entries (2026-11-30, curator question; all figures [C] on 233,856 g unless named).**
 Silver prices (mint book via Gr): 1365–1369 3 ℳ 8 ß – 3 ℳ 10 ß 10 ₰ per fine mark; 1374 4 ℳ 1 ß 3 ₰ (Gr S. 128).
