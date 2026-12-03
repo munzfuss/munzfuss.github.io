@@ -2293,6 +2293,39 @@ coins = ‰ × 16 / 1000 [C]; one assay per type (Dreiling: a range of two value
   norm would be circular. Would settle it: assays of 339 by variant (57 ex. in the Aarhus hoard), of 371, and of 427 with and
   without points; the full print of NNÅ 1942.
 
+#### Lübeck parameters for the five coins, by denomination and within their datings (2026-12-03, for new card sub-blocks; card NOT changed)
+
+Curator 2026-12-03: agrees that all five rest on the Lübeck Fuß; Lübeck's parameters are to return to the card, arranged by the
+coins' denominations and years. Source tables with all notes: `luebeck_coins_1225_1572.md` tables 2–4. Mark 233,856 g; weights [C].
+Only Lübeck's own records and recesses; in brackets = carried over from another year, not given by the record itself.
+
+| Denomination | Year | Count | Fineness | Rough, g | Fine, g | Source | Within the dating of |
+|---|---|---|---|---|---|---|---|
+| **Witten, 4 ₰** | 1350–1364 | no data | — | — | — | — | 339 |
+| | 1365 | 174 | — | 1,344 | — | Münzbuch, J S. 80 | 339 |
+| | 1366 | (174) | 15–14¾ | (1,344) | (1,26–1,239) | J S. 79–80 | 339 |
+| | 1367, to June | (174) | 14½ | (1,344) | (1,218) | same | 339 |
+| | 1367, from June – 1369 | (174) | 14¼ | (1,344) | (1,197) | same | 339 |
+| | 1370–1374 | — | 14¼ (?) (Grautoff's «überall») | — | — | Gr S. 126–129 | 339; Ribe from 1373 |
+| | 1375 | 176 | 13 | 1,32873 | 1,07959 | J S. 80 | 339; Ribe |
+| | 1376 | — | 13 | — | — | J S. 80 | 339; Ribe |
+| | 9 Feb 1379, again 6 Apr 1381 | 176 | 16 Lot silver + 3 copper = 13 9/19 (J «nicht ganz 13½») | 1,32873 | 1,11893 | HR I 2 Nr. 172; J S. 87–89 | 339; 371; Ribe (1379) |
+| | 1384, trial of six towns' coins | 178–180 | (13 9/19) | 1,3138–1,2992 | (1,10636–1,09407) | HR I 2 Nr. 288 | 371 — assay, not a norm |
+| | 1387, Mölln | 180 | (as Lübeck's) | 1,2992 | (1,09407) | J S. 90 | 371 — Hamburg, Lüneburg, Wismar; Lübeck no party |
+| **Viertelwitten, 1 ₰** | 22 Nov 1353 | 486 (?) | 11 (?) | 0,48119 | 0,33081 | Gr S. 125–126; doubted J S. 80 | 340 |
+| | 1364 | 408 (?) | 9 | 0,57318 | 0,32241 | Gr S. 126; «*sehr unwahrscheinlich*» J S. 74; denomination itself a hypothesis | 340 — not for the card |
+| | 1373 | — | 9 | — | — | Münzbuch, J S. 80 | 340 |
+| | 1375 (J n. 269: 1374) | 500 | 9 | 0,46771 | 0,26309 | Gr S. 129–130; J S. 166 | 340 |
+| | 9 Feb 1379, again 1381 | 516 | 9 | 0,45321 | 0,25493 | HR I 2 Nr. 172; J S. 87 | 340 |
+| **Dreiling, 3 ₰** | 1374 | first mention | — | — | — | J S. 91 | before 427 |
+| | 1388 | — | 12 | — | — | J S. 91 | 427 |
+| | 10 Mar 1392 | 230 | 12 | 1,01677 | 0,76257 | recess, J S. 91–92 | 427 |
+| | 1398 | not named | — | — | — | J S. 92 | 427 |
+
+Proposal (for the curator): three sub-blocks by denomination, not five by coin — 339, 371 and the Ribe Hvid share the Witten. Pool
+keys exist for the 1365–1376 Witten, the 1373 / 1375 Viertelwitten fineness and the recess of 1379; needed: 1353, the 500 of 1375,
+1381, 1384, 1387, 1388, 1392. The recess row of 1379 would repeat the sub-blocks and would then be folded into them.
+
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
 
 **Circulation — c. 1330 to c. 1580 (both approximate).**
