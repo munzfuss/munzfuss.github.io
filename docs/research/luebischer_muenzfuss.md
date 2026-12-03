@@ -2380,7 +2380,26 @@ S. 811, undated there, «1374-1379»).
   S. 187-189) is dated Easter, 29 Mar 1388, and has no coin kinds and no fineness. Whether 22 Jul is a second document or a wrong
   date for an archival one is open; 22 Jul is not in UB IV (page heads of Jul 1388 and a word search, OCR).
 - Techen, Hans. Geschbl. 1903 S. 107-108 (archive.org, text read) has the Dreilinge of 1374 and 1382, not the contract.
-- Not read: Dittmer 1860 (ZVLGA 1), named by Buchenau and by Jesse n. 610. It or the Lübeck archive would settle it.
+- ~~Not read: Dittmer 1860 (ZVLGA 1)~~ **Read 2026-12-03** (corpus `zvlga-1-1860`): a history of the Lübeck GOLD coinage 1341-1371. It has
+  neither Huck's contract nor any Dreiling or Sechsling. The question of 22 Jul 1388 stays open; only the Lübeck archive would settle it.
+
+**Dittmer 1860 on the silver of 1365 (S. 24, 29, 42, 49 on page images, 2026-12-03).** He used the mint's own books in the Lübeck registry,
+among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20), the book behind Jesse's figures.
+
+- **Count and fineness together, S. 49:** in 1359 «*und selbst noch 1365, höchstens 3 ℳ 10 ß aus der 15-löthigen Mark geprägt*». 3 ℳ 10 ß = 58 ß
+  = 696 ₰ = **174 Witten** [C]. So he reads the 174 of 1365 as struck from the rough mark of 15-lot metal, not from a mark of pure silver
+  (against Grautoff S. 128). That is our computation: 233,856 / 174 = 1,344 g; at 15 Lot 1,26 g fine. Same book as Jesse, so a second
+  reading, not a second witness.
+- **Contract with Rolff Ghude for the silver coin, 1365, S. 42:** wage 1 ß for whole Schilling pieces, 1½ ß for 4- and 2-Pfennig pieces «*für jede
+  ausgemünzte löthige Mark Silber*»; the city bears the loss in the fire. No count, no fineness. (The contract in print, S. 75, 7 Jun 1365, is the gold one.)
+- **Lübeck-sign silver, S. 29 and n. 19:** 12½ Lot of «*Silber Lübschen Zeichens*» = 12 Lot fine (after Dreyer, *Einleitung*, S. 593; Dreyer not read,
+  date of the rule not given), i.e. .960 = 15,36 Lot [C]. Price in 1365: 3 ℳ 8½ ß.
+  ⚠ **Hypothesis for 1379:** the recess's 16 Lot «*Lubesches tekens*» + 3 Lot copper would then give 16 × 0,96 / 19 = .80842 = 12,93 Lot,
+  1,07417 g fine, against 13 9/19 Lot, .84211, 1,11893 g with Grote and Jesse (silver taken as 16-lot). The assay of a Hamburg Witten, 798 ‰ (J S. 88,
+  n. 328), is nearer the first; one piece, and Jesse knew it and kept Grote. Settled by: the date and text of the rule in Dreyer.
+- **Weight, S. 27-30:** gold was weighed by the «Ludwigs-Mark» (he: 620 Dutch As per ounce; Cologne 608). For silver the books name no weight; he thinks
+  the same one likelier. Jesse (S. 51, 64) has the passage and rejects it: the Ludwigsmark «*lediglich für Gold*», Cologne and Lübeck mark
+  identical for silver, 233,8 g. With Dittmer's weight 620 / 608 × 233,856 = 238,472 g the 174 would weigh 1,37053 g [C]. We keep 233,856 g.
 - Sense: the Lübeck Dreiling was struck in quantity by 1386, under 12 lot at the latest from 1388; the recess of 1392 keeps the 12 lot
   and adds the count 230. For 1374-1387 no fineness is known; no count before 1392.
 
