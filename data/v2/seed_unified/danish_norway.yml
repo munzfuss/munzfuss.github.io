@@ -1,9 +1,9 @@
 # V2 seed_unified for political entity `danish_norway`.
-# Generated 2026-11-28 by scripts/maintenance/merge_seeds_cross_source.py
+# Generated 2026-12-03 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/danish_norway.yml across all sources.
 #
-# Input: 2784 per-source seed entries.
-# Output: 536 unified entries (one per physical coin).
+# Input: 2850 per-source seed entries.
+# Output: 572 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
 # it absorbed via the §5.2 match hierarchy. `weight_rough_g[]`,
@@ -11,7 +11,7 @@
 # every reading per CLAUDE.md §9a. `sources[]` is the union.
 
 id: danish_norway
-generated_at: '2026-11-28'
+generated_at: '2026-12-03'
 coins:
   - id: c-aad58b83
     class_id: c-aad58b83
@@ -295,9 +295,12 @@ coins:
     metal_verified: false
     fineness_verified: false
     weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     weight_rough_g:
+      - value: 0.45
+        source: shm
       - value: 0.72
         source: bruun
     uncertainty:
@@ -312,9 +315,14 @@ coins:
       - type: auction
         url: https://stacksbowers.com/wp-content/themes/stacksbowers/uploads/catalogs/SBG_Oct2025_LE_Bruun_Coins_Part_III.pdf
         ref: Bruun Part III, lot 12032, p. 156
+      - type: museum
+        url: https://samlingar.shm.se/object/8319f766-c555-4e68-b848-c026ed1ef118
+        ref: SHM 3246796 (acc. 20395)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-bruun-9248
+      - shm-3246796
   - id: c-431ae620
     class_id: c-431ae620
     label: unified-dk-bruun-9251
@@ -2051,6 +2059,7 @@ coins:
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
@@ -2058,8 +2067,14 @@ coins:
       - value: 0.344
         source: galster
     weight_rough_g:
+      - value: 1.15
+        source: shm
       - value: 1.38
         source: bruun
+      - value: 1.38
+        source: shm
+      - value: 1.4
+        source: shm
       - value: 1.57
         source: galster
     uncertainty:
@@ -2098,6 +2113,18 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/hansgals.htm
         ref: Galster 149 (hg) — danskmoent.dk hansgals.htm
+      - type: museum
+        url: https://samlingar.shm.se/object/83ce6368-6385-4584-af14-fe3db7d42c4c
+        ref: SHM 3337726 (acc. 11394, sub-no. 319)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/4c9bcdf3-0258-4876-aca0-6582d185df18
+        ref: SHM 3337727 (acc. 11394, sub-no. 320)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/434a777d-121d-4061-8b9e-82a87423c17a
+        ref: SHM 3337728 (acc. 11394, sub-no. 321)
+        image: true
     note:
       de: Søsling
       en: Søsling
@@ -2106,6 +2133,9 @@ coins:
     composed_of:
       - dk-bruun-9223
       - dk-galster-hg-149
+      - shm-3337726
+      - shm-3337727
+      - shm-3337728
     _errata_applied:
       - source: dk-bruun-9223
         field: nominal
@@ -2137,10 +2167,14 @@ coins:
     metal: billon
     metal_verified: false
     fineness_verified: false
-    weight_rough_verified: false
+    weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
+    weight_rough_g:
+      - value: 1.39
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2171,10 +2205,15 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/134394
         ref: KMM 134394 (Inv. FP 9541.3)
+      - type: museum
+        url: https://samlingar.shm.se/object/b395106a-d426-43c3-be3c-83c29e9bf616
+        ref: SHM 3337729 (acc. 11394, sub-no. 322)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-galster-hg-150
       - kmk-134394
+      - shm-3337729
   - id: c-b5343992
     class_id: c-b5343992
     label: unified-dk-galster-hg-151
@@ -2257,10 +2296,13 @@ coins:
     metal_verified: false
     fineness_verified: false
     weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
     weight_rough_g:
+      - value: 0.57
+        source: shm
       - value: 0.8
         source: kmk
     uncertainty:
@@ -2293,10 +2335,15 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/66603
         ref: KMM 66603 (Inv. GP 612.32)
+      - type: museum
+        url: https://samlingar.shm.se/object/ccb89046-46c8-44ea-8430-39f0522ac4e5
+        ref: SHM 3337737 (acc. 11394, sub-no. 330)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-galster-hg-152
       - kmk-66603
+      - shm-3337737
   - id: c-729bcac0
     class_id: c-729bcac0
     label: unified-dk-galster-hg-153
@@ -2323,10 +2370,30 @@ coins:
     metal: billon
     metal_verified: false
     fineness_verified: false
-    weight_rough_verified: false
+    weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
+    weight_rough_g:
+      - value: 0.32
+        source: shm
+      - value: 0.56
+        source: shm
+      - value: 0.6
+        source: shm
+      - value: 0.64
+        source: shm
+      - value: 0.65
+        source: shm
+      - value: 0.66
+        source: shm
+      - value: 0.7
+        source: shm
+      - value: 0.79
+        source: shm
+      - value: 0.85
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2349,9 +2416,59 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/hansgals.htm
         ref: Galster 153 (hg) — danskmoent.dk hansgals.htm
+      - type: museum
+        url: https://samlingar.shm.se/object/91e8f984-5a20-456c-ab65-c827a8202f12
+        ref: SHM 3284186 (acc. 26330, sub-no. 450)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/28de395b-ea9a-42d9-8ad1-c180717cef77
+        ref: SHM 3335783 (acc. 11394, sub-no. 120)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/07bd31a8-10e6-47c0-bedf-9d4d424e199a
+        ref: SHM 3335784 (acc. 11394, sub-no. 121)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/587d7f4b-b65d-4e78-af3e-bbe286667f01
+        ref: SHM 3335785 (acc. 11394, sub-no. 122)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/9764df14-f917-4dcc-87d4-6144c297ae21
+        ref: SHM 3335786 (acc. 11394, sub-no. 123)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/2927dc8b-537e-4c52-8f57-07a2cc15a21e
+        ref: SHM 3335787 (acc. 11394, sub-no. 124)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/7322dd83-c0e6-474d-aba8-0dc7d1ced0f3
+        ref: SHM 3335789 (acc. 11394, sub-no. 126)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/ce87c6ac-a514-475d-bf92-034475f18b58
+        ref: SHM 3335792 (acc. 11394, sub-no. 129)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/A0E0DDE0-FD0F-48C8-AA45-CB8F7E7B2AF0
+        ref: SHM 3338330 (acc. 18393, sub-no. 1661)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/417dd355-a0c2-415c-8000-7479c7fd73fe
+        ref: SHM 3466505 (acc. 30040, sub-no. 123)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-galster-hg-153
+      - shm-3284186
+      - shm-3335783
+      - shm-3335784
+      - shm-3335785
+      - shm-3335786
+      - shm-3335787
+      - shm-3335789
+      - shm-3335792
+      - shm-3338330
+      - shm-3466505
   - id: c-bbfe91f4
     class_id: c-bbfe91f4
     label: unified-dk-galster-hg-154
@@ -2421,6 +2538,7 @@ coins:
     year_label: 1483-1513
     _year_demoted: true
     ruler: Hans
+    mint: Christiania
     catalog:
       galster: '155'
       schou: 187-213
@@ -2432,10 +2550,22 @@ coins:
     metal: billon
     metal_verified: false
     fineness_verified: false
-    weight_rough_verified: false
+    weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
+    weight_rough_g:
+      - value: 0.49
+        source: shm
+      - value: 0.64
+        source: shm
+      - value: 0.66
+        source: shm
+      - value: 0.68
+        source: shm
+      - value: 0.87
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2479,10 +2609,40 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/371848
         ref: KMM 371848 (Inv. FP 10473.15)
+      - type: museum
+        url: https://samlingar.shm.se/object/c2a22a6e-ebcd-4057-9abc-6870c0310fe2
+        ref: SHM 3221802 (acc. 104897, sub-no. 732)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/bcdabd9c-aa0b-4a06-b2eb-d6945fb91570
+        ref: SHM 3335782 (acc. 11394, sub-no. 119)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/8c75c94e-4fb4-4bda-8cd4-d709df728204
+        ref: SHM 3335788 (acc. 11394, sub-no. 125)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/284f7e7b-3d92-4547-96a0-9a9697e002b7
+        ref: SHM 3335790 (acc. 11394, sub-no. 127)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/d2536d8c-8642-4853-8489-026032746839
+        ref: SHM 3337735 (acc. 11394, sub-no. 328)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/9d244153-88b1-402e-afb5-088922a088a4
+        ref: SHM 3337760 (acc. 11394, sub-no. 353)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-galster-hg-155
       - kmk-371848
+      - shm-3221802
+      - shm-3335782
+      - shm-3335788
+      - shm-3335790
+      - shm-3337735
+      - shm-3337760
   - id: c-de626989
     class_id: c-de626989
     label: unified-dk-galster-hg-156
@@ -2509,10 +2669,14 @@ coins:
     metal: billon
     metal_verified: false
     fineness_verified: false
-    weight_rough_verified: false
+    weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
+    weight_rough_g:
+      - value: 0.06
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2534,9 +2698,14 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/hansgals.htm
         ref: Galster 156 (hg) — danskmoent.dk hansgals.htm
+      - type: museum
+        url: https://samlingar.shm.se/object/50104cd4-0375-43b4-b81f-ef4f73a7047b
+        ref: SHM 3482863 (acc. 23209, sub-no. 38)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-galster-hg-156
+      - shm-3482863
   - id: c-b0280aa1
     class_id: c-b0280aa1
     label: unified-dk-galster-hg-157
@@ -2562,7 +2731,6 @@ coins:
       others:
         - Sømod# 127
         - Ernst 1940# 14-20
-        - B# 64c
       bruun_collection_id: '9242'
       sieg: '3'
       nmd: '2'
@@ -2570,14 +2738,17 @@ coins:
     metal_verified: false
     fineness_verified: false
     weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: true
     weight_rough_g:
-      - value: 0.62
-        source: kmk
+      - value: 0.66
+        source: shm
       - value: 0.68
         source: bruun
+      - value: 0.81
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2586,11 +2757,6 @@ coins:
           as_printed: U.år
           value: 1483-1513
           seed: dk-galster-hg-157
-        - kind: hedged
-          how: museum
-          source: kmk
-          value: 1482-1513
-          seed: kmk-279774
       metal:
         - kind: inferred
           how: from_name
@@ -2615,13 +2781,19 @@ coins:
         url: https://www.danskmoent.dk/hansgals.htm
         ref: Galster 157 (hg) — danskmoent.dk hansgals.htm
       - type: museum
-        url: https://samlinger.natmus.dk/KMM/object/279774
-        ref: KMM 279774 (Inv. BP 967.1)
+        url: https://samlingar.shm.se/object/afc828e0-6750-48cd-a87a-c15267538a73
+        ref: SHM 3335791 (acc. 11394, sub-no. 128)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/a7486411-11a7-4318-be94-3c5662f9b9eb
+        ref: SHM 3337746 (acc. 11394, sub-no. 339)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-bruun-9242
       - dk-galster-hg-157
-      - kmk-279774
+      - shm-3335791
+      - shm-3337746
   - id: c-45d45048
     class_id: c-45d45048
     label: unified-dk-galster-hg-158
@@ -2649,12 +2821,15 @@ coins:
     metal_verified: false
     fineness_verified: false
     weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
     weight_rough_g:
       - value: 0.72
         source: kmk
+      - value: 0.74
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2699,10 +2874,15 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/279771
         ref: KMM 279771 (Inv. RP 756.1)
+      - type: museum
+        url: https://samlingar.shm.se/object/31eb463e-0859-4114-af35-790f19cf5ffa
+        ref: SHM 3452803 (acc. 9759, sub-no. 287)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-galster-hg-158
       - kmk-279771
+      - shm-3452803
   - id: c-5de9afc1
     class_id: c-5de9afc1
     label: unified-dk-galster-hg-159
@@ -2733,12 +2913,17 @@ coins:
     metal_verified: false
     fineness_verified: false
     weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: true
     weight_rough_g:
+      - value: 0.75
+        source: shm
       - value: 0.8
         source: bruun
+      - value: 0.85
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2795,11 +2980,21 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/136086
         ref: KMM 136086 (Inv. FP 3507.13)
+      - type: museum
+        url: https://samlingar.shm.se/object/83824734-0e1f-4da1-b411-c6a5b27df6ea
+        ref: SHM 3284185 (acc. 26330, sub-no. 449)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/5eb0854b-601f-4c59-8fb5-248ba89c9353
+        ref: SHM 3452802 (acc. 9759, sub-no. 286)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-bruun-9243
       - dk-galster-hg-159
       - kmk-136086
+      - shm-3284185
+      - shm-3452802
     _errata_applied:
       - source: dk-bruun-9243
         field: ruler
@@ -2915,10 +3110,18 @@ coins:
     metal: billon
     metal_verified: false
     fineness_verified: false
-    weight_rough_verified: false
+    weight_rough_verified: true
+    diameter_mm_verified: false
     mint_verified: true
     verified: false
     year_verified: false
+    weight_rough_g:
+      - value: 0.59
+        source: shm
+      - value: 0.72
+        source: shm
+      - value: 0.77
+        source: shm
     uncertainty:
       year:
         - kind: inferred
@@ -2955,9 +3158,24 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/hansgals.htm
         ref: Galster 161 (hg) — danskmoent.dk hansgals.htm
+      - type: museum
+        url: https://samlingar.shm.se/object/0357c753-5612-4830-85a9-7918edc00e48
+        ref: SHM 3337741 (acc. 11394, sub-no. 334)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/7103f9db-f334-4ba8-b592-98c2b6f390c3
+        ref: SHM 3337745 (acc. 11394, sub-no. 338)
+        image: true
+      - type: museum
+        url: https://samlingar.shm.se/object/cdf989de-11a6-4113-adce-4990a0448563
+        ref: SHM 3337761 (acc. 11394, sub-no. 354)
+        image: true
     issuing_entity: danish_norway
     composed_of:
       - dk-galster-hg-161
+      - shm-3337741
+      - shm-3337745
+      - shm-3337761
   - id: c-98650919
     class_id: c-98650919
     label: unified-dk-galster-hg-162
@@ -45468,6 +45686,46 @@ coins:
     composed_of:
       - kmk-279773
       - kmk-291973
+  - id: c-c86c8c9f
+    class_id: c-c86c8c9f
+    label: unified-kmk-279774
+    fuss: seed_unsorted
+    phase: kmk
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1483
+    year_last: 1513
+    year_ranges:
+      -   - 1483
+          - 1513
+    year_label: 1483-1513
+    _year_demoted: true
+    ruler: Hans
+    catalog:
+      schou: '217'
+      others:
+        - B# 64c
+    metal_verified: false
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.62
+        source: kmk
+    uncertainty:
+      year:
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1482-1513
+          seed: kmk-279774
+    sources:
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/279774
+        ref: KMM 279774 (Inv. BP 967.1)
+    issuing_entity: danish_norway
+    composed_of:
+      - kmk-279774
   - id: c-eadca054
     class_id: c-eadca054
     label: unified-kmk-291056
@@ -47343,3 +47601,1184 @@ coins:
     issuing_entity: danish_norway
     composed_of:
       - ngc-1114138
+  - id: c-f7879be1
+    class_id: c-f7879be1
+    label: unified-shm-302302-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Søsling
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 1.69
+        source: shm
+    diameter_mm:
+      - value: 20.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/D68BDB92-F416-464F-A375-B0BD5FBD3A0C
+        ref: SHM 302302_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302302-kmk
+  - id: c-32877feb
+    class_id: c-32877feb
+    label: unified-shm-302303-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Søsling
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 1.38
+        source: shm
+    diameter_mm:
+      - value: 21.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/3C60DC96-D376-4E10-8FB2-1E6601B772C7
+        ref: SHM 302303_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302303-kmk
+  - id: c-e5b7aa3f
+    class_id: c-e5b7aa3f
+    label: unified-shm-302341-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.66
+        source: shm
+    diameter_mm:
+      - value: 16.5
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/FA165F17-7D3B-4FA9-9168-044557FAD6D7
+        ref: SHM 302341_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302341-kmk
+  - id: c-1707e35b
+    class_id: c-1707e35b
+    label: unified-shm-302342-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.66
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/CCD6FE2D-4CEF-45EE-8E79-816C279884BB
+        ref: SHM 302342_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302342-kmk
+  - id: c-dabd0788
+    class_id: c-dabd0788
+    label: unified-shm-302343-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.9
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/263C6E67-3240-43F0-B5B2-E1B15352076C
+        ref: SHM 302343_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302343-kmk
+  - id: c-1ba6b982
+    class_id: c-1ba6b982
+    label: unified-shm-302344-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.85
+        source: shm
+    diameter_mm:
+      - value: 16.5
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/0E962CAF-54FE-4214-8F82-00148180F362
+        ref: SHM 302344_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302344-kmk
+  - id: c-1da293ef
+    class_id: c-1da293ef
+    label: unified-shm-302345-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.65
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/56413262-F838-4C50-8C3A-5A80F8D096EC
+        ref: SHM 302345_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302345-kmk
+  - id: c-07ebdb14
+    class_id: c-07ebdb14
+    label: unified-shm-302346-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.65
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/30A49D93-8388-4807-B2B8-61107E03F10B
+        ref: SHM 302346_KMK (acc. 20234)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302346-kmk
+  - id: c-a152453b
+    class_id: c-a152453b
+    label: unified-shm-302347-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.7
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/D7C0DA7E-8A2B-4F9F-9739-76C845253617
+        ref: SHM 302347_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302347-kmk
+  - id: c-aa8d2e26
+    class_id: c-aa8d2e26
+    label: unified-shm-302348-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.69
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/122020F1-F280-411A-A179-FACAEA9ECC92
+        ref: SHM 302348_KMK (acc. 20234)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302348-kmk
+  - id: c-6588d00a
+    class_id: c-6588d00a
+    label: unified-shm-302349-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.48
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/DC58A2A6-3F3E-4F9B-A8AD-3DDFC081A9D5
+        ref: SHM 302349_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302349-kmk
+  - id: c-d65dac03
+    class_id: c-d65dac03
+    label: unified-shm-302350-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.74
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/636E44A6-2942-45B9-9F07-709A2A27E4EE
+        ref: SHM 302350_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302350-kmk
+  - id: c-79481b01
+    class_id: c-79481b01
+    label: unified-shm-302351-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Bergen
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.5
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/C3407274-831C-42F3-82AA-D029E8168429
+        ref: SHM 302351_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302351-kmk
+  - id: c-61444af2
+    class_id: c-61444af2
+    label: unified-shm-302352-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.79
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/2EF61FDF-E4FF-4D47-81BA-8905E9DCB047
+        ref: SHM 302352_KMK (acc. 19825)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302352-kmk
+  - id: c-4bff5975
+    class_id: c-4bff5975
+    label: unified-shm-302353-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.73
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/5932C1A4-6657-4403-A423-92CAFB0001B8
+        ref: SHM 302353_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302353-kmk
+  - id: c-7b20a1a5
+    class_id: c-7b20a1a5
+    label: unified-shm-302354-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.72
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/0A7A93A9-2162-416B-812C-29ADCF15CAED
+        ref: SHM 302354_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302354-kmk
+  - id: c-4eabd4c5
+    class_id: c-4eabd4c5
+    label: unified-shm-302355-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.56
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/51C9A4A9-5A1D-403E-8296-8719EB7EBE5D
+        ref: SHM 302355_KMK
+        image: false
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302355-kmk
+  - id: c-06652bb8
+    class_id: c-06652bb8
+    label: unified-shm-302356-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.6
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/AFE596C7-0618-466F-9FF6-BECD17DFF331
+        ref: SHM 302356_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302356-kmk
+  - id: c-c57ea908
+    class_id: c-c57ea908
+    label: unified-shm-302357-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.65
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/598D5F5F-E974-46AE-A902-714B5C0BF743
+        ref: SHM 302357_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302357-kmk
+  - id: c-43e7aaeb
+    class_id: c-43e7aaeb
+    label: unified-shm-302358-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.66
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/F13BFA61-4BAA-4265-BAC5-4ABAFB657EB4
+        ref: SHM 302358_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302358-kmk
+  - id: c-da6cd207
+    class_id: c-da6cd207
+    label: unified-shm-302359-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.58
+        source: shm
+    diameter_mm:
+      - value: 16.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/2945664A-DC07-4B02-BC6E-E9F9952D9F3E
+        ref: SHM 302359_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302359-kmk
+  - id: c-62596b34
+    class_id: c-62596b34
+    label: unified-shm-302363-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Hans
+    mint: Nidaros
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.69
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/8358B01B-9FD5-4A3B-A98D-9EE94FB3AC19
+        ref: SHM 302363_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302363-kmk
+  - id: c-ee588684
+    class_id: c-ee588684
+    label: unified-shm-302364-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1474
+    year_last: 1510
+    year_ranges:
+      -   - 1474
+          - 1510
+    year_label: 1474-1510
+    ruler: Gaute Ivarsson
+    mint: Nidaros
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.62
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/62F0BC28-A772-4CEA-89B7-BE20E3A98D83
+        ref: SHM 302364_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302364-kmk
+  - id: c-5ed3240e
+    class_id: c-5ed3240e
+    label: unified-shm-302365-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1474
+    year_last: 1510
+    year_ranges:
+      -   - 1474
+          - 1510
+    year_label: 1474-1510
+    ruler: Gaute Ivarsson
+    mint: Nidaros
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.71
+        source: shm
+    diameter_mm:
+      - value: 17.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/4F683E5D-5523-4ECD-BB98-2E9F8F5D4917
+        ref: SHM 302365_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302365-kmk
+  - id: c-916e93cf
+    class_id: c-916e93cf
+    label: unified-shm-302366-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Penning
+    year_first: 1474
+    year_last: 1510
+    year_ranges:
+      -   - 1474
+          - 1510
+    year_label: 1474-1510
+    ruler: Gaute Ivarsson
+    mint: Nidaros
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.16
+        source: shm
+    diameter_mm:
+      - value: 14.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/2D8DB19C-F485-4B3A-9817-3FDB744F7B70
+        ref: SHM 302366_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302366-kmk
+  - id: c-0c2f40c6
+    class_id: c-0c2f40c6
+    label: unified-shm-302396-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Skilling
+    ruler: Christian II
+    mint: Christiania
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 1.82
+        source: shm
+    diameter_mm:
+      - value: 25.5
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/421AAA07-1A7E-4B29-8E4C-A39A5995AD0E
+        ref: SHM 302396_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302396-kmk
+  - id: c-3774c109
+    class_id: c-3774c109
+    label: unified-shm-302397-kmk
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Skilling
+    ruler: Christian II
+    mint: Christiania
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 1.78
+        source: shm
+    diameter_mm:
+      - value: 26.0
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/45126E55-CAD9-4104-A0CE-D12A387B1407
+        ref: SHM 302397_KMK
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-302397-kmk
+  - id: c-82dfdd4f
+    class_id: c-82dfdd4f
+    label: unified-shm-3038789
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1483
+    year_last: 1513
+    year_ranges:
+      -   - 1483
+          - 1513
+    year_label: 1483-1513
+    _year_demoted: true
+    ruler: Hans
+    catalog:
+      others:
+        - NM# 1
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: false
+    verified: false
+    year_verified: false
+    weight_rough_g:
+      - value: 0.683
+        source: shm
+    uncertainty:
+      year:
+        - kind: hedged
+          how: circa
+          source: shm
+          as_printed: 1483 (cirka) – 1513 (cirka)
+          value: 1483-1513
+          seed: shm-3038789
+        - kind: hedged
+          how: span
+          source: shm
+          value: 1483-1513
+          seed: shm-3038789
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/24e0d821-b5ef-4184-b826-a0a78e671049
+        ref: SHM 3038789 (acc. 100508, sub-no. 205)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3038789
+  - id: c-b8454dd3
+    class_id: c-b8454dd3
+    label: unified-shm-3229801
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1483
+    year_last: 1513
+    year_ranges:
+      -   - 1483
+          - 1513
+    year_label: 1483-1513
+    _year_demoted: true
+    ruler: Hans
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.5
+        source: shm
+    uncertainty:
+      year:
+        - kind: hedged
+          how: span
+          source: shm
+          value: 1481-1512
+          seed: shm-3229801
+    catalog:
+      galster:
+        - '155'
+        - '157'
+        - '158'
+        - '159'
+        - '160'
+    catalog_unverified:
+      - register: galster
+        value: '155'
+        source: shm
+        as_printed: Galster 155, 157-160
+        options:
+          - '155'
+          - '157'
+          - '158'
+          - '159'
+          - '160'
+      - register: galster
+        value: '157'
+        source: shm
+        as_printed: Galster 155, 157-160
+        options:
+          - '155'
+          - '157'
+          - '158'
+          - '159'
+          - '160'
+      - register: galster
+        value: '158'
+        source: shm
+        as_printed: Galster 155, 157-160
+        options:
+          - '155'
+          - '157'
+          - '158'
+          - '159'
+          - '160'
+      - register: galster
+        value: '159'
+        source: shm
+        as_printed: Galster 155, 157-160
+        options:
+          - '155'
+          - '157'
+          - '158'
+          - '159'
+          - '160'
+      - register: galster
+        value: '160'
+        source: shm
+        as_printed: Galster 155, 157-160
+        options:
+          - '155'
+          - '157'
+          - '158'
+          - '159'
+          - '160'
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/2f0b55ff-39a9-4f5e-be25-4faeabf580d4
+        ref: SHM 3229801 (acc. 104048, sub-no. 52, cites «Galster 155, 157-160»)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3229801
+  - id: c-8baac83f
+    class_id: c-8baac83f
+    label: unified-shm-3260408
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1483
+    year_last: 1513
+    year_ranges:
+      -   - 1483
+          - 1513
+    year_label: 1483-1513
+    _year_demoted: true
+    ruler: Hans
+    mint: Nidaros
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: true
+    verified: false
+    year_verified: false
+    weight_rough_g:
+      - value: 0.56
+        source: shm
+    uncertainty:
+      year:
+        - kind: hedged
+          how: circa
+          source: shm
+          as_printed: 1483 (cirka) – 1513 (cirka)
+          value: 1483-1513
+          seed: shm-3260408
+        - kind: hedged
+          how: span
+          source: shm
+          value: 1483-1513
+          seed: shm-3260408
+    catalog:
+      galster: '159'
+    catalog_unverified:
+      - register: galster
+        value: '159'
+        source: shm
+        as_printed: Galster 159?
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/c87fcdf0-fc6f-4549-8cf7-29ec461048b6
+        ref: SHM 3260408 (acc. 24528, cites «Galster 159?»)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3260408
+  - id: c-cfcc5212
+    class_id: c-cfcc5212
+    label: unified-shm-3399509
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1400
+    year_last: 1500
+    year_ranges:
+      -   - 1400
+          - 1500
+    year_label: 1400-1500
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: false
+    verified: false
+    year_verified: false
+    weight_rough_g:
+      - value: 0.29
+        source: shm
+    uncertainty:
+      year:
+        - kind: hedged
+          how: circa
+          source: shm
+          as_printed: 1400 (cirka) – 1500 (cirka)
+          value: 1400-1500
+          seed: shm-3399509
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/a84195d6-be8b-4f62-97a7-017efbf774e1
+        ref: SHM 3399509 (acc. 23950)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3399509
+  - id: c-f66db055
+    class_id: c-f66db055
+    label: unified-shm-3440979
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1483
+    year_last: 1513
+    year_ranges:
+      -   - 1483
+          - 1513
+    year_label: 1483-1513
+    _year_demoted: true
+    ruler: Hans
+    mint: Christiania
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.6
+        source: shm
+    uncertainty:
+      year:
+        - kind: hedged
+          how: span
+          source: shm
+          value: 1481-1513
+          seed: shm-3440979
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/b84e6a97-25cd-4db7-8db5-bace53a90f45
+        ref: SHM 3440979 (acc. 17948, sub-no. 400)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3440979
+  - id: c-b859b342
+    class_id: c-b859b342
+    label: unified-shm-3441043
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Hvid
+    year_first: 1100
+    year_last: 1500
+    year_ranges:
+      -   - 1100
+          - 1500
+    year_label: 1100-1500
+    mint: Nidaros
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.76
+        source: shm
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/8046de11-574b-43dc-b8c0-053cb9727a42
+        ref: SHM 3441043 (acc. 17948, sub-no. 464)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3441043
+  - id: c-adc7a7ae
+    class_id: c-adc7a7ae
+    label: unified-shm-3442171
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Penning
+    year_first: 1474
+    year_last: 1510
+    year_ranges:
+      -   - 1474
+          - 1510
+    year_label: 1474-1510
+    ruler: Gaute Ivarsson
+    mint: Nidaros
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: true
+    verified: false
+    year_verified: false
+    weight_rough_g:
+      - value: 0.14
+        source: shm
+    uncertainty:
+      year:
+        - kind: hedged
+          how: circa
+          source: shm
+          as_printed: 1474 (cirka) – 1510 (cirka)
+          value: 1474-1510
+          seed: shm-3442171
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/70f86b65-8ab8-42de-b707-bcc12a81161e
+        ref: SHM 3442171 (acc. 23950)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3442171
+  - id: c-829d1369
+    class_id: c-829d1369
+    label: unified-shm-3444401
+    fuss: seed_unsorted
+    phase: shm
+    kind: kurant
+    nominal: 1 Penning
+    year_first: 1474
+    year_last: 1510
+    year_ranges:
+      -   - 1474
+          - 1510
+    year_label: 1474-1510
+    ruler: Gaute Ivarsson
+    metal: silver
+    metal_verified: true
+    weight_rough_verified: true
+    diameter_mm_verified: false
+    mint_verified: false
+    verified: false
+    year_verified: false
+    weight_rough_g:
+      - value: 0.07
+        source: shm
+    uncertainty:
+      year:
+        - kind: hedged
+          how: circa
+          source: shm
+          as_printed: 1474 (cirka) – 1510 (cirka)
+          value: 1474-1510
+          seed: shm-3444401
+    sources:
+      - type: museum
+        url: https://samlingar.shm.se/object/ee347244-692e-49d0-baaf-b652e89d2119
+        ref: SHM 3444401 (acc. 23950)
+        image: true
+    issuing_entity: danish_norway
+    composed_of:
+      - shm-3444401

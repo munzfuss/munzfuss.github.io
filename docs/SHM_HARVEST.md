@@ -10,9 +10,9 @@
 | Step | Script | State |
 |---|---|---|
 | Find candidates | `scripts/search_shm.py` | done for Lybsk Møntfod, Guldgyldenfod, Nobelfod (2026-12-02) |
-| Fetch records | `scripts/fetch_shm.py` (`OBJECTS`, `--uuid`, `--candidates`) | 2 records (Jesse 339) |
-| Parse | `scripts/parse_shm.py` | ready for the candidates («From the candidates list to the seed» below) |
-| Seed | `scripts/maintenance/build_shm_seed.py` | same |
+| Fetch records | `scripts/fetch_shm.py` (`OBJECTS`, `--uuid`, `--candidates`) | all 2 923 candidates (2026-12-02) |
+| Parse | `scripts/parse_shm.py` | 2 923 sidecars |
+| Seed | `scripts/maintenance/build_shm_seed.py` | 2 923 seeds; where they landed: «In the pipeline» below |
 
 The museum holds 157 571 objects named «Mynt». The coins are those of
 Ekonomiska museet – Kungliga myntkabinettet.
@@ -175,7 +175,7 @@ folder, not seeded). What the scripts now do, and why:
 
 | In the record | In the seed |
 |---|---|
-| «1448 (Cirka) – 1481 (Cirka)» | years 1448–1481, `year_verified: false`, `uncertainty.year` circa with the museum's text |
+| «1448 (Cirka) – 1481 (Cirka)» | years 1448–1481, `year_verified: false`, `uncertainty.year` circa with the museum's text; «1481 (Cika) – 1513 (Cirka)» likewise; «1440 (?) – 1448 (?)» as `query` |
 | «1448 (januari) – 1448 (september)» | year 1448; any other bracket is reported and not read |
 | «G:31», «Glaster 31», «Galster 23c» | `galster: 31`, `31`, `23C`; «23c-d» / «23c/d» → the base `23` |
 | «Jfr. Galster 37B» | nothing: a comparison is no reference |
@@ -199,8 +199,8 @@ source writes them.
 
 Left to the merge, coin by coin:
 
-- an undated Flensburg witten («Jesse 340a», SHM 3222383) goes to `royal_slesvig`, our finals of the type to
-  `flensborg_medieval` — needs a cross-entity entry;
+- an undated coin with a Jesse number is routed as of 1400, so the Flensburg witten «Jesse 340a» (SHM 3222383) goes to
+  `flensborg_medieval` with the rest of the type;
 - SHM names Søren Norby as issuer of the Landskrona skilling 1525 (106014_KMK); our finals have Christian II
   (`christian_ii_supporters`);
 - «Valdemar III av Danmark» (Rostock / Flensburg witten, 1330–1375) is kept as printed and reported by the builder;
@@ -211,6 +211,32 @@ Left to the merge, coin by coin:
 - **The scale on SHM's photographs is in millimetres** (measured on two hvide: 16,0 and 15,8 mm). A diameter read from it
   is our measurement, not the museum's: none is written without the curator's word.
 - Hans' hvid at Visby goes to `gotland` by its mint; Galster 141 sits in `danish_realm` by decision.
+
+## In the pipeline — how SHM records are merged (2026-12-02)
+
+The museum attests the piece, its weight, its number and its find. Everything else fills gaps.
+
+| Rule | Where |
+|---|---|
+| SHM's dating and mint are left out of a class where another source gives them (a marked mint or year stays, shown as marked); the seeds stay whole | merger `_shm_yields` |
+| an SHM record and any other record never match without a catalogue register in common, in the merger and in absorb | merger `match_pair`, `_shm_without_number` |
+| a class of SHM records only, with one ruler-scoped Galster base, joins the class that has it, unless metal or denomination contradict | merger step 4d |
+| its «Silver», written on every alloy, does not confirm a billon the other sources infer | merger `_shm_yields` |
+| surplus citations are hidden, one per weight shown | absorb `_suppress_shm_overcollection` |
+| Hede 23 (13 records): held back, not seeded, until the curator has seen them (`_HELD_NUMBERS`). Prepared: Flensburg and «1534 – 1559» suspect «(*)», as on the KMM records of the type | builder `_SUSPECT_MINTS`, `_OLD_DATINGS` |
+| Galster 4 of 1.43 g (3415368): suspect «(*)» (curator 2026-12-03) | builder `_SUSPECT_WEIGHTS` |
+| a record with neither image nor catalogue number: `undocumented_stub` in `data/v2/exclusions/`, a weight does not save it (curator 2026-12-03; 18 records) | `coin-exclusion` skill |
+| hvid above 5 g (3420546: 368 g, 3335685: 85 g, 3421290: 7 g): erroneous «(!)» | builder `_wrong_weight` |
+| «Silver» on a kopparsterling: unverified; «Koppar» on the Galster 5 SHM 3259348: no metal | builder |
+
+Result for the 2 923:
+
+- 2 522 in 39 coins of Lybsk Møntfod; 13 held back (Hede 23); 18 excluded as stubs;
+- 370 stay on their own in `seed_unsorted`: 261 without a number, 93 with an open number, 16 whose number contradicts the
+  issuer (13 «Galster 31» under Christian I, «Galster 23» once under Christian II and once under Hans, «Galster 5» hvid
+  under Christian I).
+
+Iterating on the builder: delete the uncommitted SHM seeds first. A re-seed keeps old `*_verified: true` flags.
 
 ## Searching for another Fuß
 

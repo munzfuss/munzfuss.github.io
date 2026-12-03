@@ -82,6 +82,42 @@ _TYPED = {"jesse": "jesse", "hauberg": "hauberg", "galster": "galster",
 # «Litteratur» register → the name our `others` use for the same work
 _OTHERS = {"ll": "Lagerqvist"}          # «LL 7b», Lagerqvist 1970
 
+# Records whose metal cannot stand beside the type they cite. SHM 3259348 has
+# «Koppar» on a «Galster 5», the silver penny; its 148 other records of the type
+# have «Silver» → no metal, the type's own stands. (A «kopparsterling» of «Silver», 3 records, is caught by name.)
+_DOUBTED_METAL = {"3259348"}
+
+# Weights no hvid can have (368, 85 and 7 g; the museum's other hvide weigh
+# 0.07–1.8 g): kept as printed, marked «(!)» and out of all arithmetic.
+_HVID_MAX_G = 5
+
+
+def _wrong_weight(w: float) -> dict:
+    de = f"{w:g}".replace(".", ",")
+    return {
+        "de": f"Als Gewicht eines Hvid nicht möglich. Der Datensatz gibt {de} g; die übrigen Hvide im SHM Stockholm wiegen unter 2 g. Vermutlich ein falsch gesetztes Dezimalkomma; das richtige Gewicht ist nicht bekannt.",
+        "en": f"Not possible as the weight of a hvid. The record gives {w:g} g; the other hvide at SHM Stockholm weigh less than 2 g. Presumably a misplaced decimal point; the correct weight is not known.",
+        "uk": f"Неможлива вага для гвіда. Запис подає {de} г; решта гвідів у SHM Stockholm важить менше 2 г. Імовірно, неправильно поставлено десяткову кому; правильна вага невідома.",
+        "da": f"Ikke mulig som vægt for en hvid. Posten angiver {de} g; de øvrige hvide i SHM Stockholm vejer under 2 g. Formentlig et forkert sat decimalkomma; den rigtige vægt kendes ikke.",
+    }
+
+
+# Readings the curator called suspect (2026-12-03): object number → reason
+_SUSPECT_WEIGHTS = {
+    "3415368": {
+        "de": "Doppelt so schwer wie der Typ. Der Datensatz gibt 1,43 g für ein Stück; die übrigen 573 gewogenen Sterlinge Galster 4 im SHM Stockholm wiegen 0,30–1,08 g, im Median 0,72 g. Ob ein Schreibfehler, zwei zusammen gewogene Stücke oder ein überschweres Stück vorliegt, ist nicht geklärt.",
+        "en": "Twice the weight of the type. The record gives 1.43 g for one piece; the other 573 weighed sterlings Galster 4 at SHM Stockholm weigh 0.30–1.08 g, with a median of 0.72 g. Whether this is a slip, two pieces weighed together or an overweight piece is not settled.",
+        "uk": "Удвічі важчий за тип. Запис подає 1,43 г для однієї монети; решта 573 зважених стерлінгів Galster 4 у SHM Stockholm важить 0,30–1,08 г, медіана 0,72 г. Чи це описка, чи дві монети, зважені разом, чи надважкий екземпляр, не з'ясовано.",
+        "da": "Dobbelt så tung som typen. Posten angiver 1,43 g for ét stykke; de øvrige 573 vejede sterlinge Galster 4 i SHM Stockholm vejer 0,30–1,08 g, med en median på 0,72 g. Om det er en skrivefejl, to stykker vejet sammen eller et overvægtigt stykke, er ikke afklaret.",
+    },
+}
+
+# Parsed but not seeded until the curator has seen them: the 13 blafferts Hede 23
+# (asked 2026-12-03). Seeding them = empty this set, add the ids to the Hede 23
+# entry of merge_decisions/_cross_entity.yml.
+_HELD_NUMBERS = {("hede", "23")}
+
+
 _NOMINAL_RE = re.compile(r"^(\d[\d/ ]*)\s+(.+)$")
 
 # Swedish denomination names → the form of our other sources
@@ -183,18 +219,37 @@ def _catalog(literature: list[dict]) -> dict:
     return cat
 
 
-# A dating SHM prints that the literature has given up: (Galster number, dating
-# as printed) → the reason. The seed then carries no year (the class's comes
-# from the other sources) and shows the printed one as `year_mark` «(!)».
+# A dating SHM prints that the literature has given up: (register, number,
+# dating) → (kind of mark, reason). The seed then carries no year (the class's comes
+# from the other sources) and shows the printed one as `year_mark` «(!)» / «(*)».
 # Galster 22, the Council's hvid of Malmø: 119 of SHM's 128 have «1448», the
 # dating before Østergaard 1995, 8 have «1481 – 1483» (curator 2026-12-02).
 # Galster 21, the skilling, IS of 1448 (Stefke 1995): not listed here.
+# Hede 23, the blaffert with the crowned C: Christian II's, with the texts of the
+# KMM records of the type (curator 2026-11-08).
 _OLD_DATINGS = {
-    ("22", "1448"): {
+    ("galster", "22", "1448"): ("erroneous", {
         "de": "Ältere Datierung.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (dt.: «Dieser Hvid wurde lange dem Interregnum 1448 zugewiesen, scheint nun aber vom Reichsrat in der Zeit 1481–1483 vor König Hans geprägt.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (dt.: «Der dänische Reichsrat hat 1448 nur Skillinge und 1481–83 nur Hvide prägen lassen»).",
         "en": "Older dating.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (transl.: «This hvid was long assigned to the interregnum of 1448, but now appears to have been struck by the Council of the Realm in the period 1481–1483, before King Hans.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (transl.: «The Danish Council of the Realm had only skillings struck in 1448 and only hvide in 1481–83»).",
         "uk": "Старе датування.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (перекл.: «Цей гвід довго відносили до міжкоролів’я 1448 року, але тепер видається, що його карбувала державна рада в період 1481–1483 років, до короля Ганса.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (перекл.: «Данська державна рада в 1448 році карбувала лише скілінги, а в 1481–83 роках — лише гвіди»).",
         "da": "Ældre datering.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i]\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i].",
+    }),
+    ("hede", "23", "1534-1559"): ("suspect", {
+        "de": "SHM Stockholm gibt die Regierungszeit Christians III., dem es das Stück zuschreibt.\n[b]danskmoent.dk (Blaffert)[/b]: [i]«Christian 2. (1513-1523) … Tidligere henført til Christian 1. og Christian 3.»[/i] (Übers.: «Christian II. (1513–1523) … Früher Christian I. und Christian III. zugeschrieben»).\n[b]Ingvardson 2023 (Myntstudier 2023:1, S. 23)[/b]: [i]«Omdateret, se Siegs Møntkatalog»[/i] (Übers.: «umdatiert, siehe Siegs Møntkatalog»).",
+        "en": "SHM Stockholm gives the reign of Christian III, to whom it attributes the piece.\n[b]danskmoent.dk (Blaffert)[/b]: [i]«Christian 2. (1513-1523) … Tidligere henført til Christian 1. og Christian 3.»[/i] (transl.: «Christian II (1513–1523) … Formerly attributed to Christian I and Christian III»).\n[b]Ingvardson 2023 (Myntstudier 2023:1, p. 23)[/b]: [i]«Omdateret, se Siegs Møntkatalog»[/i] (transl.: «redated, see Siegs Møntkatalog»).",
+        "uk": "SHM Stockholm подає роки правління Christian III, якому приписує монету.\n[b]danskmoent.dk (Blaffert)[/b]: [i]«Christian 2. (1513-1523) … Tidligere henført til Christian 1. og Christian 3.»[/i] (перекл.: «Christian II (1513–1523) … Раніше відносили до Christian I і Christian III»).\n[b]Ingvardson 2023 (Myntstudier 2023:1, с. 23)[/b]: [i]«Omdateret, se Siegs Møntkatalog»[/i] (перекл.: «передатовано, див. Siegs Møntkatalog»).",
+        "da": "SHM Stockholm angiver Christian 3.s regeringstid og henfører stykket til ham.\n[b]danskmoent.dk (Blaffert)[/b]: [i]«Christian 2. (1513-1523) … Tidligere henført til Christian 1. og Christian 3.»[/i].\n[b]Ingvardson 2023 (Myntstudier 2023:1, s. 23)[/b]: [i]«Omdateret, se Siegs Møntkatalog»[/i].",
+    }),
+}
+
+# A mint SHM gives that the literature doubts: (register, number, mint) → reason
+# of the suspect `mint_mark`.
+_SUSPECT_MINTS = {
+    ("hede", "23", "Flensburg"): {
+        "de": "Prägeort nach SHM Stockholm.\n[b]danskmoent.dk (Hede 23)[/b] nach Sømod: [i]«C'et er kronet og at mønten derfor må være præget i kongeriget (Malmø)»[/i] (Übers.: «das C ist gekrönt, daher muss die Münze im Königreich (Malmø) geprägt sein»); in Schleswig und Holstein war der König nur Herzog, und Herzogskronen sind auf Münzen nicht bekannt.\n[b]Nöbbe (NNÅ 1938)[/b] zählt den Blaffert mit gekröntem C zu den Flensburger Prägungen, nach danskmoent.dk [i]«uden særlige argumenter»[/i] (Übers.: «ohne besondere Argumente»). Ein Fund, der die Zuweisung entscheidet, ist nicht bekannt.",
+        "en": "Mint as given by SHM Stockholm.\n[b]danskmoent.dk (Hede 23)[/b] after Sømod: [i]«C'et er kronet og at mønten derfor må være præget i kongeriget (Malmø)»[/i] (transl.: «the C is crowned, so the coin must have been struck in the kingdom (Malmø)»); in Schleswig and Holstein the king was only duke, and ducal crowns are not known on coins.\n[b]Nöbbe (NNÅ 1938)[/b] counts the blaffert with the crowned C among the Flensborg strikes, according to danskmoent.dk [i]«uden særlige argumenter»[/i] (transl.: «without particular arguments»). No find that settles the attribution is known.",
+        "uk": "Місце карбування за SHM Stockholm.\n[b]danskmoent.dk (Hede 23)[/b] за Sømod: [i]«C'et er kronet og at mønten derfor må være præget i kongeriget (Malmø)»[/i] (перекл.: «C коронований, тож монету мусили карбувати в королівстві (Malmø)»); у Шлезвігу й Гольштейні король був лише герцогом, а герцогських корон на монетах не знають.\n[b]Nöbbe (NNÅ 1938)[/b] зараховує блаферт із коронованим C до флензбурзьких карбувань, за danskmoent.dk [i]«uden særlige argumenter»[/i] (перекл.: «без особливих аргументів»). Знахідки, яка розв'язала б атрибуцію, не відомо.",
+        "da": "Møntsted efter SHM Stockholm.\n[b]danskmoent.dk (Hede 23)[/b] efter Sømod: [i]«C'et er kronet og at mønten derfor må være præget i kongeriget (Malmø)»[/i]; i Slesvig og Holsten var kongen kun hertug, og hertugkroner kendes ikke på mønter.\n[b]Nöbbe (NNÅ 1938)[/b] regner blafferten med det kronede C til de flensborgske prægninger, ifølge danskmoent.dk [i]«uden særlige argumenter»[/i]. Et fund, der afgør henførelsen, kendes ikke.",
     },
 }
 
@@ -250,7 +305,11 @@ def entry_for(side: dict) -> dict:
     places = side.get("places") or []
     y0, y1 = side.get("year_first"), side.get("year_last")
     towns = _mints(places)
-    entity = classify_mint_to_entity(towns, year=y0) if towns else None
+    # An undated coin with a Jesse number is of the Wendish union's time, before
+    # 1448 at Flensburg (all its Jesse numbers are of 1350–1400).
+    year = y0 or (1400 if any(lit.get("register") == "Jesse"
+                              for lit in side.get("literature") or []) else None)
+    entity = classify_mint_to_entity(towns, year=year) if towns else None
     via = "mint" if entity else None
     if entity is None and not towns:
         # from the last, the closest («Danmark», «Norge» — as «Danmark»,
@@ -267,7 +326,8 @@ def entry_for(side: dict) -> dict:
     nominal = _nominal(side.get("nominal_raw") or [])
     if rulers == ["Erik VII"]:
         nominal = _ERIK_VII_WORTH.get(nominal, nominal)
-    metal = _metal(side.get("materials") or [])
+    metal = (None if side["object_number"] in _DOUBTED_METAL
+             else _metal(side.get("materials") or []))
     w, d = side.get("weight_g"), side.get("diameter_mm")
     if str(side.get("parts") or "1") != "1":      # «1» — a string in the API
         print(f"  SHM {side['object_number']}: {side['parts']} pieces, "
@@ -284,7 +344,9 @@ def entry_for(side: dict) -> dict:
         "mint_verified": len(towns) == 1,
         "catalog": _catalog(side.get("literature") or []),
         "metal": metal,
-        "metal_verified": metal is not None,
+        # kept as printed, but it decides nothing against another source
+        "metal_verified": (metal is not None
+                           and not (metal == "silver" and (nominal or "").endswith("Kobbersterling"))),
         "weight_rough_g": [{"value": w, "source": SOURCE}] if w is not None else None,
         "weight_rough_verified": w is not None,
         "diameter_mm": [{"value": d, "source": SOURCE}] if d is not None else None,
@@ -294,6 +356,11 @@ def entry_for(side: dict) -> dict:
         "sources": [{"type": "museum", "url": side["url"], "ref": _ref(side),
                      "image": bool(side.get("images"))}],
     }
+    if w is not None and w > _HVID_MAX_G and (nominal or "").endswith("Hvid"):
+        e["weight_rough_g"][0]["erroneous"] = _wrong_weight(w)
+        e["weight_rough_verified"] = False
+    elif w is not None and side["object_number"] in _SUSPECT_WEIGHTS:
+        e["weight_rough_g"][0]["suspect"] = dict(_SUSPECT_WEIGHTS[side["object_number"]])
     marks = _open_marks(side.get("literature") or [], e["catalog"])
     if marks:
         e["catalog_marks"] = marks
@@ -303,18 +370,23 @@ def entry_for(side: dict) -> dict:
         e["mintmaster"] = ", ".join(masters)
     old = None
     if y0 and len(side.get("dates_raw") or []) == 1:
-        old = _OLD_DATINGS.get((e["catalog"].get("galster"), str(y0) if y0 == y1 else f"{y0}-{y1}"))
+        dating = str(y0) if y0 == y1 else f"{y0}-{y1}"
+        old = next((v for (reg, num, d), v in _OLD_DATINGS.items()
+                    if d == dating and e["catalog"].get(reg) == num), None)
     if old:
-        e["year_mark"] = {"kind": "erroneous", "value": side["dates_raw"][0],
-                          "reason": dict(old)}
+        e["year_mark"] = {"kind": old[0], "value": dating,
+                          "reason": dict(old[1])}
     elif y0:
         e.update(year_first=y0, year_last=y1,
                  year_label=f"{y0}" if y0 == y1 else f"{y0}-{y1}",
                  year_ranges=[[y0, y1]])
-        if side.get("year_circa"):
+        if side.get("year_circa") or side.get("year_query"):
             e["year_verified"] = False
-            unc.add(e, "year", "circa", SOURCE, as_printed=side["dates_raw"][0],
+            unc.add(e, "year", "circa" if side.get("year_circa") else "query", SOURCE, as_printed=side["dates_raw"][0],
                     value=unc.year_value(y0, y1))
+    for (reg, num, town), reason in _SUSPECT_MINTS.items():
+        if e["mint"] == town and e["catalog"].get(reg) == num:
+            e["mint_mark"] = {"kind": "suspect", "reason": dict(reason)}
     if len(rulers) > 1:
         unc.add(e, "ruler", "alternatives", SOURCE, as_printed="; ".join(issuers),
                 value=", ".join(rulers))
@@ -325,11 +397,17 @@ def entry_for(side: dict) -> dict:
 
 
 def collect() -> list[dict]:
-    coins = []
+    coins, held = [], 0
     for p in sorted(SHM_CACHE.glob("*.json")):
         if p.name.startswith("_"):
             continue
-        coins.append(entry_for(json.loads(p.read_text(encoding="utf-8"))))
+        e = entry_for(json.loads(p.read_text(encoding="utf-8")))
+        if any((e.get("catalog") or {}).get(reg) == num for reg, num in _HELD_NUMBERS):
+            held += 1
+            continue
+        coins.append(e)
+    if held:
+        print(f"  {held} record(s) held back for the curator: {sorted(_HELD_NUMBERS)}")
     return coins
 
 

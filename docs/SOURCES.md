@@ -1149,7 +1149,7 @@ candidates found so far and how a record's fields reach the seed.
 
 **Candidates (2026-12-02):** `scripts/search_shm.py` →
 `scripts/cache/shm/candidates/lybsk_guldgylden_nobel.json`, 2 923 coins with
-links for Lybsk Møntfod, Guldgyldenfod and Nobelfod; not fetched yet.
+links for Lybsk Møntfod, Guldgyldenfod and Nobelfod; all fetched and seeded the same day.
 
 **Datings carry no stated basis.** The record gives a range without saying
 where it comes from; for the pre-1379 wittens the ranges differ from mint to

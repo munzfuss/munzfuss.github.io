@@ -2451,6 +2451,55 @@ def _class_majority(values):
     return Counter(vals).most_common(1)[0][0]
 
 
+_YEAR_KEYS = ("year_first", "year_last", "year_label", "year_ranges", "year_verified")
+
+
+def _shm_yields(members: list[dict]) -> list[dict]:
+    """The members of one class, SHM's dating and mint left out where another
+    source has them. SHM's dating is the reign or an older literature's frame
+    with no basis stated and differs between records of one type (Galster 4:
+    also 1403–1420; Galster 23D: 1481–1483), and single records give another
+    town (Galster 36 Aalborg: 2 of 243 «Malmø»). The museum attests the piece,
+    its weight and its number; the rest fills gaps only (2026-12-02). Copies:
+    the seeds stay whole. A marked mint or year stays, to be shown as marked.
+    Its «Silver», written on every alloy, confirms no billon: a class whose
+    other sources say billon only keeps their flag."""
+    def shm(m):
+        return (m.get("id") or "").startswith("shm-")
+    others = [m for m in members if not shm(m)]
+    dated = any(m.get("year_first") for m in others)
+    minted = any(m.get("mint") for m in others)
+    billon = {m.get("metal") for m in others if m.get("metal")} == {"billon"}
+    if not (others and (dated or minted or billon)):
+        return members
+    out = []
+    for m in members:
+        if shm(m):
+            m = dict(m)
+            unc = dict(m.get("uncertainty") or {})
+            if dated:
+                for k in _YEAR_KEYS:
+                    m.pop(k, None)
+                unc.pop("year", None)
+            if minted and not m.get("mint_mark"):
+                m["mint"] = None
+                m["mint_verified"] = False
+                unc.pop("mint", None)
+            if billon and m.get("metal") == "silver":
+                m["metal_verified"] = False
+            m.pop("uncertainty", None)
+            if unc:
+                m["uncertainty"] = unc
+        out.append(m)
+    return out
+
+
+def _galster_bases(refs: dict) -> set[str]:
+    """«galster/hans:31», «…:31B» of a `_catalog_refs` result → scoped bases."""
+    return {f"{reg}:{b}" for reg, val in refs.items()
+            if reg.split("/")[0] == "galster" for b in _index_bases(val)}
+
+
 def _hede_base_groups(uf, seeds_by_id, entity_id):
     """Groups of class roots sharing a ruler-scoped Hede base, and per root
     its Hede bases {scope: {base}}, majority nominal and metal."""
@@ -2912,6 +2961,15 @@ def match_pair(coin_a: dict, coin_b: dict, entity_id: str | None = None,
     """Thin wrapper applying the experimental evidence gate (default OFF)
     over `_match_pair_core`. See `_EVIDENCE_GATE` above."""
     r = _match_pair_core(coin_a, coin_b, entity_id, reign_index=reign_index)
+    # An SHM record, or a class of SHM records (absorb), never matches on
+    # issuer, denomination and dating alone (see `_shm_without_number`).
+    if (r["decision"] == "confident"
+            and any("shm-" in (c.get("id") or "") or
+                    (c.get("label") or "").startswith("unified-shm-")
+                    for c in (coin_a, coin_b))
+            and not set(_catalog_refs(coin_a, entity_id))
+            & set(_catalog_refs(coin_b, entity_id))):
+        return {**r, "decision": "low_confidence"}
     if not _EVIDENCE_GATE:
         return r
     d = r["decision"]
@@ -7142,8 +7200,19 @@ def process_entity(entity_id: str,
             return True
         return False
 
+    # SHM Stockholm, half of it hoard coins: a record without a number of its
+    # own (none, or one the museum leaves open) has only issuer, denomination
+    # and dating in common with others, and that is no identity (§9.4). It
+    # stays alone until a curator merge places it (2026-12-02).
+    # Nor does a numbered one take in a numberless record of another source.
+    def _shm_without_number(a, b) -> bool:
+        return ((a.startswith("shm-") or b.startswith("shm-"))
+                and not set(_crefs(a)) & set(_crefs(b)))
+
     _hh = 0
     for cp in confident_pairs:
+        if _shm_without_number(cp["a"], cp["b"]):
+            continue
         if _cur_group and _hitchhiker(cp):
             _hh += 1
             continue
@@ -7302,6 +7371,49 @@ def process_entity(entity_id: str,
                 break
             print(f"  curator-group extension pass {_pass + 1}: {_joined} join(s)")
 
+    # 4d. SHM hoard coins of a type join it on the number alone (curator
+    #     2026-12-02: «most should land in the existing entries»). The matcher
+    #     keeps some apart — worn or broken pieces on weight, reign datings on
+    #     the year. A class of SHM records only, all of one ruler-scoped
+    #     Galster base, joins the class of other sources that has it (of
+    #     several, the one with danskmoent's Galster page), unless the metals
+    #     contradict or no denomination of the two classes is the same. The museum's contradictions
+    #     («Galster 31», Hans, under Christian I) share no ruler-scoped base
+    #     and stay apart.
+    _type_class: dict[str, set[str]] = defaultdict(set)
+    _shm_only: dict[str, list[str]] = {}
+    for _r in {uf.find(x) for x in seeds_by_id if x.startswith("shm-")}:
+        _ms = sorted(uf._class_members(_r))
+        if all(m.startswith("shm-") for m in _ms):
+            _shm_only[_r] = _ms
+    if _shm_only:
+        for _x in seeds_by_id:
+            if not _x.startswith("shm-"):
+                for _b in _galster_bases(_crefs(_x)):
+                    _type_class[_b].add(uf.find(_x))
+        _sj = 0
+        for _r, _ms in sorted(_shm_only.items()):
+            _bases = {b for m in _ms for b in _galster_bases(_crefs(m))}
+            if len(_bases) != 1:
+                continue
+            _hosts = {uf.find(h) for h in _type_class.get(next(iter(_bases)), ())}
+            if len(_hosts) > 1:
+                _hosts = {h for h in _hosts if any(
+                    m.startswith("dk-galster-") for m in uf._class_members(h))}
+            if len(_hosts) != 1:
+                continue
+            _h = next(iter(_hosts))
+            _cs = [seeds_by_id[m] for m in _ms]
+            _ch = [seeds_by_id[m] for m in uf._class_members(_h)]
+            _mets = {"silver" if c["metal"] in _SILVER_BILLON else c["metal"]
+                     for c in _cs + _ch if c.get("metal") and c.get("metal_verified")}
+            if len(_mets) > 1 or not any(
+                    _base_tier_nominal_ok(x, y) for x in _cs for y in _ch
+                    if x.get("nominal") and y.get("nominal")):
+                continue
+            _sj += bool(uf.force_union(_ms[0], _h)[0])
+        print(f"  SHM: {_sj} of {len(_shm_only)} class(es) joined their type by Galster number")
+
     # 3c. Report the Hede-base result only now: a group the curator merges
     #     above have joined anyway is no refusal (curator 2026-11-07).
     if _HEDE_BASE_RULE:
@@ -7350,7 +7462,7 @@ def process_entity(entity_id: str,
     for class_root, member_ids in sorted(classes.items()):
         member_coins = [seeds_by_id[mid] for mid in sorted(member_ids)]
         unified_id = _unified_id_for_class(member_coins)
-        unified, conflicts = build_unified(member_coins, unified_id, entity_id)
+        unified, conflicts = build_unified(_shm_yields(member_coins), unified_id, entity_id)
         for _ai, _attr in enumerate(attributions):
             if _attribution_matches(_attr, member_coins, entity_id):
                 apply_attribution(unified, _attr)

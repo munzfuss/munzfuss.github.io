@@ -24,6 +24,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "maintenance"))
 import parse_shm as ps  # noqa: E402
 import build_shm_seed as bs  # noqa: E402
 import absorb_seeds_into_final_v2 as absorb  # noqa: E402
+import merge_seeds_cross_source as merge  # noqa: E402
 
 
 def _record(**fields):
@@ -112,6 +113,11 @@ class SeedForms(unittest.TestCase):
             self.assertEqual(e["uncertainty"]["year"], [
                 {"kind": "hedged", "how": "circa", "source": "shm",
                  "as_printed": printed, "value": "1448-1481"}])
+        for printed, how in (("1481 (Cika) – 1513 (Cirka)", "circa"),
+                             ("1440 (?) – 1448 (?)", "query")):
+            e = self.entry(productionDates={"value": {"dates": [printed]}})
+            self.assertFalse(e["year_verified"])
+            self.assertEqual(e["uncertainty"]["year"][0]["how"], how)
         self.assertNotIn("year_verified", self.entry())
         e = self.entry(productionDates={"value": {"dates": ["1448 (januari) – 1448 (september)"]}})
         self.assertEqual((e["year_label"], e.get("year_verified")), ("1448", None))
@@ -185,6 +191,22 @@ class SeedForms(unittest.TestCase):
         self.assertEqual(self.entry(nominalValues=nine, creators=erik)["nominal"], "1 Gros")
         self.assertEqual(self.entry(nominalValues=nine)["nominal"], "9 Penning")
 
+    def test_silver_copper_sterling_is_unverified(self):
+        e = self.entry(nominalValues={"value": ["kopparsterling"]})
+        self.assertEqual((e["metal"], e["metal_verified"]), ("silver", False))
+
+    def test_impossible_weight_is_marked(self):
+        e = self.entry(nominalValues={"value": ["hvid"]}, dimensions={"value": ["Vikt 368 g"]})
+        self.assertEqual(set(e["weight_rough_g"][0]["erroneous"]), {"de", "en", "uk", "da"})
+        self.assertFalse(e["weight_rough_verified"])
+        e = self.entry(nominalValues={"value": ["hvid"]}, dimensions={"value": ["Vikt 0.8 g"]})
+        self.assertNotIn("erroneous", e["weight_rough_g"][0])
+
+    def test_suspect_weight(self):
+        side = {**ps.parse_record(_record()), "object_number": "3415368", "weight_g": 1.43}
+        self.assertEqual(set(bs.entry_for(side)["weight_rough_g"][0]["suspect"]),
+                         {"de", "en", "uk", "da"})
+
     def test_cabinet_number(self):
         e = self.entry(objectNumber={"value": "302226_KMK"}, documentation=None)
         self.assertEqual((e["id"], e["catalog"]), ("shm-302226-kmk", {}))
@@ -225,6 +247,48 @@ class Seed(unittest.TestCase):
         self.assertEqual(ids["shm-3395589"]["weight_rough_g"][0]["value"], 1.38)
         side = json.loads((bs.SHM_CACHE / "3395589.json").read_text(encoding="utf-8"))
         self.assertEqual(side["find_place"][0][:15], "Plats: Ven, Tun")
+
+
+def _coin(cid, ruler="Hans", years=(1481, 1513), mint="Malmø", **kw):
+    return {"id": cid, "nominal": "1 Hvid", "metal": "silver", "metal_verified": True,
+            "ruler": ruler, "mint": mint, "mint_verified": True,
+            "year_first": years[0], "year_last": years[1],
+            "year_label": f"{years[0]}-{years[1]}", "year_ranges": [list(years)], **kw}
+
+
+class MergeRules(unittest.TestCase):
+    def test_shm_fills_gaps_only(self):
+        other = _coin("kmk-1", years=(1502, 1513))
+        shm = _coin("shm-1", mint="Aalborg")
+        out = merge._shm_yields([other, shm])
+        self.assertEqual(out[0], other)
+        self.assertNotIn("year_first", out[1])
+        self.assertIsNone(out[1]["mint"])
+        self.assertEqual(shm["year_first"], 1481, "the seed itself stays whole")
+
+    def test_shm_alone_keeps_its_data(self):
+        ms = [_coin("shm-1"), _coin("shm-2")]
+        self.assertIs(merge._shm_yields(ms), ms)
+        undated = {"id": "kmk-1", "nominal": "1 Hvid"}
+        self.assertIs(merge._shm_yields([undated, ms[0]])[1], ms[0])
+
+    def test_marked_mint_stays(self):
+        shm = _coin("shm-1", mint="Flensburg", mint_mark={"kind": "suspect"})
+        self.assertEqual(merge._shm_yields([_coin("kmk-1"), shm])[1]["mint"], "Flensburg")
+
+    def test_silver_does_not_confirm_billon(self):
+        billon = {**_coin("kmk-1"), "metal": "billon", "metal_verified": False}
+        self.assertFalse(merge._shm_yields([billon, _coin("shm-1")])[1]["metal_verified"])
+        self.assertTrue(merge._shm_yields([_coin("kmk-1"), _coin("shm-1")])[1]["metal_verified"])
+
+    def test_no_match_without_a_shared_number(self):
+        def decide(a, b):
+            return merge.match_pair(a, b, "danish_realm")["decision"]
+        g = {"galster": "34"}
+        self.assertNotEqual(decide(_coin("kmk-1"), _coin("shm-1")), "confident")
+        self.assertNotEqual(decide(_coin("kmk-1"), _coin("shm-1", catalog=g)), "confident")
+        self.assertEqual(decide(_coin("kmk-1", catalog=g), _coin("shm-1", catalog=g)),
+                         "confident")
 
 
 class SurplusCitations(unittest.TestCase):

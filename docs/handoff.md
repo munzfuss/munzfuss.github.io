@@ -24,8 +24,11 @@
 - **Numbers a source leaves open** («Galster 20/23», «5?»): `catalog_marks` kind `unverified` with `as_printed` /
   `options`, shown «(?)», never matched on; the other options go once one is attested, a single doubted number stays
   (`seed_merge.query_settled`). Only SHM writes them; KMM's «eller» lists could follow (changes existing coins).
-- **Waits for the curator:** which of them to harvest. The scripts are ready for it (nine gaps closed
-  2026-12-02); commands and field rules: that file, «From the candidates list to the seed».
+- **All 2 923 harvested and run through the pipeline:** 2 522 in 39 Lybsk Møntfod coins, 18 excluded as stubs, 370 on
+  their own in `seed_unsorted`, 13 blafferts Hede 23 held back (`_HELD_NUMBERS`) until the curator has seen them. Merge rules: `docs/SHM_HARVEST.md` «In the pipeline».
+- **Next:** sort the 370 (261 without a number, 93 open numbers, 16 with number and issuer in conflict).
+- **Waits for the curator:** Hede 23; the issuer of Galster 80 (Landskrona 1525: Norby's name and arms on the coin, our
+  ruler Christian II; `christian_ii_partisans_coinage_1525_1536.md` §2).
 
 ## 2026-12-01 — Slavic weighed silver / grivna research (local, unpushed)
 

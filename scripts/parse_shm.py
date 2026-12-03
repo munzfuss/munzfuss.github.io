@@ -11,7 +11,8 @@ in the record's own words, next to the values read from them:
 * ``weight_g``      from «Vikt 1.38 g»; ``diameter_mm`` from «Diameter … mm»
                     when the record gives one; ``dimensions_raw`` as printed
 * ``dates_raw``     «1359 – 1378» → ``year_first`` / ``year_last``; «1448
-                    (Cirka) – 1481 (Cirka)» likewise, with ``year_circa``
+                    (Cirka) – 1481 (Cirka)» likewise, with ``year_circa``;
+                    «1440 (?) – 1448 (?)» with ``year_query``
 * ``creators``      the persons with the record's own role («Hans (Johan II)»,
                     «Myntherre»; a second issuer often has no role)
 * ``places``        production places in order («Tyskland», «Flensburg»)
@@ -51,8 +52,9 @@ INDEX = SHM_CACHE / "_parsed_index.json"
 _NUM = r"(\d+(?:[.,]\d+)?)"
 _WEIGHT_RE = re.compile(rf"^Vikt\s+{_NUM}\s*g$", re.I)
 _DIAM_RE = re.compile(rf"^Diameter\s+{_NUM}\s*mm$", re.I)
-# a year may carry «(Cirka)» or a month: «1448 (januari) – 1448 (september)»
-_QUAL = (r"(?:\s*\((cirka|januari|februari|mars|april|maj|juni|juli|augusti|"
+# a year may carry «(Cirka)» (130 times «Cika»), «(?)» or a month: «1448
+# (januari) – 1448 (september)»
+_QUAL = (r"(?:\s*\((cirka|cika|\?|januari|februari|mars|april|maj|juni|juli|augusti|"
          r"september|oktober|november|december)\))?")
 _DATES_RE = re.compile(rf"^(\d{{3,4}}){_QUAL}(?:\s*[–-]\s*(\d{{3,4}}){_QUAL})?$", re.I)
 _SUBNUM_RE = re.compile(r"^Undernummer:\s*(\S+)$", re.I)
@@ -110,11 +112,12 @@ def parse_record(rec: dict) -> dict:
             diameter = _num(m[1])
     dates = (_value(f, "productionDates") or {}).get("dates") or []
     y0 = y1 = None
-    circa = False
+    circa = query = False
     if len(dates) == 1 and (m := _DATES_RE.match(dates[0].strip())):
         y0 = int(m[1])
         y1 = int(m[3]) if m[3] else y0
-        circa = "cirka" in ((m[2] or "").lower(), (m[4] or "").lower())
+        quals = {(m[2] or "").lower(), (m[4] or "").lower()}
+        circa, query = bool(quals & {"cirka", "cika"}), "?" in quals
     elif dates:
         print(f"  SHM {_value(f, 'objectNumber')}: dating not read: {dates}", file=sys.stderr)
     sub = None
@@ -144,6 +147,7 @@ def parse_record(rec: dict) -> dict:
         "year_first": y0,
         "year_last": y1,
         "year_circa": circa,
+        "year_query": query,
         "creators": [{"name": c["value"], "role": c.get("category")}
                      for c in _value(f, "creators") or [] if c.get("value")],
         "periods": _terms(_value(f, "productionPeriods")),
