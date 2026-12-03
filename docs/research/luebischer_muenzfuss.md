@@ -2366,19 +2366,25 @@ keys exist for the 1365–1376 Witten, the 1373 / 1375 Viertelwitten fineness an
 | 1375 (J: 1374) | receipt of the Lübeck mint («*lübeckischen Münzquittung dieses Jahres*») | Lübeck | Viertelwitten 500 / 9 | record | Gr S. 130 n. 123 (image); J n. 269 |
 | **9 Feb 1379** | recess at Lübeck — the first common numerical norm | Lübeck, Hamburg, Wismar | Witten 176, 16 lot silver + 3 copper; Viertelwitten 516 / 9; star on both sides | norm | HR I 2 Nr. 172 |
 | **6 Apr 1381** | recess at Lübeck: the pact prolonged «*van paschen negest tho komende dre jar*», «*holden … in aller wys, alse vorscreven steyt*» | the three + Rostock, Stralsund, Lüneburg | no figures of its own: 1379 unchanged; Lübeck's weight for all six | norm | HR I 2 Nr. 229 |
-| 1388 | document not identified; Lübeck outside the union | Lübeck | Dreiling 12 lot | norm by J's wording («*sollten … ausgebracht werden*») | J S. 91 n. 340 → Buchenau, Bl. f. Münzfreunde 1925 S. 287 (not held) |
+| 22 Jul 1388 | contract of the mintmaster Peter Huck, by Buchenau; text not found (below) | Lübeck, outside the union | Dreiling 12 lot (Sechsling 14 lot) | norm (contract) | Buchenau, Bl. f. Münzfreunde 1925 S. 287 (image); J S. 91 n. 340 |
 | **10 Mar 1392** | recess at Lübeck, six years from Easter | Hamburg, Rostock, Wismar, Lübeck; Lüneburg through Hamburg and Wismar | Dreiling 12 lot + 4 copper, 230 after whitening («*alze id wyt is … 3½ marc und 18 penninge*» = 690 ₰), 226 before (678 ₰); Witten and flat pennies called in by 24 June | norm | HR I 8 Nr. 949 § 1, 7, 9 |
 
-**Buchenau 1925 - where it was looked for (2026-12-03).** Not in the corpus. archive.org has Band XVI (catalogued 1927,
-`bltterfrmnzfreun00unse_2`, 706 images; that it holds the year 1925 is a hypothesis, contents not seen), but PDF, text and
-search inside are restricted. SLUB Dresden's digital set ends with the volume starting 1909. HathiTrust holds the year:
-`nyp.33433002974727`, Jahrg. 59-61 (1924-1926), New York Public Library, 704 scans, rights «Public Domain in the United
-States, Google-digitized», shown here as search only. Its word search confirms Jesse's page: «Dreilinge» + «Sechslinge»,
-«Sechslinge» + «1388» and «Dreilinge» + «Lübeck» each give one page, S. 287 (scan 361). The text itself was NOT read, so
-the document behind the norm stays unidentified. Would be settled by scan 361 and its neighbours.
+**Buchenau 1925, S. 287 - read (image from the curator, 2026-12-03; corpus `buchenau-1925-jesse-quellenbuch`).** A review signed
+«H. B.» of the Quellenbuch of Jesse: «*Huckes Kontrakt vom 22. 7. 1388 sieht vor 14lötige Sechslinge und 12lötige Dreilinge.*»
+Also: «*Peter Huck(e) Mzm. zu L. verrechnete 1386 Ägidientag 13441 vermünzte Gewichtsmark an drelinghen; auch hatte er hohles
+Geld und einen penning mit den twe arnen gemünzt*» (Aegidius = 1 Sep 1386), and Hamburg's complaint of 1374 (= Lüb. UB IV Nr. 723,
+S. 811, undated there, «1374-1379»).
+
+- He gives no source for the contract and the account. ⚠ The contract in print (Lüb. UB IV Nr. 497, S. 543, image; also Grautoff
+  S. 187-189) is dated Easter, 29 Mar 1388, and has no coin kinds and no fineness. Whether 22 Jul is a second document or a wrong
+  date for an archival one is open; 22 Jul is not in UB IV (page heads of Jul 1388 and a word search, OCR).
+- Techen, Hans. Geschbl. 1903 S. 107-108 (archive.org, text read) has the Dreilinge of 1374 and 1382, not the contract.
+- Not read: Dittmer 1860 (ZVLGA 1), named by Buchenau and by Jesse n. 610. It or the Lübeck archive would settle it.
+- Sense: the Lübeck Dreiling was struck in quantity by 1386, under 12 lot at the latest from 1388; the recess of 1392 keeps the 12 lot
+  and adds the count 230. For 1374-1387 no fineness is known; no count before 1392.
 
 - The contract of 29 Mar 1388 with the mintmaster Peter Huk (Lüb. UB IV S. 543, cited by J n. 340 and 610) sets no parameters: he holds
-  the mint «*in deme werde, also em de raed het*». It is not the source of the 12 lot.
+  the mint «*in deme werde, also em de raed het*». It is not the source of the 12 lot; Buchenau names a contract of 22 Jul 1388 (above).
 - ⚠ HR prints Nr. 229 under «1381 Febr. 9» while the meeting's heading, its other references and Jesse have 6 April; the text runs from the coming Easter.
 - Before 1379 no act between towns sets a number for these coins; for those years the card can only name the mint's own records.
 
