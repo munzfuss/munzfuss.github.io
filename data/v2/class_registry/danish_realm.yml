@@ -3,7 +3,7 @@
 # One record per cross-source class: an opaque immutable id, the class's
 # specimens (seed ids incl. those folded by §9a thinning), its lineage
 # (merged_into / split_into) and the mutable `label` (the unified id).
-# 1724 active, 5016 retired.
+# 1720 active, 5020 retired.
 
 id: danish_realm
 classes:
@@ -128,24 +128,6 @@ classes:
     label: unified-shm-302328-kmk
     members:
       - shm-302328-kmk
-  - id: c-0130e693
-    status: active
-    created: '2026-12-03'
-    label: unified-shm-3392190
-    members:
-      - shm-3392190
-      - shm-3392191
-      - shm-3392192
-      - shm-3392193
-      - shm-3392194
-      - shm-3392195
-      - shm-3392196
-      - shm-3392197
-      - shm-3392198
-      - shm-3392199
-      - shm-3392200
-      - shm-3392201
-      - shm-3392202
   - id: c-013e4512
     status: active
     created: '2026-10-22'
@@ -10313,6 +10295,7 @@ classes:
       - shm-3281951
       - shm-3284180
       - shm-3284181
+      - shm-3292220
       - shm-3292221
       - shm-3301168
       - shm-3335780
@@ -10325,6 +10308,19 @@ classes:
       - shm-3338307
       - shm-3338309
       - shm-3338320
+      - shm-3392190
+      - shm-3392191
+      - shm-3392192
+      - shm-3392193
+      - shm-3392194
+      - shm-3392195
+      - shm-3392196
+      - shm-3392197
+      - shm-3392198
+      - shm-3392199
+      - shm-3392200
+      - shm-3392201
+      - shm-3392202
       - shm-3394640
       - shm-3399497
       - shm-3408420
@@ -10549,6 +10545,7 @@ classes:
       - shm-3472730
       - shm-3472745
       - shm-3472806
+      - shm-3472869
       - shm-3472874
       - shm-3479807
       - shm-3482860
@@ -16171,12 +16168,6 @@ classes:
     label: unified-shm-3037726
     members:
       - shm-3037726
-  - id: c-827248ac
-    status: active
-    created: '2026-12-03'
-    label: unified-shm-3472746
-    members:
-      - shm-3472746
   - id: c-82842e6b
     status: active
     created: '2026-10-22'
@@ -17269,12 +17260,6 @@ classes:
     legacy_id: unified-kmk-334076
     members:
       - kmk-334076
-  - id: c-94c0b2ae
-    status: active
-    created: '2026-12-03'
-    label: unified-shm-3472869
-    members:
-      - shm-3472869
   - id: c-94d3e6a4
     status: active
     created: '2026-10-22'
@@ -17353,12 +17338,6 @@ classes:
     legacy_id: unified-ngc-1050411
     members:
       - ngc-1050411
-  - id: c-96d817d8
-    status: active
-    created: '2026-12-03'
-    label: unified-shm-3292220
-    members:
-      - shm-3292220
   - id: c-971e4c7a
     status: active
     created: '2026-10-22'
@@ -21253,6 +21232,7 @@ classes:
       - shm-3470394
       - shm-3470398
       - shm-3472729
+      - shm-3472746
       - shm-3472845
       - shm-3472849
       - shm-3472891
@@ -29239,6 +29219,26 @@ classes:
     retired: '2026-11-05'
     members:
       - kmk-407390
+  - id: c-0130e693
+    status: retired
+    created: '2026-12-03'
+    label: unified-shm-3392190
+    merged_into: c-5be595df
+    retired: '2026-12-03'
+    members:
+      - shm-3392190
+      - shm-3392191
+      - shm-3392192
+      - shm-3392193
+      - shm-3392194
+      - shm-3392195
+      - shm-3392196
+      - shm-3392197
+      - shm-3392198
+      - shm-3392199
+      - shm-3392200
+      - shm-3392201
+      - shm-3392202
   - id: c-013899a0
     status: retired
     created: '2026-10-22'
@@ -54381,6 +54381,14 @@ classes:
     members:
       - kmk-569374
       - kmk-569375
+  - id: c-827248ac
+    status: retired
+    created: '2026-12-03'
+    label: unified-shm-3472746
+    merged_into: c-bbb03d20
+    retired: '2026-12-03'
+    members:
+      - shm-3472746
   - id: c-829416fd
     status: retired
     created: '2026-10-22'
@@ -57502,6 +57510,14 @@ classes:
     retired: '2026-11-05'
     members:
       - kmk-132585
+  - id: c-94c0b2ae
+    status: retired
+    created: '2026-12-03'
+    label: unified-shm-3472869
+    merged_into: c-5be595df
+    retired: '2026-12-03'
+    members:
+      - shm-3472869
   - id: c-94c0f175
     status: retired
     created: '2026-10-22'
@@ -57911,6 +57927,14 @@ classes:
     retired: '2026-11-05'
     members:
       - kmk-139687
+  - id: c-96d817d8
+    status: retired
+    created: '2026-12-03'
+    label: unified-shm-3292220
+    merged_into: c-5be595df
+    retired: '2026-12-03'
+    members:
+      - shm-3292220
   - id: c-96f321c2
     status: retired
     created: '2026-10-22'

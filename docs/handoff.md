@@ -16,7 +16,7 @@
 > `docs/TODO.md` (with full context).
 
 
-## 2026-12-02 — SHM Stockholm: source added, candidates listed (local, unpushed)
+## 2026-12-02 — SHM Stockholm: source added, candidates listed
 
 - **Shipped:** SHM as a source (`474eca1`, two Jesse 339 wittens) and the candidate search for Lybsk Møntfod /
   Guldgyldenfod / Nobelfod: 2 632 coins by Galster / Jesse number, 291 to review (5 of them gold). All links in
@@ -24,9 +24,10 @@
 - **Numbers a source leaves open** («Galster 20/23», «5?»): `catalog_marks` kind `unverified` with `as_printed` /
   `options`, shown «(?)», never matched on; the other options go once one is attested, a single doubted number stays
   (`seed_merge.query_settled`). Only SHM writes them; KMM's «eller» lists could follow (changes existing coins).
-- **All 2 923 harvested and run through the pipeline:** 2 523 in 39 Lybsk Møntfod coins, 18 excluded as stubs, 369 on
+- **All 2 923 harvested and run through the pipeline:** 2 539 in 39 Lybsk Møntfod coins, 18 excluded as stubs, 353 on
   their own in `seed_unsorted`, 13 in the blaffert Hede 23. Merge rules: `docs/SHM_HARVEST.md` «In the pipeline».
-- **Next:** sort the 369 (260 without a number, 93 open numbers, 16 with number and issuer in conflict).
+- **Next:** sort the 353 (260 without a number, 93 open numbers). The 16 with number and issuer in conflict are
+  merged on their photos (15 into Galster 23, one into Galster 31), the wrong field marked «(!)» (curator 2026-12-03).
 - **Galster 80** (Landskrona 1525): ruler now Søren Norby, issuer still `christian_ii_supporters` (curator 2026-12-03).
 - **Hede 23** stays with Christian II (?) / Malmø; the documents of 1544 and 1547 are in the Flensburg tooltip (curator
   2026-12-03). The Veinge hoard (135 coins, closes 1562+) does not decide it: `christian_iii_danish_coinage_1534_1572.md`, ⚠ c3h23.

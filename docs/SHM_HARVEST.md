@@ -231,11 +231,11 @@ The museum attests the piece, its weight, its number and its find. Everything el
 
 Result for the 2 923:
 
-- 2 523 in 39 coins of Lybsk Møntfod; 13 in the blaffert Hede 23 (`seed_unsorted`); 18 excluded as stubs;
-- 369 stay on their own in `seed_unsorted`: 260 without a number, 93 with an open number, 16 whose number contradicts the
-  issuer (13 «Galster 31» under Christian I, «Galster 23» once under Christian II and once under Hans, «Galster 5» hvid
-  under Christian I).
-
+- 2 539 in 39 coins of Lybsk Møntfod; 13 in the blaffert Hede 23 (`seed_unsorted`); 18 excluded as stubs;
+- 353 stay on their own in `seed_unsorted`: 260 without a number, 93 with an open number;
+- the 16 whose number contradicted the issuer were read on their photos and merged by curator decision (2026-12-03): 15 into
+  Galster 23, one into Galster 31. The wrong field is marked on the SHM seed (`catalog_marks` / `ruler_mark`, erroneous).
+  Pattern to expect again: the museum's denomination, issuer and dating agree with the coin, one number or name is a slip.
 Iterating on the builder: delete the uncommitted SHM seeds first. A re-seed keeps old `*_verified: true` flags.
 
 ## Searching for another Fuß
