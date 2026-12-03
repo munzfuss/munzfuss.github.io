@@ -2386,7 +2386,9 @@ S. 811, undated there, «1374-1379»).
 
 **Other finds in the volume (*Blätter für Münzfreunde* 59-61, 1924-1926), read on HathiTrust page images, 2026-12-03.**
 Volume `nyp.33433002974727`; address of a page: `babel.hathitrust.org/cgi/pt?id=nyp.33433002974727&seq=<seq>`. Found through the index
-(S. IV, VI-IX) and word searches; the volume was not read through. Only S. 287 is in the corpus.
+(S. IV, VI-IX) and word searches; the volume was not read through. In the corpus (single-page PDFs in the library,
+downloaded 2026-12-03): `buchenau-1925-jesse-quellenbuch` (S. 287), `hilliger-1926-koelnische-mark` (whole), `peus-1925-muenster-wittenpfennigfund`
+(S. 315-317, 326-328, Taf. 301), `meier-1924-saechsischer-staedtebund` (whole), `blaetter-muenzfreunde-1924-s56`. The other pages named below are not held.
 
 - **Münster hoard, buried shortly after 1420** - B. Peus, «*Ein Münsterscher Denar- und Wittenpfennigfund*», 1925 S. 315-317, 323-328,
   Taf. 301 (seq 391-393, 402-405; S. 323-325 not read). 79 Witten of the Wendish towns, 46 with the St Paul countermark of Münster; youngest
@@ -2402,10 +2404,16 @@ Volume `nyp.33433002974727`; address of a page: `babel.hathitrust.org/cgi/pt?id=
   fine. This is about Lower Saxony, and goes against Grautoff's «fine silver» for the Lübeck «lodighe mark» of 1365. ⚠ It cannot simply be
   carried over to Lübeck (cf. the Lüneburg guarantee of 1371 «*in redem lodighem sulvere*», §3.13); it does support taking 16 Lot of
   WEIGHT for the 174 Witten, which is how we compute 1,344 g.
-- **Weight of the Cologne mark** - B. Hilliger, «*Die angebliche Kölnische Mark von 229,456 g*», 1926 S. 534-541 (seq 652-665; S. 537-539 not
-  read): against Guilhiermoz and Luschin. From Pegolotti (c. 1340) the Cologne mark = the Tower mark, 233,0976 g by his computation,
+- **Weight of the Cologne mark** - B. Hilliger, «*Die angebliche Kölnische Mark von 229,456 g*», 1926 S. 534-541 (seq 652-654, 661-665; read
+  whole): against Guilhiermoz and Luschin. From Pegolotti (c. 1340) the Cologne mark = the Tower mark, 233,0976 g by his computation,
   «*daß dieses Gewicht schon damals, um 1340, die volle Höhe der heutigen Kölnischen Mark erreicht hatte*» (S. 540). Support for
   233,856 g in the 14th century, and a correction to the list in §3.1b, where Hilliger stands only with 210,24 g.
+  His further steps: (a) S. 537-538, the Gulden stals do not prove a lighter mark: Cologne wrote to Trier in 1400 that its new Gulden went
+  66½ and then «*me dan sevenindseeszich*» to the mark, not 66; the Mainz stal of 1402 (3,48005 g) × 67 = 233,1633 g. (b) S. 538, the
+  ordinance of Henry VIII of 30 Oct 1527 puts the Tower pound ¾ oz below the Troy pound: 349,9125 g, its mark of 160 pennyweights 233,275 g.
+  (c) S. 539, the mark of La Rochelle («*marc d'Angleterre*») stood to the Paris mark as 16 : 17 (160 : 170 sterlings, Registrum Noster 1329),
+  not 15 : 16: 230,3552 g, and is another mark than Cologne's. Recomputed [C]: 3,48005 × 67 = 233,16335; 373,24 × 15/16 = 349,9125,
+  × ⅔ = 233,275; 244,7529 × 16/17 = 230,3557 (he multiplies the rounded 1,4397). He does not treat Lübeck's own mark.
 - **Start of the Lübeck coins** - review of E. Born, *Das Zeitalter des Denars*, 1925 S. 303 (seq 379): «*Lüb. Witten erst später als 1325 (vgl.
   Techen); die Doppelpfennige (Blafferte) kaum vor 1365.*» For §3.13a; no argument of its own.
 - **Henrik Dringenberg** - Cologne safe-conduct registers, 1924 S. 56 (seq 84): «*Dänemark 1468 21./12. Heynr. Dryngenberg: 9, 284 a*», in a list of
