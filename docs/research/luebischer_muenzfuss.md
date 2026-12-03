@@ -2313,7 +2313,7 @@ Only Lübeck's own records and recesses; in brackets = carried over from another
 | | 1384, trial of six towns' coins | 178–180 | (13 9/19) | 1,3138–1,2992 | (1,10636–1,09407) | HR I 2 Nr. 288 | 371 — assay, not a norm |
 | | 1387, Mölln | 180 | (as Lübeck's) | 1,2992 | (1,09407) | J S. 90 | 371 — Hamburg, Lüneburg, Wismar; Lübeck no party |
 | **Viertelwitten, 1 ₰** | 22 Nov 1353 | 486 (?) | 11 (?) | 0,48119 | 0,33081 | Gr S. 125–126; doubted J S. 80 | 340 |
-| | 1364 | 408 (?) | 9 | 0,57318 | 0,32241 | Gr S. 126; «*sehr unwahrscheinlich*» J S. 74; denomination itself a hypothesis | 340 — not for the card |
+| | 1364 | 408 (?) | 9 | 0,57318 | 0,32241 | Gr S. 126; «*sehr unwahrscheinlich*» J S. 74; denomination settled below | 340 — with (?), see below |
 | | 1373 | — | 9 | — | — | Münzbuch, J S. 80 | 340 |
 | | 1375 (J n. 269: 1374) | 500 | 9 | 0,46771 | 0,26309 | Gr S. 129–130; J S. 166 | 340 |
 | | 9 Feb 1379, again 1381 | 516 | 9 | 0,45321 | 0,25493 | HR I 2 Nr. 172; J S. 87 | 340 |
@@ -2325,6 +2325,35 @@ Only Lübeck's own records and recesses; in brackets = carried over from another
 Proposal (for the curator): three sub-blocks by denomination, not five by coin — 339, 371 and the Ribe Hvid share the Witten. Pool
 keys exist for the 1365–1376 Witten, the 1373 / 1375 Viertelwitten fineness and the recess of 1379; needed: 1353, the 500 of 1375,
 1381, 1384, 1387, 1388, 1392. The recess row of 1379 would repeat the sub-blocks and would then be folded into them.
+
+**1387 and 1364 re-examined (2026-12-03, curator questions; three sub-blocks by denomination agreed).**
+
+*1387, Mölln — could Flensborg or Ribe have followed it? Not shown by the coins; not for the card.*
+- Correction: «Lübeck no party» is true of the contract only. Its § 1 binds the three towns to Lübeck's current coin
+  («*na Lubeschen gelde, dat ze nu slaan … like wichtich*», HR I 2 Nr. 340), and the letter of 25 May gives 44½ Wurf, 45 after whitening
+  (Nr. 341). So 180 is indirectly Lübeck's own level in 1387, the 178–180 of 1384 made law (Jesse S. 89).
+- **Ribe:** our dating ends c. 1380, seven years earlier. The Lüneburg argument concerns the Lüneburg Witten of the 1370s, so it
+  cannot carry a Lüneburg norm of 1387; Lüneburg's own count for the 1370s is not known.
+- **Flensborg 371:** bears the star of 1379 / 81 (Jesse S. 89). The recess of 1387 replaced it by an empty round («*schlichte rundele*»);
+  Jesse S. 90 names Friedland, Güstrow and Anklam as outsiders who took the new type over, not Flensborg. The end 1387 of our dating
+  (Nöbbe) is that very change of type, so the norm begins where the coin ends. 371's mean 1,22 g lies below 1,299 g as below 1,329 g.
+- § 6 admits in the three towns only their own money and Lübeck's: nothing on outsiders joining.
+- What remains possible (hypothesis): Flensborg followed the towns' real level, c. 180, already before 1387 (Kiel 1379 also has 180).
+
+*1364, 408 / 9 — which coin, and does it fall out of the system?*
+- **Denomination: the Viertelwitten, 1 ₰.** Grautoff S. 126 (page image) does name the coin: «*Die Feine der kleinen Pfenninge verringerte sich
+  von nun an sehr bedeutend, doch veränderte sich darnach auch verhältnißmäßig das Schrot der Münze, so daß 1364 selbst in den Pfenningen die
+  Mark fein noch immer zu 3 ℳ 12 ß 5 ₰ ausgeprägt wurde, obwohl man nur noch 9löthiges Silber dazu nahm; aus der rauhen Mark wurden aber 408
+  Stück gezellt*» — the «lutiken platen penninghe» of 1353. The figures agree [C]: as 1 ₰ the fine mark gives 725 ₰; as ½ ₰ 363, 2 ₰ 1451, 3 ₰ 2176,
+  4 ₰ 2901, against a silver price of 672–684. A Hohlpfennig (c. 0,4 g) is excluded by 0,573 g.
+- **Silver per ₰ fits exactly** [C]: 1353 0,3308 → 1364 0,3224 → 1366 (Witten) 0,315–0,310 → 1367 0,299 g. Yield over the price 41–53 ₰ (6–8 %).
+- **Count and weight fall out** [C]: 486 (1353) → 408 → 500 (1375) → 516 (1379), i.e. 0,481 → 0,573 → 0,468 → 0,453 g; surviving Viertelwitten
+  average 0,4 g (0,39–0,44; Jesse S. 80).
+- **Dittmer S. 169 (page image), followed by Jesse S. 74:** no source given — valid; the count of one coin kind never falls, and 9 Lot is too early —
+  weaker: with fineness 11 → 9 a lower count is what keeps the silver (486 × 9 / 11 = 398), and Dittmer takes the coin for a Hohlpfennig,
+  which Jesse corrects for 1353. Grote III S. 206 gave the notice weight (Jesse; Grote not read).
+- **Result:** economically consistent, physically odd, source unnamed. Usable on the card only with (?) and the objection stated, as 1353.
+  Would settle it: the mint receipts Grautoff used; a Viertelwitten of c. 0,57 g at 9 Lot.
 
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
 
