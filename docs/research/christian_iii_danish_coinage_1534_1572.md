@@ -363,6 +363,27 @@ empty or missing in cache JSON):
 For these the cache lacks Marken-fin; specs would require direct
 re-extraction from danskmoent.dk pages or Hede paper original.
 
+**⚠ c3h23, the Blaffert with a crowned C (Hede 23 = Schou 8): whose coin it is (2026-12-03).** Our data follow
+danskmoent `chr/c3h23.htm`: Christian II (?), Malmø, undated. Curator 2026-12-03: accepted unless there are
+counter-arguments; the ones found are below and are with the curator. None is decisive.
+
+- **For Christian II (Sømod, as danskmoent reports him):** the blaffert is in the 1514 ordinance («*Item blafferdt
+  skulle holle v lodt fiins*») «*men hverken i de skriftlige kilder fra Christian 1. eller Christian 3.*»; the C is
+  crowned, so a coin of the kingdom, not of the duchy. Sieg 2018 lists it as Christian II no. 1.
+- **Against the first argument:** Christian III's written sources do name the blaffert. Nöbbe, NNÅ 1938 s. 155–162
+  (danskmoent `artikler/flenobbe.htm`) prints the letter of December 1544 on the Flensborg coinage («*doppelte vnnd
+  einfaltige schilling, söszling, wittenn, blaffert vnnd pfenninge*») and the Kolding ordinance of 22 January 1547 for
+  Jørgen Kock the Younger («*vnd dan blaffert vnnd pfennifige soll gemuntzt vnd geschlagenn werdenn*»).
+- **For Flensborg under Christian III:** Nöbbe gives a reason, the hollow blafferts of Lüneburg, Lübeck, Hamburg and
+  Wismar of 1541–1550, and dates this one to «*Jørgen Kocks sidste Tid*»; danskmoent says «*uden særlige argumenter*».
+  Galster, NNUM 1938 s. 190–191 (`galster/blaf1556.htm`): a letter of 9 October 1556 on ten false blafferts,
+  which he refers to Schou 8.
+- **Not answered by Nöbbe:** the crown.
+- **Finds:** 12 of the 13 SHM pieces are from the Veinge hoard (SHM 2901), which holds coins of 1535–1536, so it was
+  hidden in 1536 or later. That fits both readings. Only part of the hoard is harvested (sub-numbers 1–19 and 58–86
+  are missing); the latest coin in the whole hoard would show whether it closed before Flensborg opened in 1544,
+  which would exclude Flensborg.
+
 ---
 
 ## 5. Frederik II early reign 1559–1572

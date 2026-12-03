@@ -223,7 +223,7 @@ The museum attests the piece, its weight, its number and its find. Everything el
 | a class of SHM records only, with one ruler-scoped Galster base, joins the class that has it, unless metal or denomination contradict | merger step 4d |
 | its «Silver», written on every alloy, does not confirm a billon the other sources infer | merger `_shm_yields` |
 | surplus citations are hidden, one per weight shown | absorb `_suppress_shm_overcollection` |
-| Hede 23 (13 records): held back, not seeded, until the curator has seen them (`_HELD_NUMBERS`). Prepared: Flensburg and «1534 – 1559» suspect «(*)», as on the KMM records of the type | builder `_SUSPECT_MINTS`, `_OLD_DATINGS` |
+| Hede 23 (13 records) joins the type; Flensburg and «1534 – 1559» suspect «(*)», as on the KMM records of the type (curator 2026-12-03) | builder `_SUSPECT_MINTS`, `_OLD_DATINGS` |
 | Galster 4 of 1.43 g (3415368): suspect «(*)» (curator 2026-12-03) | builder `_SUSPECT_WEIGHTS` |
 | a record with neither image nor catalogue number: `undocumented_stub` in `data/v2/exclusions/`, a weight does not save it (curator 2026-12-03; 18 records) | `coin-exclusion` skill |
 | hvid above 5 g (3420546: 368 g, 3335685: 85 g, 3421290: 7 g): erroneous «(!)» | builder `_wrong_weight` |
@@ -231,8 +231,8 @@ The museum attests the piece, its weight, its number and its find. Everything el
 
 Result for the 2 923:
 
-- 2 522 in 39 coins of Lybsk Møntfod; 13 held back (Hede 23); 18 excluded as stubs;
-- 370 stay on their own in `seed_unsorted`: 261 without a number, 93 with an open number, 16 whose number contradicts the
+- 2 523 in 39 coins of Lybsk Møntfod; 13 in the blaffert Hede 23 (`seed_unsorted`); 18 excluded as stubs;
+- 369 stay on their own in `seed_unsorted`: 260 without a number, 93 with an open number, 16 whose number contradicts the
   issuer (13 «Galster 31» under Christian I, «Galster 23» once under Christian II and once under Hans, «Galster 5» hvid
   under Christian I).
 

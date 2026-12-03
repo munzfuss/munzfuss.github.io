@@ -216,6 +216,12 @@ _NAESTVED_HVID_REASON = {
     "uk": "Рік суперечить часу роботи монетного двору.\nСторінка монети на [b]danskmoent.dk[/b] подає [i]«ca. 1424»[/i], огляди того самого сайту — [i]«ca. 1400»[/i], так само каталог [b]Bruun[/b].\n[b]Stefke 1995[/b]: монетний двір у Næstved існував лише [i]«1403-1412/13 und 1422/23»[/i] (перекл.: «1403–1412/13 і 1422/23»); у 1422/23 там карбували тільки мідні стерлінги.\n[b]Märcher 2018 (Denar til daler, розд. 6, с. 368)[/b]: гвіди карбували [i]«kun i Næstved»[/i] (перекл.: «лише в Næstved»); за [b]с. 380[/b], двір у Næstved закрили, коли близько 1412–1413 відкрився двір у Lund.",
     "da": "Året strider mod den tid, møntstedet var i drift.\nMøntsiden på [b]danskmoent.dk[/b] angiver [i]«ca. 1424»[/i], samme websteds oversigter [i]«ca. 1400»[/i], ligesom [b]Bruun[/b]-kataloget.\n[b]Stefke 1995[/b]: Næstved mønt fandtes kun [i]«1403-1412/13 und 1422/23»[/i] (overs.: «1403–1412/13 og 1422/23»); i 1422/23 blev der kun slået kobbersterlinge dér.\n[b]Märcher 2018 (Denar til daler, kap. 6, s. 368)[/b]: hvide blev slået [i]«kun i Næstved»[/i]; efter [b]s. 380[/b] blev møntstedet i Næstved lukket, da møntstedet i Lund åbnede omkring 1412–1413.",
 }
+# A coin whose page names another issuer than the section it is listed in:
+# chr/c2g80.htm stands under «Christian 2.s tilhængere» but reads «bagside
+# Søren Norbys våben. Slået af Søren Norby». Applied after the catalogue rows
+# are folded, because those match on the section's ruler (curator 2026-12-03).
+_PAGE_RULERS = {"dk-galster-c2g-80": "Søren Norby"}
+
 _PAGE_YEAR_MARKS = {
     "epomg2.htm": {"years": (1403, 1405), "printed": "1424", "kind": "erroneous", "reason": _NAESTVED_HVID_REASON},
     "epomg3.htm": {"years": (1397, 1403), "printed": "1424", "kind": "erroneous", "reason": _NAESTVED_HVID_REASON},
@@ -1556,6 +1562,8 @@ def main() -> int:
 
     print(f"Collecting Galster pre-1541 entries from {GALSTER_CACHE}...")
     entries = collect_entries()
+    for e in entries:
+        e["ruler"] = _PAGE_RULERS.get(e["id"], e.get("ruler"))
     captions = _load_caption_ranges()
     n_cap = apply_caption_ranges(entries, captions, _held_fields())
     print(f"  Illustration-caption weight ranges applied: {n_cap}")

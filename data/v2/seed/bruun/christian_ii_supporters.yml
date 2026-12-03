@@ -1,6 +1,6 @@
 status: seed
 source: Stack's Bowers L. E. Bruun Collection (parts I-V, 2024-2026)
-generated_at: '2026-11-10T20:16:06Z'
+generated_at: '2026-12-03T12:10:27Z'
 entity: christian_ii_supporters
 scope_note: §AZ Tier 1 — Bruun corpus pre-1541 realm lots, covers the gap Hede 1971 doesn't catalogue (Christian II + Frederik I + Christian III pre-1541 Møntordning). NOT a substitute for the Hede 
   seed at v2/seed/hede/; parallel source.
@@ -18,7 +18,7 @@ coins:
     year_ranges:
       -   - 1525
           - 1525
-    ruler: Christian II
+    ruler: Søren Norby
     mint: Landskrona
     catalog:
       sieg: '1'
@@ -38,6 +38,25 @@ coins:
       - type: auction
         url: https://www.danskmoent.dk/pdf/SBG_Mar2025_LEBruunPtII_WebCatalog_LR.pdf
         ref: Bruun Part II, lot 13054, p. 26
+    _source_errata:
+      - field: ruler
+        printed: Christian II
+        correct: Søren Norby
+        curator: serg
+        reason: "Curator (Serhii) 2026-12-03: the Landskrona skilling 1525 (Galster 80) bears Søren Norby's own name and arms (danskmoent c2g80.htm «bagside Søren Norbys våben. Slået af Søren Norby»; Rasmusson
+          1961 «mynt i eget namn»; photo of SHM 106014_KMK «…RIN NORBI»). Issuer stays christian_ii_supporters. Bruun's catalogue line names «Christian II.», kept visible as suspect (*)."
+    ruler_mark:
+      kind: suspect
+      value: Christian II
+      reason:
+        de: 'Der Katalog Bruun führt das Los unter Christian II. Nach [b]danskmoent.dk[/b] zeigt die Rückseite [i]«Søren Norbys våben»[/i] (dt.: «Søren Norbys Wappen»), und das Stück ist [i]«Slået af Søren
+          Norby»[/i] (dt.: «geschlagen von Søren Norby»). [b]Rasmusson 1961[/b]: in Landskrona schlug er wie in Visby [i]«mynt i eget namn»[/i] (dt.: «Müntzen im eigenen Namen»).'
+        en: "The Bruun catalogue lists the lot under Christian II. According to [b]danskmoent.dk[/b] the reverse shows [i]«Søren Norbys våben»[/i] (transl.: «Søren Norby's arms») and the coin was [i]«Slået
+          af Søren Norby»[/i] (transl.: «struck by Søren Norby»). [b]Rasmusson 1961[/b]: at Landskrona, as at Visby, he struck [i]«mynt i eget namn»[/i] (transl.: «coin in his own name»)."
+        uk: 'Каталог Bruun подає лот під Christian II. За [b]danskmoent.dk[/b], на реверсі — [i]«Søren Norbys våben»[/i] (перекл.: «герб Søren Norby»), а монету [i]«Slået af Søren Norby»[/i] (перекл.: «карбував
+          Søren Norby»). [b]Rasmusson 1961[/b]: у Landskrona, як і у Visby, він карбував [i]«mynt i eget namn»[/i] (перекл.: «монету від власного імені»).'
+        da: 'Bruun-kataloget opfører lottet under Christian 2. Ifølge [b]danskmoent.dk[/b] viser bagsiden [i]«Søren Norbys våben»[/i], og mønten er [i]«Slået af Søren Norby»[/i]. [b]Rasmusson 1961[/b]:
+          i Landskrona slog han ligesom i Visby [i]«mynt i eget namn»[/i] (overs.: «mønt i eget navn»).'
     uncertainty:
       metal:
         - kind: inferred
@@ -45,6 +64,10 @@ coins:
           source: bruun
           as_printed: Skilling
           value: billon
+    _errata_applied:
+      - field: ruler
+        printed: Christian II
+        correct: Søren Norby
   - id: dk-bruun-4147
     fuss: seed_unsorted
     phase: bruun

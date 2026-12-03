@@ -112,12 +112,6 @@ _SUSPECT_WEIGHTS = {
     },
 }
 
-# Parsed but not seeded until the curator has seen them: the 13 blafferts Hede 23
-# (asked 2026-12-03). Seeding them = empty this set, add the ids to the Hede 23
-# entry of merge_decisions/_cross_entity.yml.
-_HELD_NUMBERS = {("hede", "23")}
-
-
 _NOMINAL_RE = re.compile(r"^(\d[\d/ ]*)\s+(.+)$")
 
 # Swedish denomination names → the form of our other sources
@@ -397,17 +391,11 @@ def entry_for(side: dict) -> dict:
 
 
 def collect() -> list[dict]:
-    coins, held = [], 0
+    coins = []
     for p in sorted(SHM_CACHE.glob("*.json")):
         if p.name.startswith("_"):
             continue
-        e = entry_for(json.loads(p.read_text(encoding="utf-8")))
-        if any((e.get("catalog") or {}).get(reg) == num for reg, num in _HELD_NUMBERS):
-            held += 1
-            continue
-        coins.append(e)
-    if held:
-        print(f"  {held} record(s) held back for the curator: {sorted(_HELD_NUMBERS)}")
+        coins.append(entry_for(json.loads(p.read_text(encoding="utf-8"))))
     return coins
 
 

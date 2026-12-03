@@ -35,7 +35,7 @@
 - Nielsen, Festskrift Amagerlands Num. Forening 1987 s. 49–53 (danskmoent `nordbypn.htm`): group 3 =
   Landskrona 1525, «*af samme type som gruppe to, men med Landskrona angivet som møntsted*»; «*må det
   formodes, at udmøntningen har haft et begrænset omfang*».
-- **Not the Gotland standard:** struck on the mainland, in Christian II's name; the «Gullandsk mønt»
+- **Not the Gotland standard:** struck on the mainland, in the rising for Christian II; the «Gullandsk mønt»
   of `gotland_gote.md` §7a is the Visby coin. Neither Rasmusson nor Nielsen states a norm for it.
 
 - **⚠ Whose name the coin bears (2026-12-03).** SHM 106014_KMK (4.29 g, <https://samlingar.shm.se/object/8537A789-F7D3-4497-B6F3-11D8F8BAFF6D>)
@@ -43,7 +43,8 @@
   says of Landskrona «*Under denna tid slog han liksom i Visby mynt i eget namn*» («У цей час він, як і у Вісбю, карбував
   монету від власного імені»). So the coin is struck in NORBY'S name, like Galster 143–145; «in Christian II's
   name» above is true of the rising, not of the legend. Our ruler «Christian II» comes from Bruun's heading and
-  Galster's section title. Open for the curator: ruler, issuer (`christian_ii_supporters` or Norby), and the merge of the SHM piece.
+  Galster's section title. Settled by the curator 2026-12-03: ruler Søren Norby, Bruun's «Christian II» kept as suspect «(*)»;
+  issuer `christian_ii_supporters`, because the coin was struck in the rising for the king; the SHM piece joins the type.
 
 ## 3. Christian II in Norway 1531–32 (C2N; Galster 172–174)
 

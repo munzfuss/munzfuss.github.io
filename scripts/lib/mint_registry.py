@@ -1302,26 +1302,30 @@ _NORBY_RE = re.compile(r"\bs[øo]e?ren\s+nord?by\b", re.IGNORECASE)
 
 
 def norby_gotland_entity(entity, mint=None, ruler=None):
-    """Søren Norby's coins at Visby go to `norby_gotland` (curator 2026-10-20).
+    """Søren Norby's coins at Visby go to `norby_gotland` (curator 2026-10-20),
+    his Landskrona skilling of 1525 to `christian_ii_supporters` (2026-12-03).
 
-    Christian II's fief-holder on Gotland 1517-1525 struck there «med eget navn
-    og våbenskjold» (danskmoent nordby.htm) — not in the king's name, so they
-    are neither the king's nor `christian_ii_supporters` (whose criterion is
-    coinage IN Christian II's name; Norby's Landskrona skilling of 1525 is
-    that, and stays there under ruler Christian II). Only a Danish routing
-    with ruler Søren Norby AND mint Visby moves; his Ronneby søslinge (in
-    Frederik I's name) and anything else are returned unchanged. A Visby coin
-    arrives here already routed to `gotland` (mint registry), so that routing
-    is accepted too.
+    Christian II's fief-holder on Gotland 1517-1525 struck at Visby «med eget
+    navn og våbenskjold» (danskmoent nordby.htm), not in the king's name. The
+    Landskrona skilling (Galster 80) bears his name and arms too, so its ruler
+    is Norby; but it was struck in Scania in the rising for Christian II, so
+    its issuer is the king's supporters. Only a Danish routing with ruler Søren
+    Norby AND one of these two mints moves; his Ronneby søslinge (in Frederik
+    I's name) and anything else are returned unchanged. A Visby coin arrives
+    here already routed to `gotland` (mint registry), so that routing is
+    accepted too.
     """
     if entity not in ("danish_realm", "gotland"):
         return entity
     if not (isinstance(ruler, str) and _NORBY_RE.search(ruler)):
         return entity
-    mints = mint if isinstance(mint, list) else [mint]
-    if not any(isinstance(m, str) and m.strip().lower() == "visby" for m in mints):
-        return entity
-    return "norby_gotland"
+    mints = {m.strip().lower() for m in (mint if isinstance(mint, list) else [mint])
+             if isinstance(m, str)}
+    if "visby" in mints:
+        return "norby_gotland"
+    if entity == "danish_realm" and mints & {"landskrona", "landskrone"}:
+        return "christian_ii_supporters"
+    return entity
 
 
 _ERIK_VII_RE = re.compile(r"^\s*eri[ck]\s+(?:vii|7)\b", re.IGNORECASE)

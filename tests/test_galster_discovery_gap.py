@@ -317,6 +317,8 @@ class NorbyRouting(unittest.TestCase):
         self.assertEqual(f("danish_realm", "Visby", "Christian III"), "danish_realm")
         self.assertEqual(f("christian_ii_supporters", "Landskrona", "Christian II"),
                          "christian_ii_supporters")
+        self.assertEqual(f("danish_realm", "Landskrona", "Søren Norby"), "christian_ii_supporters")
+        self.assertEqual(f("danish_realm", "Landskrona", "Frederik I"), "danish_realm")
 
     def test_visby_is_gotlandic_coin(self):
         """Visby routes to `gotland` («gullandsk mønt», curator 2026-11-02);
