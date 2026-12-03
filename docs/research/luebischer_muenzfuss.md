@@ -2208,6 +2208,46 @@ every non-empty dating with its argument and end with what the range is compiled
 Open: the 1350 floor of 339 / 340 still rests only on the 1359 «penninge» entry (note 5) — a dated record naming
 Flensborg Witten, or Hasse IV / Mollwo 1901 (§3.13a), would settle it.
 
+#### Datings against the dates of the candidate norms (2026-12-03, curator question, ANALYSIS — datings NOT changed)
+
+Question: do our datings agree with the dates of the norms the coins may rest on (§3.13), can the norms narrow them, or did
+a norm cover only part of the striking? Every row is a hypothesis: no norm is attested for Flensborg or Ribe. Lot of the
+coins = ‰ × 16 / 1000 [C]; one assay per type (Dreiling: a range of two values).
+
+| Coin, our dating | Candidate norm and its dates | Overlap | What follows |
+|---|---|---|---|
+| Witten 339, 1350–1381 | Kiel 180 / 12½, 25 Jul 1379 – Shrovetide 1380 | last 1–2 years only | the contract cannot have governed the type as a whole |
+| Witten 371, 1379–1387 | same; recess 176 / 13½ (1379, 1381), 180 in fact 1384, 1387 | full | agrees; narrows nothing (no assay; 1,22 g is under all: 1,299–1,329) |
+| Penning 340, 1350–1381 | Viertelwitten: 1353 486 / 11; 1373, 1375 9 Lot; 1379 516 / 9; Kiel 1379 540 / 8 | late part | 8,48 Lot fits the 8–9 Lot of 1373–1379, not the 11 of 1353 |
+| Dreiling 427, 1382–1400 | Lübeck 1388 12 Lot (no count); recess 10 Mar 1392 230 / 12, six years, to 1398 | 1388/92–1398 | norm inside our span; see the two weight groups |
+| Ribe Hvid, 1373–1380 | Lübeck 14¼ Lot (1367–c. 1374); 176 / 13 (1375–76); recess 176 / 13½ (Feb 1379) | 1375–1379 | 12,8 Lot is nearest to 13: core c. 1375–1379 |
+
+- **339: one norm for thirty years is unlikely if Flensborg followed Lübeck.** Lübeck's Witten fell 15 → 14¼ (1366–67) → 13
+  (1375), then 13½ (1379), while the count hardly moved (174–180 = 1,344–1,299 g); so weight (mean 1,29 g) cannot separate
+  phases, only fineness can, and there is one assay (779 ‰). Either the Holstein level was older than the Kiel contract
+  (which then wrote down a practice), or the assayed coin is a late one and earlier ones were better. For an older low level:
+  complaints 1367, ban 1369; the papal 10 : 12 = 83,3 % is the ratio of 1,005 g fine to the 14¼-Lot Lübeck Witten (1,197 g:
+  84,0 %), not to that of 1375 (93,1 %) or 1379 (89,6 %) [C]. Against it: the Geldersen rates run the other way (1372 91 %,
+  1376 81–85 %), and they concern Holstein / Kiel money, partly pennies. Not decidable.
+- **427: two weight groups.** Galster 1942 (`galster-1942-aarhus`), Aarhus hoard, 116 ex.: «*Variant uden … 32 Ex., vejer gn.
+  1,01 g, de øvrige vejer gn. 0,92 g*»; Lindahl s. 76 n. 4 (image) for his legend 29: «*Uden punkter eller ringe over
+  skjoldet*» — evidently the same variant. 1,01 g = 231,5 per mark, the recess's 230 (1,0168 g); 0,92 g = 254. The fineness
+  range 759–675 ‰ = 12,1–10,8 Lot likewise starts at the norm; but which variant was assayed is not stated. Hypothesis: the
+  coin without points was struck at 230 / 12, the one with points or rings later and lighter. Jesse S. 92 (image): the same
+  design was kept «*bei leichterer Ausschrotung*» and the oldest city pieces [410. 412. 416. 417] stand out «*durch Größe und
+  Gewicht*»; City Dreilinge too lie below the norm (Hamburg 0,82, Wismar 0,93, Lüneburg 0,96, Lübeck 0,98 g), later probes 11–11⅓ Lot. The
+  order could also be the reverse, or parallel dies. Type does not settle the start: the arms-in-shield type is prescribed in
+  1392 (S. 91), but Jesse links Lübeck's first such Dreiling [412] with the mention of 1374.
+  ⚠ Lindahl's weights 0,73–1,04 g, mean 0,90, Jesse S. 92 0,84 g; Galster's heaviest 1,18 g.
+- **Ribe:** 12,8 Lot is −10,2 % from 14¼, −1,5 % from 13, −5,2 % from 13½. So the fineness favours c. 1375–1379, in line with
+  Märcher (c. 1376–1381); an issue of 1373–74 is less likely but not excluded (one assay; 1,19 g is 10 % light anyway).
+  Independent of any norm: Uecker 2023 S. 91–92 (`uecker-2023-leseprobe`) redates the Vordingborg hoard, which holds a Ribe
+  Witten among some 390 Witten and no star Witten, from Stefke's «ab 1379» to «*um 1377/78*»; so the striking had begun by
+  then, if his redating holds. It speaks against a start «um 1379» (Galster 1972, Stefke). With the 13 Lot: start c. 1375–77/78.
+- **Result:** no contradiction, and no norm strong enough to change an adopted dating — a dating drawn from an assumed
+  norm would be circular. Would settle it: assays of 339 by variant (57 ex. in the Aarhus hoard), of 371, and of 427 with and
+  without points; the full print of NNÅ 1942.
+
 ### §3.14 Timeline layers and the end of the standard; Galster 43 (2026-11-04, curator questions, agreed)
 
 **Circulation — c. 1330 to c. 1580 (both approximate).**
