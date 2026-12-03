@@ -471,7 +471,7 @@ Jesse above (1502/1506 agree; Bobzin's 1461 has no Jesse counterpart in our cach
 the same 92 × 2 = 184 ß. The weight mark is the Cologne one — Jesse (M1, «Metrologie»): «*Für das
 Silbergeld aber sind kölnische und lübische Mark identisch*», the Cologne mark being «*im deutschen Norden
 das herrschende Münzgewicht*». The ratio does not depend on the mark's gram weight, which Jesse discusses
-as unsettled for the Middle Ages (Hilliger 210,24 g, Guilhermoz 229,4558 g, traditional 233,855 g); his own
+as unsettled for the Middle Ages (Hilliger 210,24 g, Guilhermoz 229,4558 g, traditional 233,855 g; Hilliger 1926 defends c. 233,8 g for c. 1340, see §3.13b «Other finds in the volume»); his own
 1468 figure (1,278 g fine per ß) implies ≈ 235 g, Galster takes ≈ 230 g for Denmark c. 1500 (§3.1, §9).
 
 Reading: the period instruments state pieces per rough mark at a lot fineness; «11½ Mark» is the
@@ -2114,6 +2114,7 @@ until then).
 | Researcher | Dating | Argument |
 |---|---|---|
 | Hauberg 1886 s. 153–154 | **nettle leaf the oldest**, «*efterat de holstenske Grever Aar 1375 havde sat sig fast i Sønderjylland*», «*i en nær Tid*» after the common type of 1379; **shield type** (his Fig. 2) «*formentlig i Tiden 1388-1395*» | Holstein mark and legend; 1379 type; the shield type matches Lübeck after 1387 |
+| Peus 1925 S. 328 Nr. 77 (Bl. f. Münzfreunde; HathiTrust page image, 2026-12-03) | **Lange 6 a = shield type** «*Witten 1388—1395*» | no reason given; Hauberg's years for this type, so not an independent witness [C]. Münster hoard, see «Other finds in the volume» |
 | Nöbbe 1930 s. 2–3 | **shield** (Fig. 1) «*Før 1379*»; **nettle** (Fig. 3) 1379–1387, possibly only 1386 | comparison with Hanseatic types dated by the recesses; Fig. 3 = the 1379 «Stjernemønt»; 1386 = Gert VI's enfeoffment |
 | Galster 1936 (galkult) | 1359 = «*smaa, nu ukendte Hulpenninge*»; Witten «*efter 1375*» with the nettle leaf, after 1386 with the lions | 1375 counts in the duchy; 1386 enfeoffment |
 | Jesse 1928 | 339 before 1379 (cross with quatrefoil, the mark of Witten «*vor 1379 bzw. 1381*», S. 80); 371 after 1379 (recess star) | type of the cross |
@@ -2382,6 +2383,37 @@ S. 811, undated there, «1374-1379»).
 - Not read: Dittmer 1860 (ZVLGA 1), named by Buchenau and by Jesse n. 610. It or the Lübeck archive would settle it.
 - Sense: the Lübeck Dreiling was struck in quantity by 1386, under 12 lot at the latest from 1388; the recess of 1392 keeps the 12 lot
   and adds the count 230. For 1374-1387 no fineness is known; no count before 1392.
+
+**Other finds in the volume (*Blätter für Münzfreunde* 59-61, 1924-1926), read on HathiTrust page images, 2026-12-03.**
+Volume `nyp.33433002974727`; address of a page: `babel.hathitrust.org/cgi/pt?id=nyp.33433002974727&seq=<seq>`. Found through the index
+(S. IV, VI-IX) and word searches; the volume was not read through. Only S. 287 is in the corpus.
+
+- **Münster hoard, buried shortly after 1420** - B. Peus, «*Ein Münsterscher Denar- und Wittenpfennigfund*», 1925 S. 315-317, 323-328,
+  Taf. 301 (seq 391-393, 402-405; S. 323-325 not read). 79 Witten of the Wendish towns, 46 with the St Paul countermark of Münster; youngest
+  coin a Rostock Witten of 1420. **One Flensborg Witten**, Nr. 77: «*Witten 1388—1395. Lange 6 a. Tf. I. Einschlag auf d. Vs. 1 St.*»,
+  illustrated. Lange 6 a = our Jesse 339. So the coin went with the Lübeck, Hamburg and Wismar Witten into Westphalia and was
+  countermarked among them shortly before 1420 [C: accepted beside them; no weight or fineness is printed, and it does not date the striking].
+- S. 316: charter of 5 June 1386, Wilhelm of Berg and Ravensberg lets the Bielefeld mintmaster strike a «*Wyßen Penninck*» like that of
+  Lübeck, Lüneburg, Hamburg and Wismar (Lipp. Reg. II 1346): the towns' Witten as a model for a lord outside the union, by name. A
+  parallel for Flensborg, not evidence for it.
+- **«Lötige Mark»** - O. Meier, «*Ein neues Münzdenkmal des Sächsischen Städtebundes*», 1924 S. 159 n. 2 (seq 217): «*Unter der lötigen Mark
+  ist die in einer Herrschaft oder Stadt gängige, 16 Lot schwere Gewichtsmark mit einem bestimmten Teil Kupfer vermischten Silbers, die sog.
+  Usualmark, zu verstehen. Die lötige Mark oder Usualmark war nie reines Silber.*» On 29 June 1382 the Saxon towns set theirs at 12¾ lot
+  fine. This is about Lower Saxony, and goes against Grautoff's «fine silver» for the Lübeck «lodighe mark» of 1365. ⚠ It cannot simply be
+  carried over to Lübeck (cf. the Lüneburg guarantee of 1371 «*in redem lodighem sulvere*», §3.13); it does support taking 16 Lot of
+  WEIGHT for the 174 Witten, which is how we compute 1,344 g.
+- **Weight of the Cologne mark** - B. Hilliger, «*Die angebliche Kölnische Mark von 229,456 g*», 1926 S. 534-541 (seq 652-665; S. 537-539 not
+  read): against Guilhiermoz and Luschin. From Pegolotti (c. 1340) the Cologne mark = the Tower mark, 233,0976 g by his computation,
+  «*daß dieses Gewicht schon damals, um 1340, die volle Höhe der heutigen Kölnischen Mark erreicht hatte*» (S. 540). Support for
+  233,856 g in the 14th century, and a correction to the list in §3.1b, where Hilliger stands only with 210,24 g.
+- **Start of the Lübeck coins** - review of E. Born, *Das Zeitalter des Denars*, 1925 S. 303 (seq 379): «*Lüb. Witten erst später als 1325 (vgl.
+  Techen); die Doppelpfennige (Blafferte) kaum vor 1365.*» For §3.13a; no argument of its own.
+- **Henrik Dringenberg** - Cologne safe-conduct registers, 1924 S. 56 (seq 84): «*Dänemark 1468 21./12. Heynr. Dryngenberg: 9, 284 a*», in a list of
+  mintmasters. He is thus attested as a mintmaster of Denmark on 21 Dec 1468 (Christian I).
+- 1924 S. 162 (seq 220), Buchenau on *Beskrivelse over danske Mynter* 1791: «*XXV Königin Margaretha, meist Lübecker Königskopfpfennige*», i.e. most
+  hollow pennies given there to Margrete are Lübeck's.
+- 1924 S. 32 (seq 56): Duke Magnus of Mecklenburg to the Lübeck burgomaster, 7 July 1503: «*Strale witte*» 4 = 1 good Schilling, Witte
+  3 = 1, to agree in fineness with the Lübeck mark («*im Korn mit der lüb. Mark übereinkommen*»).
 
 - The contract of 29 Mar 1388 with the mintmaster Peter Huk (Lüb. UB IV S. 543, cited by J n. 340 and 610) sets no parameters: he holds
   the mint «*in deme werde, also em de raed het*». It is not the source of the 12 lot; Buchenau names a contract of 22 Jul 1388 (above).
