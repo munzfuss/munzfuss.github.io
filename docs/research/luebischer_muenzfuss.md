@@ -2407,6 +2407,17 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
     1403 and 1410 = 0,944 of 12 Lot (J S. 164 himself takes 12 there). The usual shortfall lies between the two readings.
   - *Result:* 13 9/19 Lot (Grote, Jesse) stays the main reading for 1379 and 1381; 12,93 Lot / 1,07417 g the alternative. A text between 1379 and 1403
     that gives «Lubesches teken» in fine Lot would settle it. The 1392 Dreiling (12 Lot + 4 copper) has the same question: 11,52 Lot if its silver was .960.
+- **Search for a text 1379-1403 with «Lubesches teken» in fine Lot: none found** (2026-12-03, by a parallel session: our extracts HR I 1-8, Lüb. UB 3-6,
+  Geldersen, Lüneburg UB and others; archive.org full text, about 60 phrasings; Google Books. HathiTrust full text not reached). Read by that session
+  as OCR or snippet, **not checked on page images; not citable before that**:
+  - *Third reading, silver of 14¼ Lot:* Grautoff; after him Koppmann (HR I 2 S. 341 n. 1) and Sudendorf, UB Braunschweig-Lüneburg, introduction S. CXVII f.
+    (archive.org `urkundenbuchzur02unkngoog`): bars of 1365-1374 «*gewöhnlich sogar nur 14¼löthig*» got the Lübeck sign. 16 × 14¼ / 19 = 12 Lot,
+    .750, 0,99655 g fine [C]. One reading repeated, not three witnesses. The assays of 1379 Witten (798 ‰; 12½ and 12⅓ Lot) lie above 12 Lot.
+  - *Kunzel, Die Münzen der Hansestadt Wismar (1998)*, snippet, page unknown: undisputed that the silver used as «Feinsilber» «*keine 16lötige Reinheit hatte*»
+    (he names Grautoff). A modern opinion against Grote and Jesse; wording and reasons unread.
+  - Wittenborg's book 1353 / 1357 (Mollwo 1901 S. 100, 103, 218; Sprandel 1975 S. 35 n.): weights and prices of «lub. teken» bars, no fineness.
+  - Not reached: Wehrmann's Zunftrollen (goldsmiths), Warncke 1927, goldsmiths' rolls of Hamburg, Wismar, Lüneburg. Hypothesis: the likeliest place for such a rule.
+  - So 13 9/19 Lot is the figure if the silver was pure, i.e. an upper limit [C]; 12,93 and 12 Lot are the alternatives.
 - **Weight, S. 27-30:** gold was weighed by the «Ludwigs-Mark» (he: 620 Dutch As per ounce; Cologne 608). For silver the books name no weight; he thinks
   the same one likelier. Jesse (S. 51, 64) has the passage and rejects it: the Ludwigsmark «*lediglich für Gold*», Cologne and Lübeck mark
   identical for silver, 233,8 g. With Dittmer's weight 620 / 608 × 233,856 = 238,472 g the 174 would weigh 1,37053 g [C]. We keep 233,856 g.
