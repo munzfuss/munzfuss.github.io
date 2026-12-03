@@ -2397,7 +2397,7 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
   ⚠ **Hypothesis for 1379:** the recess's 16 Lot «*Lubesches tekens*» + 3 Lot copper would then give 16 × 0,96 / 19 = .80842 = 12,93 Lot,
   1,07417 g fine, against 13 9/19 Lot, .84211, 1,11893 g with Grote and Jesse (silver taken as 16-lot). The assay of a Hamburg Witten, 798 ‰ (J S. 88,
   n. 328), is nearer the first; one piece, and Jesse knew it and kept Grote. Dated and weighed in the next point.
-- **The rule is from the recess of 6 Feb 1403** (found 2026-12-03). Dreyer 1769 S. 593-594 (archive.org `10509315bsb`, OCR read) prints that recess;
+- **The rule is from the recess of 6 Feb 1403** (found 2026-12-03). Dreyer 1769 S. 593-594 (corpus `dreyer-1769-luebeck-verordnungen`; S. 593 read on the page image) prints that recess;
   we hold it in Lüb. UB 5 Nr. 66, S. 65 (image): the weighed mark of Witten «*schal holden negen penninge fyner zaye, dat is drutteindehalf loet
   fynes lodiges suluers, dar schalmen in spisen veirdehalf loet coppers*». 9 of 12 ₰ fine = 12 Lot; 12½ + 3½ = 16 Lot charge [C]. So 12½ Lot of
   «lodich» silver held 12 Lot fine. Dittmer's carrying it to the «Lübeck sign» and to 1365 is his own step; the recess says neither.
