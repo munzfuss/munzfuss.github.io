@@ -2416,7 +2416,38 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
   - *Kunzel, Die Münzen der Hansestadt Wismar (1998)*, snippet, page unknown: undisputed that the silver used as «Feinsilber» «*keine 16lötige Reinheit hatte*»
     (he names Grautoff). A modern opinion against Grote and Jesse; wording and reasons unread.
   - Wittenborg's book 1353 / 1357 (Mollwo 1901 S. 100, 103, 218; Sprandel 1975 S. 35 n.): weights and prices of «lub. teken» bars, no fineness.
-  - Not reached: Wehrmann's Zunftrollen (goldsmiths), Warncke 1927, goldsmiths' rolls of Hamburg, Wismar, Lüneburg. Hypothesis: the likeliest place for such a rule.
+  - ~~Not reached: Wehrmann's Zunftrollen (goldsmiths)~~, goldsmiths' roll of Hamburg: **read 2026-12-03, next point.** Still not reached: Warncke 1927,
+    goldsmiths' rolls of Wismar and Lüneburg.
+  - HR I 2 S. 341 n. 1 (Koppmann) checked on the page image (corpus `hanserecesse-1-2`, pdf 362): «*Silber Lübischen Zeichens war damals nach Grautoff 3, S. 128,
+    129 14¼löthig; 16 Loth rauh waren demnach (16 × 14¼ : 19) 12 Loth fein*». Sudendorf still OCR only.
+- **Goldsmiths' rules and «lodich» silver in fine Lot (2026-12-03; every quote below read on the page image).** No text of 1379-1403 among them.
+  Two things are kept apart: (a) silver a goldsmith works and marks, (b) bar silver with the town's sign as charged in the mint. That (a) = (b) is a
+  hypothesis for Lübeck; only the Hamburg roll of 1375 ties the two, and it gives no figure.
+  - **Hamburg, goldsmiths' roll, 1375, § 4** (Rüdiger, *Die ältesten Hamburgischen Zunftrollen und Brüderschaftsstatuten*, 1874, Nr. 17, S. 97; archive.org
+    `dieltestenhambu00hambgoog`, leaf n138; the heading with the year stands on S. 96, read as OCR text): «*eyn jewelik goldsmid de schal vorsmeden und
+    vormaken gud sulver, dat also gud is also der stad teken, und gud werkgold, dat beneden 18 grad nicht en sii*». Work silver as good as the town's sign;
+    no Lot. Hamburg, not Lübeck; four years before the recess. Not in our corpus (no download made).
+  - **Rostock recess, 29 Jun 1373, § 5** (HR I 2 S. 74, corpus; OCR text, page image not looked at): «*dat nen goldsmid noch wesseler noch anders jemend scholde
+    sulver bernen, wen de rad allene*». Burning silver is the council's alone in nine towns (Lübeck, Hamburg, Rostock, Stralsund, Wismar and others); no fineness.
+  - **Recess of 16 May 1439** (HR II 2 Nr. 302, S. 237-238): § 1 «*de mark sulvers de vifftein lod holdet fines sulvers na wane to kopende vor negen mark
+    Lubesch*»; § 11 a goldsmith «*sal verwaren dat de wegene mark vifftein lod fin holde na prove der cappellen … unde islik goltsmyd sal sin teken up sin
+    vermakede sulver setten*».
+  - **Recess of 14 Oct 1441** (HR II 2 Nr. 521, S. 444-445): § 1 «*de mark lodiges sulvers, dede holt 15 loet fin unde nicht myn, de schal men kopen vor
+    9 mark Lubesch*»; § 12 «*wan en goltsmed sulver vormaket, dat schal nicht myn holden men 15 loet fines sulvers*». Here «lodich» silver is defined as 15 Lot fine.
+    - ⚠ § 2 of the same recess: «*van 12 marken sodanes finen sulvers 19 mark unde 3 loet gewegen, so holt de mark gewegen gheldes 10 loet fines sulvers*».
+      12 × 16 / 307 × 16 = 10,0065 Lot; with the silver at 15 Lot it would be 12 × 15 / 307 × 16 = 9,38 Lot [C]. So the recess counts its 15-lot silver as
+      fine when it states the coin's fineness. That is the way Grote and Jesse read 1379 (13 9/19), and the opposite of 1403 (12½ Lot → 12 fine).
+      A parallel 62 years later, not proof for 1379.
+  - **Recess of 9 Feb 1463, § 20-21** (HR II 5 Nr. 305, S. 209): what a goldsmith works «*schal nicht myn dan vifteyn loet fynes sulvers holden … Unde wes eyn
+    goltsmyd von groven werke maket, dar schal he syn unde der stad teken upsetten*».
+  - **Lübeck, goldsmiths' roll, 7 Sep 1492** (Wehrmann, *Die älteren Lübeckischen Zunftrollen*, 1864, Nr. 16, S. 215-216; archive.org
+    `dielterenlbecki00wehrgoog`, leaves n240-n241; leaf = S. + 25, checked on S. 203, 215, 216): work is marked «*mit der stadt tekenn, alse mit deme arne*»
+    and the maker's own; the sign is kept by the youngest alderman, «*vnde wat he tekent, dat schal blanck vth deme fure komen, also dat id holde XV loedt*»
+    (S. 216). The only text found that joins the Lübeck town sign to a figure: 15 Lot, for goldsmiths' work, 113 years after the recess.
+    Wehrmann prints no older Lübeck goldsmiths' roll (this one is his Nr. 16; an older text was not looked for beyond the OCR of the volume, which is poor Fraktur).
+  - **Fourth reading, hypothesis:** if the «Lubesches teken» silver of 1379 was 15 Lot, as «lodich» silver in 1439-1441 and town-sign work in 1492:
+    16 × 15 / 19 = 12,63 Lot, .78947, 1,04899 g fine [C]. It lies between 12,93 (.960) and 12 (14¼); the assay of 798 ‰ is nearest to it. The texts are
+    60 to 113 years younger than the recess and none speaks of mint bars with the Lübeck sign, so this does not replace 13 9/19 as the main reading.
   - So 13 9/19 Lot is the figure if the silver was pure, i.e. an upper limit [C]; 12,93 and 12 Lot are the alternatives.
 - **Weight, S. 27-30:** gold was weighed by the «Ludwigs-Mark» (he: 620 Dutch As per ounce; Cologne 608). For silver the books name no weight; he thinks
   the same one likelier. Jesse (S. 51, 64) has the passage and rejects it: the Ludwigsmark «*lediglich für Gold*», Cologne and Lübeck mark
