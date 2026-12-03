@@ -28,8 +28,9 @@
   their own in `seed_unsorted`, 13 in the blaffert Hede 23. Merge rules: `docs/SHM_HARVEST.md` «In the pipeline».
 - **Next:** sort the 369 (260 without a number, 93 open numbers, 16 with number and issuer in conflict).
 - **Galster 80** (Landskrona 1525): ruler now Søren Norby, issuer still `christian_ii_supporters` (curator 2026-12-03).
-- **Waits for the curator:** whether Hede 23 stays with Christian II / Malmø after the counter-evidence of 1544 and 1547
-  (`christian_iii_danish_coinage_1534_1572.md`, ⚠ c3h23); harvesting the rest of the Veinge hoard could settle it.
+- **Hede 23** stays with Christian II (?) / Malmø; the documents of 1544 and 1547 are in the Flensburg tooltip (curator
+  2026-12-03). The Veinge hoard (135 coins, closes 1562+) does not decide it: `christian_iii_danish_coinage_1534_1572.md`, ⚠ c3h23.
+- **Offered:** harvest the other 85 Veinge coins (Galster 39, 57, 63; Hede 6, 11), outside the three Füße searched so far.
 
 ## 2026-12-01 — Slavic weighed silver / grivna research (local, unpushed)
 

@@ -1359,11 +1359,15 @@ def _enrich_final_entry(final_entry: dict, members: list[dict],
         # carries it. A bulk-promoted class is enriched with itself as the
         # only member — it IS the live side then (without this a newly
         # promoted or relocated coin lost its KMM «(!)» ruler, 2026-10-18).
-        _live = {(str(a["value"]), str(a["source"]))
-                 for _m in (members[1:] if len(members) > 1 else members)
-                 for a in (_m.get(_fld) or [])
-                 if isinstance(a, dict) and a.get("value") and a.get("source")}
-        _alts = [a for a in _alts if (str(a["value"]), str(a["source"])) in _live]
+        # The kind and reason are the live ones: a reason reworded on the seed
+        # must reach final, the foundation only keeps the order (2026-12-03).
+        _live: dict[tuple[str, str], dict] = {}
+        for _m in (members[1:] if len(members) > 1 else members):
+            for _a in (_m.get(_fld) or []):
+                if isinstance(_a, dict) and _a.get("value") and _a.get("source"):
+                    _live.setdefault((str(_a["value"]), str(_a["source"])), _a)
+        _alts = [dict(_live[_k]) for _k in
+                 ((str(a["value"]), str(a["source"])) for a in _alts) if _k in _live]
         if _alts:
             out[_fld] = _alts
         else:

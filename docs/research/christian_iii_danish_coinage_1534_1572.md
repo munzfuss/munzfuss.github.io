@@ -364,8 +364,8 @@ For these the cache lacks Marken-fin; specs would require direct
 re-extraction from danskmoent.dk pages or Hede paper original.
 
 **⚠ c3h23, the Blaffert with a crowned C (Hede 23 = Schou 8): whose coin it is (2026-12-03).** Our data follow
-danskmoent `chr/c3h23.htm`: Christian II (?), Malmø, undated. Curator 2026-12-03: accepted unless there are
-counter-arguments; the ones found are below and are with the curator. None is decisive.
+danskmoent `chr/c3h23.htm`: Christian II (?), Malmø, undated. Curator 2026-12-03: kept, with the
+documents of 1544 and 1547 added to the Flensburg tooltip. The evidence on both sides; none of it is decisive.
 
 - **For Christian II (Sømod, as danskmoent reports him):** the blaffert is in the 1514 ordinance («*Item blafferdt
   skulle holle v lodt fiins*») «*men hverken i de skriftlige kilder fra Christian 1. eller Christian 3.*»; the C is
@@ -379,10 +379,18 @@ counter-arguments; the ones found are below and are with the curator. None is de
   Galster, NNUM 1938 s. 190–191 (`galster/blaf1556.htm`): a letter of 9 October 1556 on ten false blafferts,
   which he refers to Schou 8.
 - **Not answered by Nöbbe:** the crown.
-- **Finds:** 12 of the 13 SHM pieces are from the Veinge hoard (SHM 2901), which holds coins of 1535–1536, so it was
-  hidden in 1536 or later. That fits both readings. Only part of the hoard is harvested (sub-numbers 1–19 and 58–86
-  are missing); the latest coin in the whole hoard would show whether it closed before Flensborg opened in 1544,
-  which would exclude Flensborg.
+- **Finds.** Märcher, *Denar til daler* (2018) p. 436: single finds of the type turn up every year, but «*dens manglende
+  optræden i skattefund og entydige omtale i skriftligt materiale gør det vanskeligt at henføre den med sikkerhed*»; it
+  «*kan sagtens være væsentlig ældre end Christian 3.s tid*». A hoard with it exists, outside his Danish material:
+  **Veinge, Halland (SHM accession 2901), 135 coins, 12 of them this blaffert**. Whole accession read 2026-12-03
+  (SHM's own determinations): Christian II skilling 1514–15 Malmø, Galster 39: 5 · Frederik I søsling 1524–25,
+  Galster 57: 10, Galster 63: 4 · Christian III 1535–36, Galster 95, 99, 105, 106: 38 · Christian III skilling 1542–1556,
+  Hede 6: 29 · Frederik II 2 skilling 1557–1562, Hede 11: 37 (one «1560–1563») · Hede 23: 12 (0.36–0.54 g).
+  Hidden in 1562 or later, so it does not exclude Flensborg (mint opened 1544), and with coins from 1514 on it does
+  not exclude Malmø either. It holds no coin before 1514, which speaks, weakly, against Christian I.
+  *Corrects this note's first version (same day), which took the youngest coins to be of 1535–1536 from the harvested part alone.*
+- **What would settle it:** a hoard closed before 1544 that contains the type (then not Flensborg), or a die or
+  punch link with a signed coin.
 
 ---
 

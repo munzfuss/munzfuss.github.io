@@ -79,5 +79,19 @@ class MintAltsMerger(unittest.TestCase):
                                        "kind": "erroneous", "reason": REASON})
 
 
+class ReasonReachesFinal(unittest.TestCase):
+    def test_reworded_reason_replaces_the_final_copy(self):
+        """Hede 23, 2026-12-03: final kept the old reason for good."""
+        import absorb_seeds_into_final_v2 as ab
+        coin = {"id": "x", "nominal": "Blaffert", "mint": "Malmø", "composed_of": ["c"]}
+        alt = {"value": "Flensburg", "source": "kmk", "kind": "suspect"}
+        out, _ = ab._enrich_final_entry(
+            {**coin, "mint_alts": [{**alt, "reason": {"en": "old"}}]},
+            [{**coin, "mint_alts": [{**alt, "reason": {"en": "old"}}]},
+             {**coin, "id": "c", "mint_alts": [{**alt, "reason": {"en": "new"}}]}],
+            "danish_realm")
+        self.assertEqual(out["mint_alts"], [{**alt, "reason": {"en": "new"}}])
+
+
 if __name__ == "__main__":
     unittest.main()
