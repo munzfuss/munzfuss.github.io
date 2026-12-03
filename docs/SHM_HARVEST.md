@@ -236,6 +236,7 @@ Result for the 2 923:
 - the 16 whose number contradicted the issuer were read on their photos and merged by curator decision (2026-12-03): 15 into
   Galster 23, one into Galster 31. The wrong field is marked on the SHM seed (`catalog_marks` / `ruler_mark`, erroneous).
   Pattern to expect again: the museum's denomination, issuer and dating agree with the coin, one number or name is a slip.
+
 Iterating on the builder: delete the uncommitted SHM seeds first. A re-seed keeps old `*_verified: true` flags.
 
 ## Searching for another Fuß
