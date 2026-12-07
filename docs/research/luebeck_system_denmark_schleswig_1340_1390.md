@@ -257,22 +257,31 @@ each number; Hasse IV itself not found online — archive.org holds only vols. 1
   The search runs over the Danish summaries and translations, so a grant printed only in Hasse IV and outside the
   Diplomatarium's scope (no Danish party) could be missed; Hasse IV remains unread.
 
-**Reading [C, «можна вважати»], revised 2026-12-07 after the Diplomatarium block above.** The hypothesis holds
-only in a narrower form. The counts held Flensborg in pledge from 23 Jun 1340 (with Gottorp, Schleswig and
-Eckernförde) and disposed of it in Feb 1360; but in Dec 1354 the duke acts as the town's lord, grants it privileges and
-speaks of «our bailiffs». The 1340 pledge as a whole was still unredeemed on 24 Jun 1374, and in the town of Schleswig,
-under the same pledge, the counts act as lords in 1343, 1351 and 1354 (block «When the counts got the town…» above);
-so in 1354 Flensborg stood under the duke while Schleswig stood under the counts [C]. How Flensborg came to be outside
-the counts' hands, and how it returned to them by 1360 (the war of 1357–58 is a hypothesis without a source), is
-not recorded. The first record of Flensborg coin (the
-Lübeck mint lords assaying it, together with Wismar coin, [1358–59]) falls in the gap 1354–1360, so the documents do
-not show under whose lordship coining began. What still fits: the coin's legend names Holstein, the Hanse handled it
-with the Holstein towns' coin in 1367 / 1369, and the counts held the town before 1354 and again by 1360. What no
-longer can be said: that Flensborg began coining «while it was held by the counts» — for c. 1350–1354 that is
-unproven and for 1354 contradicted by the charters. The 1358–59 entry is a test of the coin, not a payment in it, and
-pairs Flensborg with Wismar, not with a Holstein town. Grant, grantor and motive remain unrecorded. Would settle it:
-a grant or confirmation of Flensborg's mint right (Hasse IV, 1341–1375, not online; Flensborg town archive); a
-document fixing when the counts regained the town between Dec 1354 and Feb 1360.
+**Does the 1354 charter show the duke as the town's lord? (curator question, 2026-12-07; texts re-read in
+`scripts/cache/diplomatarium_danicum/dd_13541213001` / `…002`.)** Not on its own.
+- The address «*dilecti ciues nostri*» is a formula of lordship; the counts use the same «*ciuibus nostris*» for the
+  town of Schleswig under the same pledge (block above). The pledgor keeps the overlordship of a pledged land, so the
+  duke may address and privilege the burghers while the counts hold the pledge [C].
+- Nr. 179 concerns the burghers' estates in the countryside, «*infra dictum dominium nostrum et ducatum*»: ducal dues,
+  jurisdiction over their tenants in three-mark cases, mounted service «*extra ciuitatem Flensborgensem*» — rights of
+  the duke over the duchy, not over the town; «*iuribus nostris nobis et heredibus nostris reseruatis*».
+- Nr. 180 frees the burghers of toll on their goods «*bynnen der stadt*» owed «*vns edder vnnsen eruen hir nhamals*»
+  («to us or our heirs hereafter»). Town toll is the kind of revenue a pledge «*mit aller nut vnde rechticheyt*»
+  passes to the holder; «hereafter» allows a grant for the time after redemption. Nr. 180 survives only in a
+  15th-c. Low German copy.
+- Both are dated Sønderborg, witnessed by Danish nobles (Knud Friis, Vogn Nielsen, Kristian Sture, Peder Daa,
+  Herman Dene); no count appears and no consent of the pledge-holders is named.
+
+**Reading [C, «можна вважати»], revised 2026-12-07.** The 1340 pledge (Gottorp with Schleswig, Eckernförde and
+Flensborg) was still unredeemed in 1374; the counts act as lords in Schleswig in 1343–1354 and dispose of Flensborg
+in Feb 1360. The duke's charters of Dec 1354 show his overlordship and his rights in the duchy; they do not show
+that he, rather than the counts, held the town, and they do not exclude it. Who controlled Flensborg in c. 1350–1358
+therefore stays open, and with it under whose lordship coining began (first record [1358–59], the Lübeck mint lords
+assaying it together with Wismar coin — a test, not a payment). What fits the hypothesis: the pledge to the counts
+from 1340, the legend naming Holstein, the Hanse handling the coin with the Holstein towns' coin in 1367 / 1369, the
+counts' Witten mints in Holstein c. 1350. What it lacks: a grant, its grantor, the motive. Would settle it: a grant
+or confirmation of Flensborg's mint right (Hasse IV, not online; Flensborg town archive); a document of the 1350s in
+which the counts or their bailiff act inside Flensborg.
 
 ## §5. Holstein, for comparison
 
