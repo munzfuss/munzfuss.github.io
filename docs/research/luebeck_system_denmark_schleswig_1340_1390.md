@@ -250,7 +250,7 @@ each number; Hasse IV itself not found online — archive.org holds only vols. 1
     hertugen af Slesvig … skal han derfor stå uden for hele dette forlig*»). None of the four names Flensborg.
     That the counts took the town over in or after this war is a hypothesis without a source.
   - **Literature and chronicle searched 2026-12-07 (second pass).**
-    - Waitz, *Schleswig-Holsteins Geschichte* I (Göttingen 1851), S. 239 (archive.org `schleswigholste01waitgoog`,
+    - Waitz, *Schleswig-Holsteins Geschichte* I (Göttingen 1851), S. 239 (corpus `waitz-1851-sh-geschichte-1`; archive.org `schleswigholste01waitgoog`,
       leaf n259; leaf = S. + 20, checked on S. 234, 239, 242; read on the page image): «*Herzog Waldemar kam, wie es
       scheint, zu etwas grösserem Ansehn als früher. Nicht blos Tondern, wo er sich mitunter aufhielt, auch Flensburg
       suchte bei ihm eine Bestätigung seiner Freiheiten (im J. 1354); doch war das letzte schwerlich eingelöst
