@@ -2097,9 +2097,10 @@ dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `
   printed, «denarii argenti» may as well be pennies; this weakens the «Witten by 1360» point (reading 3 above) and
   leaves Galster 1936's «Hulpenninge» possible. No 1358 entry found here.
 - **Dipl. Flensb. 1** (1200–1500): no grant or confirmation of a mint right; the only «muntmester» is «*mester Gherd,
-  muntmester to Nestwede*» (Lübeck, 27 May 1407, S. 160). Coin in the town's charters: 23 Jun 1340 payments «*mith
-  lodighem suluere Colniszer wight oder mith groten tornoysen oder mith enghelschen oder mith lubeschen penninghen*»
-  (S. 40 — no Flensborg coin named); 21 Sep 1409 «*jn sulken penningen, alsz jn Flenzeborch nu genge vnde geue sint*»
+  muntmester to Nestwede*» (Lübeck, 27 May 1407, S. 160). The deed of 23 Jun 1340 printed there (S. 40; Dipl. Dan.
+  3. rk. I nr. 47) is the counts' pledge deed for South Jutland; its means of payment («*lødigeme svluere in Kolnischer
+  wicht … groten tornosen … Engelisken … Lubesken*») are for payments «*in der stat to Lubeke*», not the money of
+  Flensborg. Coin in the town's charters: 21 Sep 1409 «*jn sulken penningen, alsz jn Flenzeborch nu genge vnde geue sint*»
   (S. 162); 9 Oct 1409 «*alsulker munte, alse nu bynnen Flenzeborgh genge vnde geue synt, ane hole penninge*» (S. 164).
 - **Hasse III** (1301–1340): no Flensborg grant. Holds the primary texts of the Lübeck–Hamburg treaty of 29 Nov 1304
   (Nr. 90, S. 49: «*quadraginta solidi et decem et octo denarii vnam marcam ponderabunt*») and of Count Johann's grant

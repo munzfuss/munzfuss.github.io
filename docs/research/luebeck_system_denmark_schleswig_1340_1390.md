@@ -148,9 +148,10 @@ it. Hypothesis (curator): the Holstein counts, who ruled Flensborg, had it struc
 Wittenborg's ledger «*under Aaret 1359*»; Lüb. UB IV 117 S. 111 (1360) — «*denariis argenti lubicensis et
 vlensborgensibus*» in one sum (`luebischer_muenzfuss.md` §3.13a).
 
-**What the town used before.** Dipl. Flensb. 1 S. 40, 23 Jun 1340: payment «*mith lodighem suluere Colniszer wight
-oder mith groten tornoysen oder mith enghelschen oder mith lubeschen penninghen*» (via `luebischer_muenzfuss.md`
-§3.13a) — Lübeck pennies one of four options beside weighed silver, gros tournois and sterlings. Nöbbe s. 1: Schleswig's
+**What the town used before.** No source read names the money current in Flensborg before its own coin. The deed
+of 23 Jun 1340 (Dipl. Dan. 3. rk. I nr. 47, below) sets the payments between the duke and the counts «*mit lødigeme
+svluere in Kolnischer wicht eder mit groten tornosen eder mit Engelisken eder mit Lubesken alse eyn kopman den anderen
+mede waren mach in der stat to Lubeke*» — the means of payment good in Lübeck, not in Flensborg. Nöbbe s. 1: Schleswig's
 old mint struck debased copper and stopped in the 1330s; «*kun Storhandelen betjente sig af udenlandsk, fuldgod
 Mønt*» («only wholesale trade used foreign full-value coin»).
 
@@ -172,7 +173,7 @@ Mønt*» («only wholesale trade used foreign full-value coin»).
    Kiel; Mar 1369 Kiel, Flensborg, Itzehoe banned (Jesse p. 86 marker; Nöbbe s. 2; Hanserecesse I S. 381, 449).
    Hauberg 1886 s. 152: «*nøie Forbindelse mellem de sønderjydske og de holstenske Myntsteder*».
 7. Timing against the rest of the realm [C]: Flensborg on the Lübeck system c. 1350–1358, when Lübeck money was ≈ 6 %
-   of money named in the realm's documents (§2) and one of four options in Flensborg itself (1340); Ribe, outside the
+   of money named in the realm's documents (§2); Ribe, outside the
    counts' rule, followed only c. 1376–1381, when Witten already dominated Danish hoards (§3).
 
 **Against, or limiting.**
@@ -202,8 +203,10 @@ each number; Hasse IV itself not found online — archive.org holds only vols. 1
     Jesse's 1358 and Nöbbe's 1359 both come from; neither year is in the entry. Mollwo's own page not seen (text here
     is the Diplomatarium's reprint); Mollwo S. 94 not found.
 - **Who held the town.**
-  - 23 Jun 1340, Dipl. Dan. 3. rk. I nr. 47 (`…/1340/dd_13400623002/`; = Dipl. Flensb. I, the document already
-    cited above for the means of payment): the duke pledges to counts Henrik and Klaus «*dat hws to Gottorp. mit dem
+  - 23 Jun 1340, Dipl. Dan. 3. rk. I nr. 47 (`…/1340/dd_13400623002/`; text after a vidimus of 1348): a deed issued by
+    counts Henrik II and Klaus («*Wi Hinrike vnde Clawes van godes gnaden greuen to Holtzsten*»). They leave North
+    Jutland to Duke Valdemar to be redeemed for the king (42 000 marks of silver); in return the duke sets them in
+    pledge Tørning with Haderslev, Tønder, and «*dat hws to Gottorp. mit dem
     Densken Wolde vnde mit den steden Ekernvørde Sleswik vnde Vlensborgh vnde mit der gantzen vogedye … vor twelf
     dusent mark lødiges svluers*», to hold «*to pande … mit aller nut vnde rechticheyt*». No word for mint or coinage
     stands in the pledge (the text searched for «munt-»: none). That a mint right passed under «all use and right»
