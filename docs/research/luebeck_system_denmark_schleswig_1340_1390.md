@@ -177,7 +177,8 @@ Mønt*» («only wholesale trade used foreign full-value coin»).
 
 **Against, or limiting.**
 - No grant of the mint right is known — not in Dipl. Flensb. 1, Hasse III, Hatz 1952, Weinmeister 1908
-  (`luebischer_muenzfuss.md` §3.13a); Hasse IV (1341–1375) not read.
+  (`luebischer_muenzfuss.md` §3.13a), nor among the 38 Flensborg numbers of Dipl. Dan. 1340–1375 (below); Hasse IV
+  (1341–1375) not read.
 - The issuer is the town: Jesse «*von der Stadt ausgegangen*»; Hauberg 1884 s. 245, by analogy with Schleswig's old
   mint: «*Stadens egen, mod en Afgift af Udmyntningen til Kongen*» («the town's own, against a levy on the coinage to
   the king»). A town acting for its own trade (Lübeck merchants hold its coin, 1359) is an alternative explanation the
@@ -187,6 +188,45 @@ Mønt*» («only wholesale trade used foreign full-value coin»).
   counts' personal mark, Nöbbe s. 3 also as a device to borrow the standing of Hamburg coin.
 - Who held Flensborg in 1350–1357 exactly, counts or duke, is open (`schleswig_flensborg_status_1350_1460.md`).
 - No source states why Flensborg adopted the system; the motive stays unattested (CLAUDE.md §0).
+
+**Read 2026-12-07 in Diplomatarium Danicum (tekstnet.dk, DSL; the texts and the editors' notes read on the page of
+each number; Hasse IV itself not found online — archive.org holds only vols. 1–3 under that title).**
+- **Wittenborg's entry in full** — Dipl. Dan. 3. rk. V nr. 190 (`tekstnet.dk/books/dipdan/1358/dd_13581231118/`),
+  «*Trykt efter Mollwo*», Mollwo S. 45 nr. 297, ledger f. 36v: «*Notum sit, dat ich Wittenborch hebe lenet den
+  muntheren, her Zegebode Kresspin unde heren Perzewal 20 s. niger lub. penninge dar se mede proveden ander penninge
+  van der Wismer unde Flensborch*». Wittenborg lent the Lübeck mint lords 20 ß of new Lübeck pennies, with which they
+  assayed other pennies from Wismar and Flensborg. The entry is about a test of Flensborg coin against Lübeck coin by
+  the Lübeck mint lords, not about a payment in it. Wismar and Flensborg stand together; Wismar is not a Holstein town.
+  - **Year.** The entry has none. The editors date it «[1358-59]»: «*Notitsen er indført mellem en notits fra 1359
+    (nr. 296) og en fra 1358 (nr. 298); nr. 274-95 — for så vidt de er daterede — hører til 1358*». That is where
+    Jesse's 1358 and Nöbbe's 1359 both come from; neither year is in the entry. Mollwo's own page not seen (text here
+    is the Diplomatarium's reprint); Mollwo S. 94 not found.
+- **Who held the town.**
+  - 23 Jun 1340, Dipl. Dan. 3. rk. I nr. 47 (`…/1340/dd_13400623002/`; = Dipl. Flensb. I, the document already
+    cited above for the means of payment): the duke pledges to counts Henrik and Klaus «*dat hws to Gottorp. mit dem
+    Densken Wolde vnde mit den steden Ekernvørde Sleswik vnde Vlensborgh vnde mit der gantzen vogedye … vor twelf
+    dusent mark lødiges svluers*», to hold «*to pande … mit aller nut vnde rechticheyt*». No word for mint or coinage
+    stands in the pledge (the text searched for «munt-»: none). That a mint right passed under «all use and right»
+    is a hypothesis, not in the text.
+  - 13 Dec 1354, Sønderborg, Dipl. Dan. 3. rk. IV nr. 179 and 180 (`…/1354/dd_13541213001/`, `…002/`; = Dipl. Flensb.
+    I nr. 24, 25; Hasse IV S. 411–412 nr. 634, 635 per the apparatus): Duke Valdemar, «*dux Iucie*», grants
+    «*ciuibus Flensborgensibus … gracias ac libertates*» — protection, their land free of ducal dues, jurisdiction
+    in three-mark cases, no mounted service; he calls them «*dilecti ciues nostri*» and forbids «*ne quis aduocatorum
+    nostrorum*» to burden them; nr. 180 frees them of toll in the town. In 1354 the duke acts as the town's lord and
+    speaks of his own bailiffs. Neither charter names a mint or coin. ⚠ This limits item 1 above for 1354: Nöbbe's
+    «then held Flensborg in pledge» is not what these two charters show for that year.
+  - 8 Feb 1360, Ribe, Dipl. Dan. 3. rk. V nr. 289 (`…/1360/dd_13600208001/`; Hasse IV S. 543 nr. 847 per the
+    apparatus): if the king fails the terms, twenty of his men «*Flensburgh intrabunt ad iacendum ibidem … sine
+    uoluntate dictorum dominorum comitum*», and the counts guarantee their safety. In February 1360 the counts dispose
+    of the town. [o. 4 Oct 1362], nr. `dd_13621004003`: Count Klaus asks Lübeck to let a Flensborg citizen export
+    goods to Flensborg (summary read, text not).
+  - So between Dec 1354 (duke) and Feb 1360 (counts) the control of the town changed or was shared; the documents
+    found do not say when or how [C]. The first record of the coin (1358–59) falls inside that gap.
+- **A grant of the mint right: not found.** The Diplomatarium search for «Flensborg» 1340–1375 gives 38 numbers; all
+  38 summaries read; none concerns a mint, coinage or a grant of it. Between 1347 and 1360 the town appears only in
+  the two charters of 1354, a bishop's confirmation of 1357 (no summons outside the town) and Wittenborg's entry.
+  The search runs over the Danish summaries and translations, so a grant printed only in Hasse IV and outside the
+  Diplomatarium's scope (no Danish party) could be missed; Hasse IV remains unread.
 
 **Reading [C, «можна вважати»].** The sources fit the hypothesis: Flensborg began coining on the Lübeck system
 while it was held by the counts who at the same time founded Witten mints in Holstein, and its coin carried
