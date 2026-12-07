@@ -260,8 +260,11 @@ each number; Hasse IV itself not found online — archive.org holds only vols. 1
 **Reading [C, «можна вважати»], revised 2026-12-07 after the Diplomatarium block above.** The hypothesis holds
 only in a narrower form. The counts held Flensborg in pledge from 23 Jun 1340 (with Gottorp, Schleswig and
 Eckernförde) and disposed of it in Feb 1360; but in Dec 1354 the duke acts as the town's lord, grants it privileges and
-speaks of «our bailiffs». Whether the pledge on Flensborg had been redeemed by 1354, or the duke granted privileges
-while the counts held the pledge, is not stated (hypothesis either way). The first record of Flensborg coin (the
+speaks of «our bailiffs». The 1340 pledge as a whole was still unredeemed on 24 Jun 1374, and in the town of Schleswig,
+under the same pledge, the counts act as lords in 1343, 1351 and 1354 (block «When the counts got the town…» above);
+so in 1354 Flensborg stood under the duke while Schleswig stood under the counts [C]. How Flensborg came to be outside
+the counts' hands, and how it returned to them by 1360 (the war of 1357–58 is a hypothesis without a source), is
+not recorded. The first record of Flensborg coin (the
 Lübeck mint lords assaying it, together with Wismar coin, [1358–59]) falls in the gap 1354–1360, so the documents do
 not show under whose lordship coining began. What still fits: the coin's legend names Holstein, the Hanse handled it
 with the Holstein towns' coin in 1367 / 1369, and the counts held the town before 1354 and again by 1360. What no
