@@ -222,6 +222,35 @@ each number; Hasse IV itself not found online — archive.org holds only vols. 1
     goods to Flensborg (summary read, text not).
   - So between Dec 1354 (duke) and Feb 1360 (counts) the control of the town changed or was shared; the documents
     found do not say when or how [C]. The first record of the coin (1358–59) falls inside that gap.
+- **When the counts got the town between Dec 1354 and Feb 1360: no document found (searched 2026-12-07).** Dipl. Dan.
+  searched for 1355–1360 («grev Klaus Holsten» 71 numbers, «hertug Valdemar Jylland» 253, «Gottorp» 19,
+  «Sønderjylland» 4, «Slesvig pant» 84; summaries read, nine texts opened): none names Flensborg or a handover of it.
+  What the documents around the gap give:
+  - The Gottorp pledge of 1340 was never redeemed in the period: 24 Jun 1374, Dipl. Dan. 3. rk. IX nr. 375
+    (`…/1374/dd_13740624001/`; Hasse IV S. 930 nr. 1527 per the apparatus), Duke Henrik makes over to the king
+    «*dat slot to Gottorpe mit allen landen manschop kerkleen sloten kopsteden … alse id … to vnser losinge steit to
+    losende*» — the right to redeem it, still open 34 years on.
+  - In the town of Schleswig, pledged in the same clause of 1340, it is the counts who act as lords before 1354:
+    25 May 1351, 3. rk. III nr. 433 (`…/1351/dd_13510525001/`; Hasse IV S. 326 nr. 487), «*Hinricus et Nicolaus
+    comites … dilectis consulibus et ciuibus nostris ciuitatis Sleswych … inhibentes omnibus et singulis aduocatis et
+    officialibus nostris*»; so too 8 Nov 1343 at Gottorp (3. rk. I nr. 379, summary) and 27 Sep 1354 (summary).
+    The same words — «our citizens», «our bailiffs» — are the duke's for Flensborg on 13 Dec 1354. Within one pledge
+    the two towns stood under different lords in 1351–1354 [C]. Why Flensborg was with the duke then (redeemed
+    apart, never handed over, or shared) is not in the documents read.
+  - 10 Aug 1398, Dipl. Dan. 4. rk. VI nr. 615 (`…/1398/dd_13980810001/`; = Dipl. Flensb. I nr. 39): Duke Gerhard
+    confirms to Flensborg the freedoms «*de zee ghehad, bruket vnde bezeten hebben vnder den tyden Erikes vnde
+    Woldemares, wandaghes hertoghen tu Iutlande, vnde na hebben bezeten vnder den tyden vnses leuen vaders greuen
+    Hinri[kes] vnde vnses vedderen greuen Clawes*». The town's own charter tradition: first the dukes Erik and
+    Valdemar, afterwards the counts. No date for the change; no mint among the freedoms.
+  - The war of 1357–1358 lies in the gap: 6 Sep 1357 the counts ally with King Erik of Sweden against Valdemar
+    Atterdag (3. rk. V, `dd_13570906001`, summary); 19 Jun 1358 Duchess Regitse receives back Als and Sønderborg,
+    which the king had taken (`dd_13580619001`, summary); 30 Oct 1358 Duke Barnim's award between the king and the
+    counts returns castles on both sides (`dd_13581030001`), and his second draft leaves the Duke of Schleswig out
+    of the peace because he stayed away from the talks (`dd_13581030002`, Danish translation read: «*Angående
+    hertugen af Slesvig … skal han derfor stå uden for hele dette forlig*»). None of the four names Flensborg.
+    That the counts took the town over in or after this war is a hypothesis without a source.
+  - Would settle it: Hasse IV nr. 634–847 read through (1354–1360); the Sjællandske Krønike for 1357–1359; Sach,
+    *Das Herzogtum Schleswig*, or a Flensborg town history that cites a document.
 - **A grant of the mint right: not found.** The Diplomatarium search for «Flensborg» 1340–1375 gives 38 numbers; all
   38 summaries read; none concerns a mint, coinage or a grant of it. Between 1347 and 1360 the town appears only in
   the two charters of 1354, a bishop's confirmation of 1357 (no summons outside the town) and Wittenborg's entry.
