@@ -89,6 +89,26 @@ years 1332–1360 when Scania was Swedish; whether those Scanian cases come from
   (Bornholm: 3 of 94), so not evidence of everyday rural use (S3 s. 345).
 - Regional, undated within 1240–1380: sterlings over-represented in Jutland; coins of the Hanseatic towns
   «*særligt mange … på Lolland, Falster, Bornholm og andre sydlige dele af riget*» (S3 s. 346).
+- Hoards that Hauberg dates «*Nedlagt 1340—1350*» (S2 s. 143–144, his find list nos. 4–6):
+  - Gjedesby I, Falster (1856): 2338 coins, 172 sterlings; «*I langt overveiende Antal vare hanseatiske Brakteater
+    tilstede; fra Hamborg 1024, fra Lybek, Meklenborg og Brandenborg 897 og fra Lyneborg 405*».
+  - Nykøbing I, Falster (1859): 1188 coins; 1163 German bracteates — Hamburg 300, Lüneburg 87, «*Lybek eller
+    Brandenborg*» 16, Mecklenburg 760.
+  - Hyrup, Bjerge Herred, Jylland (1872): 3 sterlings and 2317 North German bracteates — «*Af holstenske vare 2 med Kiels
+    Vaaben og 46 med Neldeblad. Fra Lybek forekom 43, … fra Hamborg 1498 (iberegnet nogle fra Oldeslohe), fra Lyneborg
+    142 og fra Meklenborg 478*». Hatz 1952 S. 114–117 uses the same hoard (his find no. 40, «1340-1350») as the
+    earliest find of Kiel, Oldesloe and nettle-leaf Holstein pennies.
+  - Computed from S2's counts [C]: Hamburg + Lübeck + Holstein pieces = 1589 of 2320 in Hyrup (68 %); in Gjedesby
+    Hamburg alone is 1024 of 2338 (44 %; S2 does not split «Lybek, Meklenborg og Brandenborg»); in Nykøbing I
+    Hamburg + «Lybek eller Brandenborg» = 316 of 1188 (27 %), Mecklenburg leading. Mecklenburg pennies had begun to
+    fall below the Lübeck standard by the end of the 13th c. (Hatz 1952 S. 97, after Jesse), so they are not counted
+    here as coin of the Lübeck–Hamburg standard.
+  - S2 s. 139 on the period before Danish coinage resumed: «*i vore Fund navnlig forekomme først fransk og engelsk Mynt
+    og senere hanseatiske Penge, blandt hvilke hamborgske og lybske findes i størst Mængde*».
+  - Reading [C]: the coin of the system in Danish hoards of 1340–1350 is above all Hamburg's, not Lübeck's — which is
+    why the documents, which name «lybsk» specifically, count it so rarely (§2), while the hoards hold it by the
+    thousand. S3's caution stands: hollow pennies are rare among single finds, so hoards show holding, not everyday
+    rural use.
 
 **1350s.** Documents: Lybsk 8 of 137 (§2). Scania (Swedish): 1352 Magnus ordered the Lübeck merchants on the Scanian
 markets to use the king's coin, on a fine of 10 Scanian marks (S1 s. 229). 1357 Scania: «*1 mr. arg. = 45 sol. den.
@@ -325,6 +345,32 @@ Kiel (mint right 1318) «*maa upaatvivlelig i Værdi nøie have sluttet sig til 
 — «upaatvivlelig» is Hauberg's inference). Lübeck and Hamburg pennies of equal value: Hatz 1952 S. 97, via
 `luebischer_muenzfuss.md` §3.13.
 
+Hatz 1952, read in full for S. 75–76, 92–103, 108, 114–117 (corpus `hatz-1952-holstein`):
+- **1255 — the common standard.** 18 Mar 1255 Lübeck and the «*burgenses de Hammemburg*» agree «*quod noui denarii,
+  qui nunc cuduntur in ciuitate nostra et in Hammemburgh, similiter XXX et IX solidi, duobus denariis minus, ponderare
+  debent unam marcam*», and that neither strikes other new pennies without the other's counsel (HUB I 591, S. 75).
+  The Hamburg mint belonged to the counts: Lübeck needed «*die Gewähr …, daß auch die Grafen von Holstein, denen die
+  Münze in Hamburg gehörte, nichts gegen die Pläne ihrer Stadt zu unternehmen gedachten*»; the two towns «*verpflichteten
+  sich …, die in ihren Mauern geprägten ‹neuen Pfennige› nach demselben Fuß auszubringen*» (S. 76). Hamburg was then the
+  only mint of Holstein (S1 s. 246; Hatz: before 1325 coinage in Holstein is attested only at Lübeck, Hamburg and Kiel).
+  So from 1255 the counts' coin was struck to the standard shared with Lübeck. [C] for «Holstein's coinage» = the
+  Hamburg mint's.
+- **1293 — the lease.** HUB I 868 (text S. 99): the counts' moneyer in Hamburg keeps the pennies «*nobiscum et per
+  totam terram holsatie*»; «*nulli denarii in terra holsatie soluent quin habeant in pondere et puritate similitudinem
+  horum denariorum*». Standard: 2 talents = 1 mark of silver, 15-lot (S. 100); «*Im wesentlichen sind damit die
+  Abmachungen zwischen Hamburg und Lübeck von 1255 auch 1293 in Hamburg noch nachweisbar*» (S. 100). Limit: the Kiel
+  line of the counts is not among the parties, so the contract may not have bound its land (S. 100–101).
+- **1304** — Lübeck and Hamburg renew the 1255 union, now without naming the counts' consent: one moneyer for both,
+  «*quadraginta solidi et decem et octo denarii vnam marcam ponderabunt*» (S. 108).
+- **The counts' own minting after 1325.** «*Außer in Hamburg und vielleicht in Kiel haben die Schauenburger vor 1325 …
+  in Holstein keine Münzen geprägt. Nach 1325 durften sie es gemäß ihrer Abmachung mit Hamburg nicht mehr*» (S. 117).
+  Itzehoe (pennies before 1350) and Oldesloe: «*Ob die Grafen einen Einfluß auf die Münze hatten, oder ob die Prägungen
+  städtisch waren, ist nicht einwandfrei festzustellen*»; Lange and Jesse take them for town mints (S. 116). Nettle-leaf
+  pennies of unknown mint, attributed to the counts, are struck after 1325 (S. 117). Nöbbe s. 2 («*De holstenske Grever
+  … oprettede … Møntsmedjer*», §4a) is therefore stronger than Hatz on who issued the Holstein coin of c. 1350.
+- **Schleswig, 13th c.** Tønder, 1286, «*inmitten des Umlaufsgebietes dänischer Münzen*» (S. 95); «*das dänische Geld
+  im schleswigschen Raum war weniger gut*» (S. 97). Sterlings «*vor allem im dänisch-schleswigschen Raum*» (S. 97).
+
 ## §6. Synthesis
 
 | | 1340s | 1350s | 1360s | 1370s | 1380s |
@@ -355,3 +401,6 @@ Conclusions [C, «можна вважати»]:
    gives 1396–1439; nothing read yet for 1380–1395 beyond S2's three deeds).
 5. The Scanian figures for 1340–1359 are from a Swedish-held province — Hauberg's case list by place would show
    whether the «Skaansk» column is Scanian documents only.
+6. Where Hyrup lies — S2 gives «Bjerge Herred, Jylland». If this is Bjerge herred of Vejle amt, north of the Kongeå,
+   the hoard is from the kingdom, not from Schleswig (our identification, not checked). The Danish hoard register
+   (Fund og Fortidsminder) or Galster's hoard lists would settle it, and give the hoard's museum number.
