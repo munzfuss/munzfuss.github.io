@@ -228,11 +228,19 @@ each number; Hasse IV itself not found online — archive.org holds only vols. 1
   The search runs over the Danish summaries and translations, so a grant printed only in Hasse IV and outside the
   Diplomatarium's scope (no Danish party) could be missed; Hasse IV remains unread.
 
-**Reading [C, «можна вважати»].** The sources fit the hypothesis: Flensborg began coining on the Lübeck system
-while it was held by the counts who at the same time founded Witten mints in Holstein, and its coin carried
-Holstein's name and was handled by the Hanse as Holstein coin. They do not prove it: the grant, its grantor and the
-motive are unrecorded, and the coin was the town's. Would settle it: a grant or confirmation of Flensborg's mint
-right (Hasse IV, Flensborg town archive), or the 1358 / 1359 entries read in full (Mollwo 1901 S. 45).
+**Reading [C, «можна вважати»], revised 2026-12-07 after the Diplomatarium block above.** The hypothesis holds
+only in a narrower form. The counts held Flensborg in pledge from 23 Jun 1340 (with Gottorp, Schleswig and
+Eckernförde) and disposed of it in Feb 1360; but in Dec 1354 the duke acts as the town's lord, grants it privileges and
+speaks of «our bailiffs». Whether the pledge on Flensborg had been redeemed by 1354, or the duke granted privileges
+while the counts held the pledge, is not stated (hypothesis either way). The first record of Flensborg coin (the
+Lübeck mint lords assaying it, together with Wismar coin, [1358–59]) falls in the gap 1354–1360, so the documents do
+not show under whose lordship coining began. What still fits: the coin's legend names Holstein, the Hanse handled it
+with the Holstein towns' coin in 1367 / 1369, and the counts held the town before 1354 and again by 1360. What no
+longer can be said: that Flensborg began coining «while it was held by the counts» — for c. 1350–1354 that is
+unproven and for 1354 contradicted by the charters. The 1358–59 entry is a test of the coin, not a payment in it, and
+pairs Flensborg with Wismar, not with a Holstein town. Grant, grantor and motive remain unrecorded. Would settle it:
+a grant or confirmation of Flensborg's mint right (Hasse IV, 1341–1375, not online; Flensborg town archive); a
+document fixing when the counts regained the town between Dec 1354 and Feb 1360.
 
 ## §5. Holstein, for comparison
 
