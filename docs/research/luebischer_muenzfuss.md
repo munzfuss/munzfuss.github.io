@@ -2070,6 +2070,23 @@ parameters: `luebeck_standard_chronology_1226_1622.md` §2a.
 ⚠ 1358 (Jesse S. 69) vs 1359 (Lindahl n. 1, Nöbbe, Galster): both rest on Wittenborg's ledger. Jesse's 1358 may come
 from Lüb. UB IV 117 (also cited by him for 1360). Not resolved.
 
+**Ribe's mint before the town Hvid, and Flensborg's as the town's own (2026-12-07, curator question «чи відомо щось
+про привілеї на карбування для флензборг і рібе?» — dossier only, card NOT changed).** No grant of a mint right is
+known for either town. What the corpus adds:
+
+| Evidence | Date | Source |
+|---|---|---|
+| Ribe given in dowry to Helveg on her marriage to Valdemar Atterdag: Riberhus and the town «*med Told, Møller, al Indtægt, som hørte Staden til, og med Mynten, som Kong Christopher havde havt*» — the Ribe mint right was ROYAL (Christopher II) and passed with the town | 1340 | Hauberg 1884 s. 242, after Schlesw.-Holst. Urk. II Nr. LXXXIX |
+| Ribe's annual coinage «*maa antages at være standsede omtrent 1336*»; 1338 the Mark Penninge reckoned at 6 Gros Tournois «*indtil Landets Mynt bliver fast og gangbar*»; 1346 «*det fordums Myntsted i Ribe*» (Terpager: «*fabrica monetariorum quondam constructa erat*») | 1336 – 1346 | Hauberg 1884 s. 242 |
+| Flensborg: «*den i det 14de Aarhundrede i Flensborg oprettede Mynt Stadens egen*» — given as the later parallel to Schleswig, where the town held the right from Svend Grathe's privileges (c. 1156); no Flensborg privilege cited | 14th c. | Hauberg 1884 s. 243 |
+| Flensburg among Hanseatic towns holding the Münzrecht: «*Flensburg (vor 1358)*» — after Jesse S. 67 ff. (n. 675), so not independent of Jesse's 1358 | before 1358 | Hatz 1952 S. 113 (`hatz-1952-holstein`) |
+| Ribe Hvid: MONETA RIPENS, CIVITAS REGNI / IN REGNO — «*ikke noget med direkte relation til samtidens regenter*»; «*understøtter … at der er tale om en byudmøntning*» — an inference from the legends | 1370s | Märcher 2018 s. 371 |
+
+Reading [C]: for Ribe the record runs crown right (1340) → mint idle (c. 1336 → 1346 «fordums») → town Hvid in the
+1370s with no act between; Märcher reads a town coinage from the legends, Stefke (above, Ribe table) refuses to read a
+town right from the coin. For Flensborg «the town's own» (Hauberg 1884 s. 243–245) and «from the counts» (Nöbbe s. 2)
+are both without a document; Hatz adds no date of his own.
+
 **Search of 2026-11-29 in the works harvested for this question** (by the session «Continue the instrument
 dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `hasse-shl-regesten-3`,
 `zfn-26-1908-h4` (Weinmeister), `zfn-27-1909-h3-4` (his Nachträge). **None gives the year of Flensborg's mint right.**
@@ -2095,8 +2112,9 @@ dossiers», cache 38e01af2c): `luebeck-ub-4`, `diplomatarium-flensborgense-1`, `
 
 **Open (each with what would settle it).**
 - Year of Flensborg's mint right — a grant or confirmation by the Holstein counts (Klaus, Henrik) or the duke; would be
-  settled by Hasse IV (1341–1375, ed. Pauls 1924 — not online; Hasse III read, nothing) or by Hatz 1952 «Die Anfänge der
-  Münzprägung in Holstein» and Weinmeister 1908 (ZfN) «Münzgeschichte der Grafschaft Holstein-Schauenburg» (not in the corpus).
+  settled by Hasse IV (1341–1375, ed. Pauls 1924 — not online; Hasse III read, nothing). Hatz 1952 is now in the corpus
+  (`hatz-1952-holstein`, read 2026-12-07): only «Flensburg (vor 1358)» after Jesse, S. 113 — no grant. Weinmeister 1908
+  read (above): nothing on Flensborg.
 - 1358 vs 1359 — Mollwo 1901 (Wittenborg's ledger; UB Leipzig urn:nbn:de:bsz:15-0011-200958 behind a bot check, Google Books 1ivZAAAAMAAJ). Tried 2026-11-29 in the curator's Chrome: UB Leipzig (digital.ub.uni-leipzig.de/object/viewid/0000010092) returns an error page (also no answer to curl); HathiTrust «Limited (search only)»; Google Books (no preview) finds «Flensborch» on **S. 45 and S. 94** — S. 45 matches Nöbbe's «S. 45. II. 297», so «297» is evidently an entry number (section II), not a page; the entry text and its year still unread. Lüb. UB IV 117 read 2026-11-29 (above): no Witten, no «same value».
 - NNÅ 1942 s. 101 (Lindahl's n. 3 — the dating of the cross forms) — read 2026-12-02 in danskmoent's abridged text only
   (`galster-1942-aarhus`, §3.13); the full print not seen.
