@@ -137,6 +137,63 @@ bleve snart Grundlaget for Befolkningens Beregning af anden fremmed Mynt*» (poo
 - **No source read gives a count of documents, or a hoard series, for Schleswig in 1340–1360.** Hauberg's table (§2)
   is for the realm; whether it includes Schleswig documents is not stated.
 
+## §4a. Flensborg c. 1350 — was the Holstein counts' rule the cause? (curator hypothesis, 2026-12-07)
+
+The question: the Lübeck system did not dominate in Schleswig c. 1350, yet Flensborg then began to strike coin on
+it. Hypothesis (curator): the Holstein counts, who ruled Flensborg, had it struck on the system of their home land.
+
+**When Flensborg began.** Between the first Witten of the towns (Nöbbe 1930 s. 1: «*begyndte Hansestæderne omtrent
+1345 at præge en større Sølvmønt*») and the first record: Jesse 1928 (coingallery text, p. 69 marker) — the coins
+«*von der Stadt ausgegangen sind und 1358 zuerst urkundlich vorkommen*»; Nöbbe 1930 s. 2 — Flensborg coin in
+Wittenborg's ledger «*under Aaret 1359*»; Lüb. UB IV 117 S. 111 (1360) — «*denariis argenti lubicensis et
+vlensborgensibus*» in one sum (`luebischer_muenzfuss.md` §3.13a).
+
+**What the town used before.** Dipl. Flensb. 1 S. 40, 23 Jun 1340: payment «*mith lodighem suluere Colniszer wight
+oder mith groten tornoysen oder mith enghelschen oder mith lubeschen penninghen*» (via `luebischer_muenzfuss.md`
+§3.13a) — Lübeck pennies one of four options beside weighed silver, gros tournois and sterlings. Nöbbe s. 1: Schleswig's
+old mint struck debased copper and stopped in the 1330s; «*kun Storhandelen betjente sig af udenlandsk, fuldgod
+Mønt*» («only wholesale trade used foreign full-value coin»).
+
+**For the hypothesis (each item sourced; the link between them is ours [C]).**
+1. The counts held the town. Nöbbe s. 1–2: «*De holstenske Grever Klaus og Jernhenrik, som dengang ogsaa havde
+   Flensborg i Pantebesiddelse*» («the Holstein counts Klaus and Henrik the Iron, who then also held Flensborg in
+   pledge»); the brothers walled the town c. 1345 «*um ihre Herrschaft zu sichern*» (Wikipedia DE, via
+   `schleswig_flensborg_status_1350_1460.md`).
+2. The same counts opened mints at home on the towns' pattern. Nöbbe s. 2: they «*oprettede i Rendsborg, Kiel,
+   Itzehoe, Oldesloe og Neustadt … Møntsmedjer, hvor der blev slaaet Witten efter hanseatisk Mønster*»; Hauberg 1884
+   s. 246: mints at Oldesloe and Itzehoe «*e. 1350*».
+3. Their home land had been on the Hamburg–Lübeck coin since 1293 (§5).
+4. Nöbbe s. 2: «*Ogsaa Flensborg maa have faaet Møntret af de holstenske Grever*» — but «*uden at vi dog har nogen
+   Efterretning om, naar det er sket*». An inference, not a record.
+5. The legend: «*MONETA HOLSACIE*» + «*CIVITAS FLENSBURG*» on the Witten and penny before 1379 (Nöbbe s. 2,
+   fig. 1–2; Jesse S. 240) — the name of Holstein on the coin of a Schleswig town. (Reading HOLSACIE as the land, not
+   a standard: `luebischer_muenzfuss.md` §3.13, our reading.)
+6. The Hanseatic towns treated Flensborg's coin as one group with the Holstein towns' coin: Dec 1367 Flensborg and
+   Kiel; Mar 1369 Kiel, Flensborg, Itzehoe banned (Jesse p. 86 marker; Nöbbe s. 2; Hanserecesse I S. 381, 449).
+   Hauberg 1886 s. 152: «*nøie Forbindelse mellem de sønderjydske og de holstenske Myntsteder*».
+7. Timing against the rest of the realm [C]: Flensborg on the Lübeck system c. 1350–1358, when Lübeck money was ≈ 6 %
+   of money named in the realm's documents (§2) and one of four options in Flensborg itself (1340); Ribe, outside the
+   counts' rule, followed only c. 1376–1381, when Witten already dominated Danish hoards (§3).
+
+**Against, or limiting.**
+- No grant of the mint right is known — not in Dipl. Flensb. 1, Hasse III, Hatz 1952, Weinmeister 1908
+  (`luebischer_muenzfuss.md` §3.13a); Hasse IV (1341–1375) not read.
+- The issuer is the town: Jesse «*von der Stadt ausgegangen*»; Hauberg 1884 s. 245, by analogy with Schleswig's old
+  mint: «*Stadens egen, mod en Afgift af Udmyntningen til Kongen*» («the town's own, against a levy on the coinage to
+  the king»). A town acting for its own trade (Lübeck merchants hold its coin, 1359) is an alternative explanation the
+  sources do not exclude.
+- The arms on the pre-1379 coins are Schleswig's (Nöbbe fig. 1 «*Slesvigs Vaaben*», fig. 2 «*De slesvigske Løver*»),
+  not the counts' nettle leaf. The nettle appears only on the 1379–1387 Witten; Hauberg 1884 s. 247 reads it as the
+  counts' personal mark, Nöbbe s. 3 also as a device to borrow the standing of Hamburg coin.
+- Who held Flensborg in 1350–1357 exactly, counts or duke, is open (`schleswig_flensborg_status_1350_1460.md`).
+- No source states why Flensborg adopted the system; the motive stays unattested (CLAUDE.md §0).
+
+**Reading [C, «можна вважати»].** The sources fit the hypothesis: Flensborg began coining on the Lübeck system
+while it was held by the counts who at the same time founded Witten mints in Holstein, and its coin carried
+Holstein's name and was handled by the Hanse as Holstein coin. They do not prove it: the grant, its grantor and the
+motive are unrecorded, and the coin was the town's. Would settle it: a grant or confirmation of Flensborg's mint
+right (Hasse IV, Flensborg town archive), or the 1358 / 1359 entries read in full (Mollwo 1901 S. 45).
+
 ## §5. Holstein, for comparison
 
 «*Man finder stedse hamborgsk og lybsk Mynt stærkt benyttede i Holsten*» (S1 s. 246). 1293: Hamburg coin to be current
