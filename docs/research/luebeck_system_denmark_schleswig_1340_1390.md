@@ -249,8 +249,39 @@ each number; Hasse IV itself not found online — archive.org holds only vols. 1
     of the peace because he stayed away from the talks (`dd_13581030002`, Danish translation read: «*Angående
     hertugen af Slesvig … skal han derfor stå uden for hele dette forlig*»). None of the four names Flensborg.
     That the counts took the town over in or after this war is a hypothesis without a source.
-  - Would settle it: Hasse IV nr. 634–847 read through (1354–1360); the Sjællandske Krønike for 1357–1359; Sach,
-    *Das Herzogtum Schleswig*, or a Flensborg town history that cites a document.
+  - **Literature and chronicle searched 2026-12-07 (second pass).**
+    - Waitz, *Schleswig-Holsteins Geschichte* I (Göttingen 1851), S. 239 (archive.org `schleswigholste01waitgoog`,
+      leaf n259; leaf = S. + 20, checked on S. 234, 239, 242; read on the page image): «*Herzog Waldemar kam, wie es
+      scheint, zu etwas grösserem Ansehn als früher. Nicht blos Tondern, wo er sich mitunter aufhielt, auch Flensburg
+      suchte bei ihm eine Bestätigung seiner Freiheiten (im J. 1354); doch war das letzte schwerlich eingelöst
+      worden.*» Waitz reads the charters of 1354 as the town seeking a confirmation from the duke while still in the
+      counts' pledge («hardly redeemed»). His judgment, with «schwerlich»; no document cited for it on the page.
+      On this reading there is no handover between 1354 and 1360 to look for: the counts held the pledge
+      throughout and the duke confirmed freedoms as hereditary lord. It leaves unexplained why the duke speaks of
+      «*aduocatorum nostrorum*» there, as the counts do for Schleswig town in 1351.
+    - Same, S. 242 (leaf n262, page image), on the king's campaign of 1358 after Als, the Schlei, Angeln, Schwansen
+      and Fehmarn: «*Von hier ging er zurück nach Flensburg. 'Und überall, schreibt ein dänischer Chronist, trieb er
+      Leistungen ein, Geld Schiffe und anderes was seine Augen begehrten …'*». So in summer 1358 King Valdemar
+      was at Flensborg on a campaign against the duke and the counts.
+    - The chronicle itself (Sjællandske Krønike, year 1358) — read only in a Danish translation reproduced without
+      translator's name on a private site (`coulet.dk/sjællandske-krønike.html`; Latin text, *Annales Danici* ed.
+      E. Jørgensen, not seen): after Fehmarn and the ships taken at Wismar the text runs «*Dernæst Flensborg og
+      Bornoborg ... Og overalt samlede han forråd, penge, skibe og andet, som hans øjne begærede*», and the king is
+      back on Zealand by 15 August. The translation marks a gap after «Flensborg og Bornoborg»: what the king did
+      at Flensborg is not in the text as reproduced. ⚠ Waitz's «ging er zurück nach Flensburg» fills that gap with
+      a verb the translation does not have; to be checked on the Latin.
+    - Koppmann, Hanserecesse I 1 S. 161 (corpus `hanserecesse-1-1`, OCR text): 1357 the counts «*gegen Henneke
+      Lembeck zu Törning … nach Tondern und Hadersleben gezogen*»; then «*ein siegreicher Zug Waldemars gegen den
+      Herzog von Schleswig, 1358 Okt. 30 schlossen in Folge davon die Holsteiner Frieden*». No Flensborg.
+    - Sach, *Das Herzogtum Schleswig in seiner ethnographischen und nationalen Entwickelung* (archive.org, three
+      scans, OCR searched for 1354–1360 with «Flensb»): only the remark that the council's charters of 13 Dec 1354
+      and 23 Apr 1360 are still in Latin; nothing on who held the town. The work is on language and settlement.
+    - Standing after this pass [C]: two readings. (a) Waitz: pledged to the counts from 1340 without a break; the
+      1354 charters are a confirmation by the hereditary lord. (b) The town was in the duke's hand in 1354 and
+      came to the counts by Feb 1360, with the king at Flensborg in summer 1358 in between. No document read
+      decides between them. For the coin hypothesis (a) is the more favourable, (b) the weaker; neither is shown.
+  - Would settle it: Hasse IV nr. 634–847 read through (1354–1360); the Latin of the Sjællandske Krønike for 1358
+    (*Annales Danici* S. 184–185 region, page not established); a Flensborg town history that cites a document.
 - **A grant of the mint right: not found.** The Diplomatarium search for «Flensborg» 1340–1375 gives 38 numbers; all
   38 summaries read; none concerns a mint, coinage or a grant of it. Between 1347 and 1360 the town appears only in
   the two charters of 1354, a bishop's confirmation of 1357 (no summons outside the town) and Wittenborg's entry.
