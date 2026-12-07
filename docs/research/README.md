@@ -61,6 +61,7 @@ Every new dossier gets a row here in the same commit (`tests/test_research_index
 | [`mark_lybsk_mark_dansk.md`](mark_lybsk_mark_dansk.md) | Mark lübisch vs Mark dansk c. 1300–1514, the ratio and why two |
 | [`gotland_gote.md`](gotland_gote.md) | the gote and Gotlandic reckoning c. 1340–1450; Danish reckoning c. 1450–1490; «gullandsk mønt» again c. 1500/1510–1565 |
 | [`luebischer_muenzfuss.md`](luebischer_muenzfuss.md) | the Lübeck standard and King Hans' silver 1481–1513 (accepted periodisation §0.6, assays §3) |
+| [`luebeck_system_denmark_schleswig_1340_1390.md`](luebeck_system_denmark_schleswig_1340_1390.md) | how far the Lübeck system had spread in the Danish kingdom and in Schleswig 1340–1390, decade by decade (Hauberg's document count, hoards, deeds); Holstein as comparison |
 | [`luebischer_muenzfuss_plan.md`](luebischer_muenzfuss_plan.md) | work plan for the lübischer Münzfuß card |
 | [`hans_silver_1481_1513.md`](hans_silver_1481_1513.md) | Hans' silver and billon: standard, sources, data |
 | [`hans_rates_1481_1513.md`](hans_rates_1481_1513.md) | Gulden / Lübeck money / Hvid / Skilling rates 1481–1513 and the silver they imply |
