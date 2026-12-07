@@ -109,8 +109,8 @@ body {
 }
 
 @media (max-width: 720px) {
-  body { padding: 28px 10px 60px; }
-  :root { --page-pad-x: 10px; --page-pad-y: 28px; }
+  body { padding: 28px 6px 60px; }
+  :root { --page-pad-x: 6px; --page-pad-y: 28px; }
 }
 
 /* Narrow screens: the theme and language switchers sit together on the first
@@ -1648,6 +1648,14 @@ h2[style] {
 .gw-v .gw-phase.kv { padding-left: calc(9px + 16px); }
 .gw-v .gw-phase.kv:not(.inl) > .gw-phase-label { margin-left: -16px; }
 .gw-v .gw-phase.kv.inl { text-indent: -16px; }
+/* Phone: smaller side insets for decree rows and phase rules. */
+@media (max-width: 720px) {
+  .gw-row.gw-decree { padding: 7px 4px; margin: 0 -4px; }
+  .gw-v .gw-phase { padding-left: 6px; }
+  .gw-v .gw-phase.kv { padding-left: calc(6px + 10px); }
+  .gw-v .gw-phase.kv:not(.inl) > .gw-phase-label { margin-left: -10px; }
+  .gw-v .gw-phase.kv.inl { text-indent: -10px; }
+}
 .gw-v .gw-phase.kv.inl > * { text-indent: 0; }
 .gw-v .gw-phase.kv.inl > .gw-phase-label { display: inline; margin: 0 0.5em 0 0; }
 .gw-v .gw-phase.kv.inl > .gw-phase-label::after { content: ':'; }

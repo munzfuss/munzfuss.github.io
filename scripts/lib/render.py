@@ -37,6 +37,23 @@ def mint_label(mint, year_first=None) -> str:
     return ", ".join(str(n) for n in out if n)
 
 
+def _asset_version() -> str:
+    """Short hash of everything style.css and app.js are made from, appended to
+    their URLs (`?v=`) so a browser re-fetches them after a change instead of
+    serving a cached copy (phones held the old stylesheet, 2026-12-07)."""
+    import hashlib
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[2]
+    h = hashlib.sha1()
+    for rel in ("scripts/lib/style.base.css", "scripts/lib/styles.py",
+                "scripts/lib/entity_palette.py", "config/theme.yml",
+                "assets/app.js"):
+        f = root / rel
+        if f.exists():
+            h.update(f.read_bytes())
+    return h.hexdigest()[:10]
+
+
 def build_env(template_dir: str) -> Environment:
     env = Environment(
         loader=FileSystemLoader(template_dir),
@@ -52,6 +69,7 @@ def build_env(template_dir: str) -> Environment:
     env.globals["rebuild_scope"] = _rebuild_scope()
     from .categorize import BASE_METALS
     env.globals["base_metals"] = BASE_METALS
+    env.globals["asset_v"] = _asset_version()
     env.filters["fmt_num"] = i18n.fmt_num
     env.filters["fmt_pct"] = i18n.fmt_pct
     env.filters["fmt_delta"] = i18n.fmt_delta
