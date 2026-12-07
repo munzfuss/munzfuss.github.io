@@ -109,8 +109,8 @@ body {
 }
 
 @media (max-width: 720px) {
-  body { padding: 28px 18px 60px; }
-  :root { --page-pad-x: 18px; --page-pad-y: 28px; }
+  body { padding: 28px 10px 60px; }
+  :root { --page-pad-x: 10px; --page-pad-y: 28px; }
 }
 
 /* Narrow screens: the theme and language switchers sit together on the first
@@ -1553,7 +1553,8 @@ h2[style] {
   gap: 0 28px;
 }
 @media (max-width: 720px) {
-  .gw-body { grid-template-columns: 1fr; gap: 12px 0; }
+  .gw-body { grid-template-columns: 1fr; gap: 12px 0; padding: 12px 10px 14px; }
+  .gw-body .gw-fr { padding: 10px 10px; }
   /* One column: the prose box drops under the Grundwerte rows, so the
      accent rule that separated the two columns on the left is replaced by
      the same rule on top, separating the two stacked blocks. Radius follows
