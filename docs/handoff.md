@@ -23,8 +23,13 @@
   writer fix: sources-imply-mint no longer promotes a mint the builder recorded in `uncertainty.mint`;
   `_fresh_source_hedged` also accepts `inferred`). verify_reflow 0 losses both times.
 - **Hauberg interregnum hvid** sits in G22 with `year_demote` + a `year_mark` (erroneous), so G22 stays 1481-1483.
-- **Open, awaiting curator:** KMM 408018 — exempt from the 2026-11-05 undocumented-stub rule or not (rule kept for now).
-  `c-185f9320` (Hauberg sterling variant without mint, possibly Galster 4) left separate as proposed.
+- **Later the same day:** KMM 408018 kept despite the stub rule (`_STUB_KEEP` in build_kmk_seed, joins Jesse 340;
+  `1435306`); Lindahl FL 32 added to the Lindahl builder and, with Hauberg s. 163 «Uden Angivelse af Myntsted»,
+  merged into Galster 9 (`5501642`); Hauberg Fig. 9 cited s. 162–163 (`b3da267`).
+- **Open:** the FL 32 mint is contested — Hauberg's text and Lindahl's legend give a star (Næstved), Hauberg's own
+  Fig. 9 and the danskmoent Holgersen specimen a pellet rosette (Lund); recorded in
+  `danish_standard_chronology_1396_1541.md` §4 and FUSS_REVIEW_FINDINGS (`d3352cd`). Settles with Galster 1966
+  «Næstved mønt» (not in the corpus). KMM 406991 (also Jesse 340, no image) still dropped by the stub rule.
 - **Worktree note:** `.venv` here is a symlink to the main checkout's (the hook needs PyYAML); `scripts/cache` is not
   initialised in this worktree — read the cache from the main checkout.
 
