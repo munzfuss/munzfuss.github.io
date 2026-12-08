@@ -1321,6 +1321,14 @@ def _early_out_of_scope(yf: int | None, entity) -> bool:
 # per-record `exclusions/` (curator 2026-11-05).
 _STUB_IGNORED_CATALOG = frozenset({"numista", "bruun", "galster_volume", "hede_volume"})
 
+# Records the curator keeps although the stub rule would drop them: an index
+# record whose coin has no KMM record with an image (curator 2026-12-08:
+# «якщо інших КММ з зображенням нема у цієї монети, то залиш»).
+_STUB_KEEP = {
+    "408018": "Flensborg Viertelwitten, Jesse 340, G. Fig. 2; no KMM record "
+              "of this coin has an image (curator 2026-12-08)",
+}
+
 
 def _kmm_has_image(rid) -> bool | None:
     """An image OF THIS OBJECT. A page that shows another object (class C,
@@ -1416,6 +1424,8 @@ def _counted_index(entry: dict) -> bool:
 def _kmm_stub_category(entry: dict) -> str | None:
     if entry.get("forgery_flag") or _FORGERY_RE.search(str(entry.get("nominal") or "")):
         return "forgery"
+    if entry["id"].split("-", 1)[1] in _STUB_KEEP:
+        return None
     img = _kmm_has_image(entry["id"].split("-", 1)[1])
     if img is not False:
         return None

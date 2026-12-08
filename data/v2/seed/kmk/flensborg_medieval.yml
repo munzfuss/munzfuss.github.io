@@ -1,12 +1,36 @@
 status: seed
 source: KMM (Nationalmuseet, api.natmus.dk)
-generated_at: '2026-12-08T16:35:01Z'
+generated_at: '2026-12-08T18:44:14Z'
 entity: flensborg_medieval
 scope_note: KMM Copenhagen seed — records from the Royal Coin Cabinet (Den Kgl. Mønt- og Medaillesamling, Nationalmuseet; api.natmus.dk), built directly from the whole-record _source cache 
   (nation-scoped at harvest). Coin-only (§9.2 exonumia excluded; era 1481-1914, undated kept). Mint city → entity via classify_mint_to_entity; realm fallback via classify_nation_to_entity 
   (entity_classified_via records which). Museum-attested fields carry verified=true (weight only — no diameter/fineness). Phase-4 assigns Müntzfuß/phase; cross-source merger deduplicates against 
   Hede/Bruun/Numista/IKMK/etc.
 coins:
+  - id: kmk-408018
+    fuss: seed_unsorted
+    phase: kmk
+    kind: kurant
+    issuing_entity: flensborg_medieval
+    entity_classified_via: mint
+    nominal: 1 Viertelwitten
+    metal_verified: false
+    mint: Flensburg
+    mint_verified: true
+    year_first: 1350
+    year_last: 1370
+    year_label: 1350-1370
+    year_ranges:
+      -   - 1350
+          - 1370
+    weight_rough_verified: false
+    catalog:
+      jesse: '340'
+    verified: false
+    sources:
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/408018
+        ref: KMM 408018 (Inv. FP 3118.7)
   - id: kmk-169426
     fuss: seed_unsorted
     phase: kmk

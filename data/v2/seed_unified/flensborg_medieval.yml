@@ -2,7 +2,7 @@
 # Generated 2026-12-08 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/flensborg_medieval.yml across all sources.
 #
-# Input: 27 per-source seed entries.
+# Input: 28 per-source seed entries.
 # Output: 6 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
@@ -502,6 +502,11 @@ coins:
           value: 1359-1379
           seed: jesse-1928-flensborg-viertelwitten-340b
         - kind: hedged
+          how: museum
+          source: kmk
+          value: 1350-1370
+          seed: kmk-408018
+        - kind: hedged
           how: circa
           source: lindahl
           as_printed: ca. 1350 til reces 1379/81
@@ -533,6 +538,9 @@ coins:
       - type: literature
         url:
         ref: Jesse 1928, S. 240, Nr. 340b
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/408018
+        ref: KMM 408018 (Inv. FP 3118.7)
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 75
@@ -546,6 +554,7 @@ coins:
       - hauberg-1886-flensborg-topenning
       - jesse-1928-flensborg-viertelwitten-340a
       - jesse-1928-flensborg-viertelwitten-340b
+      - kmk-408018
       - lindahl-1955-flensborg-viertelwitten
       - shm-3222383
     year_note:
