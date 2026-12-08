@@ -186,3 +186,151 @@ or 1914, whichever comes first. Also: the name of each mark or silver (weighed, 
 - Our data: coin finenesses in the pipeline are in the acts' own count (silver charged = 16 Lot), as decided in `luebischer_muenzfuss.md`
   («Norm as counted then», curator 2026-12-03). This dossier confirms the premise: until 1847 / 1857 «fine» in a mint text is the 16-Lot
   reckoning unit; the real silver behind it was c. 15–15¾ Lot (18th c. up to 15 Lot 16 Grän). No coin value changes.
+
+## §9. «Lødige mark» in the recesses and mint records, 1340–1490 — what the count and the Lot mean (added 2026-12-08)
+
+Curator's question: when a recess gives «N pieces from the lødige / weighed mark», is N reckoned on the conventional
+pure mark; and when it gives a coin of «9 Lot», are these 9/16 of truly pure silver or of the conventional pure silver,
+so that the real fineness is lower? Answered from the texts (§9.1–9.3), then tested on find weights (§9.4), on the
+mints' own cost budgets (§9.5) and on assays (§9.6). Units and [C] as in §1; S = the real fineness (Lot) of the silver
+the act counts as 16.
+
+### 9.1 Three senses of «lødich / lodich» in the sources (each read in the text named; pages = printed pages)
+
+| Sense | Witness |
+|---|---|
+| **(a) a weight** — a mark (or Lot, Schilling) of the standard weight, said of any metal | Lübeck mint book 1365 (J S. 80): «*174 dn. debent ponderare 1 mr. lodich*» — 174 Witten **weigh** a lødig mark. Lüneburg trial c. 1406 (HR I 8 Nr. 1114, S. 718): «*Des Sundesschen witten gheldes gheyd uppe de lodigen marc 4 marc und 4 witte penninge. Desse marc gheweghen hold 12 lod sulvers myn 2 greyn*» — the «lodige marc» is taken up again as «desse marc gheweghen». Lüb. UB 6 S. 755 (memorandum «nach 1424»): «*XII witte vp dat lot, tor wicht VIII Schilling lodich*». Lüb. UB 11 Nr. 361, S. 382 (1468): silverware «*tosamende wegende dre lodige mark unde anderhalff loet*». Junge's Danish accounts 1530s (Galster 1934 p. 88): «*is yn der wijcht 43 $ lodich 5 loth 3 quentijn*». |
+| **(b) a money of account / sum of silver** (fines, ransoms, debts) | HR I 1–I 8 passim («by 100 lodigen marken», «60 000 lodige mark»); Lüneburg UB 2 («dusent lodeghe mark»). Grautoff S. 128: in deeds «*hat die löthige Mark als Geldrechnungssatz … einen ganz anderen Werth*» (see `luebeck_standard_chronology_1226_1622.md` §1). Not a mint datum. |
+| **(c) mint silver counted as fine** — the bar silver the mint bought, reckoned as 16 Lot | 1346 Liber monetalis (Gr S. 125): «*dar wunnen wy ane an der lodighen mark XLIIII penninghe*»; 1373 (HR I 2 Nr. 63 § 4, S. 74): «*alse de lodige mark uppe dre Lubesche mark*»; 1392 § 11 (HR I 8 S. 620): «*wanne me de marc lodich koft umme 4½ marc und 2 ß*»; 1403 (Lüb. UB 5 Nr. 66, S. 65): «*drutteindehalf loet fynes lodiges suluers*»; 1424 § 7 (HR I 7 S. 499): «*schal de lodighe mark sulvers gelden soven Lubesche mark*»; 1439 § 1 (HR II 2 Nr. 302, S. 237): «*de mark sulvers de vifftein lod holdet fines sulvers na wane*»; 1441 § 1 (HR II 2 Nr. 521, S. 444): «*de mark lodiges sulvers, dede holt 15 loet fin unde nicht myn*». |
+
+Latin «marca puri (argenti)» runs through the same three senses. Jesse S. 51–52: lötig / purum «*bezeichnet bald das
+wirklich feine zusatzlose Silber … bald ein Silber, dessen Feinheit dem gerade geltenden Korn der Pfennige entsprach*», and
+he names the 1384 assay as the example of «marca puri» for mixed silver. The 1384 text (HR I 2 Nr. 288, S. 341):
+«*Examinatio facta de moneta, videlicet quot albos continuit marca puri argenti … De schrodinghe van Lubeke holt 44 worpe
+unde 3 witte; de beholt in deme vure unam marcam puri*». Two readings: Koppmann (S. 341 n.) — mark of Lübeck-sign silver
+= 19 Lot rough, 179 Witten → 1,551 g each [C]; Jesse S. 89 — «*die hier als marca puri argenti bezeichnet wird, aber die
+rauhe Mark bedeutet*» → 1,306 g [C]; n. 334: the «fire» is the blanching («*Weißsieden*»). The find weights (§9.4) decide
+for Jesse: the 1384 «marca puri» is the weighed mark of coin metal.
+
+### 9.2 What the piece count N is reckoned on
+
+In every recess 1379–1492 that gives a count, N is per **weighed (rough) mark of coin metal**: «*uppe de mark gheweghen*»
+(1424 Hohlpfennig), «*94 schilling … van der gewegen mark*» (1441 § 3), «*1800 gewegene mark*» (1439 § 4 quotas), «*van
+der mark sulvers … wit unde al bereyt 147 stucke*» (1450 § 16, HR II 3 Nr. 676, S. 516 — of 15-lot coin metal). A fine-mark
+figure is given, when at all, as a **yield in money** derived from the count — 1373 («lodige mark uppe dre Lubesche mark»),
+1424 § 7 (7 ℳ), 1441 § 4 («*van 12 marken fines sulvers 112 mark unde 12 schillinge*»), 1467 (158 per fine mark), 1504
+(«fyne mark … 13 mark») — always = N × value × 16 / Lot [C]. So the answer to the first half of the question: **N is not
+reckoned on a pure mark; it is per weighed mark.** The «lødige mark» enters only as (a) the weight name or (c) the fine
+mark of the yield.
+
+### 9.3 What the fineness in Lot is reckoned on
+
+- **1392 § 11** (HR I 8 S. 620): «*wanne me de marc lodich koft umme 4½ marc und 2 ß und men dem muntere ghift … 2 ß, so
+  vorlust men in der weghene marc enen schilling*». The editor (S. 620 nn. 6–7) reckons 12 Lot «fein» at 12/16 of the price
+  of the lødig mark (3 ℳ 7 ß 6 ₰) — the act's coin Lot are parts of the **bought** lødig mark.
+- **1403** (Lüb. UB 5 Nr. 66, S. 65): the weighed mark of Witten «*schal holden negen penninge fyner zaye, dat is
+  drutteindehalf loet fynes lodiges suluers, dar schalmen in spisen veirdehalf loet coppers*». The only act that states
+  both counts: 12½ Lot of lødig silver = 9 ₰ «fine assay» = 12 Lot truly fine → S = 15,36 Lot (960 ‰) [C].
+- **1441 § 1–2** (HR II 2 Nr. 521, S. 444): lødig silver = «*15 loet fin unde nicht myn*»; «*so schal men schicken in den
+  degel van 12 marken sodanes finen sulvers 19 mark unde 3 loet gewegen, so holt de mark gewegen gheldes 10 loet fines
+  sulvers*». 12 × 16 / 19,1875 = 10,0065 Lot — the 10 Lot hold only if the 15-lot silver is counted as 16; true: 12 × 15 /
+  19,1875 = 9,381 Lot [C]. § 8: the mintmaster strikes «*uppe 10 loet fines sulvers*». Single witness (Hamburg original lost;
+  Grautoff's print).
+- **1439 § 1**: «vifftein lod … fines sulvers **na wane**» — 15 Lot «as customary»; coin 96 / 10 (§ 3 «*alse hir bevorne
+  rede ingesettet is*»).
+- Goldsmiths: 15 Lot fine required 1441 § 12, 1450 § 13 («*eft ze ere werk van 15 loden fines sulvers maken*»), 1463 § 20,
+  Lübeck roll 1492 (§4 q-list; `luebischer_muenzfuss.md`).
+
+So, in the acts' own count, **«9 Lot» = 9/16 of a mark of the lødig silver the mint bought**, and the real fineness is
+9 × S / 16: with S = 15 (1439/41 minimum) 8,44 Lot; with S = 15,36 (1403) 8,64 Lot; = 9 Lot only if S = 16 [C]. Whether
+the coins actually came out lower is a question of S and of mint practice — §9.6.
+
+### 9.4 Weight test — is N per weighed mark? [C]
+
+Norm weight = 233,856 / N; «fine-mark reading» = the weight if N were per lødig (fine) mark = 233,856 / N × 16 / Lot.
+Finds: Jesse's averages and ranges (the upper end of the range used where given; single heavy specimens are not published
+in our sources).
+
+| Coin, act | N / Lot | Norm, g | If per lødig mark, g | Finds, g (J) |
+|---|---|---|---|---|
+| Witten 1379 | 176 / 13 9⁄19 | 1,3287 | 1,5779 | Lelkendorf avg. 1,25–1,31 (S. 79); 1,29 (S. 88); 1384 count 178–180 = 1,299–1,314 |
+| Witten 1403 | 192 / 12½ | 1,2180 | 1,5590 | Rostock 1,22; Lüneburg up to 1,22; Lübeck 1,11–1,16 (S. 94) |
+| Sechsling 1424 | 168 / 11¼ | 1,3920 | 1,9797 | Rostock 1,39 (45 pcs), Remlin 1,40 (134 pcs) (S. 103) |
+| Schilling 1432 / 1439 | 92, 96 / 10 | 2,5419 / 2,4360 | 4,0671 / 3,8976 | Elmenhorst avg. 2,33–2,46 (S. 107) |
+| Schilling 1468 | 103½ / 9 | 2,2595 | 4,0169 | after 1468 avg. 2,17–2,2 (S. 120) |
+
+The finds sit at or just under the weighed-mark norm and 20–45 % under the fine-mark reading. The count is per weighed mark.
+
+### 9.5 Cost test — on which silver are the coin's Lot counted? [C]
+
+Y16 = yield per weighed mark × 16 / Lot (the act's «fine mark»); P = price of the lødig mark set by the act. If the coin
+Lot were true Lot while the bought lødig silver held S < 16, the yield per bought mark would be Y16 × S / 16.
+
+| Act, coin | Y16 | P | Y16 − P | stated costs + profit | Y16·15/16 − P | Y16·15,36/16 − P |
+|---|---|---|---|---|---|---|
+| 1392 Sechsling / Dreiling | 4-12-0 / 4-12-8 | 4-10-0 | 24 / 32 ₰ | 2 ß wage | −33 / −26 ₰ | −13 / −5 ₰ |
+| 1403 Witten | 5-1-11 | 4-15-0 | 35 ₰ | wage 27 ₰ + profit 5 ₰ (J Tab. VI) | −26 ₰ | −4 ₰ |
+| 1424 Sechsling | 7-7-6 | 7-0-0 | 90 ₰ | — | 0 | 32 ₰ |
+| 1432 Schilling | 9-3-2 | 8-12-0 | 86 ₰ | — | −24 ₰ | 16 ₰ |
+| 1439 Schilling | 9-9-7 | 9-0-0 | 115 ₰ | 5 ß + 5 ß (J) | 0 | 42 ₰ |
+| 1441 Schilling | 9-6-5 | 9-0-0 | 77 ₰ | § 5: 96 ß per 12 fine marks = 8 ß (96 ₰) | −36 ₰ | 5 ₰ |
+| 1468 Schilling | 11-8-0 | 10-12-0 | 144 ₰ | wage 9 ß + profit 3 ß = 144 ₰ | 6 ₰ | 56 ₰ |
+| 1492 Schilling | 11-8-0 | 10-8-0 | 192 ₰ | 9 ß + 7 ß = 192 ₰ | 54 ₰ | 104 ₰ |
+
+The acts' own budgets close on Y16 − P (exactly in 1468 and 1492, within a few ₰ in 1392, 1403, 1439); under «true Lot
+from 15-lot silver» the mints would strike at a loss or for nothing in 1392, 1403, 1424, 1432, 1439, 1441, 1468. The acts
+therefore count the coin's Lot on the bought lødig mark as 16. ⚠ 1441 is tight even so: § 5 nets 106 ℳ 11 ß from 12 fine
+marks = 8 ℳ 14 ß 3 ₰ per mark against P = 9 ℳ — the act itself shows a small loss at the maximum price.
+
+### 9.6 Assay test — how fine did the coins come out? [C]
+
+Measured fineness against the norm under S = 16 / 15,36 / 15. «Implied S» = measured / norm × 16. Assay method of the modern
+values is not stated by Jesse (Hamburg Witten S. 88; Elmenhorst after Hoecke, *Fund von Elmenhorst*, J n. 405 / S. 107, read
+on the page image).
+
+| Coin | Norm (act count) | Measured | Implied S | Expected at S = 16 / 15,36 / 15 |
+|---|---|---|---|---|
+| Witten 1379, Hamburg, 1 pc. (J S. 88, n. 328) | 13 9⁄19 L = 842 ‰ | 798 ‰ | 15,16 | 842 / 808 / 790 ‰ |
+| Sechsling 1392, Lüneburg, Elmenhorst 64 (J S. 92) | 12 L = 750 ‰ | 728 ‰ | 15,53 | 750 / 720 / 703 ‰ |
+| Schilling 1432–41, Lübeck (Elmenhorst) | 10 L = 625 ‰ | 655 ‰ | 16,77 | 625 / 600 / 586 ‰ |
+| — Hamburg | 10 L | 614, 616, 634 (avg. 621) | 15,91 | — |
+| — Lüneburg | 10 L | 650, 678 (avg. 664) | 17,00 | — |
+| — Wismar | 10 L | 623, 638 (avg. 631) | 16,14 | — |
+
+Fine silver per Schilling [C]: Lübeck 2,35 × .655 = 1,539 g; Hamburg 2,46 × .621 = 1,528 g; Lüneburg 2,33 × .664 = 1,547 g;
+Wismar 2,33 × .631 = 1,469 g — against the norm of 1433–1441 at S = 16: 1,5385–1,5549 g (96: 1,5225), at S = 15: 1,4273–1,4577 g.
+Contemporary assays in the period's own count (unit undetermined): Lüneburg Valvationsbuch 1445 a Lübeck Schilling 10 Lot;
+Würzburg Valvation 1496 Lübeck and Hamburg 9½, Lüneburg 9¾ Lot (J S. 107, page image); for the 1379 Witten 12½ and 12⅓,
+for the 1403 / 1410 Witten 11⅓ (J S. 88, 164–165).
+
+> ⚠ **The two periods disagree.** The 14th-c. coins (Witten 1379, Sechsling 1392) fall below the act-count norm by the
+> amount a 15–15½-lot «lødig» silver predicts (implied S 15,2 and 15,5 — between the 15 Lot of 1441 and the 15,36 of 1403).
+> The 1430s–40s Schillinge do not: eight values average 638,5 ‰ = 10,22 Lot, i.e. the full 10/16 in true silver or more,
+> although the 1441 recess defines its lødig silver as 15 Lot and counts it as 16 (true 9,38 Lot = 586 ‰ expected).
+> Jesse S. 107: «*daß besonders der Feingehalt von 10 Lot eingehalten und vielfach sogar überschritten ist*». Possible
+> causes, none verified: (i) the mints' bar silver was better than the 15-lot minimum («*nicht myn*»), (ii) Hoecke's
+> method over-reads (blanched surfaces of billon are silver-enriched; a whole-coin cupellation would not), (iii) most hoard
+> pieces are of the 1432/33 issues struck before the 1441 wording. Two 14th-c. pieces and eight 15th-c. pieces are all
+> the modern assays in our corpus.
+
+### 9.7 Answer [C, «можна вважати»]
+
+1. **Count.** «N from the mark» in the recesses 1379–1492 is per weighed mark of coin metal, not per a pure mark — by the
+   wording («gewegen») and by the find weights (§9.4). A fine-mark figure is a derived money yield.
+2. **Lot.** The acts count the coin's Lot on the bought lødig silver taken as 16 (1392 § 11, 1403, 1441 § 2; the cost budgets
+   §9.5). That silver was in fact 15 Lot (1439–1441, «not less») or 15,36 Lot (1403). By the act's own count therefore a
+   «9-lot» coin holds 9 × S / 16 truly fine: 8,44–8,64 Lot, 1,1915–1,2201 g fine for the 1468 Schilling instead of
+   1,2710 g [C].
+3. **Coins.** The 14th-c. assays fit that reduction; the 1430s–40s Schillinge do not show it (§9.6 ⚠). Whether the mints
+   in practice used better silver than the acts' minimum, or the assays over-read, stays open.
+4. **Our data** keep the acts' count (curator 2026-12-03, `luebischer_muenzfuss.md` «Norm as counted then»); no value changes.
+
+### 9.8 Open questions added
+
+6. **Hoecke's assay method** (*Der Fund von Elmenhorst*, J n. 405) — cupellation of whole coins or surface / touchstone?
+   Settles whether §9.6's 15th-c. values can stand beside the 14th-c. ones.
+7. **Modern assays of Wendish Schillinge 1468–1492 and Witten 1403–1411** — none in the corpus. Kunzel / Morlang 2024
+   (*Gryp und Stral*, chapter «Feingehaltsproben», not held) has assays of the sundish coins; for the Lübeck coins a
+   museum XRF series would settle §9.6.
+8. **1441 § 2 wording** «*sodanes finen sulvers*»: Grautoff's copy is the only witness; a Lübeck or Lüneburg copy of the
+   recess would check it.
