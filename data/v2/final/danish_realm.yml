@@ -102911,8 +102911,8 @@ coins:
     issuing_entity: danish_realm
     id: c-5be595df
     year_first: 1448
-    year_last: 1481
-    year_label: 1448-1481
+    year_last: 1448
+    year_label: '1448'
     mint: Malmø
     catalog:
       galster:
@@ -102953,12 +102953,16 @@ coins:
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 18
       - value: 0.2643
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 17
+      - value: 0.27431
+        source: Hauberg 1886 (Aarbøger 1886), s. 185
       - value: 0.2855
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 16
       - value: 0.2905
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 15
       - value: 0.2988
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 14
+      - value: 0.30208
+        source: Hauberg 1886 (Aarbøger 1886), s. 187
       - value: 0.316
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 13
       - value: 0.3253
@@ -103175,6 +103179,8 @@ coins:
         source: shm
         display: false
       - value: 0.85
+        source: Hauberg 1886 (Aarbøger 1886), s. 184
+      - value: 0.85
         source: shm
         display: false
       - value: 0.86
@@ -103268,6 +103274,9 @@ coins:
       - type: literature
         url: https://en.numista.com/143575
         ref: Numista N#143575 — 1 Hvid - Christian I (Malmö) - Denmark
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 184, Fig. 24 («Hvid»), 4 Omskrifter
       - type: museum
         url: https://ikmk.smb.museum/object?id=18206590
         ref: IKMK Berlin 18206590
@@ -105009,6 +105018,9 @@ coins:
         ref: SHM 3490182 (acc. 21742, sub-no. 353)
         image: true
         display: false
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 185, Fig. 25 («Hvid»), 45 Omskrifter
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -105020,12 +105032,9 @@ coins:
         publikationens appendiks.
     composed_of:
       - c-5be595df
+      - c-e04210cd
     label: unified-dk-numista-143575
     origin: promoted
-    year_is_reign_span: true
-    year_ranges:
-      -   - 1448
-          - 1481
     year_verified: false
     inscription_obv: CRISTIERN REX D
     inscription_rev: MON-MAL-MOI-ENS
@@ -105043,6 +105052,12 @@ coins:
           value: 1448-1481
           seed: dk-numista-143575
         - kind: hedged
+          how: attributed
+          source: hauberg
+          as_printed: Interregnum. 6. Januar til 28. September 1448.
+          value: '1448'
+          seed: hauberg-1886-interregnum-malmoe-hvid
+        - kind: hedged
           how: span
           source: ikmk
           value: 1448-1481
@@ -105057,6 +105072,11 @@ coins:
           source: kmk
           value: 1448-1481
           seed: kmk-139318
+        - kind: inferred
+          how: reign
+          source: hauberg
+          value: 1448-1481
+          seed: hauberg-1886-christian-malmoe-hvid
       metal:
         - kind: inferred
           how: from_name
@@ -105128,6 +105148,10 @@ coins:
             K, реверс: хрест на щиті»)."
           da: "Galster 31 er en hvid af Hans; posten nævner Christian 1. som møntherre. På de stykker fra Hammarby-fundet, hvor bogstavet kan læses, står der et K under kronen.\n[b]danskmoent.dk[/b] (Galster
             31): [i]«kronet h; bagside: kors på skjold»[/i].\n[b]danskmoent.dk[/b] (Galster 23, Christian 1.): [i]«kronet K, bagside: kors på skjold»[/i]."
+    weight_range_g:
+      - min: 0.85
+        max: 1.05
+        source: Hauberg 1886 (Aarbøger 1886), s. 185
   - fuss: luebischer_muenzfuss
     phase: II
     kind: kurant
@@ -106873,6 +106897,8 @@ coins:
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 62
       - value: 0.2085
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 59
+      - value: 0.22222
+        source: Hauberg 1886 (Aarbøger 1886), s. 178
       - value: 0.232
         source: Lindahl 1955 (NNÅ 1955), s. 83 (after Rasmusson)
       - value: 0.232
@@ -106987,6 +107013,9 @@ coins:
       - type: literature
         url: https://en.numista.com/287318
         ref: Numista N#287318 — Gros - Erik of Pommern (Lund) - Denmark
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 176, Fig. 18-19 («Gros. Nipenning»), 9 Omskrifter
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 83; FL 64-74
@@ -107237,6 +107266,9 @@ coins:
         publikationens appendiks.
     nominal_equiv: 9 Penning
     weight_range_g:
+      - min: 1.5
+        max: 1.6
+        source: Hauberg 1886 (Aarbøger 1886), s. 176
       - min: 0.93
         max: 1.75
         source: Lindahl 1955 (NNÅ 1955), s. 83
@@ -107253,6 +107285,12 @@ coins:
           source: numista
           value: 1430-1439
           seed: dk-numista-287318
+        - kind: inferred
+          how: text_year
+          source: hauberg
+          as_printed: Der siges udtrykkelig i Klagen over ham Aar 1439, at de »nu« ere gjængse i Riget
+          value: '1439'
+          seed: hauberg-1886-lund-gros
         - kind: hedged
           how: decade
           source: lindahl
@@ -159814,6 +159852,9 @@ coins:
       jesse:
         - '697'
         - '698'
+      thomsen:
+        - '11083'
+        - '11088'
     fineness_verified: true
     weight_rough_verified: true
     mint_verified: true
@@ -159947,6 +159988,24 @@ coins:
       - type: literature
         url: https://en.numista.com/476049
         ref: Numista N#476049 — Kobbersterling - Erik of Pomerania (Odense) - Denmark
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 168, Fig. 11-15 («Penning af Kobber»), 7 Omskrifter
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 168, Fig. 11-15 («Penning af Kobber»), 8 Omskrifter
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 168, Fig. 11-15 («Penning af Kobber»), 4 Omskrifter
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 168, Fig. 11-15 («Penning af Kobber»), 1 Omskrifter
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 267, Nr. 697
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 267, Nr. 698
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 80; FL 34-41
@@ -160117,6 +160176,12 @@ coins:
         approx: false
         source: danskmoent.dk (Galster 7)
         url: https://www.danskmoent.dk/epomg7.htm
+      - min: 1.1
+        max: 1.35
+        source: Hauberg 1886 (Aarbøger 1886), s. 168
+      - min: 1.1
+        max: 1.35
+        source: Jesse 1928, S. 267 (Aarb. 1886 S. 168, 11 u. 14)
       - min: 0.75
         max: 1.33
         source: Lindahl 1955 (NNÅ 1955), s. 80
@@ -160177,6 +160242,42 @@ coins:
           source: numista
           value: 1397-1439
           seed: dk-numista-476049
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: Vistnok fra Aaret 1422
+          value: '1422'
+          seed: hauberg-1886-lund-kobber
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: Vistnok fra Aaret 1422
+          value: '1422'
+          seed: hauberg-1886-naestved-kobber
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: Vistnok fra Aaret 1422
+          value: '1422'
+          seed: hauberg-1886-odense-kobber
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: Vistnok fra Aaret 1422
+          value: '1422'
+          seed: hauberg-1886-randers-kobber
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1396—1439
+          value: 1396-1439
+          seed: jesse-1928-lund-kobbersterling
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1396—1439
+          value: 1396-1439
+          seed: jesse-1928-naestved-kobbersterling
         - kind: hedged
           how: circa
           source: lindahl
@@ -160280,6 +160381,7 @@ coins:
       bruun_collection_id: '3712'
       others:
         - FL# 59
+        - Hildebrand# 669
         - Jesse# 484
         - Fritze Lindahl# 59-62
       jesse: '484'
@@ -160299,10 +160401,16 @@ coins:
     weight_rough_g:
       - value: 1.09
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 47
+      - value: 1.2
+        source: Jesse 1928, S. 250 (Aarb. 1886 S. 173, 16)
       - value: 1.26
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 45
       - value: 1.29
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 46
+      - value: 1.33
+        source: Jesse 1928, S. 250 (Kl. Woltd. 134)
+      - value: 1.34
+        source: Jesse 1928, S. 250 (Elmenhorst 174)
       - value: 1.37
         source: bruun
     sources:
@@ -160312,6 +160420,9 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/philsosl.htm
         ref: Galster 11 (epomg) — danskmoent.dk philsosl.htm
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 250, Nr. 484
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 82; FL 59-62
@@ -160353,6 +160464,12 @@ coins:
           seed: dk-bruun-3712
         - kind: hedged
           how: after
+          source: jesse
+          as_printed: 13. Prägungen nach den Verträgen von 1424/25
+          value: '1424'
+          seed: jesse-1928-lund-soesling
+        - kind: hedged
+          how: after
           source: lindahl
           as_printed: efter reces 1424
           value: '1424'
@@ -160376,6 +160493,9 @@ coins:
           source: galster
           years: '1424'
       uncertain:
+        - seed: jesse-1928-lund-soesling
+          source: jesse
+          years: '1424'
         - seed: lindahl-1955-lund-soesling
           source: lindahl
           years: '1424'
@@ -160753,10 +160873,6 @@ coins:
       galster_volume: galster1972-erik7
       numista: '152728'
       sieg: '15'
-      others:
-        - Jesse# 699
-        - Fritze Lindahl# 75-99
-      jesse: '699'
     fineness_verified: true
     weight_rough_verified: true
     mint_verified: true
@@ -160772,6 +160888,8 @@ coins:
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 60
       - value: 0.2131
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 58
+      - value: 0.22222
+        source: Hauberg 1886 (Aarbøger 1886), s. 178
       - value: 0.2223
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 57
       - value: 0.2286
@@ -160782,8 +160900,6 @@ coins:
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 54
       - value: 0.2547
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 52
-      - value: 0.415
-        source: Lindahl 1955 (NNÅ 1955), s. 83
     weight_rough_g:
       - value: 0.68
         source: shm
@@ -160866,13 +160982,6 @@ coins:
       - value: 1.26
         source: shm
         display: false
-      - value: 1.27
-        source: Lindahl 1955 (NNÅ 1955), s. 83
-        approximate:
-          de: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] gibt das Durchschnittsgewicht des Typs: [i]«gn. 1,27 g»[/i] (dt.: «durchschnittlich 1,27 g»).'
-          en: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] gives the average weight of the type: [i]«gn. 1,27 g»[/i] (transl.: «on average 1.27 g»).'
-          uk: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] подає середню вагу типу: [i]«gn. 1,27 g»[/i] (перекл.: «у середньому 1,27 г»).'
-          da: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] angiver typens gennemsnitsvægt: [i]«gn. 1,27 g»[/i].'
       - value: 1.3
         source: shm
         display: false
@@ -160921,8 +161030,8 @@ coins:
         url: https://en.numista.com/152728
         ref: Numista N#152728 — Gros - Erik of Pommern (Gurre) - Denmark
       - type: literature
-        url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
-        ref: Lindahl 1955 (NNÅ 1955), s. 83; FL 75-99
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 177, Fig. 18-19 («Gros. Nipenning»), 26 Omskrifter
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
         ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 52, Appendix (XRF)
@@ -161210,9 +161319,9 @@ coins:
         approx: true
         source: danskmoent.dk gros.htm
         url: https://www.danskmoent.dk/gif/epom_gurre.gif
-      - min: 0.93
-        max: 1.75
-        source: Lindahl 1955 (NNÅ 1955), s. 83
+      - min: 1.5
+        max: 1.6
+        source: Hauberg 1886 (Aarbøger 1886), s. 177
     diameter_mm:
       - value: 22.0
         source: danskmoent.dk gros.htm
@@ -161229,12 +161338,12 @@ coins:
           as_printed: 1430erne
           value: 1430-1439
           seed: dk-galster-epomg-16
-        - kind: hedged
-          how: decade
-          source: lindahl
-          as_printed: Gros 1430-erne
-          value: 1430-1439
-          seed: lindahl-1955-gurre-gros
+        - kind: inferred
+          how: text_year
+          source: hauberg
+          as_printed: Der siges udtrykkelig i Klagen over ham Aar 1439, at de »nu« ere gjængse i Riget
+          value: '1439'
+          seed: hauberg-1886-gurre-gros
       metal:
         - kind: inferred
           how: from_name
@@ -162547,6 +162656,8 @@ coins:
     mint_verified: true
     verified: false
     fineness:
+      - value: 0.6059
+        source: Hauberg 1886 (Aarbøger 1886), s. 165
       - value: 0.606
         source: danskmoent.dk (Galster 4)
       - value: 0.629
@@ -162793,6 +162904,9 @@ coins:
       - type: literature
         url: https://en.numista.com/143451
         ref: Numista N#143451 — Sterling - Erik of Pommern (Naestved) - Denmark
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 162, Fig. 8 («Sterling eller Engelsk. Trepenning»), 12 Omskrifter
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
         ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 3, Appendix (XRF); Stjärna
@@ -165723,6 +165837,9 @@ coins:
         approx: false
         source: danskmoent.dk (Galster 4)
         url: https://www.danskmoent.dk/epomg4.htm
+      - min: 0.75
+        max: 1.0
+        source: Hauberg 1886 (Aarbøger 1886), s. 162
       - min: 0.5
         max: 1.0
         source: Lindahl 1955 (NNÅ 1955), s. 78
@@ -165739,6 +165856,12 @@ coins:
           source: numista
           value: 1404-1413
           seed: dk-numista-143451
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: vistnok fra Aar 1405
+          value: '1405'
+          seed: hauberg-1886-naestved-sterling
         - kind: hedged
           how: after
           source: lindahl
@@ -166158,6 +166281,12 @@ coins:
           source: galster
           value: 1403-1405
           seed: dk-galster-epomg-2
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1396—1439
+          value: 1396-1439
+          seed: jesse-1928-naestved-witten
         - kind: hedged
           how: circa
           source: lindahl
@@ -166232,6 +166361,9 @@ coins:
         url: https://www.danskmoent.dk/epomg2.htm
         ref: Galster 2 (epomg) — danskmoent.dk epomg2.htm
       - type: literature
+        url:
+        ref: Jesse 1928, S. 267, Nr. 694
+      - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 2
       - type: literature
@@ -166275,6 +166407,10 @@ coins:
       da: "Begyndelse 1403:\n[b]Märcher 2018 (Denar til daler, kap. 6, s. 379)[/b]: [i]«Først i 1403 er der med sikkerhed møntproduktion i gang i riget»[/i]\n[b]Galster 1966 (Næstved mønt)[/b]: [i]«Man
         har øjensynlig ret snart opgivet udmøntningen af hviden til fordel for sterlingen»[/i]\nAfslutning 1405:\n[b]Lindahl 1955 (NNÅ 1955, s. 77)[/b]: [i]«1397—ca. 1405»[/i]"
     diameter_mm_verified: false
+    weight_range_g:
+      - min: 0.75
+        max: 1.0
+        source: Jesse 1928, S. 267 (Aarb. 1886 S. 160, 8)
   - fuss: luebischer_muenzfuss
     phase: I
     kind: kurant
@@ -166739,6 +166875,12 @@ coins:
           value: 1396-1439
           seed: dk-numista-475742
         - kind: hedged
+          how: window
+          source: jesse
+          as_printed: vor 1424
+          value: 1396-1424
+          seed: jesse-1928-hulpenning
+        - kind: hedged
           how: after
           source: lindahl
           as_printed: efter ca. 1405, før 1424
@@ -166759,10 +166901,13 @@ coins:
       galster_volume: galster1972-erik7
       numista: '475742'
       sieg: '2'
+      jesse: '696'
+      thomsen:
+        - '11095'
+        - '11097'
       others:
         - Jesse# 696
         - Fritze Lindahl# 33
-      jesse: '696'
     metal: silver_billon
     metal_verified: true
     fineness_verified: true
@@ -167016,6 +167161,9 @@ coins:
         approx: false
         source: danskmoent.dk (Galster 5)
         url: https://www.danskmoent.dk/epomg5.htm
+      - min: 0.25
+        max: 0.3
+        source: Jesse 1928, S. 267 (Aarb. 1886 S. 166, 10)
       - min: 0.21
         max: 0.37
         source: Lindahl 1955 (NNÅ 1955), s. 79
@@ -167029,6 +167177,9 @@ coins:
       - type: literature
         url: https://en.numista.com/475742
         ref: Numista N#475742 — Bracteate Hulpenning - Erik of Pomerania - Denmark
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 267, Nr. 696
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 79; FL 33
@@ -167958,10 +168109,22 @@ coins:
           value: 1413-1420
           seed: dk-numista-76322
         - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: vistnok fra Aar 1405
+          value: '1405'
+          seed: hauberg-1886-lund-sterling
+        - kind: hedged
           how: span
           source: ikmk
           value: 1405-1420
           seed: ikmk-18206588
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1396—1439
+          value: 1396-1439
+          seed: jesse-1928-lund-sterling
         - kind: hedged
           how: after
           source: lindahl
@@ -167982,10 +168145,11 @@ coins:
       galster_volume: galster1972-erik7
       numista: '76322'
       sieg: '6'
+      jesse: '695'
+      thomsen: '11079'
       others:
         - Jesse# 695
         - Fritze Lindahl# 3-15
-      jesse: '695'
     metal: silver
     metal_verified: true
     fineness_verified: true
@@ -168004,6 +168168,8 @@ coins:
         source: Lindahl 1955 (NNÅ 1955), s. 78
       - value: 0.54
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 20
+      - value: 0.54514
+        source: Hauberg 1886 (Aarbøger 1886), s. 165
       - value: 0.56
         source: danskmoent.dk (Galster 9)
       - value: 0.5788
@@ -168142,6 +168308,12 @@ coins:
         approx: false
         source: danskmoent.dk (Galster 9)
         url: https://www.danskmoent.dk/epomg9.htm
+      - min: 0.75
+        max: 1.0
+        source: Hauberg 1886 (Aarbøger 1886), s. 162
+      - min: 0.75
+        max: 1.0
+        source: Jesse 1928, S. 267 (Aarb. 1886 S. 160, 7)
       - min: 0.5
         max: 1.0
         source: Lindahl 1955 (NNÅ 1955), s. 78
@@ -168157,9 +168329,15 @@ coins:
       - type: literature
         url: https://en.numista.com/76322
         ref: Numista N#76322 — Sterling - Erik of Pommern (Lund) - Denmark
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 162, Fig. 7 («Sterling eller Engelsk. Trepenning»), 10 Omskrifter
       - type: museum
         url: https://ikmk.smb.museum/object?id=18206588
         ref: IKMK Berlin 18206588
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 267, Nr. 695
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 3-15
@@ -177749,6 +177927,667 @@ coins:
     composed_of:
       - c-c3afde3a
     label: unified-dk-galster-f1g-72
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Hulpenning
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    id: c-ee5e97c1
+    year_first: 1405
+    year_last: 1424
+    year_ranges:
+      -   - 1405
+          - 1424
+    year_label: 1405-1424
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: hedged
+          how: window
+          source: hauberg
+          as_printed: Sterlingene og Krone-Brakteaterne have været samtidige; gangbar Mynt endnu paa den Tid [1424]
+          value: 1405-1424
+          seed: hauberg-1886-brakteat-krone
+    metal: billon
+    metal_verified: true
+    fineness_verified: true
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    fineness:
+      - value: 0.22222
+        source: Hauberg 1886 (Aarbøger 1886), s. 167
+    weight_range_g:
+      - min: 0.25
+        max: 0.3
+        source: Hauberg 1886 (Aarbøger 1886), s. 166
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 166, Fig. 10 («Penning (Brakteat med Krone)»)
+    composed_of:
+      - c-ee5e97c1
+    label: unified-hauberg-1886-brakteat-krone
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Hulpenning
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    id: c-4d2c9b6c
+    year_first: 1424
+    year_last: 1424
+    year_label: '1424'
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: afsluttede den 8de October 1424 en Overenskomst
+          value: '1424'
+          seed: hauberg-1886-brakteat-lebard
+    metal_verified: false
+    fineness_verified: false
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_range_g:
+      - min: 0.3
+        max: 0.38
+        source: Hauberg 1886 (Aarbøger 1886), s. 173
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 173, Fig. 17 («Brakteat. Penning»)
+    composed_of:
+      - c-4d2c9b6c
+    label: unified-hauberg-1886-brakteat-lebard
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Skilling
+    issuing_entity: danish_realm
+    id: c-cd639270
+    year_first: 1448
+    year_last: 1448
+    year_label: '1448'
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: hedged
+          how: attributed
+          source: hauberg
+          as_printed: Interregnum. 6. Januar til 28. September 1448.
+          value: '1448'
+          seed: hauberg-1886-interregnum-skilling
+    metal_verified: false
+    fineness_verified: false
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 2.65
+        source: Hauberg 1886 (Aarbøger 1886), s. 184
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 184, Fig. 23 («Skilling»), 4 Omskrifter
+    composed_of:
+      - c-cd639270
+    label: unified-hauberg-1886-interregnum-skilling
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Søsling
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    id: c-17effe6f
+    year_first: 1424
+    year_last: 1424
+    year_label: '1424'
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: afsluttede den 8de October 1424 en Overenskomst
+          value: '1424'
+          seed: hauberg-1886-lund-soesling
+    mint: Lund
+    metal_verified: false
+    fineness_verified: false
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 1.2
+        source: Hauberg 1886 (Aarbøger 1886), s. 173
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 173, Fig. 16 («Halvskilling eller Søsling. Sexpenning»), 4 Omskrifter
+    composed_of:
+      - c-17effe6f
+    label: unified-hauberg-1886-lund-soesling
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Christoffer III
+    issuing_entity: danish_realm
+    id: c-075cc552
+    year_first: 1439
+    year_last: 1448
+    year_ranges:
+      -   - 1439
+          - 1448
+    year_label: 1439-1448
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: hauberg
+          value: 1439-1448
+          seed: hauberg-1886-malmoe-korshvid
+    mint: Malmø
+    metal: billon
+    metal_verified: true
+    fineness_verified: true
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    fineness:
+      - value: 0.375
+        source: Hauberg 1886 (Aarbøger 1886), s. 183
+    weight_rough_g:
+      - value: 0.97
+        source: Hauberg 1886 (Aarbøger 1886), s. 182
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 182, Fig. 22 («Korshvid. Firepenning»), 23 Omskrifter
+    composed_of:
+      - c-075cc552
+    label: unified-hauberg-1886-malmoe-korshvid
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Sterling
+    ruler: Christoffer III
+    issuing_entity: danish_realm
+    id: c-7a81d6bf
+    year_first: 1439
+    year_last: 1448
+    year_ranges:
+      -   - 1439
+          - 1448
+    year_label: 1439-1448
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: hauberg
+          value: 1439-1448
+          seed: hauberg-1886-malmoe-sterling
+    mint: Malmø
+    metal_verified: false
+    fineness_verified: false
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.75
+        source: Hauberg 1886 (Aarbøger 1886), s. 179
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 179, Fig. 20 («Sterling. Trepenning»), 3 Omskrifter
+    composed_of:
+      - c-7a81d6bf
+    label: unified-hauberg-1886-malmoe-sterling
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    id: c-67a97edf
+    year_first: 1400
+    year_last: 1402
+    year_ranges:
+      -   - 1400
+          - 1402
+    year_label: 1400-1402
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: hedged
+          how: circa
+          source: hauberg
+          as_printed: nærmest fra Tiden 1400 — 1402
+          value: 1400-1402
+          seed: hauberg-1886-naestved-firepenning
+    mint: Næstved
+    metal_verified: false
+    fineness_verified: false
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 1.15
+        source: Hauberg 1886 (Aarbøger 1886), s. 158
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 158, Fig. 6 («Firepenning»), 1 Omskrifter
+    composed_of:
+      - c-67a97edf
+    label: unified-hauberg-1886-naestved-firepenning
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Skilling
+    ruler: Christoffer III
+    issuing_entity: danish_realm
+    id: c-8a83ad87
+    year_first: 1439
+    year_last: 1448
+    year_ranges:
+      -   - 1439
+          - 1448
+    year_label: 1439-1448
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: hauberg
+          value: 1439-1448
+          seed: hauberg-1886-skilling-christopher
+      mint:
+        - kind: inferred
+          how: other_page
+          source: hauberg
+          as_printed: Malmø var herefter i en lang Aarrække Rigets eneste Myntsted
+          value: Malmø
+          seed: hauberg-1886-skilling-christopher
+    mint: Malmø
+    metal_verified: false
+    fineness_verified: false
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 2.4
+        source: Hauberg 1886 (Aarbøger 1886), s. 180
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 180, Fig. 21 («Skilling. Tolvpenning»), 13 Omskrifter
+    composed_of:
+      - c-8a83ad87
+    label: unified-hauberg-1886-skilling-christopher
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: hauberg
+    kind: kurant
+    nominal: 1 Sterling
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    id: c-185f9320
+    year_first: 1405
+    year_last: 1405
+    year_label: '1405'
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: vistnok fra Aar 1405
+          value: '1405'
+          seed: hauberg-1886-sterling-uden-myntsted
+    metal_verified: false
+    fineness_verified: false
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_range_g:
+      - min: 0.75
+        max: 1.0
+        source: Hauberg 1886 (Aarbøger 1886), s. 163
+    sources:
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 163, Fig. 9 («Sterling eller Engelsk. Trepenning»), 1 Omskrifter
+    composed_of:
+      - c-185f9320
+    label: unified-hauberg-1886-sterling-uden-myntsted
+    origin: promoted
+  - fuss: luebischer_muenzfuss
+    phase: II
+    kind: kurant
+    nominal: 1 Gros
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    id: c-6bbf296c
+    year_first: 1430
+    year_last: 1439
+    year_ranges:
+      -   - 1430
+          - 1439
+    year_label: 1430-1439
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1396—1439
+          value: 1396-1439
+          seed: jesse-1928-gurre-gros
+        - kind: hedged
+          how: decade
+          source: lindahl
+          as_printed: Gros 1430-erne
+          value: 1430-1439
+          seed: lindahl-1955-gurre-gros
+    mint: Gurre
+    catalog:
+      jesse: '699'
+      others:
+        - Jesse# 699
+        - Fritze Lindahl# 75-99
+    metal: billon
+    metal_verified: true
+    fineness_verified: true
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    fineness:
+      - value: 0.415
+        source: Lindahl 1955 (NNÅ 1955), s. 83
+    weight_rough_g:
+      - value: 1.27
+        source: Lindahl 1955 (NNÅ 1955), s. 83
+        approximate:
+          de: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] gibt das Durchschnittsgewicht des Typs: [i]«gn. 1,27 g»[/i] (dt.: «durchschnittlich 1,27 g»).'
+          en: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] gives the average weight of the type: [i]«gn. 1,27 g»[/i] (transl.: «on average 1.27 g»).'
+          uk: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] подає середню вагу типу: [i]«gn. 1,27 g»[/i] (перекл.: «у середньому 1,27 г»).'
+          da: '[b]Lindahl 1955 (NNÅ 1955), s. 83[/b] angiver typens gennemsnitsvægt: [i]«gn. 1,27 g»[/i].'
+    weight_range_g:
+      - min: 1.5
+        max: 1.6
+        source: Jesse 1928, S. 267 (Aarb. 1886 S. 176, 18 u. 19)
+      - min: 0.93
+        max: 1.75
+        source: Lindahl 1955 (NNÅ 1955), s. 83
+    sources:
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 267, Nr. 699
+      - type: literature
+        url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
+        ref: Lindahl 1955 (NNÅ 1955), s. 83; FL 75-99
+    composed_of:
+      - c-6bbf296c
+    label: unified-jesse-1928-gurre-gros
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: jesse
+    kind: kurant
+    nominal: 1 Hulpenning
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    id: c-0915bcf5
+    year_first: 1424
+    year_last: 1424
+    year_label: '1424'
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: hedged
+          how: after
+          source: jesse
+          as_printed: 13. Prägungen nach den Verträgen von 1424/25
+          value: '1424'
+          seed: jesse-1928-hulpenning-leopard
+    mint: Lund
+    catalog:
+      jesse: '485'
+      others:
+        - Hildebrand# 670
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_range_g:
+      - min: 0.3
+        max: 0.38
+        source: Jesse 1928, S. 250 (Aarb. 17)
+    sources:
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 250, Nr. 485
+    composed_of:
+      - c-0915bcf5
+    label: unified-jesse-1928-hulpenning-leopard
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: jesse
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Christian I
+    issuing_entity: danish_realm
+    year_is_reign_span: true
+    id: c-1c35ab94
+    year_first: 1448
+    year_last: 1481
+    year_ranges:
+      -   - 1448
+          - 1481
+    year_label: 1448-1481
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1448—81
+          value: 1448-1481
+          seed: jesse-1928-malmoe-hvid-christian
+    mint: Malmø
+    catalog:
+      jesse: '706'
+      thomsen: '11137'
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_range_g:
+      - min: 0.85
+        max: 1.05
+        source: Jesse 1928, S. 268 (Aarb. 1886 S. 185, 25)
+    sources:
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 268, Nr. 706
+    composed_of:
+      - c-1c35ab94
+    label: unified-jesse-1928-malmoe-hvid-christian
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: jesse
+    kind: kurant
+    nominal: 1 Hvid
+    ruler: Christoffer III
+    issuing_entity: danish_realm
+    year_is_reign_span: true
+    id: c-565a1a8f
+    year_first: 1440
+    year_last: 1448
+    year_ranges:
+      -   - 1440
+          - 1448
+    year_label: 1440-1448
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1440—48
+          value: 1440-1448
+          seed: jesse-1928-malmoe-hvid-christoffer
+    mint: Malmø
+    catalog:
+      jesse: '703'
+      thomsen: '11106'
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.97
+        source: Jesse 1928, S. 268 (Aarb. 1886 S. 182, 22)
+    sources:
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 268, Nr. 703
+    composed_of:
+      - c-565a1a8f
+    label: unified-jesse-1928-malmoe-hvid-christoffer
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: jesse
+    kind: kurant
+    nominal: 1 Sterling
+    ruler: Christoffer III
+    issuing_entity: danish_realm
+    year_is_reign_span: true
+    id: c-e703a636
+    year_first: 1440
+    year_last: 1448
+    year_ranges:
+      -   - 1440
+          - 1448
+    year_label: 1440-1448
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1440—48
+          value: 1440-1448
+          seed: jesse-1928-malmoe-sterling
+    mint: Malmø
+    catalog:
+      jesse: '704'
+      thomsen: '11101'
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 0.75
+        source: Jesse 1928, S. 268 (Aarb. 1886 S. 179, 20)
+    sources:
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 268, Nr. 704
+    composed_of:
+      - c-e703a636
+    label: unified-jesse-1928-malmoe-sterling
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: jesse
+    kind: kurant
+    nominal: 1 Søsling
+    ruler: Erik VII
+    issuing_entity: danish_realm
+    year_is_reign_span: true
+    id: c-fa4aaa70
+    year_first: 1396
+    year_last: 1439
+    year_ranges:
+      -   - 1396
+          - 1439
+    year_label: 1396-1439
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1396—1439
+          value: 1396-1439
+          seed: jesse-1928-naestved-soesling
+    mint: Næstved
+    catalog:
+      jesse: '693'
+    weight_rough_verified: true
+    mint_verified: true
+    verified: false
+    weight_rough_g:
+      - value: 1.15
+        source: Jesse 1928, S. 267 (Aarb. 1886 S. 158, 6; Kopenhagen)
+    sources:
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 267, Nr. 693
+    composed_of:
+      - c-fa4aaa70
+    label: unified-jesse-1928-naestved-soesling
+    origin: promoted
+  - fuss: seed_unsorted
+    phase: jesse
+    kind: kurant
+    nominal: 1 Skilling
+    ruler: Christoffer III
+    issuing_entity: danish_realm
+    year_is_reign_span: true
+    id: c-188cfe7c
+    year_first: 1440
+    year_last: 1448
+    year_ranges:
+      -   - 1440
+          - 1448
+    year_label: 1440-1448
+    year_verified: false
+    uncertainty:
+      year:
+        - kind: inferred
+          how: reign
+          source: jesse
+          as_printed: 1440—48
+          value: 1440-1448
+          seed: jesse-1928-skilling-christoffer
+    catalog:
+      jesse: '705'
+      thomsen: '11102'
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 2.4
+        source: Jesse 1928, S. 268 (Aarb. 1886 S. 180f, 21)
+    sources:
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 268, Nr. 705
+    composed_of:
+      - c-188cfe7c
+    label: unified-jesse-1928-skilling-christoffer
     origin: promoted
   - fuss: reichsdukatenfuss
     phase: III
