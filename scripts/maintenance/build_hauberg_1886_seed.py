@@ -180,17 +180,26 @@ _MINT_FROM_TEXT = {
 _COPPER_PRINTED = "Penning af Kobber"
 
 
-def _label(page: int, fig: str, term: str, legends: int | None) -> str:
+# Types whose figure and weight stand on the page before the catalogue
+# entry: Fig. 9 and «V. 0,75—1 Gr.» on s. 162, the legend line «Uden
+# Angivelse af Myntsted» on s. 163 (curator 2026-12-08).
+_FIG_PAGE = {"sterling-uden-myntsted": 162}
+
+
+def _label(page: int, fig: str, term: str, legends: int | None,
+           fig_page: int | None = None) -> str:
     leg = f", {legends} Omskrifter" if legends else ""
-    return f"{CITE}, s. {page}, Fig. {fig} («{term}»){leg}"
+    pages = f"{fig_page}–{page}" if fig_page and fig_page != page else f"{page}"
+    return f"{CITE}, s. {pages}, Fig. {fig} («{term}»){leg}"
 
 
 def collect() -> list[dict]:
     coins = []
     for (key, fig, term, nominal, ruler, mint, mint_on_coin, (y0, y1), page,
          weight, legends, fins, metal) in TYPES:
-        label = _label(page, fig, term, legends)
-        wlabel = f"{CITE}, s. {page}"
+        fig_page = _FIG_PAGE.get(key)
+        label = _label(page, fig, term, legends, fig_page)
+        wlabel = f"{CITE}, s. {fig_page or page}"
         entry = {
             "id": f"{SOURCE}-1886-{key}",
             "fuss": "seed_unsorted",
