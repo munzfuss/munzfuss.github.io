@@ -925,6 +925,11 @@ _KMM_DROP_IDS = {
                               # not «afslag», so the type-filter misses it.
                               # Curator verdict 2026-06-22 (Serhii): treat as
                               # Sølvafslag → skip from table.
+    157444,                   # Kiel Witten, Jesse 341 (web page only, undated):
+                              # Kiel was a town of the Holstein counts, an
+                              # imperial fief, before 1460 — no tie to Denmark.
+                              # Kept in the cache for comparison only (curator
+                              # 2026-12-08).
 }
 
 
@@ -1122,7 +1127,7 @@ def _raadata_other_object(src: dict, rd: dict) -> bool:
 _RAADATA_NOMINAL_RE = re.compile(
     r"^(?:\d+|½|¼|⅛|\d+/\d+)?[ -]?"
     r"(?:skilling|søsling|hvid|penning|gylden|dukat|speciedaler|specie|"
-    r"rigsdaler|daler|mark|øre|kroner?)"
+    r"rigsdaler|daler|mark|øre|kroner?|(?:viertel ?)?witten|hulpenning)"
     r"(?:[ -](?:rigsmønt|lybsk|danske?|kurant|courant|banco|rigsbank))?$",
     re.IGNORECASE,
 )
@@ -1132,6 +1137,13 @@ def _raadata_nominal(beskrivelser) -> str | None:
     for line in beskrivelser or []:
         if isinstance(line, str) and _RAADATA_NOMINAL_RE.match(line.strip()):
             return line.strip()
+    # «motif / denomination» — one line naming both («kors, løve i hver
+    # vinkel / witten», KMM 168622): the last part alone is the denomination.
+    for line in beskrivelser or []:
+        if isinstance(line, str) and " / " in line:
+            tail = line.rsplit(" / ", 1)[1].strip()
+            if _RAADATA_NOMINAL_RE.match(tail):
+                return tail
     return None
 
 
@@ -1175,6 +1187,11 @@ def _enrich_from_raadata(src: dict) -> dict:
             isinstance(e, dict) and (e.get("yearFrom") or e.get("yearTo"))
             for e in (src.get("creationEvents") or []))
         y_from = h0.get("starttid") or h0.get("sluttid")
+        if not es_has_year and y_from and h0.get("starttid") and not h0.get("sluttid"):
+            # Only a lower bound («1350 –», KMM 168622): the coin is dated
+            # FROM that year, not to it — kept as the source's own hedge
+            # (curator 2026-12-08), not shown as an exact year.
+            src["_raadata_open_end"] = str(h0["starttid"]).strip()
         if not es_has_year and y_from:
             years = {"yearFrom": y_from,
                      "yearTo": h0.get("sluttid") or h0.get("starttid")}
@@ -1269,8 +1286,17 @@ def _kmm_source(rid, src: dict) -> dict:
 # when it belongs to the Danish realm or a land ruled with it — Norway, the
 # duchy of Schleswig (a Danish fief), Holstein from 1460 (Christian I) — not
 # the German or Swedish coins of those years.
-_EARLY_YEAR_FROM = 1370
-_EARLY_ENTITIES = {"danish_realm", "danish_norway", "royal_slesvig"}
+# Lowered to 1350 (curator 2026-12-08): the Flensborg Viertelwitten Jesse 340
+# (KMM 408018, «1350-1370») and the Ribe Witten «fra 1350» belong to period 0.
+# The town entities `flensborg_medieval` / `ribe_medieval` (Danish towns —
+# Ribe in the kingdom, Flensborg in the duchy of Schleswig) are in the early
+# scope with the realm; without them every dated KMM record of the two towns
+# before 1448 / 1397 fell to `early_entity`. Kiel is NOT: a town of the
+# Schauenburg counts of Holstein, an imperial fief, which came to the Danish
+# king only in 1460 (docs/research/hans_silver_1481_1513.md §10.1).
+_EARLY_YEAR_FROM = 1350
+_EARLY_ENTITIES = {"danish_realm", "danish_norway", "royal_slesvig",
+                   "flensborg_medieval", "ribe_medieval"}
 
 
 def _early_out_of_scope(yf: int | None, entity) -> bool:
@@ -1506,6 +1532,11 @@ def build_entry(src) -> dict | None:
     # ruler KMM itself questions («Christian 1?») is the museum's own doubt.
     if not year_verified:
         unc.add(entry, "year", "reign", "kmk", value=unc.year_value(yf, yl))
+    elif src.get("_raadata_open_end") and yf is not None:
+        entry["year_verified"] = False
+        unc.add(entry, "year", "after", "kmk",
+                as_printed=f"{src['_raadata_open_end']} –",
+                value=unc.year_value(yf, yl))
     if "?" in (src.get("authority") or ""):
         unc.add(entry, "ruler", "doubt", "kmk",
                 as_printed=src["authority"].strip(), value=entry.get("ruler"))
@@ -1656,21 +1687,65 @@ def _write_scope_dropped() -> None:
         yaml_io.make_yaml(out).dump(payload, f)
 
 
+def _web_only_sources(es_ids: set[str]) -> list[dict]:
+    """ES-shaped shells for objects cached only as a web page. Only the
+    fields the ES record would carry and the rådata cannot fill through
+    `_enrich_from_raadata`: id, inventory number, KMM collection, the realm
+    (the head of the «Fremstilling» locality, «Danmark - Flensborg» →
+    «Danmark»), and whether images exist. A page of another collection
+    (FLM, DO — noise of the web search) is not a KMM record and is skipped."""
+    out = []
+    web = KMK_CACHE / "web"
+    ids = sorted({p.stem for p in web.glob("[0-9]*.*")
+                  if p.suffix in (".json", ".html")} - es_ids, key=int)
+    for rid in ids:
+        rd = load_raadata(rid)
+        if not rd or (rd.get("samling") or "KMM") != "KMM":
+            continue
+        fremst = [h for h in (rd.get("haendelser") or [])
+                  if h.get("titel") == "Fremstilling"]
+        loc = (((fremst[0].get("lokalitet") or {}).get("angivelser") or "")
+               if fremst else "")
+        nation = loc.split(" - ")[0].strip() if " - " in loc else ""
+        out.append({
+            "id": int(rid),
+            "collection": "KMM",
+            "objectIdentification": (rd.get("identifikation") or "").strip(),
+            "nation": nation,
+            "place": "",
+            "nominal": "",
+            "drawingExists": bool(rd.get("billeder")),
+            "_web_only": True,
+        })
+    return out
+
+
 def build_seed(dry_run: bool, limit: int | None,
                no_thin: bool = False) -> int:
     files = sorted(p for p in KMK_CACHE.glob("[0-9]*.json"))
     _erroneous_marks()  # load marks (seeds + scope file) before any entry
     entries: list[dict] = []
     scanned = skipped = 0
+    srcs = []
     for p in files:
+        try:
+            srcs.append(json.loads(p.read_text()))
+        except json.JSONDecodeError:
+            continue
+    # Records cached ONLY as a web object page (curator 2026-12-08): the ES
+    # endpoint is dead, so objects found after its shutdown (the Flensborg /
+    # Ribe Witten of period 0) exist only in `web/`. They enter as an ES-shaped
+    # shell that `_enrich_from_raadata` fills exactly like an ES record whose
+    # fields are empty.
+    if _USE_RAADATA:
+        srcs.extend(_web_only_sources({str(s.get("id")) for s in srcs}))
+    for src in srcs:
         if limit is not None and scanned >= limit:
             break
         scanned += 1
-        try:
-            src = json.loads(p.read_text())
-        except json.JSONDecodeError:
-            continue
         e = build_entry(src)
+        if e is not None and src.get("_web_only") and not e.get("issuing_entity"):
+            e = None    # a web-only object outside every entity (Rome, …)
         if e is None:
             skipped += 1
             continue

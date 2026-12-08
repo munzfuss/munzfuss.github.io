@@ -1,0 +1,45 @@
+status: seed
+source: KMM (Nationalmuseet, api.natmus.dk)
+generated_at: '2026-12-08T16:35:01Z'
+entity: ribe_medieval
+scope_note: KMM Copenhagen seed — records from the Royal Coin Cabinet (Den Kgl. Mønt- og Medaillesamling, Nationalmuseet; api.natmus.dk), built directly from the whole-record _source cache 
+  (nation-scoped at harvest). Coin-only (§9.2 exonumia excluded; era 1481-1914, undated kept). Mint city → entity via classify_mint_to_entity; realm fallback via classify_nation_to_entity 
+  (entity_classified_via records which). Museum-attested fields carry verified=true (weight only — no diameter/fineness). Phase-4 assigns Müntzfuß/phase; cross-source merger deduplicates against 
+  Hede/Bruun/Numista/IKMK/etc.
+coins:
+  - id: kmk-168622
+    fuss: seed_unsorted
+    phase: kmk
+    kind: kurant
+    issuing_entity: ribe_medieval
+    entity_classified_via: mint
+    nominal: 1 Witten
+    metal_verified: false
+    mint: Ribe
+    mint_verified: true
+    year_first: 1350
+    year_last: 1350
+    year_label: '1350'
+    year_ranges:
+      -   - 1350
+          - 1350
+    year_verified: false
+    weight_rough_g: 1.3
+    weight_rough_verified: true
+    verified: false
+    sources:
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/168622
+        ref: KMM 168622 (Inv. FP 1154.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/169959
+        ref: KMM 169959 (Inv. FP 1154.2,1)
+    uncertainty:
+      year:
+        - kind: hedged
+          how: after
+          source: kmk
+          as_printed: 1350 –
+          value: '1350'
+    _thinned_from:
+      - kmk-169959
