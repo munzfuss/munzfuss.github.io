@@ -26,12 +26,9 @@
 - **Later the same day:** KMM 408018 kept despite the stub rule (`_STUB_KEEP` in build_kmk_seed, joins Jesse 340;
   `1435306`); Lindahl FL 32 added to the Lindahl builder and, with Hauberg s. 163 «Uden Angivelse af Myntsted»,
   merged into Galster 9 (`5501642`); Hauberg Fig. 9 cited s. 162–163 (`b3da267`).
-- **Open:** the FL 32 mint is contested. For Næstved: Hauberg's s. 163 legend line («∗» on both sides, re-read in the
-  original) and his s. 166 sentence, Lindahl's ★. For Lund: Hauberg's own Fig. 9 (a flower) and the danskmoent Holgersen
-  specimen (flower on both sides, curator's reading). Galster 1966 «Næstved Mønt» IS in the cache
-  (`danskmoent/galster/nestved.htm`) and does not settle it (`08a12cf`). Recorded in
-  `danish_standard_chronology_1396_1541.md` §4 and FUSS_REVIEW_FINDINGS (`d3352cd` … `0a0ebc6`). KMM 406991 (also
-  Jesse 340, no image) still dropped by the stub rule — not decided.
+- **FL 32 mint resolved 2026-12-08 (curator): Lund** — flower on Hauberg's Fig. 9 and on the Holgersen specimen, against Hauberg's «∗» legend line / s. 166 and Lindahl's ★; stays in Galster 9. Galster 1966 «Næstved Mønt» is in the cache
+  (`danskmoent/galster/nestved.htm`) and does not discuss it. KMM 406991 (also
+  Jesse 340, no image) stays dropped by the stub rule (curator 2026-12-08).
 - **Not pushed:** branch `claude/zen-bose-d4a4e6` has no upstream; all of the above is local.
 - **Worktree note:** `.venv` here is a symlink to the main checkout's (the hook needs PyYAML); `scripts/cache` is not
   initialised in this worktree — read the cache from the main checkout.
