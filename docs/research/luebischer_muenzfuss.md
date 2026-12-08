@@ -2082,6 +2082,32 @@ not stated — treated as chemical here, as the curator directed. The Viertelwit
 themselves be worn, so the true norm weights may be a little higher. Ribe: KMM 168622 weighs 1,3 g; Lindahl's 800 ‰ belongs
 to another specimen; at S = 15 that is 13,65 Lot, 1,109 g fine on 1,3 g [C] — a hypothesis only, no comparison drawn.
 
+*Reconstructed standard for 340 (draft card, curator 2026-12-08) and search for a parallel.* From the heaviest piece:
+233,856 / 0,42 = 556,8 per mark; allowing ≈ 3 % weight loss to wear (assumption) → **540**, rough 0,43307 g; at 9 Lot fine
+0,24360 g [C]. Searched the corpus (`kb.py`: «540 Stück», «540 Pfennige», «24 Stück mehr», «Viertelwitten 9 Lot», the Kiel
+wording) and `luebeck_coins_1346_1403.md` table 2. **No norm 540 / 9 is attested for 1350–1381.** Nearest:
+
+| Norm | Count / Lot | Agrees in | Source |
+|---|---|---|---|
+| Kiel, contract 25 July 1379, «lutteke kleine gheld» | 540 / 8 | count exactly; fineness 1 Lot lower | Urkundensammlung SHL I S. 490–491 (primary, above) |
+| Parchim 1384, Viertelwitten | 540 [hyp.] / not given | count, only if Lübeck then had 516: «*24 Stück mehr aus der Mark geprägt wurden als in Lübeck*» | Jesse S. 90 (cites «H. R. I 2, 229»; the passage not found in our HR I 2 text layer — would be settled by locating it) |
+| Lübeck recesses 1379, 1381 | 516 / 9 | fineness; count 4,4 % lower | Jesse S. 87 |
+| Lübeck 1375 | 500 / 9 | fineness | Grautoff S. 129–130; Jesse n. 269 |
+| Lübeck 1353 (?), 1364 (?) | 486 / 11, 408 / 9 | — | Grautoff (both doubtful) |
+| Lübeck Hohlpfennig 1373 | 576 / 9 (probably) | fineness | Jesse S. 87; uniface, not comparable by type |
+
+Not a norm: silver price 1345, 45 ß = 540 ₰ per mark (`luebeck_coins_1346_1403.md` §10). Per ₰ fine [C]: Kiel small money
+0,21653 g; reconstructed 540 / 9 0,24360 g; 340's heaviest piece in the acts' count 0,2374 (S 15) – 0,2293 g (S 15,53) — nearer
+9 Lot than Kiel's 8.
+
+*Hypothesis (curator 2026-12-08): 540 / 9 as the predecessor of the Kiel norm.* If such a standard existed, Kiel's 540 / 8 of
+1379 could be the same count one Lot lower — a gradual worsening at a constant 540, of the kind seen throughout the period
+(Lübeck Witten 15 → 14¼ Lot 1366–67, 13 Lot by 1375; the Holstein rates 1360 par → 1372 91 % → 1376 81–85 %, above). Conditions,
+all unverified: (a) a 540 / 9 standard existed in Holstein before 1379; (b) the Kiel «kleine gheld» is the Viertelwitten, which
+the contract does not say; (c) the count 540 was kept while the fineness fell. Would be settled by: an earlier Kiel or other
+Holstein mint contract or account; assays of Kiel Viertelwitten (Jesse 342) or more weighed and assayed Flensborg 340; the
+Parchim passage of HR I 2. Card, coin data and Notes not changed.
+
 ### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
 **Curator decision 2026-11-29:** record the analysis; the card (period 0 from 1350) and the coins' datings stay as
