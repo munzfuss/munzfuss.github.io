@@ -727,6 +727,9 @@ def _fuss_spec_line(spec, lang: str):
 _UNC_SOURCE = {
     **_SOURCE_DISPLAY,
     "galster": "Galster (danskmoent.dk)",
+    "galster_1942": "Galster 1942",
+    "hauberg": "Hauberg 1886",
+    "jesse": "Jesse 1928",
     "lindahl": "Lindahl 1955",
     "metallanalyser": "Lindblad, Metallanalyser",
     "ucoin": "ucoin",
