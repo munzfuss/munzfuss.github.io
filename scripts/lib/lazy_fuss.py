@@ -69,3 +69,46 @@ def split_refs(html: str, url_dir: str) -> tuple[str, str | None]:
         '</details>'
     )
     return html[:m.start()] + box + html[m.end():], ol
+
+
+# ── Fragment-local tooltip tables ────────────────────────────────────────
+# `tooltip_dict` runs before the split, so the `data-tt` indices inside a
+# fragment point into the PAGE's `window.__TT`. A page and its fragments are
+# separate files: a cached or copied page (an older index.html in the browser
+# cache, a hand-made draft copy) can meet a freshly built fragment, and every
+# index then reads the wrong entry or none (2026-12-08: 0,42 / 0,38 g of the
+# Flensborg ¼ Witten showed no tooltip on the draft pages). Each fragment
+# therefore carries the entries it uses, re-indexed from 0, in a leading
+# `<script type="application/json" class="tt-local">`; app.js reads it when
+# the fragment is inserted and looks `data-tt` up there.
+
+_TT_TABLE_RE = re.compile(r"<script>window\.__TT=(\[.*?\]);</script>", re.S)
+_DATA_TT_RE = re.compile(r'\sdata-tt="(\d+)"')
+
+
+def localise_tooltips(page_html: str, frags: dict[str, str]) -> dict[str, str]:
+    """Return `frags` with each fragment's `data-tt` indices re-pointed into
+    a table of its own (see the comment above)."""
+    import json
+    m = _TT_TABLE_RE.search(page_html)
+    if not m:
+        return frags
+    table = json.loads(m.group(1).replace("<\\/", "</"))
+    out: dict[str, str] = {}
+    for fid, body in frags.items():
+        local: dict[int, int] = {}
+
+        def _sub(mm: re.Match) -> str:
+            i = int(mm.group(1))
+            if i not in local:
+                local[i] = len(local)
+            return f' data-tt="{local[i]}"'
+
+        body2 = _DATA_TT_RE.sub(_sub, body)
+        if local:
+            vals = [table[i] for i in sorted(local, key=local.get)]
+            js = json.dumps(vals, ensure_ascii=False, separators=(",", ":"))
+            js = js.replace("</", "<\\/")
+            body2 = f'<script type="application/json" class="tt-local">{js}</script>' + body2
+        out[fid] = body2
+    return out

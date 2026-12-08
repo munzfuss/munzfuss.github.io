@@ -1652,6 +1652,7 @@ def build_location(
         html, _refs_frag = _lazy_fuss_mod.split_refs(html, _url_dir)
         if _refs_frag is not None:
             _frags[_lazy_fuss_mod.REFS_FRAGMENT] = _refs_frag
+        _frags = _lazy_fuss_mod.localise_tooltips(html, _frags)
         _frag_dir = out_dir / "t"
         if _frag_dir.exists():
             for _old in _frag_dir.glob("*.html"):

@@ -17,10 +17,14 @@
 (function () {
   function hydrate(ev) {
     var el = ev.target;
-    var tt = window.__TT;
-    if (!tt || !el || !el.closest) return;
+    if (!el || !el.closest) return;
     for (el = el.closest("[data-tt]"); el; el = el.parentElement && el.parentElement.closest("[data-tt]")) {
       if (!el.hasAttribute("data-tooltip")) {
+        // A lazily loaded fragment carries its own table (lazy_fuss.py
+        // localise_tooltips); everything else reads the page's.
+        var scope = el.closest("[data-tt-scope]");
+        var tt = scope ? scope._tt : window.__TT;
+        if (!tt) continue;
         var v = tt[+el.getAttribute("data-tt")];
         if (v != null) el.setAttribute("data-tooltip", v);
       }
@@ -28,6 +32,14 @@
   }
   document.addEventListener("mouseover", hydrate, true);
   document.addEventListener("focusin", hydrate, true);
+  // Called by the fragment loaders right after `innerHTML = fragment`.
+  window.__adoptTT = function (box) {
+    var sc = box.querySelector(":scope > script.tt-local");
+    if (!sc) return;
+    try { box._tt = JSON.parse(sc.textContent); } catch (e) { box._tt = null; }
+    box.setAttribute("data-tt-scope", "");
+    sc.remove();
+  };
 })();
 // Specimen sub-rows: a coin with many finenesses opens shortened; the button
 // under its fineness column switches the whole row between the two views.
@@ -156,7 +168,7 @@
     box.innerHTML = '<div class="fd-lazy-msg">…</div>';
     box._lazyP = fetch(box.getAttribute("data-src"))
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
-      .then(function (txt) { box.innerHTML = txt; box.dataset.state = "done"; applyFolds(box); })
+      .then(function (txt) { box.innerHTML = txt; window.__adoptTT(box); box.dataset.state = "done"; applyFolds(box); })
       .catch(function () {
         box.dataset.state = "";
         box._lazyP = null;
@@ -186,7 +198,7 @@
     lazy.innerHTML = '<div class="fd-lazy-msg">…</div>';
     lazy._p = fetch(lazy.getAttribute("data-src"))
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
-      .then(function (txt) { lazy.innerHTML = txt; lazy.removeAttribute("data-src"); })
+      .then(function (txt) { lazy.innerHTML = txt; window.__adoptTT(lazy); lazy.removeAttribute("data-src"); })
       .catch(function () {
         lazy._p = null;
         lazy.innerHTML = '<div class="fd-lazy-msg">⚠ <a href="' +
