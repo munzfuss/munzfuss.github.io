@@ -16,6 +16,18 @@
 > `docs/TODO.md` (with full context).
 
 
+## 2026-12-08 — Jesse 1928 / Hauberg 1886 / Galster 1942 / KMM merges (branch `claude/zen-bose-d4a4e6`, unpushed)
+
+- **Shipped:** `8dad9fa` (curator-approved merges: danish_realm G3/5/8-12/11/16/19/20/21/22/23, Flensborg Jesse
+  339/340/371/427, Ribe witten; danish_realm 1248 → 1233, flensborg 20 → 5, ribe 3 → 1) and `575f132` (G18 merge +
+  writer fix: sources-imply-mint no longer promotes a mint the builder recorded in `uncertainty.mint`;
+  `_fresh_source_hedged` also accepts `inferred`). verify_reflow 0 losses both times.
+- **Hauberg interregnum hvid** sits in G22 with `year_demote` + a `year_mark` (erroneous), so G22 stays 1481-1483.
+- **Open, awaiting curator:** KMM 408018 — exempt from the 2026-11-05 undocumented-stub rule or not (rule kept for now).
+  `c-185f9320` (Hauberg sterling variant without mint, possibly Galster 4) left separate as proposed.
+- **Worktree note:** `.venv` here is a symlink to the main checkout's (the hook needs PyYAML); `scripts/cache` is not
+  initialised in this worktree — read the cache from the main checkout.
+
 ## 2026-12-02 — SHM Stockholm: source added, candidates listed
 
 - **Shipped:** SHM as a source (`474eca1`, two Jesse 339 wittens) and the candidate search for Lybsk Møntfod /
