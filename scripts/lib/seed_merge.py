@@ -764,7 +764,12 @@ def _fresh_source_hedged(fresh, field: str) -> bool:
     if field not in _HEDGED_FRESH_WINS:
         return False
     unc = (fresh.get("uncertainty") or {}).get(_UNC_KEY_OF.get(field, field)) or []
-    return any(isinstance(u, dict) and u.get("kind") == "hedged" for u in unc)
+    # An inferred mint (the source names the town elsewhere, not on the coin:
+    # Hauberg 1886 Fig. 21, curator 2026-12-08) is the same case: the fresh
+    # `false` is the builder's statement about the value, the old `true` was
+    # the writer's sources-imply-mint promotion.
+    return any(isinstance(u, dict) and u.get("kind") in ("hedged", "inferred")
+               for u in unc)
 
 
 def merge_one(

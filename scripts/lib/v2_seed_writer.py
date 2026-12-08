@@ -1560,9 +1560,14 @@ def _apply_pre_write_hygiene(coins: list[dict], source_name: str = "") -> tuple[
         # auto-promotion to verified is inappropriate — joint mints
         # preserve their original mint_verified, ambiguity-splits stay
         # at False per the explicit hygiene-split above.
+        # Nor when the builder recorded why the mint is uncertain
+        # (`uncertainty.mint`): the source names the town only elsewhere, not
+        # on the coin (Hauberg 1886 Fig. 21, Malmø from s. 179; curator
+        # 2026-12-08) — the value is not attested.
         if (c.get("mint")
                 and not isinstance(c.get("mint"), list)
                 and not c.get("_mint_uncertain")
+                and not (c.get("uncertainty") or {}).get("mint")
                 and isinstance(sources, list)
                 and any(isinstance(s, dict) and s.get("url") for s in sources)
                 and not bool(c.get("mint_verified"))):
@@ -2168,6 +2173,7 @@ def write_v2_seed(
                         and any(isinstance(s, dict) and s.get("url") for s in sources)
                         and not bool(c.get("mint_verified"))
                         and not c.get("_mint_uncertain")
+                        and not (c.get("uncertainty") or {}).get("mint")
                         and "mint_verified" not in _holds):
                     c["mint_verified"] = True
                     file_normalised += 1

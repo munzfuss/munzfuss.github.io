@@ -105019,9 +105019,6 @@ coins:
         ref: SHM 3490182 (acc. 21742, sub-no. 353)
         image: true
         display: false
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 268, Nr. 706
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -160850,9 +160847,6 @@ coins:
         ref: SHM 3490157 (acc. 21742, sub-no. 328)
         image: true
         display: false
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 250, Nr. 485
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -161395,9 +161389,6 @@ coins:
         ref: SHM 3422519 (acc. 23950)
         image: true
         display: false
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 267, Nr. 699
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -161604,6 +161595,7 @@ coins:
         - FL# 11
         - Jesse# 705
       jesse: '705'
+      thomsen: '11102'
     fineness_verified: true
     weight_rough_verified: true
     mint_verified: true
@@ -161664,6 +161656,10 @@ coins:
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 71
       - value: 2.38
         source: ikmk
+      - value: 2.4
+        source: Hauberg 1886 (Aarbøger 1886), s. 180
+      - value: 2.4
+        source: Jesse 1928, S. 268 (Aarb. 1886 S. 180f, 21)
     sources:
       - type: auction
         url: https://stacksbowers.com/wp-content/themes/stacksbowers/uploads/catalogs/SBG_Oct2025_LE_Bruun_Coins_Part_III.pdf
@@ -161671,9 +161667,15 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/bajg18.htm
         ref: Galster 18 (bajg) — danskmoent.dk bajg18.htm
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 180, Fig. 21 («Skilling. Tolvpenning»), 13 Omskrifter
       - type: museum
         url: https://ikmk.smb.museum/object?id=18206589
         ref: IKMK Berlin 18206589
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 268, Nr. 705
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 85
@@ -161705,6 +161707,9 @@ coins:
         ref: SHM 3189565 (acc. 23006)
         image: false
         display: false
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 268, Nr. 705
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -161731,6 +161736,11 @@ coins:
         source: Lindahl 1955 (NNÅ 1955), s. 85
     uncertainty:
       year:
+        - kind: inferred
+          how: reign
+          source: hauberg
+          value: 1439-1448
+          seed: hauberg-1886-skilling-christopher
         - kind: hedged
           how: span
           source: ikmk
@@ -161738,9 +161748,22 @@ coins:
           seed: ikmk-18206589
         - kind: inferred
           how: reign
+          source: jesse
+          as_printed: 1440—48
+          value: 1440-1448
+          seed: jesse-1928-skilling-christoffer
+        - kind: inferred
+          how: reign
           source: lindahl
           value: 1440-1448
           seed: lindahl-1955-skilling-christopher
+      mint:
+        - kind: inferred
+          how: other_page
+          source: hauberg
+          as_printed: Malmø var herefter i en lang Aarrække Rigets eneste Myntsted
+          value: Malmø
+          seed: hauberg-1886-skilling-christopher
       metal:
         - kind: inferred
           how: from_name
@@ -161876,9 +161899,6 @@ coins:
         url: https://samlingar.shm.se/object/8f2bc621-dde7-4518-aa69-b07cbc913a11
         ref: SHM 3486702 (acc. 103307, sub-no. 16)
         image: true
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 268, Nr. 704
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -162729,9 +162749,6 @@ coins:
         ref: SHM 3490174 (acc. 21742, sub-no. 345)
         image: true
         display: false
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 268, Nr. 703
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -166773,9 +166790,6 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 77; FL 1
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 267, Nr. 693
     composed_of:
       - c-e1012e0e
     label: unified-dk-galster-epomg-3
@@ -178048,51 +178062,6 @@ coins:
   - fuss: seed_unsorted
     phase: hauberg
     kind: kurant
-    nominal: 1 Skilling
-    ruler: Christoffer III
-    issuing_entity: danish_realm
-    id: c-8a83ad87
-    year_first: 1439
-    year_last: 1448
-    year_ranges:
-      -   - 1439
-          - 1448
-    year_label: 1439-1448
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: inferred
-          how: reign
-          source: hauberg
-          value: 1439-1448
-          seed: hauberg-1886-skilling-christopher
-      mint:
-        - kind: inferred
-          how: other_page
-          source: hauberg
-          as_printed: Malmø var herefter i en lang Aarrække Rigets eneste Myntsted
-          value: Malmø
-          seed: hauberg-1886-skilling-christopher
-    mint: Malmø
-    metal_verified: false
-    fineness_verified: false
-    weight_rough_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 2.4
-        source: Hauberg 1886 (Aarbøger 1886), s. 180
-    sources:
-      - type: literature
-        url: https://archive.org/details/y1886a87aarbger00norduoft
-        ref: Hauberg 1886 (Aarbøger 1886), s. 180, Fig. 21 («Skilling. Tolvpenning»), 13 Omskrifter
-    composed_of:
-      - c-8a83ad87
-    label: unified-hauberg-1886-skilling-christopher
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: hauberg
-    kind: kurant
     nominal: 1 Sterling
     ruler: Erik VII
     issuing_entity: danish_realm
@@ -178125,46 +178094,6 @@ coins:
     composed_of:
       - c-185f9320
     label: unified-hauberg-1886-sterling-uden-myntsted
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: jesse
-    kind: kurant
-    nominal: 1 Skilling
-    ruler: Christoffer III
-    issuing_entity: danish_realm
-    year_is_reign_span: true
-    id: c-188cfe7c
-    year_first: 1440
-    year_last: 1448
-    year_ranges:
-      -   - 1440
-          - 1448
-    year_label: 1440-1448
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: inferred
-          how: reign
-          source: jesse
-          as_printed: 1440—48
-          value: 1440-1448
-          seed: jesse-1928-skilling-christoffer
-    catalog:
-      jesse: '705'
-      thomsen: '11102'
-    weight_rough_verified: true
-    mint_verified: false
-    verified: false
-    weight_rough_g:
-      - value: 2.4
-        source: Jesse 1928, S. 268 (Aarb. 1886 S. 180f, 21)
-    sources:
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 268, Nr. 705
-    composed_of:
-      - c-188cfe7c
-    label: unified-jesse-1928-skilling-christoffer
     origin: promoted
   - fuss: seed_unsorted
     phase: galster

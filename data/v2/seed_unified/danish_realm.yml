@@ -3,7 +3,7 @@
 # from data/v2/seed/<source>/danish_realm.yml across all sources.
 #
 # Input: 11073 per-source seed entries.
-# Output: 1601 unified entries (one per physical coin).
+# Output: 1599 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
 # it absorbed via the §5.2 match hierarchy. `weight_rough_g[]`,
@@ -2315,6 +2315,7 @@ coins:
         - FL# 11
         - Jesse# 705
       jesse: '705'
+      thomsen: '11102'
     metal: silver_billon
     metal_verified: true
     fineness_verified: true
@@ -2379,6 +2380,10 @@ coins:
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 71
       - value: 2.38
         source: ikmk
+      - value: 2.4
+        source: Hauberg 1886 (Aarbøger 1886), s. 180
+      - value: 2.4
+        source: Jesse 1928, S. 268 (Aarb. 1886 S. 180f, 21)
     weight_range_g:
       - min: 1.87
         max: 2.38
@@ -2393,6 +2398,11 @@ coins:
         source: ikmk
     uncertainty:
       year:
+        - kind: inferred
+          how: reign
+          source: hauberg
+          value: 1439-1448
+          seed: hauberg-1886-skilling-christopher
         - kind: hedged
           how: span
           source: ikmk
@@ -2400,9 +2410,22 @@ coins:
           seed: ikmk-18206589
         - kind: inferred
           how: reign
+          source: jesse
+          as_printed: 1440—48
+          value: 1440-1448
+          seed: jesse-1928-skilling-christoffer
+        - kind: inferred
+          how: reign
           source: lindahl
           value: 1440-1448
           seed: lindahl-1955-skilling-christopher
+      mint:
+        - kind: inferred
+          how: other_page
+          source: hauberg
+          as_printed: Malmø var herefter i en lang Aarrække Rigets eneste Myntsted
+          value: Malmø
+          seed: hauberg-1886-skilling-christopher
       metal:
         - kind: inferred
           how: from_name
@@ -2435,9 +2458,15 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/bajg18.htm
         ref: Galster 18 (bajg) — danskmoent.dk bajg18.htm
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 180, Fig. 21 («Skilling. Tolvpenning»), 13 Omskrifter
       - type: museum
         url: https://ikmk.smb.museum/object?id=18206589
         ref: IKMK Berlin 18206589
+      - type: literature
+        url:
+        ref: Jesse 1928, S. 268, Nr. 705
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 85
@@ -2480,7 +2509,9 @@ coins:
     composed_of:
       - dk-bruun-3763
       - dk-galster-bajg-18
+      - hauberg-1886-skilling-christopher
       - ikmk-18206589
+      - jesse-1928-skilling-christoffer
       - lindahl-1955-skilling-christopher
       - metallanalyser-2016-1-g18-lund-skilling
       - shm-3189564
@@ -127569,52 +127600,6 @@ coins:
     issuing_entity: danish_realm
     composed_of:
       - dk-tid-99111
-  - id: c-8a83ad87
-    class_id: c-8a83ad87
-    label: unified-hauberg-1886-skilling-christopher
-    fuss: seed_unsorted
-    phase: hauberg
-    kind: kurant
-    nominal: 1 Skilling
-    year_first: 1439
-    year_last: 1448
-    year_ranges:
-      -   - 1439
-          - 1448
-    year_label: 1439-1448
-    _year_demoted: true
-    ruler: Christoffer III
-    mint: Malmø
-    metal_verified: false
-    fineness_verified: false
-    weight_rough_verified: true
-    mint_verified: true
-    verified: false
-    year_verified: false
-    weight_rough_g:
-      - value: 2.4
-        source: Hauberg 1886 (Aarbøger 1886), s. 180
-    uncertainty:
-      year:
-        - kind: inferred
-          how: reign
-          source: hauberg
-          value: 1439-1448
-          seed: hauberg-1886-skilling-christopher
-      mint:
-        - kind: inferred
-          how: other_page
-          source: hauberg
-          as_printed: Malmø var herefter i en lang Aarrække Rigets eneste Myntsted
-          value: Malmø
-          seed: hauberg-1886-skilling-christopher
-    sources:
-      - type: literature
-        url: https://archive.org/details/y1886a87aarbger00norduoft
-        ref: Hauberg 1886 (Aarbøger 1886), s. 180, Fig. 21 («Skilling. Tolvpenning»), 13 Omskrifter
-    issuing_entity: danish_realm
-    composed_of:
-      - hauberg-1886-skilling-christopher
   - id: c-185f9320
     class_id: c-185f9320
     label: unified-hauberg-1886-sterling-uden-myntsted
@@ -127716,46 +127701,6 @@ coins:
     issuing_entity: danish_realm
     composed_of:
       - ikmk-18288277
-  - id: c-188cfe7c
-    class_id: c-188cfe7c
-    label: unified-jesse-1928-skilling-christoffer
-    fuss: seed_unsorted
-    phase: jesse
-    kind: kurant
-    nominal: 1 Skilling
-    year_first: 1440
-    year_last: 1448
-    year_ranges:
-      -   - 1440
-          - 1448
-    year_label: 1440-1448
-    _year_demoted: true
-    ruler: Christoffer III
-    catalog:
-      jesse: '705'
-      thomsen: '11102'
-    weight_rough_verified: true
-    mint_verified: false
-    verified: false
-    year_verified: false
-    weight_rough_g:
-      - value: 2.4
-        source: Jesse 1928, S. 268 (Aarb. 1886 S. 180f, 21)
-    uncertainty:
-      year:
-        - kind: inferred
-          how: reign
-          source: jesse
-          as_printed: 1440—48
-          value: 1440-1448
-          seed: jesse-1928-skilling-christoffer
-    sources:
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 268, Nr. 705
-    issuing_entity: danish_realm
-    composed_of:
-      - jesse-1928-skilling-christoffer
   - id: c-49c64936
     class_id: c-49c64936
     label: unified-kmk-106885

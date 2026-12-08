@@ -57,6 +57,21 @@ class TestBothCopiesGuardListForm(unittest.TestCase):
                           "auto-promoted to verified")
 
 
+class TestBothCopiesGuardUncertainMint(unittest.TestCase):
+    def test_every_site_excludes_a_recorded_mint_uncertainty(self):
+        """A builder's `uncertainty.mint` (e.g. Hauberg 1886 Fig. 21, a mint
+        named only on another page) must block the promotion in both copies
+        (curator 2026-12-08)."""
+        src = WRITER.read_text(encoding="utf-8")
+        sites = [m.start() for m in re.finditer(
+            r'and any\(isinstance\(s, dict\) and s\.get\("url"\) for s in sources\)',
+            src)]
+        self.assertGreaterEqual(len(sites), 2)
+        for pos in sites:
+            window = src[max(0, pos - 400):pos + 300]
+            self.assertIn('(c.get("uncertainty") or {}).get("mint")', window)
+
+
 class TestListFormMintStaysUnverified(unittest.TestCase):
     """Behavioural pin on the in-memory copy, which is directly callable."""
 
@@ -71,6 +86,12 @@ class TestListFormMintStaysUnverified(unittest.TestCase):
             "mint": mint, "mint_verified": False,
             "sources": [{"url": "https://www.danskmoent.dk/chr/c7h28.htm"}],
         }
+
+    def test_inferred_mint_is_not_promoted(self):
+        coin = self._coin("Malmø")
+        coin["uncertainty"] = {"mint": [{"kind": "inferred", "how": "other_page",
+                                         "source": "hauberg", "value": "Malmø"}]}
+        self.assertFalse(self._hygiene(coin).get("mint_verified"))
 
     def test_joint_mint_list_is_not_promoted(self):
         out = self._hygiene(self._coin(["Altona", "Kopenhagen"]))
