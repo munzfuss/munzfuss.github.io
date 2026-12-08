@@ -317,7 +317,9 @@ for the 1403 / 1410 Witten 11⅓ (J S. 88, 164–165).
 
 1. **Count.** «N from the mark» in the recesses 1379–1492 is per weighed mark of coin metal, not per a pure mark — by the
    wording («gewegen») and by the find weights (§9.4). A fine-mark figure is a derived money yield.
-   **The formula as a whole (curator's clarification, 2026-12-08):** the weighed mark is the full mark of the finished
+   **Curator's follow-up question (2026-12-08):** is the coin formula «N pieces per conventionally pure mark», or «N
+   pieces per full mark», the full mark made of conventionally pure silver counted as pure, from which the stated
+   fineness (e.g. 9 Lot) is measured, so that the coin comes out slightly under 9 Lot? **Answer: the second.** The weighed mark is the full mark of the finished
    alloy — f Lot of lødig silver (conventionally pure, counted as 16) + (16 − f) Lot copper — and N pieces are cut from
    that mark; f is the stated fineness, so the true fineness is f × S / 16, slightly under f. Example 1441: 12 marks of
    15-lot lødig silver + copper → 19 marks 3 Lot of alloy, «10 Lot» (true 9,38), 94 Schillinge per mark of that alloy;
