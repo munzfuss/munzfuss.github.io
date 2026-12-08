@@ -77,6 +77,11 @@ TYPES = [
      (0.50, 1.00, 0.70), None, [532], None, True, None),
     ("naestved-sterling", "1 Sterling", "Erik VII", "Næstved", (1405, 1405), 78, ["695"], "16-31",
      (0.50, 1.00, 0.70), None, [629, 857], None, True, None),
+    # FL 32 (s. 79): the king's name on both sides, printed after the
+    # Næstved list under the common Sterling heading (s. 78) with no mint of
+    # its own; no assay.
+    ("sterling-fl32", "1 Sterling", "Erik VII", None, (1405, 1405), 78, ["695"], "32",
+     (0.50, 1.00, 0.70), None, [], None, True, None),
     ("hulpenning", "1 Hulpenning", "Erik VII", ["Næstved", "Lund"], (1405, 1424), 79, ["696"], "33",
      (0.21, 0.37, 0.29), None, [0, 212], None, False, None),
     ("halvpenning", "½ Penning", "Erik VII", None, (1405, 1424), 79, [], "33a",
@@ -122,6 +127,7 @@ _DATING_PRINTED = {
     "naestved-witten-krone": ("circa", "Witten ca 1400"),
     "lund-sterling": ("after", "efter ca. 1405"),
     "naestved-sterling": ("after", "efter ca. 1405"),
+    "sterling-fl32": ("after", "efter ca. 1405"),
     "hulpenning": ("after", "efter ca. 1405, før 1424"),
     "halvpenning": ("after", "efter ca. 1405, før 1424"),
     "lund-kobbersterling": ("circa", "ca. 1422"),

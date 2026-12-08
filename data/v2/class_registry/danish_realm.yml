@@ -3,7 +3,7 @@
 # One record per cross-source class: an opaque immutable id, the class's
 # specimens (seed ids incl. those folded by §9a thinning), its lineage
 # (merged_into / split_into) and the mutable `label` (the unified id).
-# 1599 active, 5164 retired.
+# 1598 active, 5165 retired.
 
 id: danish_realm
 classes:
@@ -3045,12 +3045,6 @@ classes:
     label: unified-shm-3335695
     members:
       - shm-3335695
-  - id: c-185f9320
-    status: active
-    created: '2026-12-08'
-    label: unified-hauberg-1886-sterling-uden-myntsted
-    members:
-      - hauberg-1886-sterling-uden-myntsted
   - id: c-1861fae0
     status: active
     created: '2026-12-03'
@@ -6506,9 +6500,11 @@ classes:
       - dk-galster-epomg-9
       - dk-numista-76322
       - hauberg-1886-lund-sterling
+      - hauberg-1886-sterling-uden-myntsted
       - ikmk-18206588
       - jesse-1928-lund-sterling
       - lindahl-1955-lund-sterling
+      - lindahl-1955-sterling-fl32
       - metallanalyser-2016-1-g9-lund-sterling
       - shm-3189461
       - shm-3189462
@@ -33654,6 +33650,14 @@ classes:
     retired: '2026-11-06'
     members:
       - kmk-687956
+  - id: c-185f9320
+    status: retired
+    created: '2026-12-08'
+    label: unified-hauberg-1886-sterling-uden-myntsted
+    merged_into: c-3f22c79f
+    retired: '2026-12-08'
+    members:
+      - hauberg-1886-sterling-uden-myntsted
   - id: c-186cdf62
     status: retired
     created: '2026-10-22'

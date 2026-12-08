@@ -161707,9 +161707,6 @@ coins:
         ref: SHM 3189565 (acc. 23006)
         image: false
         display: false
-      - type: literature
-        url:
-        ref: Jesse 1928, S. 268, Nr. 705
     verification_note:
       de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
         stammen aus dem Anhang der Veröffentlichung.
@@ -168361,6 +168358,12 @@ coins:
           value: '1405'
           seed: hauberg-1886-lund-sterling
         - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: vistnok fra Aar 1405
+          value: '1405'
+          seed: hauberg-1886-sterling-uden-myntsted
+        - kind: hedged
           how: span
           source: ikmk
           value: 1405-1420
@@ -168377,6 +168380,12 @@ coins:
           as_printed: efter ca. 1405
           value: '1405'
           seed: lindahl-1955-lund-sterling
+        - kind: hedged
+          how: after
+          source: lindahl
+          as_printed: efter ca. 1405
+          value: '1405'
+          seed: lindahl-1955-sterling-fl32
       metal:
         - kind: inferred
           how: from_name
@@ -168396,6 +168405,7 @@ coins:
       others:
         - Jesse# 695
         - Fritze Lindahl# 3-15
+        - Fritze Lindahl# 32
     metal: silver
     metal_verified: true
     fineness_verified: true
@@ -168559,6 +168569,9 @@ coins:
         source: Hauberg 1886 (Aarbøger 1886), s. 162
       - min: 0.75
         max: 1.0
+        source: Hauberg 1886 (Aarbøger 1886), s. 163
+      - min: 0.75
+        max: 1.0
         source: Jesse 1928, S. 267 (Aarb. 1886 S. 160, 7)
       - min: 0.5
         max: 1.0
@@ -168578,6 +168591,9 @@ coins:
       - type: literature
         url: https://archive.org/details/y1886a87aarbger00norduoft
         ref: Hauberg 1886 (Aarbøger 1886), s. 162, Fig. 7 («Sterling eller Engelsk. Trepenning»), 10 Omskrifter
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 163, Fig. 9 («Sterling eller Engelsk. Trepenning»), 1 Omskrifter
       - type: museum
         url: https://ikmk.smb.museum/object?id=18206588
         ref: IKMK Berlin 18206588
@@ -168587,6 +168603,9 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 3-15
+      - type: literature
+        url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
+        ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 32
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
         ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 2, Appendix (XRF); Ros
@@ -178058,42 +178077,6 @@ coins:
     composed_of:
       - c-5fa4a092
     label: unified-shm-3408418
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: hauberg
-    kind: kurant
-    nominal: 1 Sterling
-    ruler: Erik VII
-    issuing_entity: danish_realm
-    id: c-185f9320
-    year_first: 1405
-    year_last: 1405
-    year_label: '1405'
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: hedged
-          how: after
-          source: hauberg
-          as_printed: vistnok fra Aar 1405
-          value: '1405'
-          seed: hauberg-1886-sterling-uden-myntsted
-    metal_verified: false
-    fineness_verified: false
-    weight_rough_verified: true
-    mint_verified: false
-    verified: false
-    weight_range_g:
-      - min: 0.75
-        max: 1.0
-        source: Hauberg 1886 (Aarbøger 1886), s. 163
-    sources:
-      - type: literature
-        url: https://archive.org/details/y1886a87aarbger00norduoft
-        ref: Hauberg 1886 (Aarbøger 1886), s. 163, Fig. 9 («Sterling eller Engelsk. Trepenning»), 1 Omskrifter
-    composed_of:
-      - c-185f9320
-    label: unified-hauberg-1886-sterling-uden-myntsted
     origin: promoted
   - fuss: seed_unsorted
     phase: galster

@@ -1,6 +1,6 @@
 status: seed
 source: lindahl
-generated_at: '2026-11-28T14:40:38Z'
+generated_at: '2026-12-08T18:51:41Z'
 entity: danish_realm
 scope_note: 'Lindahl, Fritze: Danmarks mønter 1377-1448, Nordisk Numismatisk Årsskrift 1955, s. 73-93 — weight ranges and assays per coin type (danskmoent.dk pdf2/NNA_1955_Lindahl.pdf).'
 coins:
@@ -278,6 +278,55 @@ coins:
         source: Lindahl 1955 (NNÅ 1955), s. 78
     metal: silver
     metal_verified: true
+    uncertainty:
+      year:
+        - kind: hedged
+          how: after
+          source: lindahl
+          as_printed: efter ca. 1405
+          value: '1405'
+  - id: lindahl-1955-sterling-fl32
+    fuss: seed_unsorted
+    phase: lindahl
+    kind: kurant
+    nominal: 1 Sterling
+    year_label: '1405'
+    year_first: 1405
+    year_last: 1405
+    year_ranges:
+      -   - 1405
+          - 1405
+    year_verified: false
+    ruler: Erik VII
+    mint:
+    mint_verified: true
+    catalog:
+      jesse: '695'
+      others:
+        - Fritze Lindahl# 32
+    metal:
+    metal_verified: false
+    fineness:
+    fineness_verified: false
+    weight_rough_g:
+      - value: 0.7
+        source: Lindahl 1955 (NNÅ 1955), s. 78
+        approximate:
+          de: '[b]Lindahl 1955 (NNÅ 1955), s. 78[/b] gibt das Durchschnittsgewicht des Typs: [i]«gn. 0,70 g»[/i] (dt.: «durchschnittlich 0,70 g»).'
+          en: '[b]Lindahl 1955 (NNÅ 1955), s. 78[/b] gives the average weight of the type: [i]«gn. 0,70 g»[/i] (transl.: «on average 0.70 g»).'
+          uk: '[b]Lindahl 1955 (NNÅ 1955), s. 78[/b] подає середню вагу типу: [i]«gn. 0,70 g»[/i] (перекл.: «у середньому 0,70 г»).'
+          da: '[b]Lindahl 1955 (NNÅ 1955), s. 78[/b] angiver typens gennemsnitsvægt: [i]«gn. 0,70 g»[/i].'
+    weight_rough_verified: true
+    issuing_entity: danish_realm
+    verified: false
+    sources:
+      - type: literature
+        url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
+        ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 32
+    weight_range_g:
+      - min: 0.5
+        max: 1.0
+        source: Lindahl 1955 (NNÅ 1955), s. 78
     uncertainty:
       year:
         - kind: hedged

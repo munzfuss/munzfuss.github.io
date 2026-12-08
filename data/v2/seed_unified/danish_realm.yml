@@ -2,8 +2,8 @@
 # Generated 2026-12-08 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/danish_realm.yml across all sources.
 #
-# Input: 11073 per-source seed entries.
-# Output: 1599 unified entries (one per physical coin).
+# Input: 11074 per-source seed entries.
+# Output: 1598 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
 # it absorbed via the §5.2 match hierarchy. `weight_rough_g[]`,
@@ -16175,6 +16175,7 @@ coins:
       others:
         - Jesse# 695
         - Fritze Lindahl# 3-15
+        - Fritze Lindahl# 32
     metal: silver
     metal_verified: true
     fineness_verified: true
@@ -16321,6 +16322,9 @@ coins:
         source: Hauberg 1886 (Aarbøger 1886), s. 162
       - min: 0.75
         max: 1.0
+        source: Hauberg 1886 (Aarbøger 1886), s. 163
+      - min: 0.75
+        max: 1.0
         source: Jesse 1928, S. 267 (Aarb. 1886 S. 160, 7)
       - min: 0.5
         max: 1.0
@@ -16394,6 +16398,12 @@ coins:
           value: '1405'
           seed: hauberg-1886-lund-sterling
         - kind: hedged
+          how: after
+          source: hauberg
+          as_printed: vistnok fra Aar 1405
+          value: '1405'
+          seed: hauberg-1886-sterling-uden-myntsted
+        - kind: hedged
           how: span
           source: ikmk
           value: 1405-1420
@@ -16410,6 +16420,12 @@ coins:
           as_printed: efter ca. 1405
           value: '1405'
           seed: lindahl-1955-lund-sterling
+        - kind: hedged
+          how: after
+          source: lindahl
+          as_printed: efter ca. 1405
+          value: '1405'
+          seed: lindahl-1955-sterling-fl32
       metal:
         - kind: inferred
           how: from_name
@@ -16427,6 +16443,9 @@ coins:
       - type: literature
         url: https://archive.org/details/y1886a87aarbger00norduoft
         ref: Hauberg 1886 (Aarbøger 1886), s. 162, Fig. 7 («Sterling eller Engelsk. Trepenning»), 10 Omskrifter
+      - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 163, Fig. 9 («Sterling eller Engelsk. Trepenning»), 1 Omskrifter
       - type: museum
         url: https://ikmk.smb.museum/object?id=18206588
         ref: IKMK Berlin 18206588
@@ -16436,6 +16455,9 @@ coins:
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 3-15
+      - type: literature
+        url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
+        ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 32
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
         ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 2, Appendix (XRF); Ros
@@ -16630,9 +16652,11 @@ coins:
       - dk-galster-epomg-9
       - dk-numista-76322
       - hauberg-1886-lund-sterling
+      - hauberg-1886-sterling-uden-myntsted
       - ikmk-18206588
       - jesse-1928-lund-sterling
       - lindahl-1955-lund-sterling
+      - lindahl-1955-sterling-fl32
       - metallanalyser-2016-1-g9-lund-sterling
       - shm-3189461
       - shm-3189462
@@ -127600,42 +127624,6 @@ coins:
     issuing_entity: danish_realm
     composed_of:
       - dk-tid-99111
-  - id: c-185f9320
-    class_id: c-185f9320
-    label: unified-hauberg-1886-sterling-uden-myntsted
-    fuss: seed_unsorted
-    phase: hauberg
-    kind: kurant
-    nominal: 1 Sterling
-    year_first: 1405
-    year_last: 1405
-    year_label: '1405'
-    ruler: Erik VII
-    metal_verified: false
-    fineness_verified: false
-    weight_rough_verified: true
-    mint_verified: false
-    verified: false
-    year_verified: false
-    weight_range_g:
-      - min: 0.75
-        max: 1.0
-        source: Hauberg 1886 (Aarbøger 1886), s. 163
-    uncertainty:
-      year:
-        - kind: hedged
-          how: after
-          source: hauberg
-          as_printed: vistnok fra Aar 1405
-          value: '1405'
-          seed: hauberg-1886-sterling-uden-myntsted
-    sources:
-      - type: literature
-        url: https://archive.org/details/y1886a87aarbger00norduoft
-        ref: Hauberg 1886 (Aarbøger 1886), s. 163, Fig. 9 («Sterling eller Engelsk. Trepenning»), 1 Omskrifter
-    issuing_entity: danish_realm
-    composed_of:
-      - hauberg-1886-sterling-uden-myntsted
   - id: c-051e2fd2
     class_id: c-051e2fd2
     label: unified-ikmk-18219569
