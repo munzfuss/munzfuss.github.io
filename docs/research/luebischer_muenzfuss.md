@@ -1839,10 +1839,15 @@ copy, not the original; also Falck, N. Staatsb. Mag. VII p. 229); read on the pa
   silver mark): a lighter variant of the Lübeck system, not another system. It supports the 2026-11-04 placement, and
   shows the shortfall was at least partly a norm. Reuter S. XCIX: a silver content «*dem Lübeckischen ziemlich
   gleichkommenden*»; he puts the recovery of the Kiel rate after it.
-- **Hypothesis for Flensborg:** Jesse 339 in Lindahl — mean 1,29 g, 779 ‰ — equals the Kiel Witten norm (1,299 g, 781 ‰)
+- ~~**Hypothesis for Flensborg:** Jesse 339 in Lindahl — mean 1,29 g, 779 ‰ — equals the Kiel Witten norm (1,299 g, 781 ‰)
   almost exactly; Jesse 371 weighs 1,22 g (no assay). So the «MONETA HOLSACIE» may name this norm. Against a firm claim:
   the contract binds Kiel only and is of July 1379, while 339 is the type before the recess; one assay. The Viertelwitten
-  340 (0,34 g, 530 ‰) does not fit in weight. A Flensborg act, or assays of Kiel Witten (Jesse 341), would settle it.
+  340 (0,34 g, 530 ‰) does not fit in weight. A Flensborg act, or assays of Kiel Witten (Jesse 341), would settle it.~~
+  ⚠ **Withdrawn 2026-12-08 (curator correction) — see «Addendum 2026-12-08» at the end of §3.13.** Two errors: (1) units —
+  Lindahl's 779 ‰ is a chemical assay, while the contract's 12½ Lot (781 ‰) is counted as the acts count, on lødig silver
+  taken as 16 (`fine_silver_definition_c1000_1857.md` §9.7); the two cannot be set side by side unconverted; (2) the mean
+  weight of worn hoard coins was compared with a norm; the heaviest specimens must be used. Corrected, the Witten 339 fits
+  the Lübeck norm, not the Kiel one.
 - The contract does not explain the 12 : 10 or the 1376 rates (81–85 %): those precede it or belong to older accounts.
 
 No ordinance, contract or mint account with pieces per mark and fineness was found for Jesse 339, 340, 371, 427 or 692
@@ -1986,14 +1991,15 @@ New evidence (page images read, except where noted):
 
 | Coin | Reading | Certainty |
 |---|---|---|
-| Flensborg Witten 339, Penning 340 | Lübeck Fuß in its lower Holstein execution; 339 = Kiel norm 180 / 12½ in numbers, 340 nearer 8 Lot but lighter | system certain; the Kiel norm for Flensborg a hypothesis |
+| Flensborg Witten 339, Penning 340 | Lübeck Fuß in its lower Holstein execution; 339 = Kiel norm 180 / 12½ in numbers, 340 nearer 8 Lot but lighter (⚠ withdrawn 2026-12-08: in the acts' count 339 = Lübeck 176 / 13–13½, 340 = Lübeck 9 Lot but 7–10 % light; Addendum 2026-12-08) | system certain; the Kiel norm for Flensborg a hypothesis (⚠ not supported, 2026-12-08) |
 | Flensborg Witten 371 | same; type of the 1379 recess | weight only (1,22 g), no assay |
 | Flensborg Dreiling 427 | Lübeck / Wendish Dreiling of 1392; no Holstein norm for a Dreiling is known at all | heavy group fits 230 / 12 |
 | Ribe Hvid | Lübeck Fuß through the Lüneburg model; nothing ties it to Holstein | 12,8 Lot nearest 13; 1,19 g is light |
 
 **Conclusion [C, «можна вважати»].** All five belong to the Lübeck Fuß. «Holstein standard» is right for Flensborg only as the
 name of a regional, lower variant (c. 90 % of the recess in the Kiel contract), not as a separate Fuß; for Ribe it is not
-supported. Neither town was a member of the Münzverein or is known to have been bound to its norm: they followed it, they did not
+supported. (⚠ 2026-12-08: that lower variant is attested for Kiel only; Flensborg's Witten, read in the acts' count from the
+heaviest specimens, meets the Lübeck norm — Addendum 2026-12-08.) Neither town was a member of the Münzverein or is known to have been bound to its norm: they followed it, they did not
 owe it. Would change this: an act or mint account of Flensborg or Ribe with its own count and fineness; a series of assays of 339
 and of Kiel 341 clustering at 12½ Lot beside contemporary Lübeck Witten at 13–14¼.
 
@@ -2020,6 +2026,61 @@ Overensstemmelse med det tilvante lybske Myntsystem og efter Overenskomst med de
 1886 s. 136 (Lübeck coin «*nærmest var at betragte som Landets egen*») and §3.11 (no act names the standard; window
 1396–1403). The card has no founding paragraph yet (its text is the units block only) — this goes in when it is
 written (plan 3.5 / 7.2). No pool key made yet.
+
+**Addendum 2026-12-08 — Flensborg Witten 339 and Viertelwitten 340 against the norms, corrected (curator corrections in
+chat, ANALYSIS; card, coin data and Notes NOT changed).** Supersedes the «Hypothesis for Flensborg» bullet of 2026-12-02
+and the 339 / 340 row of the 2026-12-03 table (both struck through / marked in place).
+
+*What was wrong.* (1) A chemical assay (Lindahl's ‰) was compared with a fineness in the acts' count. The acts count the
+coin's Lot on bought lødig silver taken as 16, which was really S Lot (`fine_silver_definition_c1000_1857.md` §9.7, «можна
+вважати»): S = 15 (1439/41, «not less») to 15,36 (1403); the 14th-c. assays imply S 15,16 (Hamburg Witten 1379) and 15,53
+(Lüneburg Sechsling 1392) (§9.6). So a measured fineness converts to the acts' Lot as ‰ × 16 × 16 / S, and a norm of f Lot
+is truly f × S / 16. (2) Means of worn hoard coins were compared with a norm; the heaviest specimens are the right
+comparison (wear and clipping only lower weight). (3) The earlier draft called the counting an open question; the dossier
+settles it.
+
+*Weights, Witten Jesse 339 (heaviest first):* SHM 3395589 1,38 g; Lindahl 1955 s. 74 0,98–1,33 (mean 1,29), assay 779 ‰;
+Galster 1942 nr 2 (57 ex.) 1,09–1,33 (mean 1,29); SHM 3395588 1,28; Numista 179715 1,27 (0.779, apparently taken from
+Lindahl — not a second assay); KMM 257146 / 169993 1,26 / 1,25 (type not confirmed on the record); Jesse S. 240 1,19–1,25;
+Hauberg 1886 s. 154 1,25. The 1,38 g is a single museum piece; the comparison uses 1,33 g, the top of two hoard series.
+
+*Weights, Viertelwitten Jesse 340:* Jesse 340a / 340b 0,42 / 0,39 g; Galster 1942 nr 3 0,28–0,41 (3 ex.); Hauberg 0,38;
+SHM 0,37; Lindahl 0,28–0,37 (mean 0,34), one assay 530 ‰. About 9–10 weighed pieces in all. Galster nr 3: «*betegnes
+Mønten som slaaet efter den holstenske Møntfod, der ikke nøjagtig kendes, men som antagelig maa være lidt ringere end den
+lybske*» — his assumption, no figures. The Lübeck Hohlpfennig 576 / 9 of 1379 is left out: 340 is a two-sided coin «Som
+Witten» (Galster nr 3), the Hohlpfennig uniface (Jesse S. 74).
+
+*Norms (mark 233,856 g; rough / fine in the acts' count):* Lübeck Viertelwitten 1375 500 / 9 = 0,46771 / 0,26309 g; 1379
+516 / 9 = 0,45321 / 0,25493 g; Kiel small money 1379 540 / 8 = 0,43307 / 0,21653 g; Lübeck Witten 1375 176 / 13 = 1,32873 /
+1,07959 g; 1379 176 / 13½ = 1,32873 / 1,12111 g; Kiel Witten 1379 180 / 12½ = 1,29920 / 1,01500 g. Parchim 1384: Viertelwitten
+«24 Stück mehr … als in Lübeck» (Jesse S. 90) = 540 [hyp., if reckoned on 516].
+
+*Comparison [C], heaviest specimen × assay converted to the acts' Lot:*
+
+| S | 340: 530 ‰ → Lot | 340: 0,42 g fine vs Lübeck 516/9 | vs Kiel 540/8 | 339: 779 ‰ → Lot | 339: 1,33 g fine vs Lübeck 1375 | vs Lübeck 1379 | vs Kiel 180/12½ |
+|---|---|---|---|---|---|---|---|
+| 15 | 9,05 | −6,9 % | +9,7 % | 13,29 | +2,4 % | −1,4 % | +8,9 % |
+| 15,16 | 8,95 | −7,8 % | +8,5 % | 13,15 | +1,3 % | −2,5 % | +7,7 % |
+| 15,36 | 8,83 | −9,0 % | +7,1 % | 12,98 | ±0,0 % | −3,7 % | +6,3 % |
+| 15,53 | 8,74 | −10,0 % | +5,9 % | 12,84 | −1,1 % | −4,8 % | +5,2 % |
+
+Rough weight alone: 339's 1,33 g = Lübeck 176 to the mark (1,32873 g, +0,1 %); 340's 0,42 g is −7,3 % against Lübeck 516
+(0,45321 g) and −3,0 % against 540 (0,43307 g).
+
+*Reading [C, «можна вважати»].*
+- **Witten 339** meets the Lübeck norm — 176 to the mark, 13–13½ Lot in the acts' count — within ±5 % over the whole S range;
+  against Kiel 180 / 12½ it is 5–9 % too good. The Kiel norm is not visible in it.
+- **Viertelwitten 340** has the Lübeck fineness, 9 Lot in the acts' count (8,7–9,05), not Kiel's 8; its heaviest pieces are
+  7–10 % light in fine silver against 516 / 9. Hypothesis: a lighter count at 9 Lot — 540, as Kiel's count and the Parchim
+  reading, would fit the weight within 3 %; would be settled by more weighed pieces or a Flensborg act.
+- So no Kiel-type Holstein norm shows in Flensborg's coins; Kiel 1379 stays attested for Kiel only. The 2026-11-04
+  placement (Lübeck system, phase 0) is unchanged; the 81–85 % period rates (§3.13 Evidence) are not explained by the
+  Witten's metal and may reflect worn or later coin in circulation (hypothesis).
+
+*Limits.* One assay per type (Lindahl), on unspecified specimens; whether Lindahl's figures are chemical or touchstone is
+not stated — treated as chemical here, as the curator directed. The Viertelwitten sample is small. The heaviest pieces may
+themselves be worn, so the true norm weights may be a little higher. Ribe: KMM 168622 weighs 1,3 g; Lindahl's 800 ‰ belongs
+to another specimen; at S = 15 that is 13,65 Lot, 1,109 g fine on 1,3 g [C] — a hypothesis only, no comparison drawn.
 
 ### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
