@@ -3,7 +3,7 @@
 # from data/v2/seed/<source>/ribe_medieval.yml across all sources.
 #
 # Input: 6 per-source seed entries.
-# Output: 3 unified entries (one per physical coin).
+# Output: 1 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
 # it absorbed via the §5.2 match hierarchy. `weight_rough_g[]`,
@@ -59,9 +59,13 @@ coins:
           uk: '[b]Galster 1942 (NNÅ 1942), nr 1[/b] подає середню вагу типу: [i]«gn. 1,21 g»[/i] (перекл.: «у середньому 1,21 г»).'
           da: '[b]Galster 1942 (NNÅ 1942), nr 1[/b] angiver typens gennemsnitsvægt: [i]«gn. 1,21 g»[/i].'
       - value: 1.23
+        source: Hauberg 1886 (Aarbøger 1886), s. 156
+      - value: 1.23
         source: Jesse 1928, S. 267 (Aarb. 1886 S. 156, 5)
       - value: 1.3
         source: Jesse 1928, S. 267 (Lelkendorf 13)
+      - value: 1.3
+        source: kmk
     weight_range_g:
       - min: 1.19
         max:
@@ -112,11 +116,23 @@ coins:
           value: 1373-1381
           seed: galster1942-aarhus-ribe-witten
         - kind: hedged
+          how: possibly
+          source: hauberg
+          as_printed: maa Udmyntningen sandsynligvis have fundet Sted i Tiden 1380—1390
+          value: 1380-1390
+          seed: hauberg-1886-ribe-firepenning
+        - kind: hedged
           how: after
           source: jesse
           as_printed: nach 1396
           value: '1396'
           seed: jesse-1928-ribe-witten
+        - kind: hedged
+          how: after
+          source: kmk
+          as_printed: 1350 –
+          value: '1350'
+          seed: kmk-168622
         - kind: hedged
           how: attributed
           source: lindahl
@@ -147,8 +163,17 @@ coins:
         url: https://www.danskmoent.dk/galster/gals1908.htm
         ref: Galster 1942 (NNÅ 1942), nr 1; 13 Ex. (Aarhus 1908)
       - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 156, Fig. 5 («Firepenning (Wittenpenning)»), 5 Omskrifter
+      - type: literature
         url:
         ref: Jesse 1928, S. 267, Nr. 692
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/168622
+        ref: KMM 168622 (Inv. FP 1154.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/169959
+        ref: KMM 169959 (Inv. FP 1154.2,1)
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 76
@@ -156,7 +181,9 @@ coins:
     composed_of:
       - dk-galster-m1g-1
       - galster1942-aarhus-ribe-witten
+      - hauberg-1886-ribe-firepenning
       - jesse-1928-ribe-witten
+      - kmk-168622
       - lindahl-1955-ribe-witten
     year_note:
       de: "[b]Ernst 1948 (NNÅ 1948, S. 9–15)[/b] setzt den Beginn vor die Sternwitten der wendischen Städte von 1379: [i]«Udmøntningen skulde da mest sandsynligt kunne dateres til Aarene 1373 eller kort
@@ -223,78 +250,3 @@ coins:
       da: "Begyndelse 1373:\n[b]Ernst 1948 (NNÅ 1948, s. 9–15)[/b]: [i]«dateres til Aarene 1373 eller kort derefter til 1377»[/i]\n[b]Lindahl 1955 (NNÅ 1955, s. 76)[/b]: [i]«1373/77—96»[/i]\nAfslutning
         ca. 1380:\n[b]Galster 1942 (NNÅ 1942, efter Ernst 1948)[/b]: [i]«før 1381»[/i]\n[b]Stefke (danskmoent.dk, note 4, efter Galster 1972, s. 17, 47)[/b]: [i]«Die schwache Wittenprägung in Ribe um 1379»[/i]
         (overs.: «Den svage wittenprægning i Ribe omkring 1379»)\n[b]Märcher 2018 (Denar til daler, kap. 6, s. 372)[/b]: [i]«ca. 1376-1381»[/i]\n[b]danskmoent.dk (Galster 1)[/b]: [i]«slået i Ribe ca. 1380»[/i]"
-  - id: c-c9690063
-    class_id: c-c9690063
-    label: unified-hauberg-1886-ribe-firepenning
-    fuss: seed_unsorted
-    phase: hauberg
-    kind: kurant
-    nominal: 1 Hvid
-    year_first: 1380
-    year_last: 1390
-    year_ranges:
-      -   - 1380
-          - 1390
-    year_label: 1380-1390
-    mint: Ribe
-    metal_verified: false
-    fineness_verified: false
-    weight_rough_verified: true
-    mint_verified: true
-    verified: false
-    year_verified: false
-    weight_rough_g:
-      - value: 1.23
-        source: Hauberg 1886 (Aarbøger 1886), s. 156
-    uncertainty:
-      year:
-        - kind: hedged
-          how: possibly
-          source: hauberg
-          as_printed: maa Udmyntningen sandsynligvis have fundet Sted i Tiden 1380—1390
-          value: 1380-1390
-          seed: hauberg-1886-ribe-firepenning
-    sources:
-      - type: literature
-        url: https://archive.org/details/y1886a87aarbger00norduoft
-        ref: Hauberg 1886 (Aarbøger 1886), s. 156, Fig. 5 («Firepenning (Wittenpenning)»), 5 Omskrifter
-    issuing_entity: ribe_medieval
-    composed_of:
-      - hauberg-1886-ribe-firepenning
-  - id: c-8cc6801b
-    class_id: c-8cc6801b
-    label: unified-kmk-168622
-    fuss: seed_unsorted
-    phase: kmk
-    kind: kurant
-    nominal: 1 Hvid
-    year_first: 1350
-    year_last: 1350
-    year_label: '1350'
-    mint: Ribe
-    metal_verified: false
-    weight_rough_verified: true
-    mint_verified: true
-    verified: false
-    year_verified: false
-    weight_rough_g:
-      - value: 1.3
-        source: kmk
-    uncertainty:
-      year:
-        - kind: hedged
-          how: after
-          source: kmk
-          as_printed: 1350 –
-          value: '1350'
-          seed: kmk-168622
-    sources:
-      - type: museum
-        url: https://samlinger.natmus.dk/KMM/object/168622
-        ref: KMM 168622 (Inv. FP 1154.1)
-      - type: museum
-        url: https://samlinger.natmus.dk/KMM/object/169959
-        ref: KMM 169959 (Inv. FP 1154.2,1)
-    issuing_entity: ribe_medieval
-    composed_of:
-      - kmk-168622

@@ -3,17 +3,10 @@
 # One record per cross-source class: an opaque immutable id, the class's
 # specimens (seed ids incl. those folded by §9a thinning), its lineage
 # (merged_into / split_into) and the mutable `label` (the unified id).
-# 3 active, 0 retired.
+# 1 active, 2 retired.
 
 id: ribe_medieval
 classes:
-  - id: c-8cc6801b
-    status: active
-    created: '2026-12-08'
-    label: unified-kmk-168622
-    members:
-      - kmk-168622
-      - kmk-169959
   - id: c-a65a2415
     status: active
     created: '2026-10-25'
@@ -21,11 +14,25 @@ classes:
     members:
       - dk-galster-m1g-1
       - galster1942-aarhus-ribe-witten
+      - hauberg-1886-ribe-firepenning
       - jesse-1928-ribe-witten
+      - kmk-168622
+      - kmk-169959
       - lindahl-1955-ribe-witten
+  - id: c-8cc6801b
+    status: retired
+    created: '2026-12-08'
+    label: unified-kmk-168622
+    merged_into: c-a65a2415
+    retired: '2026-12-08'
+    members:
+      - kmk-168622
+      - kmk-169959
   - id: c-c9690063
-    status: active
+    status: retired
     created: '2026-12-08'
     label: unified-hauberg-1886-ribe-firepenning
+    merged_into: c-a65a2415
+    retired: '2026-12-08'
     members:
       - hauberg-1886-ribe-firepenning

@@ -115,11 +115,23 @@ coins:
           value: 1373-1381
           seed: galster1942-aarhus-ribe-witten
         - kind: hedged
+          how: possibly
+          source: hauberg
+          as_printed: maa Udmyntningen sandsynligvis have fundet Sted i Tiden 1380—1390
+          value: 1380-1390
+          seed: hauberg-1886-ribe-firepenning
+        - kind: hedged
           how: after
           source: jesse
           as_printed: nach 1396
           value: '1396'
           seed: jesse-1928-ribe-witten
+        - kind: hedged
+          how: after
+          source: kmk
+          as_printed: 1350 –
+          value: '1350'
+          seed: kmk-168622
         - kind: hedged
           how: attributed
           source: lindahl
@@ -171,9 +183,13 @@ coins:
           uk: '[b]Galster 1942 (NNÅ 1942), nr 1[/b] подає середню вагу типу: [i]«gn. 1,21 g»[/i] (перекл.: «у середньому 1,21 г»).'
           da: '[b]Galster 1942 (NNÅ 1942), nr 1[/b] angiver typens gennemsnitsvægt: [i]«gn. 1,21 g»[/i].'
       - value: 1.23
+        source: Hauberg 1886 (Aarbøger 1886), s. 156
+      - value: 1.23
         source: Jesse 1928, S. 267 (Aarb. 1886 S. 156, 5)
       - value: 1.3
         source: Jesse 1928, S. 267 (Lelkendorf 13)
+      - value: 1.3
+        source: kmk
     weight_range_g:
       - min: 1.19
         max:
@@ -200,8 +216,19 @@ coins:
         url: https://www.danskmoent.dk/galster/gals1908.htm
         ref: Galster 1942 (NNÅ 1942), nr 1; 13 Ex. (Aarhus 1908)
       - type: literature
+        url: https://archive.org/details/y1886a87aarbger00norduoft
+        ref: Hauberg 1886 (Aarbøger 1886), s. 156, Fig. 5 («Firepenning (Wittenpenning)»), 5 Omskrifter
+      - type: literature
         url:
         ref: Jesse 1928, S. 267, Nr. 692
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/168622
+        ref: KMM 168622 (Inv. FP 1154.1)
+        display: false
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/169959
+        ref: KMM 169959 (Inv. FP 1154.2,1)
+        display: false
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 76
@@ -226,79 +253,3 @@ coins:
         — CIVITAS RENGNI, CIVITAS REGNI, CIVITAS IN REGNO («by i kongeriget») — der ifølge Märcher peger på en byudmøntning<sup>[ref:maercher-2018-ribe-byudmoentning]</sup>; formen RENGNI viser, at stempelskæreren
         næppe var latinkyndig<sup>[ref:maercher-2018-ribe-rengni]</sup>. Bagsiden efterligner de nordtyske witten fra 1370’erne, især de lüneburgske<sup>[ref:maercher-2018-ribe-bagside-witten]</sup>. Det
         er den første danske mønt efter ophøret af penningudmøntningen i 1300-tallet<sup>[ref:maercher-2018-ribe-foerste-moent]</sup>.'
-  - fuss: seed_unsorted
-    phase: hauberg
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: ribe_medieval
-    id: c-c9690063
-    year_first: 1380
-    year_last: 1390
-    year_ranges:
-      -   - 1380
-          - 1390
-    year_label: 1380-1390
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: hedged
-          how: possibly
-          source: hauberg
-          as_printed: maa Udmyntningen sandsynligvis have fundet Sted i Tiden 1380—1390
-          value: 1380-1390
-          seed: hauberg-1886-ribe-firepenning
-    mint: Ribe
-    metal_verified: false
-    fineness_verified: false
-    weight_rough_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 1.23
-        source: Hauberg 1886 (Aarbøger 1886), s. 156
-    sources:
-      - type: literature
-        url: https://archive.org/details/y1886a87aarbger00norduoft
-        ref: Hauberg 1886 (Aarbøger 1886), s. 156, Fig. 5 («Firepenning (Wittenpenning)»), 5 Omskrifter
-    composed_of:
-      - c-c9690063
-    label: unified-hauberg-1886-ribe-firepenning
-    origin: promoted
-  - fuss: seed_unsorted
-    phase: kmk
-    kind: kurant
-    nominal: 1 Hvid
-    issuing_entity: ribe_medieval
-    id: c-8cc6801b
-    year_first: 1350
-    year_last: 1350
-    year_label: '1350'
-    year_verified: false
-    uncertainty:
-      year:
-        - kind: hedged
-          how: after
-          source: kmk
-          as_printed: 1350 –
-          value: '1350'
-          seed: kmk-168622
-    mint: Ribe
-    metal_verified: false
-    weight_rough_verified: true
-    mint_verified: true
-    verified: false
-    weight_rough_g:
-      - value: 1.3
-        source: kmk
-    sources:
-      - type: museum
-        url: https://samlinger.natmus.dk/KMM/object/168622
-        ref: KMM 168622 (Inv. FP 1154.1)
-      - type: museum
-        url: https://samlinger.natmus.dk/KMM/object/169959
-        ref: KMM 169959 (Inv. FP 1154.2,1)
-        display: false
-    composed_of:
-      - c-8cc6801b
-    label: unified-kmk-168622
-    origin: promoted
