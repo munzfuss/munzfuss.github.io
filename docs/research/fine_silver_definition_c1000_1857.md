@@ -317,6 +317,12 @@ for the 1403 / 1410 Witten 11⅓ (J S. 88, 164–165).
 
 1. **Count.** «N from the mark» in the recesses 1379–1492 is per weighed mark of coin metal, not per a pure mark — by the
    wording («gewegen») and by the find weights (§9.4). A fine-mark figure is a derived money yield.
+   **The formula as a whole (curator's clarification, 2026-12-08):** the weighed mark is the full mark of the finished
+   alloy — f Lot of lødig silver (conventionally pure, counted as 16) + (16 − f) Lot copper — and N pieces are cut from
+   that mark; f is the stated fineness, so the true fineness is f × S / 16, slightly under f. Example 1441: 12 marks of
+   15-lot lødig silver + copper → 19 marks 3 Lot of alloy, «10 Lot» (true 9,38), 94 Schillinge per mark of that alloy;
+   1468: 9 Lot lødig silver + 7 Lot copper, 103½ Schillinge of 2,26 g per mark, true 8,44–8,64 Lot. N is never reckoned
+   on a mark of the conventionally pure silver itself (that would make each coin 16 / f times heavier, §9.4).
 2. **Lot.** The acts count the coin's Lot on the bought lødig silver taken as 16 (1392 § 11, 1403, 1441 § 2; the cost budgets
    §9.5). That silver was in fact 15 Lot (1439–1441, «not less») or 15,36 Lot (1403). By the act's own count therefore a
    «9-lot» coin holds 9 × S / 16 truly fine: 8,44–8,64 Lot, 1,1915–1,2201 g fine for the 1468 Schilling instead of
