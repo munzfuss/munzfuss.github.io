@@ -24,6 +24,11 @@ class DanishDisplayNominal(unittest.TestCase):
         self.assertEqual(danish_display_nominal("1 Kobbersterling", "danish_realm"), "1 Sterling")
         self.assertEqual(danish_display_nominal("1 Lebard", "danish_realm"), "1 Penning")
 
+    def test_flensborg_quarter_witten(self):
+        self.assertEqual(danish_display_nominal("1 Viertelwitten", "flensborg_medieval"), "¼ Witten")
+        self.assertEqual(danish_display_nominal("1 Witten", "flensborg_medieval"), "1 Witten")
+        self.assertEqual(danish_display_nominal("1 Dreling", "flensborg_medieval"), "1 Dreiling")
+
     def test_other_entity_keeps_the_source_word(self):
         self.assertEqual(danish_display_nominal("1 Lebard", "hanseatic_lubeck"), "1 Lebard")
         self.assertEqual(danish_display_nominal("1 Witten", "hanseatic_lubeck"), "1 Witten")

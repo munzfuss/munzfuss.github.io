@@ -414,10 +414,15 @@ _VIERTELWITTEN_RE = re.compile(r"\bViertelwitten\b")
 # town coins carry «MONETA HOLSACIE» and belong to the Holstein (Wendish)
 # coinage — Lindahl 1955 s. 74 n. 3, s. 76 n. 6 — so they keep the German
 # names Witten and Dreiling (Lindahl prints «Dreling», Numista «Dreiling»);
-# the quarter witten still shows as one Penning (curator 2026-11-04,
-# replacing the Hvid / Dreling forms of 2026-10-26 and 2026-11-02).
+# the quarter witten shows as «¼ Witten» (curator 2026-12-08, replacing the
+# «1 Penning» of 2026-11-04; the Hvid / Dreling forms of 2026-10-26 and
+# 2026-11-02 were replaced earlier). Entity forms apply before the general
+# Viertelwitten → Penning rule.
 _ENTITY_FORMS = {
-    "flensborg_medieval": ((re.compile(r"\bDreling\b"), "Dreiling"),),
+    "flensborg_medieval": (
+        (re.compile(r"(?:\b1\s+)?\bViertelwitten\b"), "¼ Witten"),
+        (re.compile(r"\bDreling\b"), "Dreiling"),
+    ),
 }
 _ENTITY_KEEP_WITTEN = frozenset({"flensborg_medieval"})
 
@@ -447,7 +452,8 @@ def danish_display_nominal(raw, entity):
     penning; the nominal gives the value, not the hollow form (curator
     2026-11-02). «Viertelwitten» → «Penning»: the quarter witten is one
     penning («viertelwitten (= 1 penning)», Denar til daler 2018 s. 368;
-    curator 2026-11-03)."""
+    curator 2026-11-03); on flensborg_medieval it shows as «¼ Witten»
+    (curator 2026-12-08)."""
     if not isinstance(raw, str) or entity not in denmark_page_entities():
         return raw
     return _danish_display_str(raw, entity)
@@ -459,9 +465,9 @@ def _danish_display_str(raw: str, entity) -> str:
     function of the two, memoised (the merger asks it twice per candidate
     pair, ~40 M times for danish_realm)."""
     raw = _LEBARD_RE.sub("Penning", raw)
-    raw = _VIERTELWITTEN_RE.sub("Penning", raw)
     for rx, word in _ENTITY_FORMS.get(entity, ()):
         raw = rx.sub(word, raw)
+    raw = _VIERTELWITTEN_RE.sub("Penning", raw)
     if entity not in _ENTITY_KEEP_WITTEN:
         raw = _WITTEN_RE.sub("Hvid", raw)
     return _KOBBERSTERLING_RE.sub("Sterling", raw)

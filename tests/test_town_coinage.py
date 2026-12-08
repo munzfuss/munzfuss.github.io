@@ -36,10 +36,11 @@ class Ruler(unittest.TestCase):
 
 
 class Nominal(unittest.TestCase):
-    def test_viertelwitten_is_one_penning_on_the_denmark_page(self):
+    def test_viertelwitten_is_quarter_witten_on_flensborg(self):
         from lib.nominal_synonyms import danish_display_nominal
+        # «¼ Witten» on Flensborg (curator 2026-12-08, was «1 Penning»)
         self.assertEqual(danish_display_nominal("1 Viertelwitten", "flensborg_medieval"),
-                         "1 Penning")
+                         "¼ Witten")
         # Flensborg is Holstein coinage: German names (curator 2026-11-04)
         self.assertEqual(danish_display_nominal("1 Witten", "flensborg_medieval"), "1 Witten")
         self.assertEqual(danish_display_nominal("1 Dreling", "flensborg_medieval"), "1 Dreiling")
