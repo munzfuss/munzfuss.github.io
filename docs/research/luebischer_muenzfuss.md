@@ -2140,6 +2140,16 @@ silver in the acts' count (0,23744 g at S = 15, 0,22934 g at S = 15,53) against 
   779/1000*»); neither the piece, its weight, the number of assays nor the method is given. So 779 / 530 / 800 come from some
   piece inside 0,98–1,33 / 0,28–0,37 / 1,09–1,30 g, never from SHM 1,38 g or Jesse 340a 0,42 g. Would be settled by Siggaard's
   protocol or the National Museum's cards (not in our sources).
+  The Dreiling 427 «*Finhed: 675/1000—759/1000*» (Lindahl s. 76) is the same case: a range, so at least two assays, but
+  neither the pieces, their weights or variant (with / without the dots over the shield, see «427: two weight groups»)
+  nor the count is given. Method: not stated by Lindahl. The same assayer worked for Galster 1934 (`galster-1934-junge`,
+  pdf 24 = s. XXI), who writes «*Det er vanskeligt at faa undersøgt Lødigheden, idet Mønterne derved ødelægges. Et lille
+  Antal mere almindelige Mønter er dog velvilligt blevet undersøgt af Statsguardein Johs. Siggaard*» — Siggaard's assay
+  destroyed the coin, i.e. a destructive (fire / chemical) assay, not a surface or touchstone test. That Lindahl's
+  1955 assays used the same procedure is a hypothesis (same assayer); and if so, the assayed pieces no longer exist.
+  No other assay of 427 found: Hauberg 1886 s. 155 gives weight only (Mynt-Guardein S. Groth's assays, s. 165 n., cover
+  the sterlings and «*mere almindelige Mynter*», none printed for the Flensborg Trepenning); Jesse 1928 S. 92 gives the
+  fineness of the city Dreilinge only; Galster 1942 nr 5 weights only.
 - **SHM 3395589 (1,38 g), looked at 2026-12-09** (record + both photos, samlingar.shm.se): Ven hoard (Tuna, Sankt Ibb, Skåne),
   acc. 6550 sub-no. 53, «1 witten», 1359–1378, Jesse 339; no conservation note. Photos: dull grey-brown patina, rust-brown spots
   at the edge, no crust or adhering fragments, legends worn — an uncleaned, worn coin. A hoard coin can gain weight only by
