@@ -243,6 +243,26 @@ Playbook with API traps, candidate lists and field rules: `docs/SHM_HARVEST.md`.
 Scripts: `search_shm.py` → `fetch_shm.py` → `parse_shm.py` →
 `maintenance/build_shm_seed.py`; cache `scripts/cache/shm/`.
 
+### museum-digital — open JSON API (since 2026-12-09)
+
+**Scope**: museum records published through `global.museum-digital.org`
+(HAUM Braunschweig and other German museums). Access policy and record quirks:
+`docs/SOURCES.md` §8.5.
+
+- Scripts: `fetch_museum_digital.py` → `parse_museum_digital.py` →
+  `maintenance/build_museum_digital_seed.py`.
+- URL pattern: `https://global.museum-digital.org/json/object/<id>` (JSON,
+  no key; plain urllib with an ASCII browser UA works); search
+  `…/json/objects?s=<query>`; object page `…/object/<id>`.
+- Cache: `scripts/cache/museum_digital/objects/<id>.json` (raw) →
+  `scripts/cache/museum_digital/<id>.json` + `_parsed_index.json`.
+- **Adding an object**: put `<id>: why` into `OBJECTS` in the fetcher (or
+  run it once with `--id <id|url>`), then parse, seed, merge + absorb the
+  entity. A museum not yet in `_INSTITUTIONS` (seed builder) is labelled with
+  the record's own institution name — add a short form there; a denomination
+  keyword not in `_DENOMINATION_TAGS` leaves the nominal empty (the merge then
+  rests on the catalogue numbers).
+
 ### danskmoent.dk Galster page series (added 2026-05-16)
 
 **Scope**: pre-Christian-III rulers (Hans 1497+, Christian II 1513-1523, Frederik I 1523-1533, Christian III pre-1541). Fills the gap Hede 1957 doesn't cover.
@@ -1084,6 +1104,9 @@ scripts/cache/   ← git submodule (munzfuss-harvest private repo)
 │       └── pages/wilcke_7-{1..8}.txt
 ├── ikmk/
 │   └── <id>.json                             # IKMK Berlin
+├── museum_digital/
+│   ├── objects/<id>.json                     # raw API record
+│   └── <id>.json + _parsed_index.json        # parsed sidecars
 ├── danskmoent/
 │   └── galster/
 │       ├── _manifest.json

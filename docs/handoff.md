@@ -16,6 +16,16 @@
 > `docs/TODO.md` (with full context).
 
 
+## 2026-12-09 — museum-digital harvester (branch `claude/awesome-snyder-3343a1`, unpushed)
+
+- **New source** museum-digital (`global.museum-digital.org`, public JSON API, CC BY-NC-SA): `fetch_museum_digital.py`
+  → `parse_museum_digital.py` → `maintenance/build_museum_digital_seed.py`; SOURCES §8.5, HARVEST_GUIDE playbook.
+  Add an object = id into `OBJECTS` (or `--id`), parse, seed, merge + absorb its entity.
+- **First object** 1524787 (HAUM Braunschweig 325/17, Leschhorn 2015 no. 957) merged automatically into the Flensborg
+  Jesse 339 witten class `c-9ed6691b`: 1,26 g and 19 mm labelled «HAUM Braunschweig 325/17», «1379 [circa]» as a
+  hedged year (the class keeps its curated 1350–1381), «Leschhorn# 957» in `others`. verify_reflow 0 losses.
+- **Not ours:** `scripts/cache/museum_digital/haum_lueneburg/` (Lüneburg wittens 6777–6779, another session's extract).
+
 ## 2026-12-08 — Jesse 1928 / Hauberg 1886 / Galster 1942 / KMM merges (branch `claude/zen-bose-d4a4e6`, unpushed)
 
 - **Shipped:** `8dad9fa` (curator-approved merges: danish_realm G3/5/8-12/11/16/19/20/21/22/23, Flensborg Jesse

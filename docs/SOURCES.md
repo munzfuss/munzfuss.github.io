@@ -1169,6 +1169,56 @@ entity from the production place via the mint registry. First objects:
 SHM 3395588 and 3395589, Flensburg wittens Jesse 339 from the Ven/Tuna hoard
 (acc. 6550; 1,28 and 1,38 g), merged automatically into the Jesse 339 class.
 
+### 8.5 museum-digital — `global.museum-digital.org` (harvested since 2026-12-09)
+
+The German-led aggregator through which many museums publish their
+collection records (HAUM Braunschweig, Museum Lüneburg and others; regional
+instances such as `nds.museum-digital.de` are views of the same records).
+A coin record gives inventory number, material, weight and diameter, the
+inscription, the «Created» (Hergestellt) event with place and time, the
+literature lines as the museum typed them, keywords and images.
+
+**Access policy.** Public JSON API, no key, no account:
+`https://global.museum-digital.org/json/object/<id>` (one record) and
+`…/json/objects?s=<query>` (search). Human page:
+`https://global.museum-digital.org/object/<id>`. Our use is non-commercial
+scholarly research with attribution, one request at a time with a pause
+(`scripts/fetch_museum_digital.py`, 2 s). Record metadata and the images seen
+so far are **CC BY-NC-SA** (stated per record in `licence` and per image in
+`rights`, with the photographer); we link the object page and copy no image.
+
+**Record quirks.**
+- No denomination field. The denomination appears, if at all, as a keyword
+  («Witte (Münze)»); `object_name` is the issuer («Flensburg: Stadt»).
+- `event_time_certain: "n"` is the museum's own reservation on the dating;
+  the object page prints it «1379 [circa]» (English interface «[About]»). The
+  seed takes it as a hedged `circa` year with that text as printed.
+- Literature is free text in `literature_title`, author and year fields
+  mostly empty: «Jesse, Münzverein 339», «Lange 6a.», «W. Leschhorn,
+  Mittelalterliche Münzen (2015) Nr. 957 (dieses Exemplar)». The parser takes
+  the surname as register and the final number as locator; «(dieses
+  Exemplar)» marks a catalogue that describes this very specimen (on 1524787
+  the record's `comparable_objects` «HAUM Mittelalter: 0957» carries the same
+  number as «Leschhorn … Nr. 957»).
+- Weight and diameter come twice (`measurements` and `additional.measurements`)
+  with an `exactness` flag; `object_dimensions` prints them as text.
+
+**Pipeline:** `scripts/fetch_museum_digital.py` (harvest list `OBJECTS`,
+object id → why; `--id` for a one-off) →
+`scripts/cache/museum_digital/objects/<id>.json` →
+`scripts/parse_museum_digital.py` → `scripts/cache/museum_digital/<id>.json` +
+`_parsed_index.json` → `scripts/maintenance/build_museum_digital_seed.py` →
+`data/v2/seed/museum_digital/<entity>.yml`, id `museum-digital-<id>`, weight
+readings labelled with museum and inventory number («HAUM Braunschweig
+325/17»; institution names in `_INSTITUTIONS`). Catalogue lines go through
+`lib.catalog_codes.catalog_from_ref_dict` (typed field when the schema has
+one, else «Leschhorn# 957» in `others`). First object: 1524787, HAUM
+Braunschweig 325/17, Flensburg witten Jesse 339 / Lange 6a, 1,26 g, merged
+automatically into the Jesse 339 class. No Ribe witten (Jesse 692) is on
+museum-digital (searched 2026-12-09). `scripts/cache/museum_digital/haum_lueneburg/`
+holds an earlier hand-saved extract (Lüneburg wittens, objects 6777–6779),
+not produced by these scripts.
+
 ---
 
 ## 9. Academic / research repositories
@@ -2195,6 +2245,7 @@ Last reviewed: 2026-05-13.
 | **NumisMaster MC_ (Phase 1b inventory)** | `scripts/cache/numismaster/mc_index.json` (101 MC_IDs) + `_walks/*.txt` (28 page-text dumps) | 2026-05-16 | OK | Two-session inventory walk via Chrome MCP. Cumulative ~1900 in-window entries text-dumped (KM/MB/FR/C# + denom + year + country_label) across 4 sub-scopes. SH-cluster 562/562 walked + 101 MC_IDs anchored (HG-Rendsborg + GLÜCKSTADT). DK clean walk 40/53 pages (in-window 1591-1914). Norge clean walk 14/23 pages (in-window 1608-1813). Sweden 0 entries in Christian II window 1514-1523 — closed with negative finding. Remaining ~1800 MC_NNNNN anchors pending extraction before Phase-4 urllib bulk fetch. Cache root via `lib.paths.NUMISMASTER_CACHE`. |
 
 | **NumisMaster (source site)** | — | 2026-05-17 | 🔴 **OFFLINE** | Site dead as of 2026-08-07 — all URLs 302 → numismaticnews.net/pricing. Cache is a permanent frozen archive; re-fetch impossible. Successor = NGC (§1.5). |
+| **museum-digital** | `scripts/cache/museum_digital/{objects/<id>.json,<id>.json}` (1 object) | 2026-12-09 | OK | Public JSON API, no key, no rate limit seen at one request per 2 s; chosen objects only (§8.5). |
 | **NGC World Price Guide** | *(not yet harvested)* | — | **surveyed** | Access surface fully mapped 2026-08-07 (§1.5 + §13.13). No API; browser-context `fetch()` only — Playwright tested in 7 configs and blocked in all, see §13.13(c2). Target = German territories absent from the NumisMaster walk. Fetcher not yet written. |
 
 When the «Status» column shows anything other than `OK`, the affected harvest pipeline is blocked and TODO entries reference the recovery procedure.
