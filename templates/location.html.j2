@@ -161,6 +161,14 @@
     columns carry `anchor_key` — the weight source the value was computed from,
     «|»-joined when a group merged several — so the mark follows the arithmetic
     down from the reading it came from, the way «(?)» does. -#}
+{#- ▲ / ▼ beside a weight the source names as the heaviest / lightest of the
+    type, or a bound of the weight range it gives (curator 2026-12-09). -#}
+{%- macro ext(sources, exts) -%}
+  {%- set ns = namespace(k=none) -%}
+  {%- for src in (sources or []) -%}{%- if exts and src in exts and ns.k is none -%}{%- set ns.k = exts[src] -%}{%- endif -%}{%- endfor -%}
+  {%- if ns.k -%}&nbsp;<span class="extreme-mark" data-tooltip="{{ ui_get('marker.extreme.' ~ ns.k) }}">{{ '▲' if ns.k.endswith('max') else '▼' }}</span>{%- endif -%}
+{%- endmacro -%}
+
 {%- macro mark_derived(anchor_key, marks) -%}
   {{ mark((anchor_key or '').split('|'), marks) }}
 {%- endmacro %}
@@ -285,7 +293,7 @@
   <td class="c-w{% if coin.msr_n > 1 %} c-msr{% endif %}">
     {%- if coin.msr_n > 1 -%}
       {%- set _qm -%}{%- if not coin.raw.weight_rough_verified %}{{ uq(umark(coin.raw, 'weight'), br=False) }}{% endif -%}{%- endset -%}
-      {%- for s in coin.msr_weight_segs -%}<div class="msr-seg{% if coin.msr_short_n and not s.span_s %} msr-cut{% endif %}{% if s.cu %} msr-cu{% endif %}" style="--span:{{ s.span }}{% if coin.msr_short_n %};--span-s:{{ s.span_s }}{% endif %}">{% set _k = mkind(s.anchor, coin.weight_marks) %}{% if s.value is none %}{{ nv() }}{% elif s.sources %}<span class="alt-source" data-tooltip="{{ tips(s.sources) }}">{{ sv(fmt_num(s.value, decimals=s.decimals, unit=''), _k) }}</span>{% set _m = mark(s.anchor, coin.weight_marks) %}{% if not _m|trim %}{{ _qm|safe }}{% endif %}{{ _m }}{% else %}{{ sv(fmt_num(s.value, decimals=s.decimals, unit=''), _k) }}{% set _m = mark(s.anchor, coin.weight_marks) %}{% if not _m|trim %}{{ _qm|safe }}{% endif %}{{ _m }}{% endif %}</div>{%- endfor -%}
+      {%- for s in coin.msr_weight_segs -%}<div class="msr-seg{% if coin.msr_short_n and not s.span_s %} msr-cut{% endif %}{% if s.cu %} msr-cu{% endif %}" style="--span:{{ s.span }}{% if coin.msr_short_n %};--span-s:{{ s.span_s }}{% endif %}">{% set _k = mkind(s.anchor, coin.weight_marks) %}{% if s.value is none %}{{ nv() }}{% elif s.sources %}<span class="alt-source" data-tooltip="{{ tips(s.sources) }}">{{ sv(fmt_num(s.value, decimals=s.decimals, unit=''), _k) }}</span>{{ ext(s.anchor, coin.weight_extremes) }}{% set _m = mark(s.anchor, coin.weight_marks) %}{% if not _m|trim %}{{ _qm|safe }}{% endif %}{{ _m }}{% else %}{{ sv(fmt_num(s.value, decimals=s.decimals, unit=''), _k) }}{{ ext(s.anchor, coin.weight_extremes) }}{% set _m = mark(s.anchor, coin.weight_marks) %}{% if not _m|trim %}{{ _qm|safe }}{% endif %}{{ _m }}{% endif %}</div>{%- endfor -%}
     {%- elif coin.weight_groups -%}
       {#- One weight the pipeline inferred (e.g. the standard's rough weight)
           sits in «[ ]» like an inferred fineness; several keep «(?)». -#}
@@ -297,9 +305,9 @@
         {%- set _dec = g.display_decimals if g.display_decimals is not none else 2 -%}
         {%- set _txt = fmt_num(g.value, decimals=_dec, unit='') -%}
         {%- set _k = mkind(g.sources, coin.weight_marks) -%}
-        {%- if g.is_unanimous and not g.sources -%}{{ sv(_txt, _k) }}{% set _m = mark(g.sources, coin.weight_marks) %}{% if not _m|trim %}{{ _qmark|safe }}{% endif %}{{ _m }}
-        {%- elif g.is_unanimous -%}<span class="fin-src" data-tooltip="{{ tips(g.sources) }}">{{ sv(_txt, _k) }}</span>{% set _m = mark(g.sources, coin.weight_marks) %}{% if not _m|trim %}{{ _qmark|safe }}{% endif %}{{ _m }}
-        {%- else %}<span class="alt-source" data-tooltip="{{ tips(g.sources) }}">{{ sv(_txt, _k) }}</span>{% set _m = mark(g.sources, coin.weight_marks) %}{% if not _m|trim %}{{ _qmark|safe }}{% endif %}{{ _m }}
+        {%- if g.is_unanimous and not g.sources -%}{{ sv(_txt, _k) }}{{ ext(g.sources, coin.weight_extremes) }}{% set _m = mark(g.sources, coin.weight_marks) %}{% if not _m|trim %}{{ _qmark|safe }}{% endif %}{{ _m }}
+        {%- elif g.is_unanimous -%}<span class="fin-src" data-tooltip="{{ tips(g.sources) }}">{{ sv(_txt, _k) }}</span>{{ ext(g.sources, coin.weight_extremes) }}{% set _m = mark(g.sources, coin.weight_marks) %}{% if not _m|trim %}{{ _qmark|safe }}{% endif %}{{ _m }}
+        {%- else %}<span class="alt-source" data-tooltip="{{ tips(g.sources) }}">{{ sv(_txt, _k) }}</span>{{ ext(g.sources, coin.weight_extremes) }}{% set _m = mark(g.sources, coin.weight_marks) %}{% if not _m|trim %}{{ _qmark|safe }}{% endif %}{{ _m }}
         {%- endif -%}
       {%- endfor -%}
     {%- elif coin.raw.weight_rough_label -%}

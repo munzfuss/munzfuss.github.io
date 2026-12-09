@@ -493,9 +493,17 @@ def resolve_tips(items, ui: dict, lang: str) -> str:
     from .compute import DERIVED_SEP, READING_SEP
     # A per-reading suffix (compute.READING_SEP) never reaches the reader.
     _rs = re.compile(re.escape(READING_SEP) + r"\d+")
+    # A weight-range bound is shown by its ▲ / ▼ beside the value, so the
+    # plain source label drops «(lower / upper bound …)»; a derived label
+    # («weight — <source> (upper bound …)») keeps it (curator 2026-12-09).
+    from .weight_range import UI_KEY_MARK as _UK
+    _bound = re.compile(r" \(" + re.escape(_UK) + r"weight_range\.(?:lower|upper)"
+                        + re.escape(_UK) + r"\)")
     _clean: list = []
     for i in items or []:
         i = _rs.sub("", i) if isinstance(i, str) else i
+        if isinstance(i, str) and DERIVED_SEP not in i:
+            i = "\n".join(_bound.sub("", ln) for ln in i.split("\n"))
         if not (isinstance(i, str) and i in _clean):
             _clean.append(i)
     items = _clean

@@ -2673,6 +2673,10 @@ tr.msr-sh .msr-cut { display: none; }
    (The `.approximate` value class gets no rule on purpose.) */
 .approximate-mark { color: var(--text-muted); cursor: help; font-weight: 600;
                   font-family: var(--font-sans); }
+/* ▲ / ▼ .extreme-mark — the heaviest / lightest piece a source gives for the
+   type, or a bound of the weight range it prints (curator 2026-12-09). */
+.extreme-mark { color: var(--text-muted); cursor: help; font-size: .75em;
+                vertical-align: .1em; font-family: var(--font-sans); }
 /* (?) .hedged-mark — a member source gives this value with its own reservation
    («Søsling(?)»), shown beside the class's value. Same look as «(?)»
    (.unverified): the source is unsure, nothing is struck (curator 2026-11-09). */

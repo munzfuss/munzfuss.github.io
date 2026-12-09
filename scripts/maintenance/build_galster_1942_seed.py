@@ -93,7 +93,9 @@ def collect() -> list[dict]:
         label = _label(nr)
         readings = [{"value": v, "source": label,
                      "approximate": average_reason(label, p, v)} for v, p in avgs]
-        readings += [{"value": v, "source": label} for v, _p in singles]
+        readings += [{"value": v, "source": label,
+                      **({"extreme": "max"} if p.startswith("tungeste") else {})}
+                     for v, p in singles]
         entry = {
             "id": f"{ID_PREFIX}-{key}",
             "fuss": "seed_unsorted",

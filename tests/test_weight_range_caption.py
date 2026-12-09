@@ -115,7 +115,13 @@ class ExpansionTest(unittest.TestCase):
         from lib.weight_range import range_pairs
         ui = {"weight_range.lower": {"uk": "нижня межа"}, "weight_range.upper": {"uk": "верхня межа"}}
         p = range_pairs([{"min": 0.65, "max": 0.8, "source": "S"}])
-        self.assertEqual(resolve_tips([p[0][1]], ui, "uk"), "S (нижня межа)")
+        # A plain label shows the bare source: the bound is the ▼ / ▲ beside
+        # the value (curator 2026-12-09); a derived label still names it.
+        self.assertEqual(resolve_tips([p[0][1]], ui, "uk"), "S")
+        from lib.compute import DERIVED_SEP
+        ui["marker.k"] = {"uk": "вага — {w}"}
+        self.assertEqual(resolve_tips([f"marker.k{DERIVED_SEP}{p[0][1]}"], ui, "uk").splitlines()[-1],
+                         "вага — S (нижня межа)")
 
     def test_compute_uses_both_bounds(self):
         from lib.compute import normalise_field, range_pairs as rp

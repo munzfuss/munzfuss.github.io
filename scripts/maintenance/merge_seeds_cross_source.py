@@ -3980,6 +3980,9 @@ def _collect_field_list(members: list[dict], field: str,
                         entry[_mk] = item[_mk]
                 if item.get("specimen"):
                     entry["specimen"] = item["specimen"]
+                # «heaviest / lightest piece of the type» (FieldValue.extreme)
+                if item.get("extreme"):
+                    entry["extreme"] = item["extreme"]
                 key = (entry["value"], entry["source"], entry.get("specimen"))
                 if key not in seen:
                     seen.add(key)

@@ -337,6 +337,12 @@ class FieldValue(_StrictBase):
     # coin carries it yet). Lowest precedence: erroneous > suspect > fragment >
     # template > approximate. The reason is reader-facing prose (§0z).
     approximate: I18nText | None = None
+    # `extreme` says the source names this reading as the heaviest («max»)
+    # or the lightest («min») piece of the type it weighed («tungeste Ex.
+    # 1,18 g»). Rendered as a triangle beside the value, ▲ / ▼, the same
+    # sign a weight-range bound carries; the meaning goes in the triangle's
+    # tooltip, not in the source label (curator 2026-12-09).
+    extreme: Literal["max", "min"] | None = None
 
 
 class FinenessTrace(_StrictBase):

@@ -157,6 +157,28 @@ def marker_reasons(v) -> dict[str, tuple[str, object]]:
     return out
 
 
+def weight_extremes(readings, ranges) -> dict[str, str]:
+    """{label: kind} for the weight readings a source names as the heaviest /
+    lightest of the type (`FieldValue.extreme` → «max» / «min») and for the
+    two bounds of each weight range (→ «range_max» / «range_min»), keyed by the
+    same labels `normalise_field` and `range_pairs` give them."""
+    from .weight_range import ui_key
+    out: dict[str, str] = {}
+    if isinstance(readings, list):
+        shown = [fv for fv in readings if getattr(fv, "display", True) is not False]
+        for fv, lab in zip(shown, _reading_labels(shown)):
+            ext = getattr(fv, "extreme", None)
+            if lab and ext:
+                out[lab] = ext
+    lo, hi = ui_key("weight_range.lower"), ui_key("weight_range.upper")
+    for _v, lab in range_pairs(ranges):
+        if lab.endswith(f"({lo})"):
+            out[lab] = "range_min"
+        elif lab.endswith(f"({hi})"):
+            out[lab] = "range_max"
+    return out
+
+
 def primary_value(field) -> float | None:
     """The first value in a measurement field. For scalar form it's the
     only value; for list form it's the first list entry (treated as the
@@ -706,6 +728,10 @@ class ComputedCoin:
     weight_marks: dict[str, tuple[str, object]] = field(default_factory=dict)
     fineness_marks: dict[str, tuple[str, object]] = field(default_factory=dict)
     diameter_marks: dict[str, tuple[str, object]] = field(default_factory=dict)
+    # Weight readings that are the heaviest / lightest the source gives for
+    # the type: {label: "max" | "min" | "range_max" | "range_min"} — a
+    # FieldValue.extreme, or a bound of a weight_range_g. Rendered ▲ / ▼.
+    weight_extremes: dict[str, str] = field(default_factory=dict)
     weight_fein_groups: list[DisplayGroup] = field(default_factory=list)
     # Per-source Δ values, collapsed by rounded delta_g. Each group carries
     # delta_pct on it (computed from the canonical value ÷ soll_fein) so
@@ -1550,6 +1576,7 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
     # the fineness it used, so both readings' marks reach it (see `_anch`).
     cc.weight_marks.update({f"fin:{k}": v for k, v in cc.fineness_marks.items()})
     cc.diameter_marks = marker_reasons(coin.diameter_mm)
+    cc.weight_extremes = weight_extremes(coin.weight_rough_g, coin.weight_range_g)
 
     # Primary values (first list entry) drive the table's main display
     # and the "primary" Feingewicht/delta computation.
