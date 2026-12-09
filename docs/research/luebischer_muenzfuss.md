@@ -2108,6 +2108,31 @@ the contract does not say; (c) the count 540 was kept while the fineness fell. W
 Holstein mint contract or account; assays of Kiel Viertelwitten (Jesse 342) or more weighed and assayed Flensborg 340; the
 Parchim passage of HR I 2. Card, coin data and Notes not changed.
 
+*Why ≈ 3 % — the count candidates compared (curator 2026-12-09: «chosen to give a count with parallels» is not a research
+argument; check the alternatives) [C].* Heaviest 340 piece 0,42 g; the loss each known count would require, and the piece's fine
+silver in the acts' count (0,23744 g at S = 15, 0,22934 g at S = 15,53) against the norm:
+
+| Norm | Count / Lot | Rough, g | Loss needed | Fine vs norm (S 15 / 15,53) |
+|---|---|---|---|---|
+| Lübeck 1364 (?) | 408 / 9 | 0,57318 | 26,7 % | −26,4 / −28,9 % |
+| Lübeck 1353 (?) | 486 / 11 | 0,48119 | 12,7 % | −28,2 / −30,7 % |
+| Lübeck 1375 | 500 / 9 | 0,46771 | 10,2 % | −9,7 / −12,8 % |
+| Lübeck 1379 / 1381 | 516 / 9 | 0,45321 | 7,3 % | −6,9 / −10,0 % |
+| 540 / 9 (reconstructed) | 540 / 9 | 0,43307 | 3,0 % | −2,5 / −5,9 % |
+| Kiel 1379 | 540 / 8 | 0,43307 | 3,0 % | +9,7 / +5,9 % (piece better than the norm) |
+| Lübeck Hohlpfennig 1373 | 576 / 9 (prob.) | 0,40600 | −3,4 % (piece heavier) | +4,0 / +0,4 % |
+
+- **Yardstick for the loss of a heaviest piece, from sources:** Lübeck Viertelwitten of 1379 weigh 0,37–0,45 g (Jesse S. 88), the
+  heaviest 0,7 % under 516 (0,45321 g); Flensborg Witten 339 at 1,33 g is +0,1 % on 176. Heaviest pieces thus stand within ~1 % of
+  their norm; 7–10 % (516, 500) would be unusual. Limit: about ten weighed Flensborg 340 against Lübeck's many, so its heaviest
+  may lie further from the norm.
+- **Kiel 540 / 8** needs the same 3 % in weight, but the piece's fineness (8,7–9,05 Lot in the acts' count) is above 8 Lot and its
+  fine silver 6–10 % above the norm.
+- **Hohlpfennig 576** fits the numbers best (heavier by 3,4 %, fine +0,4 % at S = 15,53) but is uniface and hollow; 340 is two-sided
+  «Som Witten» (Galster 1942 nr 3, Jesse S. 74) — excluded by type.
+- **Reading:** of the counts known in the period, 540 fits best (≈ 3 % loss); that 340 was struck to it is not attested. No
+  better alternative found. The draft card's note was reworded accordingly (no «chosen to give a count»).
+
 *Which Lübeck Witten norm, from the heaviest pieces (curator questions 2026-12-08/09, ANALYSIS [C, «можна вважати»]).*
 - **Lindahl's assays: specimen unknown.** Lindahl 1955 s. 73: «*Finhedsprøver er velvilligt foretaget af statsguardein Johs.
   Siggaard*»; the exceptions named there (Erik VII's Lund gros, Christopher's skilling and søsling, his Malmø hvid) do not
