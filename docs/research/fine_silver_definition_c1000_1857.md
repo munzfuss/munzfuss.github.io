@@ -209,7 +209,9 @@ he names the 1384 assay as the example of «marca puri» for mixed silver. The 1
 «*Examinatio facta de moneta, videlicet quot albos continuit marca puri argenti … De schrodinghe van Lubeke holt 44 worpe
 unde 3 witte; de beholt in deme vure unam marcam puri*». Two readings: Koppmann (S. 341 n.) — mark of Lübeck-sign silver
 = 19 Lot rough, 179 Witten → 1,551 g each [C]; Jesse S. 89 — «*die hier als marca puri argenti bezeichnet wird, aber die
-rauhe Mark bedeutet*» → 1,306 g [C]; n. 334: the «fire» is the blanching («*Weißsieden*»). The find weights (§9.4) decide
+rauhe Mark bedeutet*» → 1,306 g [C]. (Corrected 2026-12-09: this line used to say that Jesse n. 334 reads the «fire» as the
+blanching. n. 334 belongs to the Lüneburg letter of 25 May 1387 — «*Eigentlich 44½ Wurf, aber das Gewicht von 2 Witten ging beim
+Weißsieden verloren*» — and says nothing about the «*vure*» of 1384.) The find weights (§9.4) decide
 for Jesse: the 1384 «marca puri» is the weighed mark of coin metal.
 
 ### 9.2 What the piece count N is reckoned on
