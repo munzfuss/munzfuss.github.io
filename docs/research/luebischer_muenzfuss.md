@@ -2843,6 +2843,12 @@ downloaded 2026-12-03): `buchenau-1925-jesse-quellenbuch` (S. 287), `hilliger-19
   fine. This is about Lower Saxony, and goes against Grautoff's «fine silver» for the Lübeck «lodighe mark» of 1365. ⚠ It cannot simply be
   carried over to Lübeck (cf. the Lüneburg guarantee of 1371 «*in redem lodighem sulvere*», §3.13); it does support taking 16 Lot of
   WEIGHT for the 174 Witten, which is how we compute 1,344 g.
+- **The 174 of 1365 counted from the full (weight) mark — weight check [C].** Jesse S. 79: the Lübeck Witten of the Lelkendorf find
+  (Behrens 44–47) «*1,31*» g mean (Hamburg and Lüneburg 1,28). 233,856 / 174 = 1,344 g; 1,31 is 2,5 % under it.
+  From a mark of pure silver at 15 Lot the count would be 174 × 15 / 16 = 163⅛ pieces per rough mark, 1,4336 g, and the mean
+  would lie 8,6 % under. So the coins fit Dittmer's reading (174 from the rough mark of 15-lot metal, S. 49) and Meier's «lötige Mark» = weight
+  mark, not Grautoff's «*lodighe Mark … Mark feinen Silbers*» (S. 128). ⚠ Behrens 44–47 are not dated within 1365–1376; at 176 (1,32873 g) the
+  shortfall is 1,4 %.
 - **Weight of the Cologne mark** - B. Hilliger, «*Die angebliche Kölnische Mark von 229,456 g*», 1926 S. 534-541 (seq 652-654, 661-665; read
   whole): against Guilhiermoz and Luschin. From Pegolotti (c. 1340) the Cologne mark = the Tower mark, 233,0976 g by his computation,
   «*daß dieses Gewicht schon damals, um 1340, die volle Höhe der heutigen Kölnischen Mark erreicht hatte*» (S. 540). Support for
