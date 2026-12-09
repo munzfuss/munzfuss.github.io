@@ -2174,6 +2174,58 @@ silver in the acts' count (0,23744 g at S = 15, 0,22934 g at S = 15,53) against 
   Flensborg 1,33 g, 12,98 Lot at S = 15,36, fine 1,03607 g (chemical) and Ribe 1,30 g, 13,19 Lot at S = 15,53, fine 1,04 g.
   Limits: one assay per type on an unknown specimen; S estimated from two 14th-c. assays (§9.6); the S chosen per coin is the
   one nearest a norm, so the two S values are a fit, not an independent measurement.
+- ⚠ **Superseded 2026-12-09 by the next block** (curator: the same norm reached at two different S is suspect). The result
+  «both 1375» stands, but on one common S and on fine weight, not on Lot at an S chosen per coin.
+
+*One S for both Witten, pre-1379 norms only (curator questions 2026-12-09) [C, «можна вважати»].*
+- **Lot alone cannot put both on one norm at one S.** 800 / 779 = +2,7 % = 0,35 Lot at any S. Per S (acts' Lot, nearest value):
+
+  | S (source in `fine_silver_definition_c1000_1857.md`) | 339: 779 ‰ | Ribe: 800 ‰ |
+  |---|---|---|
+  | 14¼ (Lübeck-sign silver 1365–74, Grautoff) | 13,99 → 14 | 14,37 → 14¼ |
+  | 14,65 (Valvationsbuch 1445 on Witten 1379) | 13,61 → 13½ | 13,98 → 14 |
+  | 14,84 (Lüneburg Valvationstabelle 12½) | 13,44 → 13 9/19 | 13,80 → 13¾ |
+  | 15 (1439–41, 1492) | 13,29 → 13¼ | 13,65 → 13¾ |
+  | 15,16 (Hamburg Witten 798 ‰) | 13,15 → 13¼ | 13,51 → 13½ |
+  | 15,36 (1403) | 12,98 → 13 | 13,33 → 13¼ |
+  | 15,53 (Sechsling 1392) | 12,84 → 12¾ | 13,19 → 13¼ |
+  | 16 | 12,46 → 12½ | 12,80 → 12¾ |
+
+  At every S one coin lands on a known norm, the other on 14 / 13¾ / 13¼, none attested. With one assay per type this does
+  not separate a lost norm from scatter: single pieces of one issue spread 3–4 % (Witten 1379 771–798 ‰; Schillinge 1432–41
+  Hamburg 614–634, Lüneburg 650–678; `fine_silver…` §9.6).
+- **Fine weight does.** Ribe is lighter and finer: 1,30 × .800 = 1,040 g; 339 1,33 × .779 = 1,03607 g (+0,4 % apart). S needed
+  for each norm = 16 × 1,038 / norm fine weight (acts' count):
+
+  | Norm before 1379 | fine g (acts) | S needed | vs S range from 14th-c. assays (14,65–15,53, mean 15,14) |
+  |---|---|---|---|
+  | 1366, 174 / 15–14¾ | 1,26–1,239 | 13,2–13,4 | below |
+  | 1367, 174 / 14½ | 1,218 | 13,6 | below |
+  | 1367–1374, 174 / 14¼ | 1,197 | 13,9 | below every value |
+  | **1375–1376, 176 / 13** | **1,07959** | **15,38** | inside; 15,36 = the 1403 recess's «fynes lodiges suluers» |
+
+  At S = 15,36 the 1375 norm holds 1,07959 × 15,36 / 16 = 1,03641 g: 339 −0,03 %, Ribe +0,35 %. Rough weight 176 to the mark
+  (1,32873 g): 339 +0,1 %, Ribe −2,2 %. The 1379 / 1381 recess (176 / 13 9/19) fits equally at S = 14,84, so fine weight alone
+  does not choose between 1375 and 1379 — the dating does.
+- **Dating, and its arguments (from the dating tables above).** 339: cross with quatrefoil and no 1379 star (Jesse S. 80,
+  Nöbbe, Lindahl / NNÅ 1942); the late school (Hauberg 1886 1388–95, Galster 1936 after 1386) is refuted there (note 1).
+  Ribe: Ernst 1948 1373–c. 1377 (crown 1373, council's advocatio to c. 1377, leopard seal first 1377, no 1379 star, German
+  hoards); Lindahl, Galster 1972, Stefke, Märcher c. 1376–81 agree; Hauberg 1380–90 and Jesse 1392 rest on refuted
+  premises (notes 2, 4). No counter-argument found; only norms up to 1379 are considered.
+- **Measured pre-1379 Witten.** Jesse S. 79–80: oldest Witten (cross type, before 1379) «*durchweg ein Korn von 13—14 Lot*»
+  (812–875 ‰), one Hamburg piece 13½ Lot. 339 (779) and Ribe (800) lie below the whole band. Those averages span c. 40
+  years, mostly 14¼–15-lot issues; the lower fineness fits the last pre-recess norm. For Ribe this agrees with Ernst's
+  1373–1377; for 339 it suggests (hypothesis — one assay, specimen unknown) that the heaviest piece and Lindahl's assay
+  belong to the late end of 1350–1379.
+- **Intermediate norms 1370–1374** (between 14¼ and 13): none attested; the 1373 recess stops striking for two years. A
+  13½–13¾ norm would fit our coins only at S ≈ 14,4–14,8, i.e. in the same place as the 1379 recess, which the dating
+  excludes. The data give such a lost norm no advantage.
+- **Reading:** both heaviest pieces can be regarded as struck to Lübeck 1375–1376, 176 / 13, at one S ≈ 15,36 for both.
+  The 1379 alternative needs S ≈ 14,8 and is not supported by the dating. Would change it: an act or mint account of
+  Flensborg or Ribe, a series of assays of 339 / 692, or a pre-1379 text giving the fineness of the silver charged.
+- **Same S in different towns?** Hypothesis only. Against it: the 1384 trial counts the coins of six towns against one
+  «*marca puri*» yet ranks their silver — «*De Wismerschen hadden dat beste sulver*», then Hamburg, Rostock, Lübeck,
+  Stralsund (HR I 2 Nr. 288, S. 341) — so silver counted alike was not equally good.
 
 ### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
