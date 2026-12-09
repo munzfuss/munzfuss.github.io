@@ -1,8 +1,8 @@
 # V2 seed_unified for political entity `flensborg_medieval`.
-# Generated 2026-12-08 by scripts/maintenance/merge_seeds_cross_source.py
+# Generated 2026-12-09 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/flensborg_medieval.yml across all sources.
 #
-# Input: 28 per-source seed entries.
+# Input: 29 per-source seed entries.
 # Output: 6 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
@@ -11,7 +11,7 @@
 # every reading per CLAUDE.md §9a. `sources[]` is the union.
 
 id: flensborg_medieval
-generated_at: '2026-12-08'
+generated_at: '2026-12-09'
 coins:
   - id: c-9ed6691b
     class_id: c-9ed6691b
@@ -31,11 +31,13 @@ coins:
       numista: '179715'
       jesse: '339'
       lange: 6a
+      others:
+        - Leschhorn# 957
     metal: silver
     metal_verified: true
     fineness_verified: true
     weight_rough_verified: true
-    diameter_mm_verified: false
+    diameter_mm_verified: true
     mint_verified: true
     verified: false
     year_verified: false
@@ -49,6 +51,8 @@ coins:
         source: Hauberg 1886 (Aarbøger 1886), s. 154
       - value: 1.25
         source: kmk
+      - value: 1.26
+        source: HAUM Braunschweig 325/17
       - value: 1.27
         source: numista
       - value: 1.28
@@ -79,6 +83,9 @@ coins:
       - min: 0.98
         max: 1.33
         source: Lindahl 1955 (NNÅ 1955), s. 74
+    diameter_mm:
+      - value: 19.0
+        source: HAUM Braunschweig 325/17
     uncertainty:
       year:
         - kind: inferred
@@ -130,6 +137,12 @@ coins:
           as_printed: ca. 1350 til reces 1379/81
           value: 1350-1381
           seed: lindahl-1955-flensborg-witten-leoparder
+        - kind: hedged
+          how: circa
+          source: HAUM Braunschweig
+          as_printed: 1379 [circa]
+          value: '1379'
+          seed: museum-digital-1524787
       metal:
         - kind: inferred
           how: from_name
@@ -160,6 +173,10 @@ coins:
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 74
       - type: museum
+        url: https://global.museum-digital.org/object/1524787
+        ref: HAUM Braunschweig 325/17 (museum-digital 1524787; Leschhorn no. 957, this specimen)
+        image: true
+      - type: museum
         url: https://samlingar.shm.se/object/0f02365d-9491-4bd1-8e0e-d72526ddbd42
         ref: SHM 3395588 (acc. 6550, sub-no. 52)
       - type: museum
@@ -174,6 +191,7 @@ coins:
       - kmk-169426
       - kmk-169993
       - lindahl-1955-flensborg-witten-leoparder
+      - museum-digital-1524787
       - shm-3395588
       - shm-3395589
     year_note:
