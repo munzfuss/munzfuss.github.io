@@ -2226,6 +2226,39 @@ silver in the acts' count (0,23744 g at S = 15, 0,22934 g at S = 15,53) against 
 - **Same S in different towns?** Hypothesis only. Against it: the 1384 trial counts the coins of six towns against one
   «*marca puri*» yet ranks their silver — «*De Wismerschen hadden dat beste sulver*», then Hamburg, Rostock, Lübeck,
   Stralsund (HR I 2 Nr. 288, S. 341) — so silver counted alike was not equally good.
+- ⚠ **Superseded 2026-12-09 by the next block** (curator constraints): «both 1375 at one S ≈ 15,36–15,41» needs silver better
+  than Hamburg's and lets the Ribe piece exceed the norm.
+
+*Town-specific S, with two constraints (curator 2026-12-09) [C, «можна вважати»].* (1) Each town's «pure» silver S may differ, and is
+not better than Hamburg's. (2) The Flensborg and Ribe coins are not better than the Lübeck norm of their time: acts' Lot
+(m × 256 / S) and fine weight ≤ norm.
+- **S of Hamburg before 1379.** Jesse S. 80 (page image): «*Die Probe eines hamburgischen Witten ergab allerdings 858/1000 = 13½
+  Lot, während das Lüneburger Valvationsbuch von 1445 die ältesten Witten nur 12⅓lötig befindet*». ⚠ 858 ‰ = 13,73 Lot, not 13½.
+  Cross type, before 1379; its norm unknown (40 years «*zeitlich zu gruppieren*» impossible). Implied S: norm 15 → 14,64;
+  14¾ → 14,89; 14½ → 15,15; 14¼ → 15,41; 13 → 16,9 (impossible, so not a 1375 piece). Curator: take ≈ 15,15 or less, not ≈ 15,4.
+  Other pre-1379 S evidence: bar silver 15 Lot 1224–30, coin = bar silver 15½ 1255–c. 1300 (Jesse S. 51–63); Grautoff's 14¼ for
+  Lübeck-sign silver 1365–74 is the same number Jesse reads as the Witten norm.
+- **Minimum S for each coin not to exceed a norm** = m × 256 / norm, and deviations (acts' Lot / fine weight):
+
+  | Norm before 1379 | 339 min S | 339 at S 14,4 / 15,15 | Ribe min S | Ribe at S 14,5 / 15,15 |
+  |---|---|---|---|---|
+  | 1375, 176 / 13 | **15,34** | +6,5 / +1,3 % | **15,75** | +8,6 / +4,0 % |
+  | 13½ (not attested; Lüneburg before 1381, hypothesis) | 14,77 | +2,6 / −2,5 % | **15,17** | +4,6 / +0,1 % |
+  | ≈ 14 (Grautoff's 1372 account, 4-2-4 per fine mark, [C]) | 14,24 | −1,1 / −6,0 % | 14,63 | +0,9 / −3,4 % |
+  | **14¼, 174 (Münzbuch 1367–1374)** | 13,99 | **−2,8 / −3,8 %** (S 14,4) | 14,37 | **−0,9 / −4,1 %** (S 14,5) |
+  | 14½, 174 (1367 to June) | 13,75 | −4,5 / −5,5 % | 14,12 | −2,6 / −5,8 % |
+
+  Rough weight against 174 (1,344 g): 339 −1,0 %, Ribe −3,3 %.
+- **Result.** 1375 (13 Lot) is excluded for both (S ≥ 15,34 / 15,75, better than Hamburg); the Lüneburg 13½ hypothesis for Ribe
+  likewise (S ≥ 15,17). Both coins can be regarded as struck to the Lübeck Witten of 1367–1374 (174 / 14¼; Grautoff's 1372 account
+  gives ≈ 14,0–14,15, taken as the same norm) at town S ≈ 14,4 (Flensborg) and ≈ 14,5 (Ribe), 1–4 % under the norm. These S
+  lie under Hamburg's and match those the old assays of the 1379 Witten imply (Valvationsbuch 14,65, Lüneburg table 14,84).
+- **Dating.** 339 (before 1379): no conflict. Ribe (Ernst 1373–1377): overlaps the 14¼ norm in 1373–1374 only (Lübeck at 13 Lot
+  by 1375), so under this reading Ribe struck at the start of its period. The 1373 recess's two-year stop bound its parties,
+  not Ribe.
+- **Limits.** One assay per type, specimen unknown; Hamburg's S rests on one piece of unknown norm; both constraints are the
+  curator's working assumptions, not attested; per-town S are chosen to give a small shortfall, i.e. a fit. Would settle it:
+  assays of datable 1367–1374 Witten, a pre-1379 text on the fineness of the towns' silver, an act of Flensborg or Ribe.
 
 ### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
