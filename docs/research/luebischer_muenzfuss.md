@@ -2259,6 +2259,24 @@ not better than Hamburg's. (2) The Flensborg and Ribe coins are not better than 
 - **Limits.** One assay per type, specimen unknown; Hamburg's S rests on one piece of unknown norm; both constraints are the
   curator's working assumptions, not attested; per-town S are chosen to give a small shortfall, i.e. a fit. Would settle it:
   assays of datable 1367–1374 Witten, a pre-1379 text on the fineness of the towns' silver, an act of Flensborg or Ribe.
+- ⚠ **Constraint (2) revised the same day (curator).** A mint applied the norm's Lot to its own «pure» silver taken as 16, so in
+  its own count every town got exactly the norm's Lot; the true fineness N × S / 16 came out lower where the silver was worse.
+  «Coin not better than the norm» is therefore met through S (town S ≤ the model towns'), not by a Lot shortfall. S is then
+  computed, not chosen: **S = m × 256 / N.**
+
+  | Norm before 1379 | S Flensborg (779 ‰) | S Ribe (800 ‰) | Admissible (S ≤ Hamburg ≈ 15,15; lowest attested 14¼) |
+  |---|---|---|---|
+  | 1375, 13 | 15,34 | 15,75 | no — better than Hamburg |
+  | 13½ (not attested; Lüneburg before 1381, hyp.) | 14,77 | 15,17 | Ribe = Hamburg's; for Flensborg no attested Lübeck norm |
+  | ≈ 14 (Grautoff's 1372 account, [C]) | **14,24** | 14,63 | yes |
+  | 14¼, 1367–1374 (Münzbuch) | 13,99 | **14,37** | Ribe yes; Flensborg 1,8 % under the lowest attested S |
+
+  **Reading (curator 2026-12-09):** Flensborg ≈ 14 Lot at S = 14,24 (13,99 for 14¼ judged too low); Ribe 14¼ at S = 14,37 — both
+  the Lübeck Witten of 1367–1374, 174 to the mark (rough 1,344 g; fine at the norm 1,176 / 1,197 g). Weight: 339 −1,0 %, Ribe −3,3 %.
+  Limits as above; in addition one assay fixes S only within the 3–4 % scatter of single pieces, so 13,99 and 14,24 are not
+  distinguishable by the data. ⚠ Flensborg's S = 14,24 equals Grautoff's 14¼ for Lübeck-sign silver 1365–74, but the norm 14¼
+  rests on Jesse's reading of the same mint-book entry, which Grautoff reads as the silver: the match is between two readings
+  of one number, not a corroboration.
 
 ### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
