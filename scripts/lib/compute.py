@@ -38,6 +38,44 @@ def _fin_authority_map() -> dict[str, int]:
 from .weight_range import range_pairs, range_marks, UI_KEY_MARK  # noqa: E402
 
 
+# One source can give several readings of one field (Galster 1942 nr 5: two
+# variant averages and the heaviest piece), and those readings can carry
+# different curation marks. Marks are looked up by source label, so such
+# readings get a distinct internal label: the source, READING_SEP and the
+# occurrence number. Pairing (`_toks`) and every tooltip
+# (render.resolve_tips) strip the suffix, so the reader sees the bare source.
+READING_SEP = "\x1d"
+_MARK_KINDS = ("erroneous", "suspect", "fragment", "template", "approximate")
+
+
+def _reading_labels(readings) -> list[str | None]:
+    """Source label per reading; a repeated source whose readings differ in
+    their marks gets «<source>\x1d<n>» from its second reading on."""
+    srcs = [getattr(fv, "source", None) for fv in readings]
+    def mark_of(fv):
+        return tuple((k, repr(getattr(fv, k, None))) for k in _MARK_KINDS
+                     if getattr(fv, k, None) is not None)
+    split = set()
+    for s in set(srcs):
+        if s and srcs.count(s) > 1:
+            if len({mark_of(fv) for fv, x in zip(readings, srcs) if x == s}) > 1:
+                split.add(s)
+    seen: dict[str, int] = {}
+    out = []
+    for s in srcs:
+        if s in split:
+            seen[s] = seen.get(s, 0) + 1
+            out.append(s if seen[s] == 1 else f"{s}{READING_SEP}{seen[s]}")
+        else:
+            out.append(s)
+    return out
+
+
+def strip_reading_label(s):
+    """The source label without its per-reading suffix (see READING_SEP)."""
+    return s.split(READING_SEP, 1)[0] if isinstance(s, str) else s
+
+
 def normalise_field(v) -> list[tuple[float, str | None]]:
     """Normalise a measurement field (scalar | list[FieldValue] | None)
     into a uniform list of (value, source) pairs. Scalar form means
@@ -62,11 +100,8 @@ def normalise_field(v) -> list[tuple[float, str | None]]:
         # (curator direction 2026-09-04). Withholding it would quietly change
         # the arithmetic on our own authority; marking it says what we know and
         # leaves the number on the page to be judged.
-        return [
-            (fv.value, fv.source)
-            for fv in v
-            if getattr(fv, "display", True) is not False
-        ]
+        shown = [fv for fv in v if getattr(fv, "display", True) is not False]
+        return [(fv.value, lab) for fv, lab in zip(shown, _reading_labels(shown))]
     # FieldValue object (shouldn't happen at this layer but defensive)
     if hasattr(v, "value"):
         if getattr(v, "display", True) is False:
@@ -110,13 +145,11 @@ def marker_reasons(v) -> dict[str, tuple[str, object]]:
     out: dict[str, tuple[str, object]] = {}
     if not isinstance(v, list):
         return out
-    for fv in v:
-        if getattr(fv, "display", True) is False:
-            continue
-        src = getattr(fv, "source", None)
+    shown = [fv for fv in v if getattr(fv, "display", True) is not False]
+    for fv, src in zip(shown, _reading_labels(shown)):
         if not src:
             continue
-        for kind in ("erroneous", "suspect", "fragment", "template", "approximate"):
+        for kind in _MARK_KINDS:
             why = getattr(fv, kind, None)
             if why is not None:
                 out[src] = (kind, why)
@@ -1548,7 +1581,7 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
     # Galster's 0,21-0,37 g pair with their own 0-0,212 fineness, not with
     # another source's specimen).
     def _toks(src):
-        return {t.split(" (" + UI_KEY_MARK, 1)[0].strip()
+        return {strip_reading_label(t).split(" (" + UI_KEY_MARK, 1)[0].strip()
                 for t in (src or "").split("\n") if t.strip()}
 
     # A weight and a fineness are ONE source's coherent reading when their

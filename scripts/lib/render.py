@@ -490,7 +490,15 @@ def resolve_tips(items, ui: dict, lang: str) -> str:
     a tooltip is an aid, and showing a bracketed key in its place would be
     worse than showing the untranslated text.
     """
-    from .compute import DERIVED_SEP
+    from .compute import DERIVED_SEP, READING_SEP
+    # A per-reading suffix (compute.READING_SEP) never reaches the reader.
+    _rs = re.compile(re.escape(READING_SEP) + r"\d+")
+    _clean: list = []
+    for i in items or []:
+        i = _rs.sub("", i) if isinstance(i, str) else i
+        if not (isinstance(i, str) and i in _clean):
+            _clean.append(i)
+    items = _clean
 
     # A label that is a Fuß name marks a value set from the standard
     # (tooltip-text rule 10); the tooltip says so instead of the bare name.
