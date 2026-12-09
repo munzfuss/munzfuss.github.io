@@ -2744,13 +2744,13 @@ S. 811, undated there, «1374-1379»).
 
 **Dreiling before 1392 — count per mark (curator question 2026-12-09).** No source found gives a count before the recess of
 10 Mar 1392. What exists: the 1374 complaint (Lüb. UB IV Nr. 723: «*penninghe van III penninghen*», no figure), the Hamburg
-Kämmereirechnungen «ternarii» from 1382/83 (J S. 91 n. 339, S. 196 n. 285; names only), Huck's 12 lot (fineness, no count) and
+Kämmereirechnungen «ternarii» from 1382/83 (J S. 91 n. 339, n. 285; names only), Huck's 12 lot (fineness, no count) and
 Huck's 1386 account of 13441 marks «*an drelinghen*» (Buchenau; a quantity struck, no count per mark). HR I 2–3 (1379–1388)
 have no Dreiling at all (word search, 2026-12-09); the 1389 recess (HR I 8 Nr. 936) none either.
 Specimens cannot fill it: the city Dreilinge before and after 1392 carry the same type (arms on both sides, J S. 91–92), and Jesse
 dates none of them before 1392 — only «*Die ältesten Stücke [410. 412. 416. 417] zeichnen sich durch Größe und Gewicht aus*» and
 «*Die Dreilinge scheinen durchweg alle dem 14. Jahrhundert anzugehören*» (J S. 92). His «erwähnt schon 1374 / 1382» at 412 / 417
-(J S. 196 catalogue) dates the denomination, not the piece. Weights there [C, 233,856 g mark]: Lübeck 412 1,05 g → 222,7; Lübeck
+(J catalogue) dates the denomination, not the piece. Weights there [C, 233,856 g mark]: Lübeck 412 1,05 g → 222,7; Lübeck
 mean (Behrens 56 a–w) 0,98 → 238,6; Wismar mean 0,93 → 251,5; Lüneburg 0,96 → 243,6; Hamburg mean 0,82 → 285,2 (Gaedechens
 1168–78, F. 11–13 Lot) — against 230 of 1392. Flensborg 427: heaviest 1,18 → 198,2; Galster's groups 1,01 / 0,92 → 231,5 / 254,2;
 Lindahl's mean 0,90 → 259,8. Only Lindahl n. 4 («*muligvis en halv snes år ældre end angivet*») would put 427 before 1392, and he
