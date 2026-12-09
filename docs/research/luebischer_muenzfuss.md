@@ -2283,7 +2283,13 @@ per-constraint and per-S-range notes written the same day.
     1403 recess's 15,36. **Ribe has no attested norm here** (13 needs 15,75, better than Hamburg's); only the unattested 13¼–13½
     (S 15,46–15,17), 13½ possibly Lüneburg's pre-1381 norm.
   - So the choice between «1367–1374 at S ≈ 14,2–14,6» and «Flensborg 1375 at S ≈ 15,3» turns on Hamburg's S.
-- **Weight.** Against 174 (1,344 g): 339 −1,0 %, Ribe −3,3 %. Against 176 (1,32873 g): 339 +0,1 %, Ribe −2,2 %.
+- **Weight — 174 or 176? (curator question: a Lot under 14 suggests 176).** Against 174 (1,344 g): 339 −1,0 % (SHM 1,38 g
+  +2,7 %), Ribe −3,3 %. Against 176 (1,32873 g): 339 +0,1 % (SHM +3,9 %), Ribe −2,2 %. The weights do not contradict 176 and fit
+  it slightly better, but the two counts differ by only 1,1 %, within the al marco scatter of single pieces, so the heaviest
+  pieces cannot decide. The acts do constrain it: before 1379 Lübeck has 176 only together with 13 Lot (1375–1376); every
+  1365–1374 norm (14¼–15 Lot) is 174. So «176 with ≈ 14 Lot» would be an unattested norm. 176 therefore means the 1375 norm:
+  Flensborg at S 15,34 (fits if Hamburg ≈ 15,41), Ribe at S 15,75 (better than Hamburg on either reading; only an unattested
+  176 / 13¼–13½ would fit). The weight leans to the high-S reading for Flensborg; for Ribe it settles nothing.
 - **Dating.** 339 (before 1379; c. 1350 floor weak): no conflict with either band. Ribe (Ernst 1373–1377): overlaps 14¼ in
   1373–1374 only (Lübeck at 13 Lot by 1375), so under the low-S reading Ribe struck at the start of its period; the 1373 recess's
   two-year stop bound its parties, not Ribe.
