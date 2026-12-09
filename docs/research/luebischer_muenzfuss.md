@@ -2082,7 +2082,7 @@ not stated — treated as chemical here, as the curator directed. The Viertelwit
 themselves be worn, so the true norm weights may be a little higher. Ribe: KMM 168622 weighs 1,3 g; Lindahl's 800 ‰ belongs
 to another specimen; at S = 15 that is 13,65 Lot, 1,109 g fine on 1,3 g [C] — a hypothesis only, no comparison drawn.
 
-*Reconstructed standard for 340 (draft card, curator 2026-12-08) and search for a parallel.* From the heaviest piece:
+*Reconstructed standard for 340 (curator 2026-12-08) and search for a parallel.* From the heaviest piece:
 233,856 / 0,42 = 556,8 per mark; allowing ≈ 3 % weight loss to wear (assumption) → **540**, rough 0,43307 g; at 9 Lot fine
 0,24360 g [C]. Searched the corpus (`kb.py`: «540 Stück», «540 Pfennige», «24 Stück mehr», «Viertelwitten 9 Lot», the Kiel
 wording) and `luebeck_coins_1346_1403.md` table 2. **No norm 540 / 9 is attested for 1350–1381.** Nearest:
@@ -2131,7 +2131,7 @@ silver in the acts' count (0,23744 g at S = 15, 0,22934 g at S = 15,53) against 
 - **Hohlpfennig 576** fits the numbers best (heavier by 3,4 %, fine +0,4 % at S = 15,53) but is uniface and hollow; 340 is two-sided
   «Som Witten» (Galster 1942 nr 3, Jesse S. 74) — excluded by type.
 - **Reading:** of the counts known in the period, 540 fits best (≈ 3 % loss); that 340 was struck to it is not attested. No
-  better alternative found. The draft card's note was reworded accordingly (no «chosen to give a count»).
+  better alternative found.
 
 *Which Lübeck Witten norm, from the heaviest pieces (curator questions 2026-12-08/09, ANALYSIS [C, «можна вважати»]).*
 - **Lindahl's assays: specimen unknown.** Lindahl 1955 s. 73: «*Finhedsprøver er velvilligt foretaget af statsguardein Johs.
@@ -2170,7 +2170,7 @@ silver in the acts' count (0,23744 g at S = 15, 0,22934 g at S = 15,53) against 
 
   At S = 15,53 the piece fits **Lübeck 1375, 176 / 13** in Lot, fine and rough weight within 2,2 %, consistent with the dating
   1373–1380; 1379 is supported by the Lot at S = 15,16 only.
-- **Result.** Both Witten point to the same Lübeck norm of 1375 (176 / 13). The draft card (variant C, not committed) shows
+- **Result.** Both Witten point to the same Lübeck norm of 1375 (176 / 13). Best-fitting readings:
   Flensborg 1,33 g, 12,98 Lot at S = 15,36, fine 1,03607 g (chemical) and Ribe 1,30 g, 13,19 Lot at S = 15,53, fine 1,04 g.
   Limits: one assay per type on an unknown specimen; S estimated from two 14th-c. assays (§9.6); the S chosen per coin is the
   one nearest a norm, so the two S values are a fit, not an independent measurement.
