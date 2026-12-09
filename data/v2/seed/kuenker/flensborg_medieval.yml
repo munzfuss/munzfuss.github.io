@@ -1,0 +1,41 @@
+status: seed
+source: Künker
+generated_at: '2026-12-09T16:11:07Z'
+entity: flensborg_medieval
+scope_note: 'Künker auction archive (kuenker.de/de/archiv/stueck/<id>), one entry per lot: denomination, dating, weight and catalogue numbers as the lot prints them.'
+coins:
+  - id: kuenker-249-1048
+    fuss: seed_unsorted
+    phase: kuenker
+    kind: kurant
+    nominal: 1 Dreiling
+    year_label: '1400'
+    year_first: 1400
+    year_last: 1400
+    year_ranges:
+      -   - 1400
+          - 1400
+    year_verified: false
+    ruler:
+    mint: Flensburg
+    mint_verified: true
+    catalog:
+      jesse: '427'
+      lange: 6b
+    weight_rough_g:
+      - value: 0.98
+        source: Künker 249, lot 1048
+    weight_rough_verified: true
+    issuing_entity: flensborg_medieval
+    verified: false
+    sources:
+      - type: auction
+        url: https://www.kuenker.de/de/archiv/stueck/56117
+        ref: Künker 249, lot 1048 (01.07.2014); Jesse 427 var.; Lange 6 b var
+    uncertainty:
+      year:
+        - kind: hedged
+          how: circa
+          source: kuenker
+          as_printed: Anfang 15. Jahrhundert
+          value: '1400'

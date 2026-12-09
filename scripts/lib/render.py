@@ -730,6 +730,7 @@ _UNC_SOURCE = {
     "galster_1942": "Galster 1942",
     "hauberg": "Hauberg 1886",
     "jesse": "Jesse 1928",
+    "kuenker": "Künker",
     "lindahl": "Lindahl 1955",
     "metallanalyser": "Lindblad, Metallanalyser",
     "ucoin": "ucoin",

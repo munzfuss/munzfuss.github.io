@@ -3,7 +3,7 @@
 # One record per cross-source class: an opaque immutable id, the class's
 # specimens (seed ids incl. those folded by §9a thinning), its lineage
 # (merged_into / split_into) and the mutable `label` (the unified id).
-# 6 active, 15 retired.
+# 6 active, 16 retired.
 
 id: flensborg_medieval
 classes:
@@ -65,6 +65,7 @@ classes:
       - galster1942-aarhus-flensborg-dreling
       - hauberg-1886-flensborg-trepenning
       - jesse-1928-flensborg-dreling
+      - kuenker-249-1048
       - lindahl-1955-flensborg-dreling
   - id: c-0258b236
     status: retired
@@ -122,6 +123,14 @@ classes:
     retired: '2026-12-08'
     members:
       - hauberg-1886-flensborg-firepenning
+  - id: c-7376bedd
+    status: retired
+    created: '2026-12-09'
+    label: unified-kuenker-249-1048
+    merged_into: c-fae94ebf
+    retired: '2026-12-09'
+    members:
+      - kuenker-249-1048
   - id: c-85207b8d
     status: retired
     created: '2026-12-08'

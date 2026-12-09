@@ -1002,6 +1002,21 @@ Individual auction lots with photos. Useful when an entry references a specific 
 
 **Access:** WebFetch works.
 
+**Harvested since 2026-12-09.** `{N}` is the ARCHIVE number; the page it
+redirects to has a different product number in its slug URL
+(`archiv/stueck/56117` → `…/flensburg-stadt-dreiling-…/144181`) — key a lot by
+the archive number only. A plain request with a browser User-Agent gets the
+page (no challenge). The lot facts sit in `product-detail-description-text`
+and the «Nominal/Jahr», «Seltenheit», «Zitate» property rows; auction number
+and lot number in the page's JSON-LD («Auktion 249», «Losnummer»).
+Pipeline: `scripts/fetch_kuenker.py` (harvest list `LOTS`, archive id → why)
+→ `scripts/cache/kuenker/raw/<id>.html` → `scripts/parse_kuenker.py` →
+`scripts/cache/kuenker/<id>.json` → `scripts/maintenance/build_kuenker_seed.py`
+→ `data/v2/seed/kuenker/<entity>.yml`, id `kuenker-<auction>-<lot>`. An undated
+lot («o. J. (…)») is dated through the builder's `_DATING` table (printed
+bracket text → year, hedged); a lot whose dating is not in the table is left
+out with a message. First lot: Auktion 249 lot 1048, Flensburg Dreiling.
+
 ### 7.3 NGC PriceGuide — **moved to §1.5**
 
 NGC is no longer merely an auxiliary price lookup: since NumisMaster went offline

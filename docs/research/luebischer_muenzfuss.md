@@ -2629,6 +2629,11 @@ coins = ‰ × 16 / 1000 [C]; one assay per type (Dreiling: a range of two value
   order could also be the reverse, or parallel dies. Type does not settle the start: the arms-in-shield type is prescribed in
   1392 (S. 91), but Jesse links Lübeck's first such Dreiling [412] with the mention of 1374.
   ⚠ Lindahl's weights 0,73–1,04 g, mean 0,90, Jesse S. 92 0,84 g; Galster's heaviest 1,18 g.
+  Further specimens (searched 2026-12-09): Künker 249 (1 July 2014) lot 1048 0,98 g, «*Mit FLenSBVRGen in der
+  Vorderseitenumschrift. Jesse 427 var.; Lange 6 b var.*», ex Künker 176 (2010) lot 5476 — the photo Numista 241401
+  uses; KMM 841155 (Jesse 427, find Gram Gård, 2020) no weight; Dorfmann 1930 S. 30 (Sarnekow hoard) 2 ex., no weight,
+  and on fineness only the inference that Flensborg, outside the 1392 recess, gave «*eine Gewähr für den Feingehalt
+  nicht*». No assay beyond Lindahl's found (museum-digital, IKMK, SHM, CoinArchives searched).
 - **Ribe:** 12,8 Lot is −10,2 % from 14¼, −1,5 % from 13, −5,2 % from 13½. So the fineness favours c. 1375–1379, in line with
   Märcher (c. 1376–1381); an issue of 1373–74 is less likely but not excluded (one assay; 1,19 g is 10 % light anyway).
   Independent of any norm: Uecker 2023 S. 91–92 (`uecker-2023-leseprobe`) redates the Vordingborg hoard, which holds a Ribe
