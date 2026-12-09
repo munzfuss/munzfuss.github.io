@@ -2313,7 +2313,34 @@ per-constraint and per-S-range notes written the same day.
   admit 1379–1381. So the dating does not exclude the recess norm. Gaps: no Lübeck norm is recorded for 1377–1378 (if 1375's 13 Lot
   ran on, Ribe there needs S 15,75 — excluded); whether Lüneburg changed its fineness in 1379 under the «slage» clause or only in
   1381 is not known from the sources. Would settle it: Galster 1942 / 1947 / 1972 own arguments, an assay of a Lüneburg Witten of
-  the old type, a Lübeck record for 1377–1378. Not yet put into the draft (curator).
+  the old type, a Lübeck record for 1377–1378.
+- **Ribe — Lüneburg evidence added, and the reading adopted (curator 2026-12-09) [C, «можна вважати»].**
+  - *Lüneburg types redated (via museum / secondary records, not read at first hand):* the four-lion Witten «Mader 18» dated
+    1377–1379 (HAUM Braunschweig, museum-digital 6777, after Mader 2012 / Leschhorn 2015 Nr. 897; Berlin IKMK 18238348 gives
+    Mader 18 = Jesse 305, 1377–1379); Lüneburg's coin of 1379–1381 is a different type, J 390 (small lion in a ring), «*als
+    Lüneburger Parallelprägung zu den Vertragswitten der Jahre 1379–81*» (Uecker 2023 S. 90, after Stefke, HBN 33/35);
+    star Witten J 367 from 1381. ⚠ Bahrfeldt (Berliner Münzblätter 1884 Sp. 452, 460, corpus `berliner-muenzblaetter-1883-1885`):
+    BOTH old types carry four lions — Nr. 5 = Jesse 305 (short footed cross, 1,23 g mean of 9) and Nr. 16 = Jesse 306 (long
+    cross dividing the legend, 1,34 g, one piece); which one Ribe copied is not settled. So the Ribe model was current
+    1377–1379.
+  - *Valuation of the model:* Bahrfeldt Sp. 452 on Nr. 5 «o. J. (vor 1381)», after «Valvationstabelle Nr. 2» (publ. Num.-sphrag.
+    Anzeiger 1882 Nr. 1, not held): «*De wegende mark disses geldes holt inne XIII lod fins sulvers*» (13 Lot = 812,5 ‰). On the
+    scale of the Lüneburg roll Jesse cites (Witten 1379, norm 13 9/19 → 12½, S 14,84; Dreiling 1392, norm 12 → 11⅓, S 15,11)
+    13 Lot found corresponds to a norm 13 × 16 / S ≈ 13,77–14,02 [C] — above Lübeck's 13 of 1375–1376. ⚠ That Jesse's
+    «Lüneburger Valvationstabelle» and Bahrfeldt's «Valvationstabelle Nr. 2» are one roll is likely (Jesse S. 93 cites its 11⅓)
+    but not verified. Ribe (800 ‰) is 1,5 % below its model's 812,5 ‰.
+  - *Lübeck 1376–1378:* the Münzbuch ends in 1376 (Jesse S. 168), so 1377–1378 is a gap in the record, not a known absence of
+    change. Hanserecesse I 2 S. 124, Stade 29 Mar 1376 §6: «*umme de munte, dar vele claghe over komen is … dat se ghebetert
+    werde*». Hypothesis: a rise above 13 Lot after 1376, which the 1379 recess (13 9/19) fixed; no record of a step.
+  - *Star:* the star marks the 1379 recess parties; Ribe was not one, and its Lüneburg model was struck without the star until
+    1381, so a starless Ribe coin is expected for any year before 1381; Ernst's «no star → before 1379» holds only if Ribe had
+    copied Lübeck or Hamburg (Flensborg, also no party, did adopt the star type after 1379, J 371, from another model).
+  - *Reading adopted:* Ribe target **13½ Lot (≈ 13 9/19, the recess norm), 176 to the mark, at S = 15,17** (13 9/19: 15,20);
+    rough 1,32873 g, fine at the norm 1,12112 g; heaviest pieces −2,2 %; S −1,1 % against Flensborg (15,34) and ≈ the modern
+    assay of the 1379 Witten (15,16). Either the recess norm (1379–1381) or a pre-recess norm of 1377–1379 near it (not attested).
+    Dating c. 1377–1381 (Märcher s. 372 «*tidligst … omkring 1377*», end 1381). Alternative not adopted: ≈ 14 / 174 at S 14,63
+    (fits the model's roll value and the Valvationsbuch S 14,65, needs Ernst's 1373–1374). Limits: one assay; Mader and Stefke
+    seen only through HAUM / IKMK / Uecker; the roll scale rests on one roll being the same; 13½ before 1379 has no act.
 - **Limits.** One assay per type, specimen unknown; one assay fixes S only within the 3–4 % scatter of single pieces; Hamburg's S
   rests on one piece of unknown norm; the principle and the Hamburg bound are the curator's working assumptions, not attested.
   Would settle it: assays of datable 1367–1374 / 1375–1376 Witten (Hamburg or Lübeck), a pre-1379 text on the fineness of the
