@@ -211,6 +211,12 @@ NGC_CACHE: Path = HARVEST_ROOT / "ngc"
 # → shm/<object number>.json + _parsed_index.json (scripts/parse_shm.py).
 # Added 2026-12-01.
 SHM_CACHE: Path = HARVEST_ROOT / "shm"
+# museum-digital (global.museum-digital.org) — the German-led museum
+# aggregator; open JSON API, one object per request, no key. Layout:
+# museum_digital/objects/<object id>.json (whole API record,
+# scripts/fetch_museum_digital.py) → museum_digital/<object id>.json +
+# _parsed_index.json (scripts/parse_museum_digital.py). Added 2026-12-09.
+MUSEUM_DIGITAL_CACHE: Path = HARVEST_ROOT / "museum_digital"
 
 
 def refresh() -> None:
@@ -222,7 +228,7 @@ def refresh() -> None:
     before doing any actual cache I/O so the eager resolution at import-
     time is already correct.
     """
-    global HARVEST_ROOT, HEDE_CACHE, IKMK_CACHE, NUMISTA_CACHE, UCOIN_CACHE, BRUUN_CACHE, GALSTER_CACHE, KONKORDANS_CACHE, NUMISMASTER_CACHE, KMK_CACHE, NGC_CACHE, SHM_CACHE
+    global HARVEST_ROOT, HEDE_CACHE, IKMK_CACHE, NUMISTA_CACHE, UCOIN_CACHE, BRUUN_CACHE, GALSTER_CACHE, KONKORDANS_CACHE, NUMISMASTER_CACHE, KMK_CACHE, NGC_CACHE, SHM_CACHE, MUSEUM_DIGITAL_CACHE
     global MORD_CACHE, SECHER_CACHE, SCHOU_CACHE, MB_CACHE
     global LIBRARY_ROOT
     HARVEST_ROOT = _resolve_harvest_root()
@@ -242,3 +248,4 @@ def refresh() -> None:
     KMK_CACHE = HARVEST_ROOT / "kmk"
     NGC_CACHE = HARVEST_ROOT / "ngc"
     SHM_CACHE = HARVEST_ROOT / "shm"
+    MUSEUM_DIGITAL_CACHE = HARVEST_ROOT / "museum_digital"
