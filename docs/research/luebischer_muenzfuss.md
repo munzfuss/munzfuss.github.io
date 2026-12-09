@@ -2277,6 +2277,19 @@ not better than Hamburg's. (2) The Flensborg and Ribe coins are not better than 
   distinguishable by the data. ⚠ Flensborg's S = 14,24 equals Grautoff's 14¼ for Lübeck-sign silver 1365–74, but the norm 14¼
   rests on Jesse's reading of the same mint-book entry, which Grautoff reads as the silver: the match is between two readings
   of one number, not a corroboration.
+- **S 14,8–15 checked (curator question 2026-12-09) [C].** Acts' Lot = m × 256 / S, nearest values:
+
+  | S | 339 (779 ‰) | Ribe (800 ‰) |
+  |---|---|---|
+  | 14,8 | 13,47 → **13 9/19, recess 1379 (0,0 %)**; 13½ −0,2 % | 13,84 → ≈ 14 (1372) −1,2 %; 13½ +2,5 % |
+  | 14,9 | 13,38 → 13 9/19 −0,7 %; 13½ −0,9 % | 13,74 → 13½ +1,8 %; ≈ 14 −1,8 % |
+  | 15,0 | 13,29 → 13¼ +0,3 % (not attested); 13 9/19 −1,3 % | 13,65 → 13½ +1,1 %; 13 9/19 +1,3 % |
+
+  The only exact match is 339 = 13 9/19 (the 1379 / 1381 recess) at S ≈ 14,8, which the type's pre-1379 dating excludes. It
+  would need either (hypothesis) Lindahl's specimen being a late piece struck to the recess norm with the old dies, or
+  Flensborg — no party to the recess — striking the old type to the new norm for a time; no source for either. Ribe has no
+  exact match in this range (1,1–2,5 % from 13½ or ≈ 14); its best fit stays 14¼ at S = 14,37. The unattested 13½ fits 339 at
+  S 14,8 (−0,2 %) but Ribe only at +1,1…+2,5 %.
 
 ### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
