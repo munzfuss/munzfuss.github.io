@@ -295,10 +295,10 @@ period, in 1379.
 
 | Date | Instrument | Members | Formula | Fine g | Fine mark | Status / source |
 |---|---|---|---|---|---|---|
-| **9 Feb 1379** | Recess, 3 years | Lübeck, Hamburg, Wismar | **Witten 176 / 13½** (J; HR prints «16 lot sulvers Lubesches tekens … dree lot kopperes … 3 mark unde 32 penninghe», ed. «Lies: 13?»; J S. 194 n. 332: the «152 Witten» reading of Grautoff is wrong); Viertelwitten 516 / 9 | 1,121; 0,253 | **4 ℳ 5 ß 4 ₰**; Vw 4-12-5 | R (HR I 2 Nr. 172) + J |
+| **9 Feb 1379** | Recess, 2 years (HR I 2 S. 188 «*schal stan twej jar*»; J S. 88 «*auf 2 Jahre*»; ⚠ Grautoff S. 130 «*auf drei Jahre*», against the text he prints S. 176) | Lübeck, Hamburg, Wismar | **Witten 176 / 13½** (J; HR prints «16 lot sulvers Lubesches tekens … dree lot kopperes … 3 mark unde 32 penninghe», ed. «Lies: 13?»; J S. 194 n. 332: the «152 Witten» reading of Grautoff is wrong); Viertelwitten 516 / 9 | 1,121; 0,253 | **4 ℳ 5 ß 4 ₰**; Vw 4-12-5 | R (HR I 2 Nr. 172) + J |
 | 1381 | renewal, 3 years | + Lüneburg, Rostock, Stralsund | rule unchanged | — | — | Gr S. 130; J |
 | 1384 | assay | 6 towns | Witten 178–180 / 13½ | 1,10–1,06 | 4-5-12 – 4-7 | R (HR I 2 Nr. 288) |
-| 1387 | renewal | — | Witten 180 / 13½ | 1,06 | 4 ℳ 7 ß | J |
+| 1 May 1387 | Recess at Mölln, 2 years (HR I 2 Nr. 340) | Hamburg, Wismar, Lüneburg (not Lübeck) | Witten 180 / 13½ (J Tab. S. 210). ⚠ The recess gives no figures: Witten «*zo gud wezen na bornisse, alze der Lubeker penningh is, den ze nu slaan*», equal weight; 13½ is J's inference. Count from Lüneburg's letter of 25 May 1387 (HR I 2 Nr. 341): «*veftehalven worp und veertigh; unde wanne se wyt ghemaket is … vullen vyff und veertigh worpe*» = 178 black, 180 white | 1,06 | 4 ℳ 7 ß | R + J |
 | 17 May 1389 | Münzrecess | Hamburg, Wismar, Lüneburg | as Lübeck's | — | — | R (HR I 8) |
 | 1388 | Lübeck strikes Dreilinge (12) and Sechslinge (14) | Lübeck | — | — | — | J Tab. III |
 | **10 Mar 1392** | Münzrecess, 6 years | Hamburg, Rostock, Wismar, Lüneburg, Lübeck | Sechsling 114 / 12; **Dreiling 230 / 12**; Hohlpfennig 558 / 9; silver 4 ℳ 10 ß | 1,538; 0,762; 0,235 | 4-12; 4-12-6; Pf 5-2-8 | R (HR I 8 Nr. 949) + J |
@@ -378,7 +378,7 @@ Dreyer), not of this file. *plan* = not carried out.
 | 1376 | f 13 | — | — | — | — | — | — | — | — | — |
 | 1379 | 176 / 13½ | 516 / 9 | — | — | — | — | — | — | — | — |
 | 1384 | 178–180 / 13½ | — | — | — | — | — | — | — | — | — |
-| 1387 | 180 / 13½ | — | — | — | — | — | — | — | — | — |
+| 1387 | 180 / 13½ (J; recess: «as Lübeck», no figures) | — | — | — | — | — | — | — | — | — |
 | 1388 | — | — | f 12 | f 14 | — | — | — | — | — | — |
 | 1392 | — | — | 230 / 12 | 114 / 12 | — | — | — | — | 558 / 9 | — |
 | 1398 | 193 / 13 | — | — | — | — | — | — | — | 576 / 9 | 1152 / 8 |
