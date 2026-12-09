@@ -2293,6 +2293,27 @@ per-constraint and per-S-range notes written the same day.
 - **Dating.** 339 (before 1379; c. 1350 floor weak): no conflict with either band. Ribe (Ernst 1373–1377): overlaps 14¼ in
   1373–1374 only (Lübeck at 13 Lot by 1375), so under the low-S reading Ribe struck at the start of its period; the 1373 recess's
   two-year stop bound its parties, not Ribe.
+- **Ribe — the 1379 / 1381 recess norm, and the dating arguments re-read (curator question 2026-12-09) [C].** With Flensborg at
+  S 15,34 (1375 norm), Ribe's closest fit is the recess norm 176 / 13 9/19 at S 15,20 (−0,9 % against Flensborg; weight 1,30 g
+  −2,2 %); 1375–1376 needs S 15,75 (better than Flensborg and Hamburg), 1367–1374 S 14,37 (−6,3 %). Lüneburg (the model of the
+  Ribe type, Jesse 306) was to strike «*na deme slage der stad to Lubeke*» (1371) and joined the recess in 1381, so «Lüneburg 13½»
+  is, can be regarded as, the recess norm itself, not a separate one. The recess reading needs a date 1379–1381. Arguments:
+
+  | Author | Dating | Basis (cache) |
+  |---|---|---|
+  | Ernst 1948 (`danskmoent/galster/ernst_ribeaxe1`) | 1373 – c. 1377 | (1) model the old Lüneburg Witten, which by his own text ceased at the latest when Lüneburg «*tiltraadte Recessen af 6. April 1381*»; (2) no 1379 star — Ribe «*sikkert vilde have taget denne nye Mønttype til Forbillede*»; (3) crown 1373, the council holding the advocatio «*vistnok til 1377*», when it probably gained the mint right; (4) town seal with the leopard first used 1377 |
+  | Märcher 2018 s. 372 (`denar_til_daler_2018.extract.txt`) | **c. 1376–1381** | copies types «*fremstillet i 1370'erne og senest i 1381*», no post-1381 model; stable rule «*fra omkring år 1377*»; the council held the royal fogedi, which «*senest i 1382 gik tilbage til Riberhus*»; so «*tidligst startede omkring 1377*». Later continuation unchanged «*mindre sandsynlig*» |
+  | Galster (via Ernst; 1972 via Stefke) | 1936 shortly after Valdemar's death (1375); 1941 «*ca. 1380*» (under Oluf); NNÅ 1942 «*før 1381*»; 1947 after the 1369 ban; 1972 «*um 1379*» | own arguments not in the corpus |
+  | Stefke (`artikler_stefke` n. 4) | «*um 1379*» | after Galster 1972 |
+  | Lindahl 1955 s. 76 | 1373/77–96 | after Ernst |
+
+  Reading: (a) Ernst's «no star» gives ≤ 1381, not ≤ 1379 — his own model ran without the star to 1381; (b) his end c. 1377 rests
+  only on the advocatio «*vistnok til 1377*», which Märcher holds to 1382 and ties the coinage to; the same office then points to
+  c. 1377–1381; (c) the 1377 seal is rather a lower bound (coin copying the seal); (d) Märcher, Galster 1941/1942/1972 and Stefke
+  admit 1379–1381. So the dating does not exclude the recess norm. Gaps: no Lübeck norm is recorded for 1377–1378 (if 1375's 13 Lot
+  ran on, Ribe there needs S 15,75 — excluded); whether Lüneburg changed its fineness in 1379 under the «slage» clause or only in
+  1381 is not known from the sources. Would settle it: Galster 1942 / 1947 / 1972 own arguments, an assay of a Lüneburg Witten of
+  the old type, a Lübeck record for 1377–1378. Not yet put into the draft (curator).
 - **Limits.** One assay per type, specimen unknown; one assay fixes S only within the 3–4 % scatter of single pieces; Hamburg's S
   rests on one piece of unknown norm; the principle and the Hamburg bound are the curator's working assumptions, not attested.
   Would settle it: assays of datable 1367–1374 / 1375–1376 Witten (Hamburg or Lübeck), a pre-1379 text on the fineness of the
