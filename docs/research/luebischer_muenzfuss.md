@@ -2108,6 +2108,48 @@ the contract does not say; (c) the count 540 was kept while the fineness fell. W
 Holstein mint contract or account; assays of Kiel Viertelwitten (Jesse 342) or more weighed and assayed Flensborg 340; the
 Parchim passage of HR I 2. Card, coin data and Notes not changed.
 
+*Which Lübeck Witten norm, from the heaviest pieces (curator questions 2026-12-08/09, ANALYSIS [C, «можна вважати»]).*
+- **Lindahl's assays: specimen unknown.** Lindahl 1955 s. 73: «*Finhedsprøver er velvilligt foretaget af statsguardein Johs.
+  Siggaard*»; the exceptions named there (Erik VII's Lund gros, Christopher's skilling and søsling, his Malmø hvid) do not
+  include Flensborg or Ribe. Per type only range, mean and one figure («*Jesse 339. 0,98—1,33 g, gn. 1,29 g. Finhed:
+  779/1000*»); neither the piece, its weight, the number of assays nor the method is given. So 779 / 530 / 800 come from some
+  piece inside 0,98–1,33 / 0,28–0,37 / 1,09–1,30 g, never from SHM 1,38 g or Jesse 340a 0,42 g. Would be settled by Siggaard's
+  protocol or the National Museum's cards (not in our sources).
+- **SHM 3395589 (1,38 g), looked at 2026-12-09** (record + both photos, samlingar.shm.se): Ven hoard (Tuna, Sankt Ibb, Skåne),
+  acc. 6550 sub-no. 53, «1 witten», 1359–1378, Jesse 339; no conservation note. Photos: dull grey-brown patina, rust-brown spots
+  at the edge, no crust or adhering fragments, legends worn — an uncleaned, worn coin. A hoard coin can gain weight only by
+  corrosion products and deposits (oxygen, chlorine, sulphur bound to Cu / Ag; soil, iron oxides); none of size is visible.
+  Hypothesis: being worn, it left the mint at least this heavy, i.e. an al-marco overweight piece (+3,9 % over 176). Therefore
+  not used for the norm; the comparison takes 1,33 g, the top of Lindahl's and Galster's hoard series.
+- **Witten 339, 1,33 g × 779 ‰:** 233,856 / 1,33 = 175,8 per mark (176: +0,1 %; 174: −1,0 %; Kiel 180: +2,4 %); in the acts' Lot
+
+  | S | Lot | fine, g | vs 1375 176/13: Lot / fine | vs 1379 176/13½: Lot / fine | vs Kiel 180/12½: fine |
+  |---|---|---|---|---|---|
+  | 15 | 13,29 | 1,10514 | +2,3 / +2,4 % | −1,5 / −1,4 % | +8,9 % |
+  | 15,16 | 13,15 | 1,09348 | +1,2 / +1,3 % | −2,6 / −2,5 % | +7,7 % |
+  | 15,36 | 12,98 | 1,07924 | −0,1 / ±0,0 % | −3,8 / −3,7 % | +6,3 % |
+  | 15,53 | 12,84 | 1,06743 | −1,2 / −1,1 % | −4,9 / −4,8 % | +5,2 % |
+
+  Lübeck 1366–1374 (174 / 15 → 14¼) lies 8–15 % above in fine silver. Best fit: **Lübeck 1375, 176 / 13** (exact at S = 15,36). With
+  1,38 g the fine weight had leaned to 1379 only because the piece is overweight.
+- **Ribe Witten 692, 1,30 g × 800 ‰.** Heaviest everywhere 1,30 g: Jesse S. 267 (Lelkendorf 13); KMM 168622 (FP 1154.1) and 169959
+  (FP 1154.2,1), both 1,3 g, same FP number and archive numbers, probably one find. Lindahl 1,09–1,30, Galster 1942 1,13–1,30,
+  Hauberg 1,23. 233,856 / 1,30 = 179,9 per mark: −2,2 % against 176 for both 1375 and 1379 (180 as Kiel 1379 / Mölln 1387, which
+  are not Ribe's). The 1379 fine weight (1,12111 g at 13,51 Lot) would need 1,3287 g — no piece reaches it; lighter pieces only
+  widen the gap.
+
+  | S | Lot | fine, g | vs 1375: Lot / fine | vs 1379: Lot / fine |
+  |---|---|---|---|---|
+  | 15,16 | 13,51 | 1,09763 | +3,9 / +1,7 % | +0,1 / −2,1 % |
+  | 15,53 | 13,19 | 1,07147 | +1,4 / −0,8 % | −2,3 / −4,4 % |
+
+  At S = 15,53 the piece fits **Lübeck 1375, 176 / 13** in Lot, fine and rough weight within 2,2 %, consistent with the dating
+  1373–1380; 1379 is supported by the Lot at S = 15,16 only.
+- **Result.** Both Witten point to the same Lübeck norm of 1375 (176 / 13). The draft card (variant C, not committed) shows
+  Flensborg 1,33 g, 12,98 Lot at S = 15,36, fine 1,03607 g (chemical) and Ribe 1,30 g, 13,19 Lot at S = 15,53, fine 1,04 g.
+  Limits: one assay per type on an unknown specimen; S estimated from two 14th-c. assays (§9.6); the S chosen per coin is the
+  one nearest a norm, so the two S values are a fit, not an independent measurement.
+
 ### §3.13a When did the Lübeck Witten begin, and could Flensborg strike Witten from c. 1350? (2026-11-29, curator question, ANALYSIS — card and coin datings NOT changed)
 
 **Curator decision 2026-11-29:** record the analysis; the card (period 0 from 1350) and the coins' datings stay as
