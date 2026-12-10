@@ -32,6 +32,14 @@
   }
   document.addEventListener("mouseover", hydrate, true);
   document.addEventListener("focusin", hydrate, true);
+  // The tooltip text of one `[data-tt]` element (the floating table header
+  // copies header cells out of their fragment scope).
+  window.__resolveTT = function (el) {
+    if (el.hasAttribute("data-tooltip")) return el.getAttribute("data-tooltip");
+    var scope = el.closest("[data-tt-scope]");
+    var tt = scope ? scope._tt : window.__TT;
+    return tt ? tt[+el.getAttribute("data-tt")] : null;
+  };
   // Called by the fragment loaders right after `innerHTML = fragment`.
   window.__adoptTT = function (box) {
     var sc = box.querySelector(":scope > script.tt-local");
@@ -168,7 +176,7 @@
     box.innerHTML = '<div class="fd-lazy-msg">…</div>';
     box._lazyP = fetch(box.getAttribute("data-src"))
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
-      .then(function (txt) { box.innerHTML = txt; window.__adoptTT(box); box.dataset.state = "done"; applyFolds(box); })
+      .then(function (txt) { box.innerHTML = txt; window.__adoptTT(box); box.dataset.state = "done"; applyFolds(box); if (window.__mtFloatObserve) window.__mtFloatObserve(box); })
       .catch(function () {
         box.dataset.state = "";
         box._lazyP = null;
@@ -643,13 +651,13 @@
   document.addEventListener("mouseover", function (ev) {
     var t = ev.target && ev.target.closest && ev.target.closest("[data-tooltip]");
     if (!t) return;
-    if (!t.closest(".mt-scroll, .tl-filters")) return;
+    if (!t.closest(".mt-scroll, .mt-float-head, .tl-filters")) return;
     showPortal(t);
   });
   document.addEventListener("mouseout", function (ev) {
     var t = ev.target && ev.target.closest && ev.target.closest("[data-tooltip]");
     if (!t) return;
-    if (!t.closest(".mt-scroll, .tl-filters")) return;
+    if (!t.closest(".mt-scroll, .mt-float-head, .tl-filters")) return;
     // Only hide when the pointer actually leaves the trigger (not when it
     // moves to a child element of the same trigger).
     var related = ev.relatedTarget;
@@ -1012,7 +1020,7 @@
     var t = ev.target && ev.target.closest && ev.target.closest("[data-tooltip]");
     if (!t) return;
     // Skip table-cell tooltips — those use the portal system above.
-    if (t.closest(".mt-scroll, .tl-filters")) return;
+    if (t.closest(".mt-scroll, .mt-float-head, .tl-filters")) return;
     fit(t);
     // Zones of one bar share a width (below); settle it before placing.
     if (t.classList.contains("tl-bar-hover-zone")) unifyZoneWidths(t);
@@ -1022,7 +1030,7 @@
   document.addEventListener("mouseout", function (ev) {
     var t = ev.target && ev.target.closest && ev.target.closest("[data-tooltip]");
     if (!t) return;
-    if (t.closest(".mt-scroll, .tl-filters")) return;
+    if (t.closest(".mt-scroll, .mt-float-head, .tl-filters")) return;
     var related = ev.relatedTarget;
     if (related && t.contains(related)) return;
     t.classList.remove("tt-anchor-px");
@@ -1153,4 +1161,104 @@
     }
     btn.addEventListener("click", scrollToTop);
   })();
+})();
+
+/* Floating coin-table header. The tables sit in `.mt-scroll`
+   (overflow-x: auto), so `position: sticky` on their <th> would stick to
+   that box, not to the page. Instead, while a table's header is above the
+   viewport and rows of that table are still on screen, a fixed copy of its
+   <thead> is shown at the top of the viewport: same column widths, shifted
+   with the table's horizontal scroll, and pushed up with the table's last
+   row when the table ends. One copy for the page, rebuilt per table. */
+(function () {
+  var seen = typeof WeakSet === "function" ? new WeakSet() : null;
+  var live = new Set();
+  var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) live.add(e.target); else live.delete(e.target); });
+    schedule();
+  }) : null;
+  function observe(root) {
+    if (!io) return;
+    var ts = (root || document).querySelectorAll(".mt-scroll > table.mt");
+    for (var i = 0; i < ts.length; i++) {
+      if (seen && seen.has(ts[i])) continue;
+      if (seen) seen.add(ts[i]);
+      io.observe(ts[i]);
+    }
+  }
+  window.__mtFloatObserve = observe;
+
+  var wrap = null, inner = null, cur = null, widths = "";
+  function ensure() {
+    if (wrap) return;
+    wrap = document.createElement("div");
+    wrap.className = "mt-float-head";
+    wrap.setAttribute("aria-hidden", "true");
+    document.body.appendChild(wrap);
+  }
+  function build(table) {
+    ensure();
+    var head = table.tHead;
+    var t = table.cloneNode(false);
+    t.removeAttribute("id");
+    t.appendChild(document.createElement("colgroup"));
+    var h = head.cloneNode(true);
+    var src = head.querySelectorAll("[data-tt]"), dst = h.querySelectorAll("[data-tt]");
+    for (var i = 0; i < src.length; i++) {
+      var v = window.__resolveTT ? window.__resolveTT(src[i]) : null;
+      if (v != null) dst[i].setAttribute("data-tooltip", v);
+      dst[i].removeAttribute("data-tt");
+    }
+    t.appendChild(h);
+    wrap.innerHTML = "";
+    wrap.appendChild(t);
+    inner = t;
+    cur = table;
+    widths = "";
+  }
+  function syncWidths(table) {
+    var ths = table.tHead.rows[0].cells, ws = [];
+    for (var i = 0; i < ths.length; i++) ws.push(ths[i].getBoundingClientRect().width.toFixed(2));
+    var key = table.getBoundingClientRect().width.toFixed(2) + "|" + ws.join(",");
+    if (key === widths) return;
+    widths = key;
+    var cg = inner.querySelector("colgroup");
+    cg.innerHTML = ws.map(function (w) { return '<col style="width:' + w + 'px">'; }).join("");
+    inner.style.width = table.getBoundingClientRect().width + "px";
+  }
+  function hide() { if (wrap) wrap.style.display = "none"; }
+  var raf = 0;
+  function schedule() { if (!raf) raf = requestAnimationFrame(update); }
+  function update() {
+    raf = 0;
+    var pick = null, pr = null;
+    live.forEach(function (t) {
+      if (pick || !t.tHead || !t.offsetParent) return;
+      var r = t.getBoundingClientRect();
+      if (r.top < 0 && r.bottom > 0) { pick = t; pr = r; }
+    });
+    if (!pick) return hide();
+    if (pick !== cur || !inner) build(pick);
+    syncWidths(pick);
+    var box = pick.parentElement, br = box.getBoundingClientRect();
+    var hh = pick.tHead.getBoundingClientRect().height;
+    wrap.style.display = "block";
+    wrap.style.left = (br.left + box.clientLeft) + "px";
+    wrap.style.width = box.clientWidth + "px";
+    wrap.style.top = Math.min(0, pr.bottom - hh) + "px";
+    inner.style.transform = "translateX(" + (-box.scrollLeft) + "px)";
+  }
+  window.addEventListener("scroll", schedule, { passive: true });
+  window.addEventListener("resize", function () { widths = ""; schedule(); });
+  // Horizontal scroll of a table (scroll does not bubble: capture phase).
+  document.addEventListener("scroll", function (ev) {
+    if (cur && ev.target === cur.parentElement) schedule();
+  }, true);
+  // A row switched between its short and full view can change widths.
+  document.addEventListener("click", function (ev) {
+    if (ev.target.closest && ev.target.closest(".msr-toggle")) { widths = ""; schedule(); }
+  });
+  if (document.readyState === "loading")
+    document.addEventListener("DOMContentLoaded", function () { observe(document); });
+  else observe(document);
 })();
