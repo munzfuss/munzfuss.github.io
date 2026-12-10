@@ -5792,7 +5792,7 @@ def load_decisions_yaml(path) -> dict:
 # absorb rebuilds the final's year from the class, so it reaches every final.
 # A foundation-immutable field (ruler, nominal) would be applied in absorb.
 
-ATTRIBUTION_FIELDS = ("year",)
+ATTRIBUTION_FIELDS = ("year", "standard")
 ATTRIBUTION_BASES = ("given", "compiled")
 
 
@@ -5825,6 +5825,8 @@ def validate_attributions_doc(doc: dict, path: str = "<attributions>") -> list[s
         if a.get("field") == "year" and _attribution_year_ranges(a.get("value")) is None:
             errs.append(f"{w} year 'value' must be a year, [first, last], "
                         f"or a list of [first, last]")
+        if a.get("field") == "standard" and not _attribution_standards_ok(a.get("value")):
+            errs.append(f"{w} standard 'value' must be a list of {{norm: <id>, s: <Lot> | null}}")
         works = a.get("works")
         if not isinstance(works, list) or not works:
             errs.append(f"{w} needs 'works'")
@@ -5834,7 +5836,8 @@ def validate_attributions_doc(doc: dict, path: str = "<attributions>") -> list[s
                 errs.append(f"{w}.works[{j}] needs 'work' and 'quote'")
             elif wk.get("how") not in _u.HEDGED | {"plain"}:
                 errs.append(f"{w}.works[{j}] 'how' must be 'plain' or a hedged basis")
-            if isinstance(wk, dict) and "value" in wk and _attribution_year_ranges(wk["value"]) is None:
+            if (a.get("field") == "year" and isinstance(wk, dict) and "value" in wk
+                    and _attribution_year_ranges(wk["value"]) is None):
                 errs.append(f"{w}.works[{j}] 'value' must be a year, [first, last], "
                             f"or a list of [first, last]")
             tr = wk.get("translation") if isinstance(wk, dict) else None
@@ -5845,6 +5848,21 @@ def validate_attributions_doc(doc: dict, path: str = "<attributions>") -> list[s
             if note is not None and not (isinstance(note, dict) and all(note.get(k) for k in ("de", "en", "uk", "da"))):
                 errs.append(f"{w} '{nk}' needs de/en/uk/da")
     return errs
+
+
+def _attribution_standards_ok(v) -> bool:
+    """A `field: standard` value: a non-empty list of {norm, s} — the norm a
+    key of the Fuß's `norms`, s the real fineness (Lot) of the mint's «pure»
+    silver or null when no assay gives it (curator 2026-12-10)."""
+    if not isinstance(v, list) or not v:
+        return False
+    for x in v:
+        if not isinstance(x, dict) or not isinstance(x.get("norm"), str) or set(x) - {"norm", "s"}:
+            return False
+        s = x.get("s")
+        if s is not None and (isinstance(s, bool) or not isinstance(s, (int, float))):
+            return False
+    return True
 
 
 def _attribution_year_ranges(v) -> list[list[int]] | None:
@@ -5905,6 +5923,16 @@ def apply_attribution(unified: dict, attr: dict) -> None:
     """Set the class's field from the attribution, record each work in
     Coin.uncertainty (with its quote). The works do not enter `sources`."""
     from lib import uncertainty as _u
+    if attr["field"] == "standard":
+        # The norms a type can be regarded as struck to (with S); the note is
+        # the tooltip of the table's standard cell. The works stay out of
+        # `sources` like a dating's (curator 2026-12-10).
+        unified["standards"] = [{"norm": x["norm"], "s": x.get("s")} for x in attr["value"]]
+        if attr.get("note"):
+            unified["standards_note"] = dict(attr["note"])
+        else:
+            unified.pop("standards_note", None)
+        return
     ranges = _attribution_year_ranges(attr["value"])
     unified["year_first"], unified["year_last"] = ranges[0][0], max(r[1] for r in ranges)
     unified["year_ranges"] = ranges

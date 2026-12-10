@@ -1278,6 +1278,17 @@ def _enrich_final_entry(final_entry: dict, members: list[dict],
                 out["year_basis_note"] = dict(_m["year_basis_note"])
             break
 
+    # standards (attribution `field: standard`): from the live members only,
+    # so they leave with the attribution (curator 2026-12-10).
+    out.pop("standards", None)
+    out.pop("standards_note", None)
+    for _m in (members[1:] if len(members) > 1 else members):
+        if isinstance(_m, dict) and _m.get("standards"):
+            out["standards"] = [dict(x) for x in _m["standards"]]
+            if _m.get("standards_note"):
+                out["standards_note"] = dict(_m["standards_note"])
+            break
+
     # year_conflict (merger's `_year_attestation`): the live members' sides,
     # unioned by seed — never the final's stored copy.
     out.pop("year_conflict", None)

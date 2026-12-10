@@ -593,6 +593,86 @@ def _build_measurement_rows(cc, fineness_pairs, grid_unit_g=None, frac_k=1.0) ->
                                     if i in keep)
 
 
+def _apply_standards(cc, coin, fuss, weight_pairs, fineness_pairs, grid_unit_g) -> None:
+    """Measure every weight reading against the coin's standards (curator
+    2026-12-10; docs/research/flensborg_dreiling_427_standards_grid.md).
+
+    A standard = norm (N pieces per weighed mark, L Lot in the acts' count) +
+    S, the real fineness in Lot of the silver the mint counted as 16. Its
+    targets: rough = mark / N; real fineness = L × S / 256; fine = rough ×
+    real fineness (unknown when S is). Each weight stands under the standard(s)
+    whose rough target is nearest — standards sharing one rough target take
+    the same weights, so a weight can stand under several. Per row: fine by
+    the type's chemical assay(s) (a range for two: the assay belongs to the
+    type, not to a known piece), fine by the standard's real fineness
+    (derived, shown in «[ ]»), Δ = that − the fine target (equal to the Δ of
+    the rough weight), or on the rough weight when S is unknown. Pieces per
+    fine mark come from the chemical assay."""
+    mark = grid_unit_g or 233.856
+    std = []
+    for i, ref in enumerate(coin.standards):
+        n = fuss.norms.get(ref.norm)
+        if n is None:
+            raise ValueError(f"{coin.id}: standard norm {ref.norm!r} not in fuss {fuss.name!r} norms")
+        sr = mark / n.pieces
+        pt = n.lot * ref.s / 256 if ref.s is not None else None
+        std.append({"i": i, "norm": ref.norm, "pieces": n.pieces, "lot": n.lot,
+                    "lot_label": n.lot_label, "status": n.status, "act": n.act,
+                    "s": ref.s, "pt": pt, "sr": sr,
+                    "sf": sr * pt if pt is not None else None,
+                    "sf_nominal": sr * n.lot / 16})
+    assays = sorted({round(v, 5) for v, _ in fineness_pairs if v is not None}, reverse=True)
+    fsrc = {round(g.value, 5): list(g.sources) for g in cc.fineness_groups}
+    cc.std_assays = [{"value": a, "sources": fsrc.get(a, [])} for a in assays]
+    f_label = next((s for _, s in fineness_pairs if s), None)
+    # One sub-row per weight value; the sources that give the same weight
+    # share it (as the measurement rows do).
+    merged: dict[float, list[str]] = {}
+    for w, lb in weight_pairs:
+        if w:
+            labs = merged.setdefault(round(w, 5), [])
+            if lb and lb not in labs:
+                labs.append(lb)
+    readings = sorted(merged.items(), key=lambda x: -x[0])
+    rows, groups = [], []
+    for s in std:
+        mine = []
+        for w, labs in readings:
+            best = min(abs(w - x["sr"]) for x in std)
+            if abs(abs(w - s["sr"]) - best) < 1e-9:
+                mine.append((w, labs))
+        groups.append({**s, "span": len(mine)})
+        for w, labs in mine:
+            lb = labs[0] if labs else None
+            chem = [w * a for a in assays]
+            fine_std = w * s["pt"] if s["pt"] is not None else None
+            if s["sf"] is not None:
+                d = fine_std - s["sf"]
+                dp = d / s["sf"] * 100
+                basis = "fein"
+            else:
+                d = w - s["sr"]
+                dp = d / s["sr"] * 100
+                basis = "rauh"
+            rows.append({
+                "grp": s["i"], "rough": w, "sources": list(labs),
+                "anchor": list(labs),
+                "chem_lo": min(chem) if chem else None,
+                "chem_hi": max(chem) if chem else None,
+                "chem_src": ([DERIVED_SEP.join(("marker.derived_split", x, f_label)) for x in labs]
+                             if f_label else []),
+                "fine_std": fine_std, "delta": d, "delta_pct": dp, "basis": basis,
+                "n_rough": mark / w,
+                "n_fine_lo": mark / max(chem) if chem else None,
+                "n_fine_hi": mark / min(chem) if chem else None,
+            })
+    cc.std_mode = True
+    cc.std_rows = rows
+    cc.std_groups = groups
+    cc.msr_n = len(rows)
+    cc.msr_short_n = 0
+
+
 # A reading below this fineness is copper, not billon: Heljeback 2016
 # (Metallanalyser av mynt 2016:1) records a silver content under 1 % as
 # «0 lod» (curator 2026-11-03).
@@ -753,6 +833,14 @@ class ComputedCoin:
     # sub-row axis (see _build_measurement_rows) — it keeps diameter_groups.
     msr_n: int = 0
     msr_short_n: int = 0          # rows of the shortened list; 0 = no shortening
+    # Standards mode (Coin.standards, curator 2026-12-10): the row measures each
+    # weight reading against the norm(s) the type can be regarded as struck to,
+    # with the real fineness S of the mint's «pure» silver. Rendered by its own
+    # template branch (Lybsk Møntfod period 0 only, by data).
+    std_mode: bool = False
+    std_rows: list[dict] = field(default_factory=list)
+    std_groups: list[dict] = field(default_factory=list)
+    std_assays: list[dict] = field(default_factory=list)
     msr_cut_refs: set = field(default_factory=set)   # citations hidden with them
     msr_weight_segs: list[dict] = field(default_factory=list)
     msr_fein_segs: list[dict] = field(default_factory=list)
@@ -2062,6 +2150,8 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
     # Per-specimen measurement sub-rows (rendered by the template only when
     # msr_n > 1; single-reading coins keep the compact *_groups rendering).
     _build_measurement_rows(cc, fineness_pairs, grid_unit_g, frac_k)
+    if coin.standards and fuss.norms:
+        _apply_standards(cc, coin, fuss, weight_pairs, fineness_pairs, grid_unit_g)
 
     # implied_fuss_groups: only entries where the corresponding source's
     # |delta_pct| > 2 — small deviations make implied ≈ declared and add no

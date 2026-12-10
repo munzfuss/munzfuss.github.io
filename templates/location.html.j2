@@ -173,7 +173,47 @@
   {{ mark((anchor_key or '').split('|'), marks) }}
 {%- endmacro %}
 
-{%- macro coin_row(coin) %}
+{#- Standards mode (ComputedCoin.std_mode, curator 2026-12-10): the ten cells
+    from «Проба» to «Ціль чиста» for a coin measured against its standards —
+    one sub-row per weight reading under each standard it fits. Group cells
+    (standard, targets) span their group; the chemical assay spans the coin. -#}
+{%- macro std_seg(span, inner) -%}<div class="msr-seg" style="--span:{{ span }}">{{ inner }}</div>{%- endmacro -%}
+{%- macro std_cells(coin) -%}
+  {%- set n = coin.msr_n if coin.std_mode else 1 -%}
+  <td class="c-fin c-msr">
+    {%- set _in -%}{%- for a in coin.std_assays -%}<span class="nw"><span class="fin-src" data-tooltip="{{ tips(a.sources) }}">{{ a.value|fin_txt(3) }}</span>{% set _fu = a.value | fin_unit(coin.raw.metal, lang) %}{% if _fu %}<span class="fin-eq">{{ _fu }}</span>{% endif %}</span>{% if not loop.last %}<br>{% endif %}{%- else -%}{{ nvf(coin.raw) }}{%- endfor -%}{%- endset -%}
+    {{- std_seg(n, _in) -}}
+  </td>
+  <td class="c-w c-msr">
+    {%- for r in coin.std_rows -%}{%- set _k = mkind(r.anchor, coin.weight_marks) -%}{%- set _in -%}<span class="alt-source" data-tooltip="{{ tips(r.sources) }}">{{ sv(fmt_num(r.rough, decimals=2, unit=''), _k) }}</span>{{ ext(r.anchor, coin.weight_extremes) }}{{ mark(r.anchor, coin.weight_marks) }}{%- endset -%}{{ std_seg(1, _in) }}{%- endfor -%}
+  </td>
+  <td class="c-w c-msr">
+    {%- for r in coin.std_rows -%}{%- set _in -%}{%- if r.chem_lo is none -%}{{ nvd(coin.raw) }}{%- else -%}<span class="alt-source" data-tooltip="{{ tips(r.chem_src) }}">{{ fmt_num(r.chem_lo, decimals=5, unit='') }}{% if r.chem_hi - r.chem_lo > 0.000005 %}–{{ fmt_num(r.chem_hi, decimals=5, unit='') }}{% endif %}</span>{%- endif -%}{%- endset -%}{{ std_seg(1, _in) }}{%- endfor -%}
+  </td>
+  <td class="c-w c-msr">
+    {%- for r in coin.std_rows -%}{%- set _in -%}{%- if r.fine_std is none -%}{{ nv(True) }}{%- else -%}{% set _u = {'tip': ui_get('marker.std_fine')} %}{{ ubr(_u, '[') }}{{ fmt_num(r.fine_std, decimals=5, unit='') }}{{ ubr(_u, ']') }}{%- endif -%}{%- endset -%}{{ std_seg(1, _in) }}{%- endfor -%}
+  </td>
+  <td class="c-delta c-msr">
+    {%- for r in coin.std_rows -%}{%- set dp = r.delta_pct -%}{%- if dp < -1.0 -%}{%- set sd_cls = 'under-deep' -%}{%- elif dp < 0 -%}{%- set sd_cls = 'under-mild' -%}{%- elif dp <= 1.0 -%}{%- set sd_cls = 'over-mild' -%}{%- else -%}{%- set sd_cls = 'over-strong' -%}{%- endif -%}{%- set _in -%}<span class="sd-wrap"><span class="sd {{ sd_cls }}" data-tooltip="{{ ui_get('marker.delta_rough' if r.basis == 'rauh' else 'marker.std_delta_fine') }}">{{ fmt_delta(r.delta, dp)|safe }}</span></span>{%- endset -%}{{ std_seg(1, _in) }}{%- endfor -%}
+  </td>
+  <td class="c-stop-rough c-msr">
+    {%- for r in coin.std_rows -%}{{ std_seg(1, fmt_num(r.n_rough, decimals=2, unit='')) }}{%- endfor -%}
+  </td>
+  <td class="c-stop-fine c-msr">
+    {%- for r in coin.std_rows -%}{%- set _in -%}{%- if r.n_fine_lo is none -%}{{ nv(True) }}{%- else -%}{{ fmt_num(r.n_fine_lo, decimals=2, unit='') }}{% if r.n_fine_hi - r.n_fine_lo > 0.005 %}–{{ fmt_num(r.n_fine_hi, decimals=2, unit='') }}{% endif %}{%- endif -%}{%- endset -%}{{ std_seg(1, _in) }}{%- endfor -%}
+  </td>
+  <td class="c-std c-msr">
+    {%- for g in coin.std_groups if g.span -%}{%- set _u = {'tip': (coin.raw.standards_note|t(lang) if coin.raw.standards_note else ui_get('col.standard_tooltip'))} -%}{%- set _in -%}<span class="nw">{{ ubr(_u, '[') }}{{ fmt_num(g.pieces, decimals=0, unit='') }} / {{ g.lot_label or fmt_num(g.lot, decimals=0, unit='') }}{{ ubr(_u, ']') }}</span>{% if g.act %}<span class="std-act">{{ g.act|t(lang) }}</span>{% endif %}<span class="std-s">S {% if g.s is not none %}{{ fmt_num(g.s, decimals=2, unit='') }} → {{ g.pt|fin_txt(3) }}{% else %}{{ nv() }}{% endif %}</span>{%- endset -%}{{ std_seg(g.span, _in) }}{%- endfor -%}
+  </td>
+  <td class="c-soll c-msr">
+    {%- for g in coin.std_groups if g.span -%}{{ std_seg(g.span, fmt_num(g.sr, decimals=5, unit='')) }}{%- endfor -%}
+  </td>
+  <td class="c-soll c-msr">
+    {%- for g in coin.std_groups if g.span -%}{%- set _in -%}{%- if g.sf is not none -%}{{ fmt_num(g.sf, decimals=5, unit='') }}{%- else -%}<span class="unknown" data-tooltip="{{ ui_get('marker.std_soll_unknown') }} {{ fmt_num(g.sf_nominal, decimals=5, unit='') }}">?</span>{%- endif -%}{%- endset -%}{{ std_seg(g.span, _in) }}{%- endfor -%}
+  </td>
+{%- endmacro -%}
+
+{%- macro coin_row(coin, std_table=False) %}
 {#- A Fuß rebuilt from members (data/v2/_rebuild_scope.yml) shows one table
     per phase: only copper rows are shaded, Scheidemünze rows are not
     (curator 2026-10-26). Elsewhere the Scheidemünze shading stays. -#}
@@ -259,6 +299,7 @@
       {%- for a in coin.raw.metal_alts or [] if a.value != coin.raw.metal and a.kind != 'variant' %} <span class="mint-alt">{{ metals[a.value] if a.value in metals else a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
     {%- else -%}{{ nv() }}{%- endif -%}
   </td>
+  {%- if std_table %}{{ std_cells(coin) }}{% else %}
   <td class="c-fin{% if coin.msr_n > 1 %} c-msr{% endif %}">
       {%- if coin.msr_n > 1 -%}
         {#- проба ALIGNED with the sub-rows: one .msr-seg per distinct fineness,
@@ -424,6 +465,7 @@
       {{ fmt_num(coin.soll_fein_g, decimals=5, unit='') }}
     {%- else -%}{{ nv() }}{%- endif -%}
   </td>
+  {%- endif %}
   <td class="c-d">
     {# Diameter is NOT a measurement sub-row axis (specimen spread is wear noise,
        not a standard difference) — it keeps its own deduped column regardless of
@@ -467,7 +509,8 @@
 {%- endmacro %}
 
 {%- macro coin_table(coins) %}
-<div class="mt-scroll"><table class="mt">
+{%- set _std = (coins|selectattr('std_mode')|list|length) > 0 -%}
+<div class="mt-scroll"><table class="mt{% if _std %} mt-std{% endif %}">
   <thead>
     <tr>
       <th>{{ ui_get('col.nominal') }}</th>
@@ -476,12 +519,23 @@
       <th data-tooltip="{{ ui_get('col.entity_tooltip') }}">{{ ui_get('col.entity') }}</th>
       <th>{{ ui_get('col.catalog') }}</th>
       <th>{{ ui_get('col.metal') }}</th>
+      {%- if _std %}
+      <th data-tooltip="{{ ui_get('col.fineness_chem_tooltip') }}">{{ ui_get('col.fineness_chem') }}</th>
+      <th>{{ ui_get('col.rough') }}</th>
+      <th data-tooltip="{{ ui_get('col.fine_chem_tooltip') }}">{{ ui_get('col.fine_chem') }}</th>
+      <th data-tooltip="{{ ui_get('col.fine_std_tooltip') }}">{{ ui_get('col.fine_std') }}</th>
+      <th data-tooltip="{{ ui_get('col.delta_tooltip') }}">{{ ui_get('col.delta') }}</th>
+      <th data-tooltip="{{ ui_get('col.stop_rough_tooltip') }}">{{ ui_get('col.stop_rough') }}</th>
+      <th data-tooltip="{{ ui_get('col.stop_fine_tooltip') }}">{{ ui_get('col.stop_fine') }}</th>
+      <th data-tooltip="{{ ui_get('col.standard_tooltip') }}">{{ ui_get('col.standard') }}</th>
+      {%- else %}
       <th>{{ ui_get('col.fineness') }}</th>
       <th>{{ ui_get('col.rough') }}</th>
       <th>{{ ui_get('col.fine') }}</th>
       <th data-tooltip="{{ ui_get('col.delta_tooltip') }}">{{ ui_get('col.delta') }}</th>
       <th data-tooltip="{{ ui_get('col.stop_rough_tooltip') }}">{{ ui_get('col.stop_rough') }}</th>
       <th data-tooltip="{{ ui_get('col.stop_fine_tooltip') }}">{{ ui_get('col.stop_fine') }}</th>
+      {%- endif %}
       <th data-tooltip="{{ ui_get('col.soll_rau_tooltip') }}">{{ ui_get('col.soll_rau') }}</th>
       <th data-tooltip="{{ ui_get('col.soll_tooltip') }}">{{ ui_get('col.soll') }}</th>
       <th>{{ ui_get('col.diameter') }}</th>
@@ -491,7 +545,7 @@
     </tr>
   </thead>
   <tbody>
-    {% for coin in coins %}{{ coin_row(coin) }}{% endfor %}
+    {% for coin in coins %}{{ coin_row(coin, _std) }}{% endfor %}
   </tbody>
 </table></div>
 {%- endmacro %}

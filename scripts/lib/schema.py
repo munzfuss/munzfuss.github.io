@@ -746,6 +746,31 @@ class Fuss(_StrictBase):
     grundwerte: Grundwerte | None = None
     fractions: dict[str, Fraction]
     events: FussEvents | None = None
+    # Named coinage norms of this Fuß (pieces per mark + fineness in Lot, the
+    # acts' count) — the targets a coin's `standards` point at. Used where one
+    # fraction target per phase cannot carry the coins: Lybsk Møntfod period 0,
+    # whose coins rest on different (attested or hypothetical) Lübeck norms
+    # (curator 2026-12-10; docs/research/flensborg_dreiling_427_standards_grid.md).
+    norms: "dict[str, Norm] | None" = None
+
+
+class Norm(_StrictBase):
+    """One coinage norm: N pieces from the weighed mark at L Lot (16 = the
+    silver counted as pure). `status` says whether an act states it or it is a
+    hypothesis inferred from the coins; `act` names the instrument."""
+    pieces: float
+    lot: float
+    lot_label: str | None = None          # «13⁹⁄₁₉» where the float is not readable
+    status: Literal["act", "hypothesis"]
+    act: "I18nText | None" = None         # e.g. «рецес 10 березня 1392»
+    note: "I18nText | None" = None        # tooltip of the standard cell
+
+
+class StandardRef(_StrictBase):
+    """A coin's standard: a norm of its Fuß and the real fineness S (Lot) of the
+    silver its mint counted as 16. S None = not known (no assay to derive it)."""
+    norm: str
+    s: float | None = None
 
 
 # =============================================================================
@@ -1221,6 +1246,12 @@ class Coin(_StrictBase):
     # The tooltip of the «[ ]» of a compiled hedged range: only the datings the
     # range is taken from (attribution `basis_note`, curator 2026-11-30).
     year_basis_note: I18nText | None = None
+    # The norms the coin can be regarded as struck to, with S (attribution
+    # `field: standard`, applied by the merger, carried to final by absorb).
+    # When present, the coin's table row measures Δ against these norms per
+    # weight reading (compute._apply_standards).
+    standards: "list[StandardRef] | None" = None
+    standards_note: I18nText | None = None
     # One source prints the year plainly, another uncertainly (Bruun «ND (ca.
     # …)», NGC «(ca1611)»): the year stays unverified and both sides are kept
     # for review — the plain one is not necessarily right (curator
