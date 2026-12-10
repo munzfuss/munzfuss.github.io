@@ -593,14 +593,18 @@ def _build_measurement_rows(cc, fineness_pairs, grid_unit_g=None, frac_k=1.0) ->
                                     if i in keep)
 
 
-def _permille_txt(lot: float) -> str:
-    """Lot as ‰ of the acts' count (16 Lot = 1000 ‰), «.»-separated: up to two
-    decimals when the value ends there (562.5, 718.75, 750), one when it
-    does not (13 9/19 Lot → 842.1)."""
-    v = lot / 16 * 1000
-    if abs(round(v, 2) - v) > 1e-9:
-        return f"{v:.1f}".rstrip("0").rstrip(".")
-    return f"{v:.2f}".rstrip("0").rstrip(".")
+def _fineness_txt(lot: float) -> str:
+    """Lot as a decimal fineness of the acts' count (16 Lot = 1), written
+    from the point: at least three decimals, the exact value when it ends
+    within five (.5625, .750, .71875), five when it does not (13 9/19 Lot →
+    .84211) — the card's convention (CLAUDE.md §3, curator 2026-11-30)."""
+    v = lot / 16
+    s = f"{v:.5f}"
+    if abs(round(v, 5) - v) < 1e-12:
+        s = s.rstrip("0")
+        if len(s.split(".")[1]) < 3:
+            s = f"{v:.3f}"
+    return s[1:] if s.startswith("0") else s
 
 
 def _apply_standards(cc, coin, fuss, weight_pairs, fineness_pairs, grid_unit_g) -> None:
@@ -631,7 +635,7 @@ def _apply_standards(cc, coin, fuss, weight_pairs, fineness_pairs, grid_unit_g) 
                     "s": ref.s, "pt": pt, "sr": sr,
                     "sf": sr * pt if pt is not None else None,
                     "sf_nominal": sr * n.lot / 16,
-                    "permille": _permille_txt(n.lot)})
+                    "fin_txt": _fineness_txt(n.lot)})
     assays = sorted({round(v, 5) for v, _ in fineness_pairs if v is not None}, reverse=True)
     fsrc = {round(g.value, 5): list(g.sources) for g in cc.fineness_groups}
     cc.std_assays = [{"value": a, "sources": fsrc.get(a, [])} for a in assays]
