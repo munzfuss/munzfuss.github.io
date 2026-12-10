@@ -93,158 +93,7 @@ Status marks: **A** = attested in a cited source; **C** = our computation from a
 
 ### §0.5 Dating anchors for undated Hans Skillinger and Søslinger (curator 2026-10-20: these anchors are to be the base for dating later)
 
-The basis on which undated Skillinger and Søslinger of Hans are to be dated later (TODO ED). Detail and quotes:
-§3.4h (7) and (8); rate register `hans_rates_1481_1513.md` §6.
-
-**Skilling — begins c. 1495–1497.**
-- Bangbostrand hoard (deposited «*så sent som ca 1490*»): many Hvide (incl. 181 Christian I, 35 Rigsråd), no
-  Skilling (Eriksson s. 9).
-- Gribshunden purse (sank June 1495): Hvide only; Ingvardson 2022: «*the sample size … is too small to draw
-  definitive conclusions*» — weak terminus post quem.
-- 1497, first written mention: «*4 Hvide ß, som Kong Hans mønte lod*» (Wilcke 7-1 s. 142) — terminus ante quem.
-- Eriksson s. 9 allows a start «*först efter 1497*»; the month of the 1497 mention is not known.
-- Silver: undated Skillinger carry the highest fineness (Eriksson: only 6 of 22 undated below 40 %); the six dated
-  1512 are among the lowest (≈ 35 %). Working groups (H): 9 lod c. 1495/97 – c. 1500/03; 8 lod c. 1503/06 – 1510
-  (= Lübeck 13-Mark ß 1,124 g = 5 Hvide at 2½ M d); 7/6 lod c. 1510–1512 (dated 1512 pieces).
-
-**Skilling 7 lod vs 6 lod — can 7 be c. 1510–1512 and 6 be 1512–1513? (curator question 2026-10-21)**
-- Eriksson tab. 7 (the only assays; our own data carry weights only, no fineness for Hans' Skillinger):
-  dated 1512, Malmø G29: **3 pieces at 7 lod** (37,72–41,63 % Ag, 2,22–3,13 g) **and 3 at 6 lod** (33,28–35,90 %,
-  2,45–2,66 g). Undated («1481-1511» in Eriksson's table): 9 lod 3, 8 lod 5, 7 lod 8, 6 lod 6.
-- So 6 lod is already struck in 1512 — it cannot be confined to a later 1512–1513 stage by the dates. Whether 7 lod
-  precedes 6 lod within 1512 the year alone cannot show. No Skilling dated 1513 is known (Galster: «*1512, u.år*»);
-  Hans died 20 Feb 1513.
-- The lod groups are Eriksson's rounding of % Ag (6 lod = 37,5 %, 7 lod = 43,75 %): the 1512 «7 lod» pieces start at
-  37,72 %, a hair above 6 lod; the 1512 sample is in fact one continuous spread 33–42 %.
-- **Reading (H):** falling fineness 9 → 8 → 7 → 6 lod over time; 7 lod c. 1510–1512, 6 lod 1512 (– Feb 1513). Not
-  separable into two periods on present data. Would be settled by more dated 1512 assays, or by die links between
-  undated 6-lod pieces and the dated 1512 dies.
-- **Curator's reading (2026-10-21), adopted as the working dating:** fineness was lowered over time, so a higher lod
-  most probably precedes a lower one. 1512 is the boundary year of two periods: the period ending in 1512 has
-  **7 lod**, the one beginning in 1512 has **6 lod**; both fall within 1512, which is why the dated 1512 pieces show
-  both. → P4 (c. 1510 – 1512) = 7 lod; P5 (1512 – Feb 1513) = 6 lod. Still a reading of the assays (no 7/6 order
-  is attested inside 1512); it fixes the rule for dating undated pieces (TODO ED).
-- ⚠ Years in our data (found 2026-10-21, `trace_coin why` shows no curator decision): G32 (København) and G35
-  (Aalborg) finals show **1512**, from KMM 273472/273473/273475 (find FP 1667, KMM «1512–1512»), while Galster
-  lists both as «*u.år*»; the Bergen Skilling G148 final shows **1510**, from Bruun Part V lot 15003 «*ND
-  (1510)*» — an attributed date, ~~rendered as a plain year~~. **Checked 2026-10-21 (curator asked for
-  `year_verified: false` on both):** all three finals already carry `year_verified: false` (seed_unified too), so
-  the years render with «(?)»; nothing to change. My «plain year» was written without checking the flag. **Curator 2026-10-21:** G32 / G35 keep KMM's 1512 for now (alternative was 1497–1513 (?) like the other
-  undated Skilling types).
-
-**Applying the anchors to our data (2026-10-21, analysis only, nothing changed).**
-- Scan of every final and every seed (all sources) for Rigsråd / Hans silver 1481–1513 with a fineness: **one coin
-  only** — Bergen Søsling Galster 149 (`unified-dk-bruun-9223`, danish_norway): danskmoent `norge/nha_g149.htm`
-  «*Bruttovægt: 1,57g • Finhed: 0,344 • Finvægt: 0,54g*» (Schou 100, Schive XIV.2; «U.år»). 0,344 = 5½ lod exactly
-  (0,34375) — a lod figure, its basis (assay or literature) not stated on the page. Bruun gives a second specimen
-  at 1,38 g (no fineness). `trace_coin why` shows no curator decision on the value.
-- Against the table (fine silver, our arithmetic): ½ of a 9-lod Skilling 0,62–0,64 g (P2); ½ of an 8-lod Skilling
-  0,50–0,62 g (P3); ½ of a 7-lod 0,43–0,53 g (P4); ½ of a 1512 6-lod 0,41–0,48 g (P5); Lübeck ½ ß 0,635 g (to 1506)
-  / 0,562 g (after); Lübeck Sechsling 1492 0,62 g. **0,54 g sits in the 8-lod band → P3 (c. 1503/06 – 1510)**,
-  close to ½ of the Lübeck ß after 1506 (−4 %); P4's upper edge is next. The Danish undated Søslinger of Eriksson
-  tab. 8 (0,39–0,42 g) fall instead with ½ of a 1512 Skilling (P5). **Hypothesis**, one specimen, Norwegian mint
-  (Norwegian Hvide ran lighter than Danish, Ernst 1940), fineness basis unknown.
-- Why nothing else can be dated this way: our coin rows are TYPES (Galster numbers), and a type such as G29 (Malmø
-  Skilling) contains pieces from 9 down to 6 lod (Eriksson tab. 7). Fineness dates a SPECIMEN, not a Galster type.
-  Our Skilling rows carry no fineness at all; KMM specimens carry Schou sub-numbers (Sch. 20, 24, 25, 26 …) and
-  weights, no assays. Would become possible if (a) Eriksson's assayed pieces could be tied to Schou sub-types or
-  KMM objects (Eriksson's table gives mint + Galster only), or (b) a Schou-variety ↔ fineness correlation were published.
-- ⚠ Eriksson tab. 8 lists both Søslinger as «*Malmö … Galster 33*»; Galster's list has 30 = Malmø, 33 = København.
-  ~~One of the two is wrong in Eriksson — not settled.~~
-  **Resolved 2026-10-21 (curator asked):** Eriksson's own tab. 2 («*Tabell över de valörer Hans präglade på
-  respektive präglingsort (x/o). o = finns representerat i analysmaterialet här*») marks Søsling **Malmö «O»** and
-  **Köpenhamn «X»** — København Søslinger were minted but are NOT in the material. So the mint column «Malmö» of
-  tab. 8 is confirmed by Eriksson's tab. 2, and «Galster 33» is the slip: the two assayed Søslinger are **Galster 30**
-  (Malmø; danskmoent `fr_hg30`: «*1512*» and undated, Schou 14 and 94–99). Two internal witnesses against one number
-  (our reading of Eriksson's tables; Eriksson does not comment). Consequences: (a) Galster 33 (København Søsling,
-  Schou 93, «u.år», no weight on danskmoent) has no assay and no dating evidence — it stays 1483–1513 (?);
-  (b) the 5-lod, 0,39–0,42 g Søslinger belong to the G30 type, whose dated pieces are 1512 — consistent with
-  placing the undated Danish Søslinger in period V/VI (§0.6); (c) Eriksson's two readings could later be added to
-  G30 as specimen fineness (29,40 % / 28,87 %, 1,31 / 1,47 g) — needs a source path into the pipeline; not done.
-  **⚠ Weakened 2026-10-21** (`eriksson_2017_assays.md` §3): tab. 2 marks Ålborg Skilling «X» (not in the
-  material), yet tab. 7 lists three Ålborg G 35 Skillinger (checked on the page image, s. 5). So tab. 2 carries at
-  least one wrong cell; the G 30 reading now rests on the mint column «Malmö» plus a table shown to contain an
-  error — one witness against «33», not two. Still the better reading (G 33 conflicts with tab. 1's mint for 33);
-  Galster 1972 or the appendix (per-coin data, not in the PDF) would settle it. The pipeline question for these
-  assays is answered in `eriksson_2017_assays.md` §5–§6. **Unsettled again 2026-10-21:** the per-coin appendix
-  (§7 there) also prints «Malmö» + «33» for both Søslinger (nos 55, 56) and shows its mint column disagreeing with
-  Galster for 12 coins; the photos (appendix p. 6) decide.
-  **Photo check 2026-10-21** (`eriksson_2017_assays.md` §7a): curator, tentatively, reads the legends of the 12
-  as MALMOENSIS (curator: «looks like malmoensis … or it just seems so»); nos 55b / 56b show the quartered shield of
-  the danskmoent G 30 references, not the plain shield of G 33 (my comparison, H). Working reading: **G 30**
-  again, now on the shield type plus a tentative legend reading; still not firm.
-
-**Re-examination of the P2/P3 border «1500/03 – 1503/06» (curator question 2026-10-21: does 1503–1506 deserve its
-own period?).** The fractional border mixes three different events:
-- **c. 1500/01 — Danish rate change 2 → 2½ M d per Gulden.** 2½ in 1500 (DCH), 1501 (Mulich), 1502, 1503–1508;
-  Piorr: «*zumindest zwischen 1500 und 1505 … üblicherweise 2,5 Mark*» (hans_rates §3). Since the Gulden stayed at
-  24 ß l., this is a fall of the HVID (3 → 2,4 Lübeck Pf), not of the Skilling: the struck Skilling passed for
-  1 ß l. both before (4 Hvide, 1497) and after (5 Hvide).
-- **1503 — the forced toll rate** (Kolding / Ribe tolls at the old 2 M d, accounted at 2½, 1503–1507/10; Enemark via
-  Piorr). An administrative counter-measure to the 1500/01 change, not a coin event.
-- **Aug 1504 decision / 29 Dec 1506 Rezess — Lübeck's 13-Mark step** (Lübeck ß 1,271 → 1,124 g).
-No Danish coin event dated 1503–1506 is attested. **So 1503–1506 as such does not stand as a period.**
-
-What the silver says (our arithmetic, H): the 9-lod Skilling (1,24–1,27 g) equals the Lübeck ß of 1468 (1,271), the
-8-lod Skilling (København 1,10–1,18; whole group 0,99–1,24) the Lübeck ß after the 13-Mark step (1,124). If the
-Danish Skilling kept pace with the Lübeck Schilling (it passed for 1 ß l. throughout), the 9 → 8 lod step belongs
-at Lübeck's step (1504/06), not at the Danish rate change. The Hvid steps differently: 6 lod (≈ 0,27–0,30 g, ≈ 3 Pf
-l.) before 1500/01, 5 lod (≈ 0,18–0,24 g, 2,4 Pf l.) after. **The two denominations change at different times.**
-
-**Proposal for the curator (H):** replace «1495/97 – 1500/03 / 1503/06 – 1510» by
-- P2 **1495/97 – 1500**: Skilling 9 lod = 4 Hvide; Hvid 6 lod; Gulden 2 M d.
-- P3 **1501 – 1506**: Skilling 9 lod = 5 Hvide (= 1 ß l. 1,271 g); Hvid 5 lod; Gulden 2½ M d; tolls at a forced 2 M d
-  from 1503.
-- P4 **1506 – 1510**: Skilling 8 lod (≈ Lübeck ß 1,124 g); Hvid 5 lod; Gulden 2½ M d.
-- then 1510 – 1512 (Skilling 7 lod) and 1512 – Feb 1513 (Skilling 6 lod), as decided.
-The 1506 border is Lübeck's Rezess, applied to the Danish Skilling by the parity argument above — a reading, not
-an attested Danish act. Would be settled by a dated assay of an 8-lod Skilling, or by a Danish text tying a
-Skilling change to the Lübeck step.
-
-**Where «1500/03» and «1503/06» came from, and does 1501–1506 contradict anything? (curator, 2026-10-21)**
-- *«c. 1500/03» (end of 9-lod Skilling, start of stage II)* — from §0.1 (written 2026-10-15/16, before the DCH full
-  pass): «*Gylden = 2½ M d ved Aarhundredskiftet*» (Wilcke 7-1 s. 134) plus Wilcke's 1503 mixed rates (toll 2 M d,
-  account 2½) read as «transition c. 1503». The later reads moved the attested change earlier: DCH «*2½ mr. fore
-  en rinsk guldene*» already in **1500**, Mulich 1501, 1502; Piorr: 2½ «*zumindest zwischen 1500 und 1505*». The
-  1503 «2 M d» is the forced toll rate (Enemark via Piorr, 1503–1507/10), not the market. So «1503» was a stale,
-  low-resolution estimate; the attested lower bound is 1500 («bis etwa 1500» for 2 M d, 1500 for 2½).
-- *«c. 1503/06» (start of 8-lod Skilling)* — hans_rates §6: two readings kept side by side — (a) the 8-lod
-  Skilling = the Lübeck ß after the 13-Mark step (1506); (b) «*they could also be c. 1500–1505 debasement passing
-  the level*», with 1503 (start of the forced toll rate, read as a sign of a worse coin) as its anchor. «1503/06»
-  is the two readings written as one range.
-- *Does «9 lod = 5 Hvide, c. 1500 – 1506» contradict any source?* Checked against the register: no.
-  «*5 Hvide for 1 ß*» (Wilcke 7-1 s. 142, undated) fits; Lütke 1503–06 (124 Hvide / G, Gulden 24 ß l.) is a Hvid
-  rate and says nothing about the Skilling; the forced toll rate 1503 does not require a Skilling debasement (the
-  Hvid fall of 1500/01 is enough to explain it); Enemark's «*Abwertung der dänischen Schillingmünzen*» ends the
-  forced rate after 1510 — compatible with 8 lod from 1506 and with 7 lod by 1510. Reading (b) is NOT refuted
-  either: no 8-lod Skilling is dated, so a debasement already in 1500–1505 stays possible. The choice of 1506 rests
-  on the parity argument, not on a date.
-- *Correction to the proposal:* the 2½ rate is attested in 1500, so the boundary year is **1500**, not 1501
-  (cf. the 1512 decision: a boundary year belongs to both periods) → **1495/97 – 1500** and **1500 – 1506**.
-- Still fractional: the P1/P2 border «1495/97» (Gribshunden June 1495 weak, 1497 first mention). Not resolved.
-
-**Consequence for G149 (Bergen Søsling, 0,54 g fine).** ½ ß l. = 0,635 g before 1506, 0,562 g after: 0,54 g is −4 %
-from the post-1506 value and −15 % from the pre-1506 one → **1506 – 1510** under the proposal (not «1503 – 1510»).
-Søsling evidence checked for a contradiction (2026-10-21): no Danish or Norwegian Søsling of Hans is dated before
-1512; none in any hoard (Eriksson; Ingvardson: possibly «*only after June 1495*»); Galster 1973 s. 45 and Holst
-1936 (Bergen Søslinger 1,684 / 1,585 / 1,455 g, mean 1,575) give no date. Nothing contradicts 1506–1510; nothing
-supports it either beyond the silver. It would make G149 the earliest Søsling of Hans placed by us — a hypothesis
-from one specimen with a fineness of unstated basis. The Bergen weights (1,38–1,684 g) run above the Danish
-undated Søslinger (1,31–1,47 g), consistent with an earlier, better issue (H).
-
-**Søsling — start contested.**
-- Earliest dated piece 1512 (KMM, «*unik sösling 1512*», Eriksson s. 10); no Søsling in any hoard in DMS.
-- Undated pieces: 5 lod, 1,31–1,47 g (Eriksson tab. 8) → ≈ 0,39–0,42 g fine (our arithmetic).
-- Eriksson (by weight, «*drygt hälften av skillingarnas*»): «*skulle då kunna vara samtida med de äldsta
-  skillingarna*».
-- Our reading (by fine silver): ≈ ⅓ of a 9-lod Skilling (1,27 g), ≈ ½ of a 1512 Skilling (0,82–0,96 g) → stage III
-  (c. 1510–1512).
-- Would be settled by: a dated hoard with a Søsling; Galster 1972; Märcher 2018.
-
-**Rule for dating (H, to be applied only to assayed pieces — weights overlap between groups):** place by fineness
-group; give the group's span as the dating, worded as the project's own conclusion («it can be considered») on the card; never inside `year_label` (§3a
-CLAUDE.md: plain years only — the span goes to `year_label` only if the curator approves it as the coin's year
-range, with `year_verified: false`).
+> *Moved 2026-12-10 to `hans_rates_1481_1513.md` §6a — Danish material, not the Lübeck system (curator). Heading kept here so that references to §0.5 still resolve.*
 
 ### §0.6 Periodisation 1481 – Feb 1513 — ACCEPTED by the curator 2026-10-21 («1 – yes, 2 – yes»)
 
@@ -586,52 +435,15 @@ then holds ≈ 20,3 g fine silver (16 × 1,271 g, computed).
 
 ### §3.2 Denmark under Hans — reconstructed, no ordinance
 
-| Element | Value | Source |
-|---|---|---|
-| Base mark | Cologne mark | L3 («ligesom i Kong Hans' Dage») |
-| Skilling, early (undated) | 2,13–2,65 g, 9→8 lod assayed, ≈ 1,24–1,32 g fine at 9 lod = **the Lübeck Schilling 1492** | L4 tab. 7 |
-| Skilling, 1512-dated | 6–7 lod, ≈ 0,85–1,0 g fine (−⅓) | L4 tab. 7, s. 10 |
-| Skilling, Mårten 1542 | ≈ 2,7 g, «5½ lott 3 dr» ≈ 5,6 lod → ≈ 0,93 g | L2 s. 139–140, 144 |
-| Søsling | 1,31–1,47 g, 5 lod (≈ 0,40 g) — «sannolikt den senare delen» | L4 tab. 8 |
-| Hvid | 6 → 5 → 4 lod; ≈ 0,15–0,30 g fine; Mårten ≈ 0,90 g at 4¼ lod ≈ 0,24 g | L4 tab. 9; L2 s. 144 |
-| Reckoning | Gylden = 2 M d (= 96 Hvide) early → 2½ M d (= 120 Hvide) «ved Aarhundredskiftet»; Gylden = 20 → 24 ß lybsk; Hans' ß went for 4–5 Hvide, not 3 | L2 s. 134, 142; 7-2 s. 149 |
-| Fine silver per Gylden | ≈ 22–25 g in either reckoning | survey §5 (recomputed) |
-| Skilling / Søsling start | after June 1495 (Gribshunden), perhaps after 1497 — open | L8; L4 s. 10 |
-
-**Reading (this dossier's):** the Skilling was struck to the Lübeck Schilling and debased
-from it; the Hvid never reached the Lübeck Witten (0,355 g) and was valued as a Lübeck
-3-pfennig («densche drelinge», L3; L4 s. 5). The card should present the Lübeck standard as
-the frame and the Danish tiers as executed below it — the role of the Hvid is that of small
-change (Wilcke 7-1 s. 36: «*kun Skillemønt*»).
+> *Moved 2026-12-10 to `danish_standard_chronology_1396_1541.md` §2o — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.2 still resolve.*
 
 ### §3.3 Norway and Gotland under Hans
 
-Same tiers (Hvid, Søsling, Skilling at Bergen; Hvide at Oslo, Nidaros; Hvid at Visby). Norwegian
-Hvide average 0,63 g vs Danish ≈ 0,75 g (Ernst 1940 summary); Holst's weight-base caveat
-(survey §10.4) — set aside by D15 (Norway included from 1483).
+> *Moved 2026-12-10 to `hans_rates_1481_1513.md` §3a — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.3 still resolve.*
 
 ### §3.4 Hvid and Søsling against the Skilling (2026-10-15, curator question)
 
-Best specimens with assayed fineness (Eriksson 2017 tab. 7–9, recomputed fine = weight × silver %):
-
-| Coin | specimen | rough g | Ag % | fine g | ÷ early Skilling (1,27) | ÷ late Skilling (≈ 0,85–0,95) |
-|---|---|---:|---:|---:|---:|---:|
-| Skilling, early (9 lod) | Malmø G 29 / Kbh G 32 | 2,47 / 2,37 | 51,54 / 53,42 | 1,273 / 1,266 | 1 | — |
-| Skilling, 1512 (6 lod) | Malmø G 29 | 2,66–2,45 | 35,90–33,28 | 0,955–0,815 | ≈ ¾–⅔ | 1 |
-| Søsling (5 lod) | Malmø G 33 | 1,47 / 1,31 | 28,87 / 29,40 | 0,424 / 0,385 | ≈ ⅓ | **≈ ½** |
-| Hvid (6 lod) | Aalborg G 36 / Kbh G 34 | 0,90 / 0,82 | 33,82 / 34,40 | 0,304 / 0,282 | **≈ ¼** | **≈ ⅓** |
-
-Rough-weight ratios to the early Skilling (2,47 g): Søsling 0,60, Hvid 0,36. Our own data (no fineness)
-has the same top weights (Hvid 0,90 / 0,88, Skilling 2,65, Søsling 1,57).
-
-**Reading (hypothesis, curator's call):** against the early full Skilling the Hvid carries ≈ ¼ of its
-silver — the Lübeck 3-pfennig value Eriksson s. 5 reports («värdesattes endast till 3 penningar
-lübsk») and Wilcke 7-2 s. 149's «Skillinger … kostede baade 4 og 5 Hvide i Stedet for de almindelige
-3»; against the debased 1512 Skilling the nominal ratios (Hvid 4 Pf = ⅓ ß, Søsling 6 Pf = ½ ß) hold
-in silver. That fits Eriksson's dating of the Søsling to the later reign (s. 10). Would be settled by
-dated Søslinger / Hvide with assays; only two Søslinger are assayed. Rates in the sources: Wilcke 7-2
-s. 149 (4–5 Hvide per Skilling); Eriksson s. 11 after Galster 1936 s. 165 (Hvid «till underkurs mot
-skillingen»); Blicher 1 Aug 1513 restores 3 Hvide per ß (Wilcke 7-2 s. 149–150).
+> *Moved 2026-12-10 to `danish_denomination_grids_1403_1914.md` §3e — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.4 still resolve.*
 
 ### §3.4b Did Hans follow the Lübeck 13-Mark-Fuß after 1502? (2026-10-15, curator question — open)
 
@@ -1412,24 +1224,11 @@ unit «ß dansk» apart.
 
 ### §3.5 Mark coins under Hans? (2026-10-15)
 
-No specimen is known. The only witness is Mårten Myntskrivare's 1542 melt account (Svartsjö):
-«*danska hwiter, Konung Hanses skellinger och Marckestycker*» (Wilcke 7-1 s. 139). Wilcke (s. 141)
-concludes «*Det maa da have været lybske Markstykker, som Kong Hans har ladet udmønte*»; Galster 1947
-(hansgals): Hans' «Thaler» / Sølvgylden known only as casts and fantasy pieces, none from a find or a
-document; Eriksson 2017 s. 6: «*inte känt att det skulle finnas några marker från Hans (Galster 1972,
-23f). Förmodligen kan dessa markmynt syfta på silvergyllen*». Note: had Hans struck a Mark lübsch c.
-1502–1513, the Lübeck Markstück of those years was already on the 13-Mark-Fuß (§3.1a), not 11½.
+> *Moved 2026-12-10 to `danish_denomination_grids_1403_1914.md` §3f — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.5 still resolve.*
 
 ### §3.6 Danish spelling «mark» / «marck» (2026-10-15, curator question)
 
-From the period texts Wilcke prints: Swedish Arboga 1480 «*wågen mark*» (7-1 s. 118); Haandfæstning
-22 July 1513 «*thue mark giør fyldest*» (7-2 s. 149, from Erik Krabbe's later copy); Blicher 1 Aug
-1513 «*veien mark*», «*weien Kølns mark*» (7-2 s. 149–150, partly paraphrased by Wilcke); Rigsraad
-1524 «*vegne marck*», «*vegenn marck*» (7-2); 1529 «*marck danske*», «*marck siølff*» (7-2); Mårten
-1542 (Swedish) «*Marckestycker*» beside «*mark*»; coin legends «*I MARCK DANSKE 1543*» (Holst). So:
-«mark» in the Hans / 1513 texts, «marck» in Danish chancery texts from the 1520s. Caveat: the 1513
-texts reach us through later copies and Wilcke's partial normalisation — not settled without the
-originals (Danske Breve fra Middelalderen / Diplomatarium Danicum online).
+> *Moved 2026-12-10 to `danish_denomination_grids_1403_1914.md` §3g — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.6 still resolve.*
 
 ### §3.7 The Hvid 1440–1513 as a separate series — two systems, compatible in reckoning (2026-10-21, curator question, agreed)
 
@@ -1550,190 +1349,19 @@ says did not exist before 1513. Awaiting the curator's choice; the YAML key (e.g
 
 ### §3.9 Where the Danish Hvid comes from — origin, name, place among the earlier denominations (2026-10-21, curator question, ANALYSIS)
 
-**Not a remnant of an older Danish standard.** The old Danish penning coinage (annual renewal, separate
-regional coins in Skåne, Sjælland, Jylland) ended in the 1370s; Hauberg 1886 s. 140–141 records that it
-was restarted by Margrete and Erik on a NEW system: «*Med Hensyn til Myntens Inddeling fulgtes den
-lybske Myntregning, hvorefter Marken deltes i 16 Skilling, hver paa 12 Penninge*». Märcher 2018 s. 345:
-«*Det nye danske møntvæsen, der blev skabt i årtierne efter år 1400, byggede på det lybske møntvæsen*».
-
-**A direct copy of the Witten.** The Witten (4 Pf) was struck by the North German towns from c. 1365
-(Märcher s. 345; Bobzin, Münzsorten «Witten»: first «große Pfennige» possibly 1325), and was the main coin
-of the Wendish system: «*hovedmønten i det lybske system witten (1 hvid, 4-penning)*», 176 pieces from the
-13-lot mark 1375, 13½-lot 1379 (Märcher s. 368). Danish sequence:
-- Ribe, from c. the later 1370s: a TOWN issue of Hvide, reverse copying the Lüneburg / Hamburg Witten of the
-  1370s, prompted by the Flensburg Witten (Märcher s. 368, 371);
-- Margrete: Ribe 1392, then Næstved from 1396 under Erik's name — «*Witten … mit völliger Anlehnung an das
-  wendische Münzsystem*», valued like the town coins at 4, 3, 1 lübische Pf (Jesse 1927 S. 99–100). Märcher
-  s. 377: the Næstved Hvide are known «*kun i relativt få eksemplarer*»; c. 1400–1420 Danish circulation
-  rests on sterlings and hulpenninge, foreign coin dominates;
-- Christoffer, Malmø from 1440/42: the Korshvid that becomes the long series (§3.7). Hauberg s. 183: «*De
-  danske Firepenninge eller Hvide, hvortil det gamle Navn Witten-Penning omdannedes*».
-
-So the Hvid line of §3.7 is not continuous from Ribe 1370s: the Næstved Hvide are a short, rare issue, and
-the steady series starts with Christoffer.
-
-**The name.** «Hvid» = Low German *witt* = «white» — the Danish rendering of «Witten-Penning» (Hauberg
-s. 183; Jesse S. 99: «*“hvide (witte) penninge”*»). Before Danish Hvide circulated in number the word
-already named the Hanseatic Witten in Danish deeds, always at 4 Lübeck hollow pennies (Hauberg s. 136
-note 2): 1380 «*in bonis albis denariis, qvorum qvilibet valet IV bonos concavos Lubycenses*», 1389 «*hver
-Hvid 4 gamle og gode lybske Hulpenge værd*», 1410 «*hwidæ peninge, hwær hwid pening regnes fore iiij gothæ
-Lybeske*». White = good silver as against base black coin: the same pair in the Rhineland (Bobzin:
-«*denarius albus – oder Weißpfennig im Unterschied zum schlechten schwarzen Wittpfennig*», as the
-«*Gegenstück zum norddeutschen Witten*») and in Norway under Eirik Magnusson («*Hvite penninger, ”Albi
-rosati”*» against «*”Nigri coronati”, ”Svartkroner”*», Holst 1936). That «white» means the
-silver colour of the good coin is a reading of these pairings; no source in the cache states the etymology
-in so many words.
-
-**The earlier denominations shown before the Hvid (Numista: penning, bracteate, skærv, sterling, gros).**
-Two different things:
-- *penning* before c. 1377 — the old Danish system that ended (not a predecessor of the Hvid);
-- the restored coinage after 1400 — one Lübeck-reckoning set, denomination by number of Pfennige (Hauberg
-  s. 141): hulpenning / bracteate = 1 Pf, skærv = ½ Pf bracteate (Märcher s. 368, 378), sterling / «engelsk»
-  = 3 Pf (Dreiling), Hvid = 4 Pf (Witten), Søsling = 6 Pf (Sechsling), «Grosser» = 9 Pf, Skilling = 12 Pf —
-  «*nærmest svare til de tydske Pfennige, Blafferte, Dreilinge, Wittenpfennige, Sechslinge og Schillinge*».
-  The Hvid is one tier of that set, not a separate standard.
-
-**Consequence for §3.7 / §3.8.** The Hvid begins as the Witten of the Lübeck system (4 Pf) and drifts out
-of it: by 1453 it is rated like the old sterling at 3 Pf (Karl Knutsson's ordinance, Hauberg s. 183; Märcher
-s. 402), and in the Hanse it passes as «densche drelinge» (Eriksson s. 5). §3.7's «separate series» is
-therefore the separate *trajectory* of a coin that started as a Lübeck denomination — consistent with
-qualification 2 there. Caveat: Jesse's «§ 67 gelyk der veerleye munte», cited by him as Margrete's Môtbok,
-is the 1484 text of Hans (Schäfer; §3.4h (2a)).
+> *Moved 2026-12-10 to `danish_denomination_grids_1403_1914.md` §3d — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.9 still resolve.*
 
 ### §3.10 Skilling and Søsling struck before 1481 (2026-10-21, curator question for plan 8.3, ANALYSIS)
 
-All from Märcher 2018 unless stated.
-
-| Issue | Date | Evidence |
-|---|---|---|
-| Søsling of the 1424 common coinage (Queen Philippa, Lund) | Oct 1424, short-lived | agreement with Lübeck, Hamburg, Lüneburg, Wismar Oct 1424 «*schal heten en sosling*», ≈ 1,37 g, ≈ 70 %, ≈ 0,96 g fine; «*Det blev den første danske søsling*»; «*produceret i en kort periode*», tens of thousands (s. 390–392) |
-| Søsling of Christoffer (Lund) | 1440 – Sept 1442 at latest (title without Norway / Sweden) | ONE known specimen (Stockholm), 1,04 g, ≈ 75 %; «*meget kortvarig*», «*den sidste nogensinde i Lund*» (s. 400; dating s. 404) |
-| Skilling of Christoffer (Malmø) | 1440s; possibly on after Sept 1442 | «*rigets første skilling*» (s. 397); a larger, widespread issue, ≥ 10 % worse than the Hanseatic Skilling of 1432 (92 from the 10-lot mark) (s. 404); still named in deeds 1459 «*kong Christoffers Skillinger*», 1465, Feb 1474 — «*holdt længe, formentlig gennem hele Christian 1.s tid*» (s. 405) |
-| Skilling of the Rigsråd 1448 (MONETA REGNI DACIA, Malmø) | 6 Jan – 28 Sept 1448 | «*kun produceret skillinger i Malmø*», intense, many varieties (s. 406; Galster `rigsraad.htm`). Not to be confused with the Rigsråd 1481–83 Hvid (G 22) |
-| Christian I 1448–81 | — | no Skilling, no Søsling: «*Christian 1.s møntproduktion udelukkende bestod af de mindre hvide*» (s. 405; Hauberg 1886 s. 187) |
-
-So: **Skilling before 1481 = yes** (Christoffer 1440s; Rigsråd 1448). **Søsling before 1481 = 1424 and
-Christoffer ≤ 1442 only**, both short. Between 1448 and the Hans Søsling (1512 dated) no Danish Søsling is
-known; between 1448 and c. 1495/97 no Danish Skilling was struck (the older ones circulated).
-
-**Our data:** none of these four issues is in `data/v2/final` (checked 2026-10-21 by nominal + ruler).
-The Galster cache has the Rigsråd 1448 Skilling (`danskmoent/galster/rigsraad.htm`) but it did not reach
-the seed; Christoffer's and Philippa's coins have no Galster page in the cache; Numista only Christoffer's
-Hvid (303699). Adding them = harvest step (plan 8.3) and the curator's decision on the card window.
-
-**Update 2026-10-25:** the Galster pages of Erik, Christoffer, the Rigsråd 1448 and Christian I are now
-harvested and seeded (Galster 1-23), with Bruun lots 3712, 3725, 3757, 3763, 3777.
+> *Moved 2026-12-10 to `danish_standard_chronology_1396_1541.md` §2n — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.10 still resolve.*
 
 ### §3.11 Erik VII's Kobbersterling (Galster 7, 10, 14, 15) and Gros (Galster 13, 16) — part of the Lybsk set? (2026-10-25, curator question, ANALYSIS)
 
-> ⚠ **Date of Erik's copper coin — two datings kept (2026-11-06).** This section dates it c. 1422 – Whitsun
-> 1423 (Bunge V 958 via Hauberg 1886 s. 170). Luxdorph 1765 (s. 666–678) cites Cornerus «ad ann. 1425» and
-> Messenius 1425 (after the Jerusalem journey), and doubts his own order of events. Luxdorph also prints
-> the Rigsraad's complaint (Hvitfeldt p. 823) «*Kaaber holdt 9 Lod Sølff*» and Gram's hoard of 1735 «*alle
-> samtlige 9-lødige*» for Erik's coin. Not resolved; see `luxdorph_1765_mynteudregning.md` Part II.
-
-**Four types, one issue.** One coinage of c. 1422 at four mints — Lund, Næstved, Odense, Randers —
-«*Kong Eriks Kobbermynter vare fra alle fire Stæder af samme Typ, kun forskjellige ved deres Myntsteders
-Navne*» (Hauberg 1886 s. 170); Galster numbers them 7 (Næstved), 10 (Lund), 14 (Odense), 15 (Randers),
-Fritze Lindahl 1955 42-49 / 34-41 / 50-53 / 54-58 (danskmoent `epomg7/10/14/15`). Kept as four classes
-(curator 2026-10-25), then merged into one coin (curator 2026-11-05, `fa3aeb1`: Jesse 697 / 698 and
-Numista Sieg 9.2 take the four mints together). Dating: Galster «ca. 1422»; Hedin, Myntstudier 2023:1
-s. 31, after Moesgaard 2005 s. 80 f., 84: «*ca 1420–30/35*» (hoard evidence, never with the Gros of the
-1430s); Odense and Randers struck only Kobbersterlinge, c. 1420–1430/35 (s. 32); Heljeback 2016:1 Nr 39 and 43 («Næstved/Lund/Odense/Randers», «7/10/14/15») are
-unattributed specimens and stand alone.
-
-**Metal.** Copper: Heljeback XRF 0,42-0,52 % Ag on seven specimens; «*af fuldt Kobber*» (Hauberg s. 171,
-paraphrasing Hermann Korner's chronicle, «*Chronicon Herm. Corneri*»).
-
-**Place in the reckoning — [A] for the account, sources split on the value.**
-- It replaced the 9-lod sterling: «*han lod slaa Kobbermynt, skjøndt Riget havde en god 9-lødig Mynt; den
-  har saaledes utvivlsomt afløst Sterlingen*» (Hauberg s. 170).
-- Payments are fixed against it in Lübeck marks: 1423 «*500 mr. Lubic. in albis sterlingis bonis … anteqvam
-  cuprei sterlingi moderni cudebantur*» (Hauberg s. 170 n. 2).
-- Withdrawal promised: 1423 «*und de copperpenning schal in den vorscr. riken gåen bette to pinxten*»
-  (Bunge, Liv-, Esth- u. Curl. Urk. V 958, via Hauberg s. 170).
-
-> ⚠ **The two secondary sources disagree on the coin's nominal value.** Hauberg 1886 s. 170: «*Mynten har
-> utvivlsomt skullet gjælde en Penning … benævnes en Kobbersterling … kun … begrundet i Størrelsen og i den
-> med Sterlingen fælles Revers-Typ*» (one Penning; the name from size and reverse). Märcher 2018 s. 385:
-> «*for så vidt blev udgivet som en sterling, altså svarende til tre penninge (sølv)*» (issued as a sterling
-> = 3 Penninge); s. 370 «*(teoretisk = 3-penning)*». Neither cites an ordinance; no ordinance text is
-> cached. Open — settled only by the 1422/23 instrument or a contemporary rate.
-
-**Gros (G 13 Lund, G 16 Gurre), for comparison.** «*skulde den nye Mynt gjælde 9 Penninge eller 3
-Sterlinge*», «*kun 3 Lod 10 Gren lødig*» (Hauberg s. 178); «*huer stycke for 9 Lybske*» (the 1439
-complaint, via Hauberg s. 178); Märcher s. 370 «*(teoretisk) en 9-penning, men dens sølvindhold svarede
-slet ikke dertil*».
-
-**Conclusion (C, our reading).** Both are tiers of the same Danish set of the restored coinage after 1400
-(§3.9: 1 / 3 / 4 / 6 / 9 / 12 Pf), valued in it, and so belong to the Lybsk card's phase 0 — but neither is
-full-value: the Kobbersterling is a copper coin at a decreed value, the Gros an underweight billon piece.
-`kind: kurant` (the provisional phase-0 placement of 2026-10-24) is therefore not right for them; `scheide`
-fits the §6 definition (nominal above metal content). Curator's call.
+> *Moved 2026-12-10 to `danish_standard_chronology_1396_1541.md` §2m — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.11 still resolve.*
 
 ### §3.12 Erik VII and Christoffer III, c. 1396–1448 — Lindahl 1955, Galster «Næstved Mønt», the gold off-strike (2026-10-26)
 
-**The restored coinage, 1396 [A, secondary].** «*fik hun på landstingene bevilget en ekstraskat til at
-genoptage møntprægningen … På Fyn vedtog man at udrede 10 lødige mark sølv fra hvert sogn*» (L11). In
-Jutland the levy was «*8 grot til Midfaste og 4 grot til Mortensdag af hvert hus*» (Lindahl s. 83). Galster's
-total («*omved 20.000 lødige mark eller omtrent 4.600 kg sølv*») is his extrapolation («*Hvis skatten har
-været ligeså høj i de øvrige landsdele*»), not a recorded sum.
-
-**The reckoning [A, secondary].** «*Man regnede derefter med mark til 16 skilling … Skillingen deltes i to
-søslinge eller tre hvide eller fire sterlinge eller 12 penninge. Penningen kunne atter deles i to skærv.
-Mark, skilling og søsling (indtil 1424) var regningsmønt; kun de mindre nominaler blev udmøntet*» (L11).
-This is the 1 / 3 / 4 / 6 / 12 Pf set of §3.9, with the Skilling and (before 1424) the Søsling as money of
-account only. A rate: «*en tønde [smør] 1398 regnedes for en lødig mark eller 45 skilling lybsk*» (L11).
-
-**Mints.** Næstved, in a house of the Roskilde bishop by the Suså — «*Den kaldtes derefter Møntergården og
-gaden Møntergade*»; Lund re-established (L11). First certain mention of the new coin: «*32 mark sølv i
-hvid, lovlig og gængse Sjællands mønt*», Copenhagen pantebrev of 1 October 1402 (L11). Lund still striking
-early in Christopher's reign — the Dalby 1942 Skilling, «*dette unicum, som viser, at møntværkstedet i Lund
-var virksomt endnu i begyndelsen af Christopher af Bajerns kongetid*» (Lindahl s. 84 n. 22, after
-Rasmusson); a new mint-master in Malmø first named 1444 (Lindahl s. 85 n. 24, after Gamby).
-
-**Lindahl's assays (L10) against our data.** Lindahl gives no Galster numbers; the type → Galster column is
-our reading (by mint, denomination, date). Seeded as `data/v2/seed/lindahl/` (no Galster key, curator
-2026-10-26: let the merger match).
-
-| Lindahl (s.) | type | weight (gn.) | fineness | ours (2026-10-26) |
-|---|---|---|---|---|
-| 76 | Witten, Ribe 1373/77–96, Jesse 692 | 1,09–1,30 (1,19) | 800 | G 1: none |
-| 77–78 | Witten, Næstved (crozier; crown), Jesse 693, 694 | 1,15 / ? | — | — |
-| 78 | Sterling, Lund, Jesse 695, FL 3–15 | 0,50–1,00 (0,70) | 532 | G 9: Galster 500 (page «0,50–0,560»); Heljeback 520–810 |
-| 78 | Sterling, Næstved, FL 16–31 | same | 629–857 | G 4: Galster 606 (page «0,606–0,857»); Heljeback 659–810 |
-| 79 | Hulpenning, Næstved and Lund?, Jesse 696, FL 33 | 0,21–0,37 (0,29) | 0–212 | G 5: Heljeback 5–676; Galster page «0,000–0,212» not in our data |
-| 80 | Kobbersterling c. 1422, Jesse 697–698, FL 34–58 | 0,75–1,33 (1,01) | «*spor af sølv*» | G 10: Heljeback 4–5; G 7 / 14 / 15 none |
-| 82 | Søsling, Lund, after 1424, Jesse 484, FL 59–62 | 1,00–1,34 | 703 | G 11: Heljeback 762–798 |
-| 82 | Lebard, Lund and Næstved, after 1424, Jesse 485 | 0,20–0,39 (0,27) | 453 | G 8, G 8/12: Heljeback 604–667 |
-| 83 | Gros, Lund, 1430s, Jesse 699, FL 64–74 | 0,93–1,75 (1,27) | 232 (Rasmusson) | G 13: Numista 232; Heljeback 175–251 |
-| 83 | Gros, Gurre, FL 75–99 | same | 415 | G 16: Heljeback 25–255 |
-| 84 | Søsling?, Lund, c. 1440 (Christopher) | 1,04 | 750 (Rasmusson) | G 17: Heljeback 594 |
-| 85 | Skilling, Lund or Malmø (Christopher), Jesse 705 | 1,87–2,38 (2,11) | 500 (Rasmusson) | G 18: Heljeback 435–720 |
-| 85 | Sterling, Malmø c. 1444, Jesse 704 | 0,61–0,73 (0,67) | — | — |
-| 86 | Hvid, Malmø after 1444, Jesse 703 | 0,48–1,06 (0,79) | 370–400 | G 20: Heljeback 7–598 |
-
-> ⚠ **Galster's pages and Lindahl differ on the two sterlings.** danskmoent `epomg4` «Finhed: 0,606–0,857»
-> vs Lindahl «629/1000–857/1000» (Næstved); `epomg9` «0,50–0,560» vs Lindahl «532/1000» (Lund). The source
-> of Galster's lower figures is not given on the pages. Open — settled by the assays behind Galster 1972.
-
-> ⚠ **Lindahl's single assays sit outside Heljeback's XRF range for the Søsling 1424 (703 vs 762–798) and the
-> Lebard (453 vs 604–667).** Different methods (wet assay of one piece vs surface XRF of several) and
-> different pieces; neither is our error. Recorded, not resolved.
-
-**The gold off-strike of the Lund sterling.** «*I Den kongelige Møntsamling findes et guldafslag af denne
-sterling. Dette vejer 9,6 g og holder efter Luxdorphs stregprøve 23½ til 23¾ karat … Der vides intet om
-møntens fremkomst eller om formålet med den*» (Lindahl s. 78 n. 11); «*et unikt afslag … 9.55 gram … en
-såkaldt piedfort*» (L12); «*Der er ikke tale om en rigtig mønt*», fineness 979–986 ‰, possibly a piece for
-royal approval c. 1412–13 (Märcher, *Denar til daler* 2018 s. 378); Galster «*passer ikke ind i noget
-myntsystem*» (L11). Numista 426966 (9,85 g) is this piece: excluded as `off_strike` (§9 item 3), curator
-2026-10-26 (the 2026-07-17 reason «before 1514» no longer held once the card starts c. 1400). Weights
-differ by source: 9,55 / 9,6 / 9,85 g.
-⚠ **Luxdorph's own figure is 23½ til 23⅔ Karat, not 23¾** (Luxdorph 1765 s. 635, page image read
-2026-11-05: «*saavidt Provesteenen kand viise, 23½ til 23⅔ Karat, og vejer 2688 Richtpfennig*»; his
-«24 360/497 Stykker paa den fine Mark» is computed from 23⅔). Lindahl n. 11 quotes him as «23½ til
-23¾». Luxdorph's «228½ Eß» does not match his 2688 Richtpfennig (= 9,59 g). See
-`luxdorph_1765_mynteudregning.md`.
+> *Moved 2026-12-10 to `danish_standard_chronology_1396_1541.md` §2l — Danish material, not the Lübeck system (curator). Heading kept here so that references to §3.12 still resolve.*
 
 ### §3.11 When Denmark took up the Lübeck / Wendish system — the narrowest datable window (2026-10-27, curator question, ANALYSIS)
 

@@ -64,6 +64,7 @@ there on 233,856 g). «R» act text read; «W» Wilcke prints the act; «a» ass
 ### 2a. Restart and first royal coin, 1373–1424
 
 Period I detail (1397–1424), with the 1407–1423 additions (HR I 5 Nr. 727, LUB 5 S. 377, HR I 7 Nr. 572, Danish deeds): §2k.
+See also, not copied (they concern the tie to the Lübeck system as much as the Danish coin): `luebischer_muenzfuss.md` §3.11 «When Denmark took up the Lübeck / Wendish system — the narrowest datable window» (the restart 24 Jan 1396 – 1403) and §3.7 «The Hvid 1440–1513 as a separate series» (the Hvid levels).
 
 | Date | Instrument / evidence | Coin: formula or assay | Level [C] (T/O) | Lübeck level | Where |
 |---|---|---|---|---|---|
@@ -450,7 +451,7 @@ start of period II — not part of period I, curator 2026-12-10) that fixes, ass
 Danish coin, plus the Lübeck / Wendish norms of the same years that the Danish pieces can be measured against.
 Recomputations [C] on the Cologne mark 233,856 g. Earlier work this section rests on and does not repeat:
 §2a, §2j (5), §4 above (the 1406 count); `luebeck_standard_chronology_1226_1622.md`
-§2 (the Lübeck rows); `luebischer_muenzfuss.md` §3.11, §3.12.
+§2 (the Lübeck rows); `luebischer_muenzfuss.md` §3.11 (the restart window); §2l, §2m below.
 
 **(1) No Danish ordinance is known.** The only royal act, Margrete's forordning of Viborg 24 Jan 1396 (Kroman 1971
 nr. 35–36 § 16, s. 338 / 343), raises a levy «*een hielpp till then mynt*» and names no standard, unit or coin
@@ -474,7 +475,7 @@ reckoning in Danish deeds — never a mint instruction.
 | 1410 | rating of the crown hollow penny (Märcher 2018 s. 381, n. 32: Johansen 1961 nr. 630) | «*kronehulpenning kun blev fastsat til ½ lybsk penning*» | S (§2a); Johansen 1961 not in the corpus |
 | 1411, 1418 | Hanseatic ratings (Grautoff III S. 205, 209, after Hauberg s. 165 n. 1; SH s. 119 n.: 1411 «*det Samme*») | the Danish sterling still 2 Pf | S — the texts not yet found in HR I 6 / LUB 5 (OCR) |
 | undated (Galster tells it after the war of spring 1416) | sterling debased to 9 lot and its value raised to 4 Pf | **9 lot**, **4 Pf** | S, Galster *Næstved mønt* (no date, no source named). The 4-Pf value is attested by the 1424 recess (below); the 9 lot by the Rigsråd's complaint of 6 Jul 1439 § 17 «*saa vejen mark holt 9 lod sølv*» (Galster; Hauberg s. 170 «*en god 9-lødig Mynt*») |
-| c. 1422 | Kobbersterling, Lund, Næstved, Odense, Randers | copper; value: «*Mynten har utvivlsomt skullet gjælde en Penning*» (Hauberg s. 170) vs 3 Pf (Märcher s. 385) ⚠ | S (`luebischer_muenzfuss.md` §3.11) |
+| c. 1422 | Kobbersterling, Lund, Næstved, Odense, Randers | copper; value: «*Mynten har utvivlsomt skullet gjælde en Penning*» (Hauberg s. 170) vs 3 Pf (Märcher s. 385) ⚠ | S (§2m) |
 | **5 Jan 1423** (Flensburg peace), reported **22 Jan 1423** | the towns to the Livonian towns (HR I 7 Nr. 572, S. 378; Bunge 5 Nr. 2688) | «*Unde de copperpennyng schal in den vorscreven riken gan bette to pinxte vorgescreven, doch dat nymant [plichtich] sy, den kopperpennyng sines undankes vor sine ware to nemende, so verne he dat in deme kope tovôren vorware*» — copper to circulate to Whitsun (23 May 1423, editor's note), nobody bound to take it who reserved beforehand | R (page image 2026-12-10). Hauberg s. 170 n. 3 dates the clause «6/1 1423» after Bunge V 958 |
 | 1423 | Danish deed (Bartholin, Manusc. V 105, after Hauberg s. 164 n. 3, s. 170 n. 2) | «*500 mr. Lubic. in albis sterlingis … sicut fuerunt albi sterlingi, anteqvam cuprei sterlingi moderni cudebantur … computando IV sterl. pro I sol. Lub.*» — 4 sterling = 1 ß lübisch | S |
 | (8 Oct 1424 — period II) | Danish–Hanseatic recess § 8 (HR I 7 S. 499) | «*de pennynghe, de alrede gheslaghen synt in deme rike to Dennemarken, de to ver penninghen vorkundighet sint*» → 2 new Pf — the terminus ante quem of the 4-Pf proclamation | R (OCR; page image not yet checked) |
@@ -527,6 +528,169 @@ the 1439 complaint bound it, Galster gives no source. (b) The 1411 and 1418 rati
 are not yet found in HR I 6 / LUB 5. (c) The value of the Kobbersterling: 1 Pf (Hauberg) or 3 Pf (Märcher).
 (d) Whether the Hanseatic «10 lot» / «9¾ lot» are lot of fine or of mint-fine («lodich») silver — decides S for
 the standards table (compare the 1403 Witten text, `luebeck_standard_chronology` row 6 Feb 1403).
+
+### 2l. Erik VII and Christoffer III, c. 1396–1448 — Lindahl 1955, Galster «Næstved Mønt», the gold off-strike (2026-10-26)
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.12 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+**The restored coinage, 1396 [A, secondary].** «*fik hun på landstingene bevilget en ekstraskat til at
+genoptage møntprægningen … På Fyn vedtog man at udrede 10 lødige mark sølv fra hvert sogn*» (L11). In
+Jutland the levy was «*8 grot til Midfaste og 4 grot til Mortensdag af hvert hus*» (Lindahl s. 83). Galster's
+total («*omved 20.000 lødige mark eller omtrent 4.600 kg sølv*») is his extrapolation («*Hvis skatten har
+været ligeså høj i de øvrige landsdele*»), not a recorded sum.
+
+**The reckoning [A, secondary].** «*Man regnede derefter med mark til 16 skilling … Skillingen deltes i to
+søslinge eller tre hvide eller fire sterlinge eller 12 penninge. Penningen kunne atter deles i to skærv.
+Mark, skilling og søsling (indtil 1424) var regningsmønt; kun de mindre nominaler blev udmøntet*» (L11).
+This is the 1 / 3 / 4 / 6 / 12 Pf set of §3.9, with the Skilling and (before 1424) the Søsling as money of
+account only. A rate: «*en tønde [smør] 1398 regnedes for en lødig mark eller 45 skilling lybsk*» (L11).
+
+**Mints.** Næstved, in a house of the Roskilde bishop by the Suså — «*Den kaldtes derefter Møntergården og
+gaden Møntergade*»; Lund re-established (L11). First certain mention of the new coin: «*32 mark sølv i
+hvid, lovlig og gængse Sjællands mønt*», Copenhagen pantebrev of 1 October 1402 (L11). Lund still striking
+early in Christopher's reign — the Dalby 1942 Skilling, «*dette unicum, som viser, at møntværkstedet i Lund
+var virksomt endnu i begyndelsen af Christopher af Bajerns kongetid*» (Lindahl s. 84 n. 22, after
+Rasmusson); a new mint-master in Malmø first named 1444 (Lindahl s. 85 n. 24, after Gamby).
+
+**Lindahl's assays (L10) against our data.** Lindahl gives no Galster numbers; the type → Galster column is
+our reading (by mint, denomination, date). Seeded as `data/v2/seed/lindahl/` (no Galster key, curator
+2026-10-26: let the merger match).
+
+| Lindahl (s.) | type | weight (gn.) | fineness | ours (2026-10-26) |
+|---|---|---|---|---|
+| 76 | Witten, Ribe 1373/77–96, Jesse 692 | 1,09–1,30 (1,19) | 800 | G 1: none |
+| 77–78 | Witten, Næstved (crozier; crown), Jesse 693, 694 | 1,15 / ? | — | — |
+| 78 | Sterling, Lund, Jesse 695, FL 3–15 | 0,50–1,00 (0,70) | 532 | G 9: Galster 500 (page «0,50–0,560»); Heljeback 520–810 |
+| 78 | Sterling, Næstved, FL 16–31 | same | 629–857 | G 4: Galster 606 (page «0,606–0,857»); Heljeback 659–810 |
+| 79 | Hulpenning, Næstved and Lund?, Jesse 696, FL 33 | 0,21–0,37 (0,29) | 0–212 | G 5: Heljeback 5–676; Galster page «0,000–0,212» not in our data |
+| 80 | Kobbersterling c. 1422, Jesse 697–698, FL 34–58 | 0,75–1,33 (1,01) | «*spor af sølv*» | G 10: Heljeback 4–5; G 7 / 14 / 15 none |
+| 82 | Søsling, Lund, after 1424, Jesse 484, FL 59–62 | 1,00–1,34 | 703 | G 11: Heljeback 762–798 |
+| 82 | Lebard, Lund and Næstved, after 1424, Jesse 485 | 0,20–0,39 (0,27) | 453 | G 8, G 8/12: Heljeback 604–667 |
+| 83 | Gros, Lund, 1430s, Jesse 699, FL 64–74 | 0,93–1,75 (1,27) | 232 (Rasmusson) | G 13: Numista 232; Heljeback 175–251 |
+| 83 | Gros, Gurre, FL 75–99 | same | 415 | G 16: Heljeback 25–255 |
+| 84 | Søsling?, Lund, c. 1440 (Christopher) | 1,04 | 750 (Rasmusson) | G 17: Heljeback 594 |
+| 85 | Skilling, Lund or Malmø (Christopher), Jesse 705 | 1,87–2,38 (2,11) | 500 (Rasmusson) | G 18: Heljeback 435–720 |
+| 85 | Sterling, Malmø c. 1444, Jesse 704 | 0,61–0,73 (0,67) | — | — |
+| 86 | Hvid, Malmø after 1444, Jesse 703 | 0,48–1,06 (0,79) | 370–400 | G 20: Heljeback 7–598 |
+
+> ⚠ **Galster's pages and Lindahl differ on the two sterlings.** danskmoent `epomg4` «Finhed: 0,606–0,857»
+> vs Lindahl «629/1000–857/1000» (Næstved); `epomg9` «0,50–0,560» vs Lindahl «532/1000» (Lund). The source
+> of Galster's lower figures is not given on the pages. Open — settled by the assays behind Galster 1972.
+
+> ⚠ **Lindahl's single assays sit outside Heljeback's XRF range for the Søsling 1424 (703 vs 762–798) and the
+> Lebard (453 vs 604–667).** Different methods (wet assay of one piece vs surface XRF of several) and
+> different pieces; neither is our error. Recorded, not resolved.
+
+**The gold off-strike of the Lund sterling.** «*I Den kongelige Møntsamling findes et guldafslag af denne
+sterling. Dette vejer 9,6 g og holder efter Luxdorphs stregprøve 23½ til 23¾ karat … Der vides intet om
+møntens fremkomst eller om formålet med den*» (Lindahl s. 78 n. 11); «*et unikt afslag … 9.55 gram … en
+såkaldt piedfort*» (L12); «*Der er ikke tale om en rigtig mønt*», fineness 979–986 ‰, possibly a piece for
+royal approval c. 1412–13 (Märcher, *Denar til daler* 2018 s. 378); Galster «*passer ikke ind i noget
+myntsystem*» (L11). Numista 426966 (9,85 g) is this piece: excluded as `off_strike` (§9 item 3), curator
+2026-10-26 (the 2026-07-17 reason «before 1514» no longer held once the card starts c. 1400). Weights
+differ by source: 9,55 / 9,6 / 9,85 g.
+⚠ **Luxdorph's own figure is 23½ til 23⅔ Karat, not 23¾** (Luxdorph 1765 s. 635, page image read
+2026-11-05: «*saavidt Provesteenen kand viise, 23½ til 23⅔ Karat, og vejer 2688 Richtpfennig*»; his
+«24 360/497 Stykker paa den fine Mark» is computed from 23⅔). Lindahl n. 11 quotes him as «23½ til
+23¾». Luxdorph's «228½ Eß» does not match his 2688 Richtpfennig (= 9,59 g). See
+`luxdorph_1765_mynteudregning.md`.
+
+### 2m. Erik VII's Kobbersterling (Galster 7, 10, 14, 15) and Gros (Galster 13, 16) — part of the Lybsk set? (2026-10-25, curator question, ANALYSIS)
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.11 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+> ⚠ **Date of Erik's copper coin — two datings kept (2026-11-06).** This section dates it c. 1422 – Whitsun
+> 1423 (Bunge V 958 via Hauberg 1886 s. 170). Luxdorph 1765 (s. 666–678) cites Cornerus «ad ann. 1425» and
+> Messenius 1425 (after the Jerusalem journey), and doubts his own order of events. Luxdorph also prints
+> the Rigsraad's complaint (Hvitfeldt p. 823) «*Kaaber holdt 9 Lod Sølff*» and Gram's hoard of 1735 «*alle
+> samtlige 9-lødige*» for Erik's coin. Not resolved; see `luxdorph_1765_mynteudregning.md` Part II.
+
+**Four types, one issue.** One coinage of c. 1422 at four mints — Lund, Næstved, Odense, Randers —
+«*Kong Eriks Kobbermynter vare fra alle fire Stæder af samme Typ, kun forskjellige ved deres Myntsteders
+Navne*» (Hauberg 1886 s. 170); Galster numbers them 7 (Næstved), 10 (Lund), 14 (Odense), 15 (Randers),
+Fritze Lindahl 1955 42-49 / 34-41 / 50-53 / 54-58 (danskmoent `epomg7/10/14/15`). Kept as four classes
+(curator 2026-10-25), then merged into one coin (curator 2026-11-05, `fa3aeb1`: Jesse 697 / 698 and
+Numista Sieg 9.2 take the four mints together). Dating: Galster «ca. 1422»; Hedin, Myntstudier 2023:1
+s. 31, after Moesgaard 2005 s. 80 f., 84: «*ca 1420–30/35*» (hoard evidence, never with the Gros of the
+1430s); Odense and Randers struck only Kobbersterlinge, c. 1420–1430/35 (s. 32); Heljeback 2016:1 Nr 39 and 43 («Næstved/Lund/Odense/Randers», «7/10/14/15») are
+unattributed specimens and stand alone.
+
+**Metal.** Copper: Heljeback XRF 0,42-0,52 % Ag on seven specimens; «*af fuldt Kobber*» (Hauberg s. 171,
+paraphrasing Hermann Korner's chronicle, «*Chronicon Herm. Corneri*»).
+
+**Place in the reckoning — [A] for the account, sources split on the value.**
+- It replaced the 9-lod sterling: «*han lod slaa Kobbermynt, skjøndt Riget havde en god 9-lødig Mynt; den
+  har saaledes utvivlsomt afløst Sterlingen*» (Hauberg s. 170).
+- Payments are fixed against it in Lübeck marks: 1423 «*500 mr. Lubic. in albis sterlingis bonis … anteqvam
+  cuprei sterlingi moderni cudebantur*» (Hauberg s. 170 n. 2).
+- Withdrawal promised: 1423 «*und de copperpenning schal in den vorscr. riken gåen bette to pinxten*»
+  (Bunge, Liv-, Esth- u. Curl. Urk. V 958, via Hauberg s. 170).
+
+> ⚠ **The two secondary sources disagree on the coin's nominal value.** Hauberg 1886 s. 170: «*Mynten har
+> utvivlsomt skullet gjælde en Penning … benævnes en Kobbersterling … kun … begrundet i Størrelsen og i den
+> med Sterlingen fælles Revers-Typ*» (one Penning; the name from size and reverse). Märcher 2018 s. 385:
+> «*for så vidt blev udgivet som en sterling, altså svarende til tre penninge (sølv)*» (issued as a sterling
+> = 3 Penninge); s. 370 «*(teoretisk = 3-penning)*». Neither cites an ordinance; no ordinance text is
+> cached. Open — settled only by the 1422/23 instrument or a contemporary rate.
+
+**Gros (G 13 Lund, G 16 Gurre), for comparison.** «*skulde den nye Mynt gjælde 9 Penninge eller 3
+Sterlinge*», «*kun 3 Lod 10 Gren lødig*» (Hauberg s. 178); «*huer stycke for 9 Lybske*» (the 1439
+complaint, via Hauberg s. 178); Märcher s. 370 «*(teoretisk) en 9-penning, men dens sølvindhold svarede
+slet ikke dertil*».
+
+**Conclusion (C, our reading).** Both are tiers of the same Danish set of the restored coinage after 1400
+(§3.9: 1 / 3 / 4 / 6 / 9 / 12 Pf), valued in it, and so belong to the Lybsk card's phase 0 — but neither is
+full-value: the Kobbersterling is a copper coin at a decreed value, the Gros an underweight billon piece.
+`kind: kurant` (the provisional phase-0 placement of 2026-10-24) is therefore not right for them; `scheide`
+fits the §6 definition (nominal above metal content). Curator's call.
+
+### 2n. Skilling and Søsling struck before 1481 (2026-10-21, curator question for plan 8.3, ANALYSIS)
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.10 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+All from Märcher 2018 unless stated.
+
+| Issue | Date | Evidence |
+|---|---|---|
+| Søsling of the 1424 common coinage (Queen Philippa, Lund) | Oct 1424, short-lived | agreement with Lübeck, Hamburg, Lüneburg, Wismar Oct 1424 «*schal heten en sosling*», ≈ 1,37 g, ≈ 70 %, ≈ 0,96 g fine; «*Det blev den første danske søsling*»; «*produceret i en kort periode*», tens of thousands (s. 390–392) |
+| Søsling of Christoffer (Lund) | 1440 – Sept 1442 at latest (title without Norway / Sweden) | ONE known specimen (Stockholm), 1,04 g, ≈ 75 %; «*meget kortvarig*», «*den sidste nogensinde i Lund*» (s. 400; dating s. 404) |
+| Skilling of Christoffer (Malmø) | 1440s; possibly on after Sept 1442 | «*rigets første skilling*» (s. 397); a larger, widespread issue, ≥ 10 % worse than the Hanseatic Skilling of 1432 (92 from the 10-lot mark) (s. 404); still named in deeds 1459 «*kong Christoffers Skillinger*», 1465, Feb 1474 — «*holdt længe, formentlig gennem hele Christian 1.s tid*» (s. 405) |
+| Skilling of the Rigsråd 1448 (MONETA REGNI DACIA, Malmø) | 6 Jan – 28 Sept 1448 | «*kun produceret skillinger i Malmø*», intense, many varieties (s. 406; Galster `rigsraad.htm`). Not to be confused with the Rigsråd 1481–83 Hvid (G 22) |
+| Christian I 1448–81 | — | no Skilling, no Søsling: «*Christian 1.s møntproduktion udelukkende bestod af de mindre hvide*» (s. 405; Hauberg 1886 s. 187) |
+
+So: **Skilling before 1481 = yes** (Christoffer 1440s; Rigsråd 1448). **Søsling before 1481 = 1424 and
+Christoffer ≤ 1442 only**, both short. Between 1448 and the Hans Søsling (1512 dated) no Danish Søsling is
+known; between 1448 and c. 1495/97 no Danish Skilling was struck (the older ones circulated).
+
+**Our data:** none of these four issues is in `data/v2/final` (checked 2026-10-21 by nominal + ruler).
+The Galster cache has the Rigsråd 1448 Skilling (`danskmoent/galster/rigsraad.htm`) but it did not reach
+the seed; Christoffer's and Philippa's coins have no Galster page in the cache; Numista only Christoffer's
+Hvid (303699). Adding them = harvest step (plan 8.3) and the curator's decision on the card window.
+
+**Update 2026-10-25:** the Galster pages of Erik, Christoffer, the Rigsråd 1448 and Christian I are now
+harvested and seeded (Galster 1-23), with Bruun lots 3712, 3725, 3757, 3763, 3777.
+
+### 2o. Denmark under Hans — reconstructed, no ordinance
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.2 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+| Element | Value | Source |
+|---|---|---|
+| Base mark | Cologne mark | L3 («ligesom i Kong Hans' Dage») |
+| Skilling, early (undated) | 2,13–2,65 g, 9→8 lod assayed, ≈ 1,24–1,32 g fine at 9 lod = **the Lübeck Schilling 1492** | L4 tab. 7 |
+| Skilling, 1512-dated | 6–7 lod, ≈ 0,85–1,0 g fine (−⅓) | L4 tab. 7, s. 10 |
+| Skilling, Mårten 1542 | ≈ 2,7 g, «5½ lott 3 dr» ≈ 5,6 lod → ≈ 0,93 g | L2 s. 139–140, 144 |
+| Søsling | 1,31–1,47 g, 5 lod (≈ 0,40 g) — «sannolikt den senare delen» | L4 tab. 8 |
+| Hvid | 6 → 5 → 4 lod; ≈ 0,15–0,30 g fine; Mårten ≈ 0,90 g at 4¼ lod ≈ 0,24 g | L4 tab. 9; L2 s. 144 |
+| Reckoning | Gylden = 2 M d (= 96 Hvide) early → 2½ M d (= 120 Hvide) «ved Aarhundredskiftet»; Gylden = 20 → 24 ß lybsk; Hans' ß went for 4–5 Hvide, not 3 | L2 s. 134, 142; 7-2 s. 149 |
+| Fine silver per Gylden | ≈ 22–25 g in either reckoning | survey §5 (recomputed) |
+| Skilling / Søsling start | after June 1495 (Gribshunden), perhaps after 1497 — open | L8; L4 s. 10 |
+
+**Reading (this dossier's):** the Skilling was struck to the Lübeck Schilling and debased
+from it; the Hvid never reached the Lübeck Witten (0,355 g) and was valued as a Lübeck
+3-pfennig («densche drelinge», L3; L4 s. 5). The card should present the Lübeck standard as
+the frame and the Danish tiers as executed below it — the role of the Hvid is that of small
+change (Wilcke 7-1 s. 36: «*kun Skillemønt*»).
 
 ## §3. What the series shows [C, «можна вважати»]
 

@@ -274,6 +274,110 @@ n. 11 for the assays) and Galster 1972, whose note after 9A gives danskmoent's L
 whether any piece is attributed to Lund on its own evidence); whether Galster's «9¾ lod» (1410) and «4 Pf»
 revaluation come from a recess text (his source is not given — would be settled by HR I 5–6).
 
+## 3d. Where the Danish Hvid comes from — origin, name, place among the earlier denominations (2026-10-21, curator question, ANALYSIS)
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.9 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+**Not a remnant of an older Danish standard.** The old Danish penning coinage (annual renewal, separate
+regional coins in Skåne, Sjælland, Jylland) ended in the 1370s; Hauberg 1886 s. 140–141 records that it
+was restarted by Margrete and Erik on a NEW system: «*Med Hensyn til Myntens Inddeling fulgtes den
+lybske Myntregning, hvorefter Marken deltes i 16 Skilling, hver paa 12 Penninge*». Märcher 2018 s. 345:
+«*Det nye danske møntvæsen, der blev skabt i årtierne efter år 1400, byggede på det lybske møntvæsen*».
+
+**A direct copy of the Witten.** The Witten (4 Pf) was struck by the North German towns from c. 1365
+(Märcher s. 345; Bobzin, Münzsorten «Witten»: first «große Pfennige» possibly 1325), and was the main coin
+of the Wendish system: «*hovedmønten i det lybske system witten (1 hvid, 4-penning)*», 176 pieces from the
+13-lot mark 1375, 13½-lot 1379 (Märcher s. 368). Danish sequence:
+- Ribe, from c. the later 1370s: a TOWN issue of Hvide, reverse copying the Lüneburg / Hamburg Witten of the
+  1370s, prompted by the Flensburg Witten (Märcher s. 368, 371);
+- Margrete: Ribe 1392, then Næstved from 1396 under Erik's name — «*Witten … mit völliger Anlehnung an das
+  wendische Münzsystem*», valued like the town coins at 4, 3, 1 lübische Pf (Jesse 1927 S. 99–100). Märcher
+  s. 377: the Næstved Hvide are known «*kun i relativt få eksemplarer*»; c. 1400–1420 Danish circulation
+  rests on sterlings and hulpenninge, foreign coin dominates;
+- Christoffer, Malmø from 1440/42: the Korshvid that becomes the long series (§3.7). Hauberg s. 183: «*De
+  danske Firepenninge eller Hvide, hvortil det gamle Navn Witten-Penning omdannedes*».
+
+So the Hvid line of §3.7 is not continuous from Ribe 1370s: the Næstved Hvide are a short, rare issue, and
+the steady series starts with Christoffer.
+
+**The name.** «Hvid» = Low German *witt* = «white» — the Danish rendering of «Witten-Penning» (Hauberg
+s. 183; Jesse S. 99: «*“hvide (witte) penninge”*»). Before Danish Hvide circulated in number the word
+already named the Hanseatic Witten in Danish deeds, always at 4 Lübeck hollow pennies (Hauberg s. 136
+note 2): 1380 «*in bonis albis denariis, qvorum qvilibet valet IV bonos concavos Lubycenses*», 1389 «*hver
+Hvid 4 gamle og gode lybske Hulpenge værd*», 1410 «*hwidæ peninge, hwær hwid pening regnes fore iiij gothæ
+Lybeske*». White = good silver as against base black coin: the same pair in the Rhineland (Bobzin:
+«*denarius albus – oder Weißpfennig im Unterschied zum schlechten schwarzen Wittpfennig*», as the
+«*Gegenstück zum norddeutschen Witten*») and in Norway under Eirik Magnusson («*Hvite penninger, ”Albi
+rosati”*» against «*”Nigri coronati”, ”Svartkroner”*», Holst 1936). That «white» means the
+silver colour of the good coin is a reading of these pairings; no source in the cache states the etymology
+in so many words.
+
+**The earlier denominations shown before the Hvid (Numista: penning, bracteate, skærv, sterling, gros).**
+Two different things:
+- *penning* before c. 1377 — the old Danish system that ended (not a predecessor of the Hvid);
+- the restored coinage after 1400 — one Lübeck-reckoning set, denomination by number of Pfennige (Hauberg
+  s. 141): hulpenning / bracteate = 1 Pf, skærv = ½ Pf bracteate (Märcher s. 368, 378), sterling / «engelsk»
+  = 3 Pf (Dreiling), Hvid = 4 Pf (Witten), Søsling = 6 Pf (Sechsling), «Grosser» = 9 Pf, Skilling = 12 Pf —
+  «*nærmest svare til de tydske Pfennige, Blafferte, Dreilinge, Wittenpfennige, Sechslinge og Schillinge*».
+  The Hvid is one tier of that set, not a separate standard.
+
+**Consequence for §3.7 / §3.8.** The Hvid begins as the Witten of the Lübeck system (4 Pf) and drifts out
+of it: by 1453 it is rated like the old sterling at 3 Pf (Karl Knutsson's ordinance, Hauberg s. 183; Märcher
+s. 402), and in the Hanse it passes as «densche drelinge» (Eriksson s. 5). §3.7's «separate series» is
+therefore the separate *trajectory* of a coin that started as a Lübeck denomination — consistent with
+qualification 2 there. Caveat: Jesse's «§ 67 gelyk der veerleye munte», cited by him as Margrete's Môtbok,
+is the 1484 text of Hans (Schäfer; §3.4h (2a)).
+
+## 3e. Hvid and Søsling against the Skilling (2026-10-15, curator question)
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.4 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+Best specimens with assayed fineness (Eriksson 2017 tab. 7–9, recomputed fine = weight × silver %):
+
+| Coin | specimen | rough g | Ag % | fine g | ÷ early Skilling (1,27) | ÷ late Skilling (≈ 0,85–0,95) |
+|---|---|---:|---:|---:|---:|---:|
+| Skilling, early (9 lod) | Malmø G 29 / Kbh G 32 | 2,47 / 2,37 | 51,54 / 53,42 | 1,273 / 1,266 | 1 | — |
+| Skilling, 1512 (6 lod) | Malmø G 29 | 2,66–2,45 | 35,90–33,28 | 0,955–0,815 | ≈ ¾–⅔ | 1 |
+| Søsling (5 lod) | Malmø G 33 | 1,47 / 1,31 | 28,87 / 29,40 | 0,424 / 0,385 | ≈ ⅓ | **≈ ½** |
+| Hvid (6 lod) | Aalborg G 36 / Kbh G 34 | 0,90 / 0,82 | 33,82 / 34,40 | 0,304 / 0,282 | **≈ ¼** | **≈ ⅓** |
+
+Rough-weight ratios to the early Skilling (2,47 g): Søsling 0,60, Hvid 0,36. Our own data (no fineness)
+has the same top weights (Hvid 0,90 / 0,88, Skilling 2,65, Søsling 1,57).
+
+**Reading (hypothesis, curator's call):** against the early full Skilling the Hvid carries ≈ ¼ of its
+silver — the Lübeck 3-pfennig value Eriksson s. 5 reports («värdesattes endast till 3 penningar
+lübsk») and Wilcke 7-2 s. 149's «Skillinger … kostede baade 4 og 5 Hvide i Stedet for de almindelige
+3»; against the debased 1512 Skilling the nominal ratios (Hvid 4 Pf = ⅓ ß, Søsling 6 Pf = ½ ß) hold
+in silver. That fits Eriksson's dating of the Søsling to the later reign (s. 10). Would be settled by
+dated Søslinger / Hvide with assays; only two Søslinger are assayed. Rates in the sources: Wilcke 7-2
+s. 149 (4–5 Hvide per Skilling); Eriksson s. 11 after Galster 1936 s. 165 (Hvid «till underkurs mot
+skillingen»); Blicher 1 Aug 1513 restores 3 Hvide per ß (Wilcke 7-2 s. 149–150).
+
+## 3f. Mark coins under Hans? (2026-10-15)
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.5 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+No specimen is known. The only witness is Mårten Myntskrivare's 1542 melt account (Svartsjö):
+«*danska hwiter, Konung Hanses skellinger och Marckestycker*» (Wilcke 7-1 s. 139). Wilcke (s. 141)
+concludes «*Det maa da have været lybske Markstykker, som Kong Hans har ladet udmønte*»; Galster 1947
+(hansgals): Hans' «Thaler» / Sølvgylden known only as casts and fantasy pieces, none from a find or a
+document; Eriksson 2017 s. 6: «*inte känt att det skulle finnas några marker från Hans (Galster 1972,
+23f). Förmodligen kan dessa markmynt syfta på silvergyllen*». Note: had Hans struck a Mark lübsch c.
+1502–1513, the Lübeck Markstück of those years was already on the 13-Mark-Fuß (§3.1a), not 11½.
+
+## 3g. Danish spelling «mark» / «marck» (2026-10-15, curator question)
+
+> *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.6 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
+
+From the period texts Wilcke prints: Swedish Arboga 1480 «*wågen mark*» (7-1 s. 118); Haandfæstning
+22 July 1513 «*thue mark giør fyldest*» (7-2 s. 149, from Erik Krabbe's later copy); Blicher 1 Aug
+1513 «*veien mark*», «*weien Kølns mark*» (7-2 s. 149–150, partly paraphrased by Wilcke); Rigsraad
+1524 «*vegne marck*», «*vegenn marck*» (7-2); 1529 «*marck danske*», «*marck siølff*» (7-2); Mårten
+1542 (Swedish) «*Marckestycker*» beside «*mark*»; coin legends «*I MARCK DANSKE 1543*» (Holst). So:
+«mark» in the Hans / 1513 texts, «marck» in Danish chancery texts from the 1520s. Caveat: the 1513
+texts reach us through later copies and Wilcke's partial normalisation — not settled without the
+originals (Danske Breve fra Middelalderen / Diplomatarium Danicum online).
+
 ## 4. c. 1495/97 – 1536: two grids
 
 **Grid A (Hvid):** Hvid; Blaffert = ½ Hvid (Galster's reading for 1514; SET only 1602); Mark dansk =
