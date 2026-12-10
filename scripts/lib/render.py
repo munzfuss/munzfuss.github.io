@@ -301,7 +301,9 @@ def gw_kv(s):
         if not _gw_kv_label(m.group(4)):
             return m.group(0)
         q = m.group(1)
-        return f"<span class={q}gw-phase kv{q}>{m.group(2)}{m.group(4)}</span>"
+        # The colon and the space are real text (not CSS ::after), so a copied
+        # line reads «LABEL: value» (curator 2026-12-10).
+        return f"<span class={q}gw-phase kv{q}>{m.group(2)}{m.group(4)}<span class={q}gw-colon{q}>:</span></span> "
     return Markup(_GW_PHASE_RE.sub(sub, str(s)))
 
 

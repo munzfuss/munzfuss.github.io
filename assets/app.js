@@ -762,7 +762,7 @@
   }
   function phaseLabel(ph) {
     var l = ph.querySelector(".gw-phase-label");
-    return l ? l.textContent.trim() : "";
+    return l ? l.textContent.replace(/:\s*$/, "").trim() : "";
   }
   // A phase is a pure reference when, apart from its label and citations,
   // its only element child is one .gw-act and the text around it is short
