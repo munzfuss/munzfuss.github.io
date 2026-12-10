@@ -2757,6 +2757,24 @@ Lindahl's mean 0,90 → 259,8. Only Lindahl n. 4 («*muligvis en halv snes år �
 gives it as possible. Would settle it: Huck's contract of 22 Jul 1388 (if it exists), or a hoard closed before 1392 with Dreilinge
 (Kalby c. 1400 is too late).
 
+**Flensborg Dreiling 427 — hypothetical standards (2026-12-10, result only; scales, data and computation in
+`flensborg_dreiling_427_standards_grid.md`) [C, «можна вважати»].** The fineness range 675–759 ‰ cannot come from one norm
+(a single 12-Lot norm would need silver of 14,4 to 16,2 Lot); with one S for the mint the best fit is 13 and 11½ Lot at
+S ≈ 15,0 (13 × 15 / 256 = 761,7 ‰; 11½ → 673,8 ‰), the recess's 12 Lot (703 ‰) between them. Under the curator's condition
+that the count per mark did not fall:
+
+| Norm | Lot | S | Pieces per mark | Nominal fine, g | True fine, g | Years |
+|---|---|---|---|---|---|---|
+| predecessor | 13 (≈ 50 %; 12½ ≈ 25 %) | 14,95 | 230 (227–230) | 0,8261 ≈ ¾ Witten 1387 | 0,7717 | 1380–1388 likely; to 1392 possible |
+| known, recess 1392 | 12 | ≈ 15,0 | 230 | 0,7626 ≈ 3 Viertelwitten 1379 | 0,715–0,717 | 1392–1398 |
+| successor | 11½ (≈ 45 %; 11 ≈ 20 %) | 15,03 | ≈ 240 (236–247) | 0,7003, between 3 Hohlpfennig and ¾ Witten of 1398 | 0,6577 | 1398–1402 likely; 1393–1397 possible |
+
+The heavy group (32 ex. without points over the shield, mean 1,01 g) then holds the first two norms, the light group
+(84 ex., 0,92 g) the third; the Aarhus hoard closes c. 1400–1402 (Galster 1942), so all three precede that. ⚠ The towns'
+own 1392 Dreilinge were assayed at 11–12 Lot by different old assays; if Lindahl's range is of that nature, one norm
+suffices. Without the count condition the grid slightly prefers the reverse order (light group = a 13-Lot predecessor
+of ≈ 248 per mark, 72 : 28). Would settle it: an assay by variant; Siggaard's protocol.
+
 **Dittmer 1860 on the silver of 1365 (S. 24, 29, 42, 49 on page images, 2026-12-03).** He used the mint's own books in the Lübeck registry,
 among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20), the book behind Jesse's figures.
 
