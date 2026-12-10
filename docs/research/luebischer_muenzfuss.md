@@ -3127,90 +3127,9 @@ pending**; with (b) the Count's Feud coins (`christian_ii_partisans_coinage_1525
 this card.
 **Curator 2026-11-06 — PROVISIONAL:** the end-point is taken conditionally as (b) 1537–1541 («поки що приймаємо що умовно „так“»). It is a preliminary estimate, to be decided more precisely later; **later analyses must not rest on it.**
 
-### §3.17 Period I (1397–1424) — the events that set parameters (2026-12-10, curator: «збір даних по івентах»)
+### §3.17 Period I (1397–1424) — the parameter-setting events: moved
 
-Scope: every dated event between Margrete's levy (1396) and the Danish–Hanseatic union (8 Oct 1424, the
-start of period II — not part of period I, curator 2026-12-10) that fixes, assays or rates a parameter of the
-Danish coin, plus the Lübeck / Wendish norms of the same years that the Danish pieces can be measured against.
-Recomputations [C] on the Cologne mark 233,856 g. Earlier work this section rests on and does not repeat:
-`danish_standard_chronology_1396_1541.md` §2a, §2j (5), §4 (the 1406 count); `luebeck_standard_chronology_1226_1622.md`
-§2 (the Lübeck rows); §3.11, §3.12 above.
-
-**(1) No Danish ordinance is known.** The only royal act, Margrete's forordning of Viborg 24 Jan 1396 (Kroman 1971
-nr. 35–36 § 16, s. 338 / 343), raises a levy «*een hielpp till then mynt*» and names no standard, unit or coin
-type (§3.11). Every Danish parameter below is therefore an outside ASSAY or RATING (Hanseatic towns) or a
-reckoning in Danish deeds — never a mint instruction.
-
-**(2) The Danish events.** R = text read in the page image; S = secondary only.
-
-| Date | Event / instrument | What it fixes | Status, source |
-|---|---|---|---|
-| 24 Jan 1396 | Margrete's forordning, Viborg (Jutland, Fyn redactions) | levy for a coinage; no parameter | R, Kroman nr. 35 § 16 s. 338, nr. 36 § 16 s. 343 |
-| 1397 | Erik VII crowned at Kalmar; the new coin struck in his name | ruler on the coin; start of the Næstved Hvid «1397—ca. 1405» (Lindahl s. 77) | S, Galster *Næstved mønt*: «*sin nye mønt, der blev slået i kong Eriks navn, efter at han 1397 var blevet kronet i Kalmar*» |
-| 1 Oct 1402 | Copenhagen pledge deed | first certain mention: «*32 mark sølv i hvid, lovlig og gængse Sjællands mønt*» | S, Galster |
-| 6 Dec 1403 | Recess Lübeck (HR I 5 Nr. 158 § 8, S. 107) | complaint on acceptance (paid out at full value, not taken back at full); no parameter | R (chronology §2a) |
-| 2 Mar / 8 Apr 1404 | Recesses Marienburg / Lübeck (HR I 5 S. 119, 124) | same complaint; no parameter | R |
-| **31 Mar 1406** | Münzrecess Lübeck, Hamburg, Lüneburg, Wismar, Hannover (HR I 5 Nr. 310, S. 230–231) | assay «*dat Densche geldt holt 10 lot, upp de mark scrodet 10 mark 2 schillinge … de penningh 2 penninghe*»; Danish coin taken only at this rate | R; count emended by SH s. 119 n. 7 to «V̶ = 4½» ℳ 2 ß (Hauberg s. 163 n. 2, Jesse S. 100 n. 387 follow) — ⚠ emendation, not a reading (chronology §2j (5)) |
-| 1407 | Danish deed (Petersen & Molbech, Dipl. 319, after Hauberg s. 164 n. 3) | «*Een Ængilsk eller thre smaa pænningae, som j Landet tha gangæ*» — 1 sterling = 3 small pennies in Danish use | S (Hauberg 1886 s. 164 n. 3, read on the page) |
-| 1408 | Hanseatic letter to the Prussian towns (Bunge, Liv-, Esth- u. Curl. Urk. IV 615, after Hauberg s. 164 n. 1) | Margrete intends to forbid all German coin in Skåne: «*dat se uppe Schone allerleie Dudesche munte vorbeden wil*»; no parameter | S |
-| **[1410]** | Hamburg to Lüneburg, report on the assay of the Stralsund, Rostock and Danish white pennies (HR I 5 Nr. 727 § 2, S. 564; printed from Grautoff III S. 196) | «*Vortmer umme dat Densche geld, dat hold 10 lod sulvers myn 1 quentyn, dat is de mark 11 schillinge, na dem kope des sulvers so is de penning gewerd 2 penninge*» — **9¾ lot**, the Danish mark worth **11 ß lübisch**, the piece **2 Pf** | R (page image read 2026-12-10). A REPORT of an assay, not a recess and not a Danish act: Galster's «*Dronningen nedsætter lødigheden … fra 10 lod til 9 3/4 lod*» is his reading of it |
-| 13 Dec 1410 | Recess Lübeck, Hamburg, Wismar, Lüneburg (Lüb. UB 5 S. 376–377; HR I 5 S. 563 ff.) — probably a draft (Jesse S. 96) | tariff «*Item densch geld dat stucke to II den.*» (Rostock, Stralsund, Greifswald, Anklam coin 3 Pf) | R (LUB 5 S. 377 text; page image not yet checked) |
-| 1410 | rating of the crown hollow penny (Märcher 2018 s. 381, n. 32: Johansen 1961 nr. 630) | «*kronehulpenning kun blev fastsat til ½ lybsk penning*» | S (chronology §2a); Johansen 1961 not in the corpus |
-| 1411, 1418 | Hanseatic ratings (Grautoff III S. 205, 209, after Hauberg s. 165 n. 1; SH s. 119 n.: 1411 «*det Samme*») | the Danish sterling still 2 Pf | S — the texts not yet found in HR I 6 / LUB 5 (OCR) |
-| undated (Galster tells it after the war of spring 1416) | sterling debased to 9 lot and its value raised to 4 Pf | **9 lot**, **4 Pf** | S, Galster *Næstved mønt* (no date, no source named). The 4-Pf value is attested by the 1424 recess (below); the 9 lot by the Rigsråd's complaint of 6 Jul 1439 § 17 «*saa vejen mark holt 9 lod sølv*» (Galster; Hauberg s. 170 «*en god 9-lødig Mynt*») |
-| c. 1422 | Kobbersterling, Lund, Næstved, Odense, Randers | copper; value: «*Mynten har utvivlsomt skullet gjælde en Penning*» (Hauberg s. 170) vs 3 Pf (Märcher s. 385) ⚠ | S (§3.11) |
-| **5 Jan 1423** (Flensburg peace), reported **22 Jan 1423** | the towns to the Livonian towns (HR I 7 Nr. 572, S. 378; Bunge 5 Nr. 2688) | «*Unde de copperpennyng schal in den vorscreven riken gan bette to pinxte vorgescreven, doch dat nymant [plichtich] sy, den kopperpennyng sines undankes vor sine ware to nemende, so verne he dat in deme kope tovôren vorware*» — copper to circulate to Whitsun (23 May 1423, editor's note), nobody bound to take it who reserved beforehand | R (page image 2026-12-10). Hauberg s. 170 n. 3 dates the clause «6/1 1423» after Bunge V 958 |
-| 1423 | Danish deed (Bartholin, Manusc. V 105, after Hauberg s. 164 n. 3, s. 170 n. 2) | «*500 mr. Lubic. in albis sterlingis … sicut fuerunt albi sterlingi, anteqvam cuprei sterlingi moderni cudebantur … computando IV sterl. pro I sol. Lub.*» — 4 sterling = 1 ß lübisch | S |
-| (8 Oct 1424 — period II) | Danish–Hanseatic recess § 8 (HR I 7 S. 499) | «*de pennynghe, de alrede gheslaghen synt in deme rike to Dennemarken, de to ver penninghen vorkundighet sint*» → 2 new Pf — the terminus ante quem of the 4-Pf proclamation | R (OCR; page image not yet checked) |
-
-**(3) The Lübeck / Wendish norms of the same years** (from `luebeck_standard_chronology_1226_1622.md` §2; recomputed there):
-
-| Year | Witten (4 Pf) | Hohlpfennig (1 Pf) | Scherf (½ Pf) | Fine mark (ℳ l.) |
-|---|---|---|---|---|
-| 1398 | 193 / 13 | 576 / 9 | 1152 / 8 | 4 ℳ 15 ß |
-| 6 Feb 1403 | 192 / 12½ (⚠ «negen penninge fyner zaye» = 12 lot fine) | 576 / 9 | 8-lot, 3 ℳ from the mark | 5-1-8 |
-| 31 Mar 1406 | 196 / 12 | 576 / 9 | — | 5 ℳ 7 ß |
-| Dec 1410 (draft) | 200 / 12 | forbidden | — | 5 ℳ 8 ß 10⅔ Pf (HR ed.) |
-| 29 Sep 1411 | 208 / 12 | — | — | 5-12-4 |
-| 5 Aug 1422 | «in der bisherigen Weise» | 684 / 8 | — | 7 ℳ 2 ß |
-| 16 Jul 1423 | Sechsling 168 / 12 | — | — | 7 |
-
-**(4) Recomputed [C].**
-- *1406 (SH's count).* 4½ ℳ 2 ß = 74 ß = 296 pieces of 3 Pf (Danish reckoning) per weighed mark → **0,790 g** rough;
-  at 10 lot (0,625) **0,494 g** fine (chronology §2j (5)).
-- *1410, from the rating.* Lübeck fine mark of Dec 1410 5 ℳ 8 ß 10⅔ Pf = 1066⅔ Pf → 1 Pf l. = 0,21924 g fine;
-  the piece at 2 Pf = 0,43848 g fine; at 9¾ lot (0,609375) **0,71956 g** rough = 325 per weighed mark.
-  From «de mark 11 schillinge»: 64 sterling = 132 Pf l. → 2,0625 Pf per piece = 0,45218 g fine, 0,74204 g rough
-  = 315 per mark. SH s. 119–120 ASSUMES 320 per mark («*kan man ansee som givet*»). The three agree within
-  315–325; none is a recorded count.
-- *1407 / 1423 / 1429 deeds.* 1 sterling = 3 Pf in Danish reckoning throughout (Skilling = 4 sterling = 12 Pf); the
-  Hanseatic ratings (1406, 1410, 1411, 1418) hold it at 2 Pf. The 4-Pf proclamation (before 1424) raises the
-  Danish value of the 9-lot piece above both.
-- *Lübeck counterparts.* Witten 1398 193/13 → 1,21169 g, 0,98450 g fine; 1406 196/12 → 1,19314 g, 0,89485 g;
-  Hohlpfennig 576/9 → 0,40600 g, 0,22838 g; Scherf 1152/8 → 0,20300 g, 0,10150 g.
-
-**(5) Our period-I coins against these (2026-12-10, data as in `data/v2/final/danish_realm.yml`).**
-
-| Coin (final) | Weights in our data | Fineness in our data | Nearest parameter evidence |
-|---|---|---|---|
-| Hvid, Næstved, crozier, 1397–1403 (`c-e1012e0e`) | 1,15 g (×3) | none | Witten 1398 193/13 (1,212 g) — no Danish figure |
-| Hvid, Næstved, cross, 1403–1405 (`c-11a2b578`) | 0,97–1,13 g | none | as above |
-| Skærv, Næstved, 1397–1405 (`c-b55315e2`) | 0,10–0,145 g | 334, 413 ‰ (Galster) | Lübeck Scherf 1152/8 (0,203 g, 0,102 fine) — Galster compares; the Danish piece holds ≈ 0,05–0,06 g [C] |
-| Sterling, Næstved, 1403–1413 (`c-c5d732b6`) | 0,30–0,70+ g | 606 (Hauberg / Groth «9 Lod 12½ Gren») … 857 (Lindahl); Heljeback 659–810 | 1406: 10 lot (625), 0,790 g; 1410: 9¾ lot (609), ≈ 0,72–0,74 g |
-| Sterling, Lund, 1412–1420 (`c-3f22c79f`) | 0,174–0,50+ g | 500 (Galster) … 545 (Groth «8 Lod 13 Gren») … 810 (Heljeback) | 9 lot (562,5) after 1416 (Galster); 1439 «*holt 9 lod*» |
-| Kobbersterling 1422 (`c-01a90515`) | 0,44–0,56 g … | 0,42–0,52 % (Heljeback) | copper; to Whitsun 1423 |
-| Penning (crown bracteate), 1403–1424 (`c-e1a1f8b6`) | 0,06–0,30 g | 0 … 676 ‰ | rated ½ Pf l. 1410 (Märcher); Lübeck Hohlpfennig 576/9 (0,406 g) |
-
-Reading [C, «можна вважати»]: the Næstved assays sit at or above 10 / 9¾ lot (Groth's 606 at 9¾; the XRF values
-higher, surface enrichment not excluded), the Lund ones around 9 lot — consistent with Galster's sequence
-10 → 9¾ → 9 and with Lund being the later mint (c. 1413–1420). No assay is tied to a dated issue, so the
-sequence is not proved by the coins.
-
-**(6) Open (also in §9).** (a) The 9-lot / 4-Pf step has no date and no primary text: the 1424 § 8 clause and
-the 1439 complaint bound it, Galster gives no source. (b) The 1411 and 1418 ratings (Grautoff III S. 205, 209)
-are not yet found in HR I 6 / LUB 5. (c) The value of the Kobbersterling: 1 Pf (Hauberg) or 3 Pf (Märcher).
-(d) Whether the Hanseatic «10 lot» / «9¾ lot» are lot of fine or of mint-fine («lodich») silver — decides S for
-the standards table (compare the 1403 Witten text, `luebeck_standard_chronology` row 6 Feb 1403).
+Danish material, not Lübeck: kept in `danish_standard_chronology_1396_1541.md` §2k (curator 2026-12-10).
 
 ## §4. Instruments
 
@@ -3598,7 +3517,3 @@ Cologne mark @ 9 Lot (Jesse: treaty Hamburg–Lübeck 15 June 1468, «so 1483 un
 | Duchy coins 1514–1571 → period II of this card (curator 2026-11-04, §3.15) — classification not yet done | curator «так» on the coin list |
 | End of Gottorp's Lübeck-type small coin (Adolf 1544–1586, Johann Adolf; ~90 classes 1575–1599 in `seed_unsorted`) | Lange 1908/12; Jesse; Wilcke 1919 s. 62, 87 (bad Gottorp coin c. 1600) |
 | Small coin 1514–1540 (Skilling, Hvid, Klipping, Søsling; `seed_unsorted`) — belongs to 8½- / 8-Gylden-Fod by the acts (§3.14) | per-Fuß review of those cards |
-| Period I: date and source of the sterling's 9-lot / 4-Pf step (§3.17 (6a)) — bounded by HR I 7 S. 499 (before 8 Oct 1424) and the 1439 complaint; Galster names no source | Hanseatic recesses 1416–1422 (HR I 6–7, page images); Johansen 1961 nr. 630 |
-| Period I: the Hanseatic ratings of 1411 and 1418 (Grautoff III S. 205, 209) not yet located (§3.17 (6b)) | HR I 6 page images; Grautoff, *Historische Schriften* III |
-| Period I: Kobbersterling value 1 Pf (Hauberg s. 170) or 3 Pf (Märcher s. 385) (§3.17 (6c)) | a contemporary tariff of the copper piece |
-| Period I: Hanseatic «10 lot» (1406) / «9¾ lot» (1410) — fine or «lodich» silver; decides S (§3.17 (6d)) | the assay conventions of the 1403/1406 recesses; Jesse on «lodich» |
