@@ -1168,8 +1168,8 @@
    that box, not to the page. Instead, while a table's header is above the
    viewport and rows of that table are still on screen, a fixed copy of its
    <thead> is shown at the top of the viewport: same column widths, shifted
-   with the table's horizontal scroll, and pushed up with the table's last
-   row when the table ends. One copy for the page, rebuilt per table. */
+   with the table's horizontal scroll; at the table's end it stops right
+   above the last row and leaves together with it. One copy for the page, rebuilt per table. */
 (function () {
   var seen = typeof WeakSet === "function" ? new WeakSet() : null;
   var live = new Set();
@@ -1234,8 +1234,10 @@
     var pick = null, pr = null;
     live.forEach(function (t) {
       if (pick || !t.tHead || !t.offsetParent) return;
-      var r = t.getBoundingClientRect();
-      if (r.top < 0 && r.bottom > 0) { pick = t; pr = r; }
+      // The copy stays above the table's last row and leaves with it.
+      var r = t.getBoundingClientRect(), last = t.rows[t.rows.length - 1];
+      var lt = last ? last.getBoundingClientRect().top : r.bottom;
+      if (r.top < 0 && lt > 0) { pick = t; pr = lt; }
     });
     if (!pick) return hide();
     if (pick !== cur || !inner) build(pick);
@@ -1245,7 +1247,7 @@
     wrap.style.display = "block";
     wrap.style.left = (br.left + box.clientLeft) + "px";
     wrap.style.width = box.clientWidth + "px";
-    wrap.style.top = Math.min(0, pr.bottom - hh) + "px";
+    wrap.style.top = Math.min(0, pr - hh) + "px";
     inner.style.transform = "translateX(" + (-box.scrollLeft) + "px)";
   }
   window.addEventListener("scroll", schedule, { passive: true });
