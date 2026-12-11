@@ -1,5 +1,5 @@
 # V2 seed_unified for political entity `flensborg_medieval`.
-# Generated 2026-12-10 by scripts/maintenance/merge_seeds_cross_source.py
+# Generated 2026-12-11 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/flensborg_medieval.yml across all sources.
 #
 # Input: 30 per-source seed entries.
@@ -11,7 +11,7 @@
 # every reading per CLAUDE.md §9a. `sources[]` is the union.
 
 id: flensborg_medieval
-generated_at: '2026-12-10'
+generated_at: '2026-12-11'
 coins:
   - id: c-9ed6691b
     class_id: c-9ed6691b
@@ -20,12 +20,12 @@ coins:
     phase: numista
     kind: kurant
     nominal: 1 Witten
-    year_first: 1350
+    year_first: 1365
     year_last: 1381
     year_ranges:
-      -   - 1350
+      -   - 1365
           - 1381
-    year_label: 1350-1381
+    year_label: 1365-1381
     mint: Flensburg
     catalog:
       numista: '179715'
@@ -90,9 +90,25 @@ coins:
       year:
         - kind: inferred
           how: compiled
+          source: Jensen, Danish Money in the Fourteenth Century (Mediaeval Scandinavia), cit. danskmoent.dk, s. 165
+          as_printed: We do not find wittens mentioned in any written source before 1365
+          value: 1365-1381
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: 'Märcher, in: Horsnæs, Moesgaard, Märcher (red.), Denar til daler (2018), s. 345'
+          as_printed: Omkring 1365 begyndte nordtyske hansestæder at producere witten
+          value: 1365-1381
+          translation:
+            de: Um 1365 begannen norddeutsche Hansestädte, Witten herzustellen
+            en: Around 1365 North German Hanseatic towns began to produce witten
+            uk: Близько 1365 р. північнонімецькі ганзейські міста почали виготовляти віттени
+          seed: attribution
+        - kind: inferred
+          how: compiled
           source: Lindahl, Danmarks mønter 1377–1448 (Nordisk Numismatisk Årsskrift 1955), s. 74
           as_printed: ca. 1350 til reces 1379/81
-          value: 1350-1381
+          value: 1365-1381
           translation:
             de: ca. 1350 bis zum Rezeß 1379/81
             en: c. 1350 to the recess of 1379/81
@@ -195,62 +211,92 @@ coins:
       - shm-3395588
       - shm-3395589
     year_note:
-      de: "[b]Lindahl 1955 (NNÅ 1955, S. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (dt.: «ca. 1350 bis zum Rezeß 1379/81»). Der Beginn um 1350 stützt sich auf die Nennung Flensborger Pfennige im Handlungsbuch
-        Wittenborgs zu 1359 (ebd., Anm. 1); daß dies Witten waren, ist aus den Quellen nicht bekannt.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, S. 2)[/b]: [i]«Før 1379 er den flensborgske Witten
-        (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (dt.: «Vor 1379 sind der Flensborger Witten (Abb. 1) und der entsprechende Pfennig (Abb. 2) ausgemüntzt»).\n[b]Jesse 1928 (Der wendische
-        Münzverein, S. 80)[/b]: die Kreuzform dieses Typs gilt als Anhaltspunkt [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i].\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, S. 154)[/b]:
-        [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (dt.: «Vermutlich in der Zeit 1388–1395 wurden in Flensborg Vierpfennige und Zweipfennige
-        desselben Typs ausgemüntzt»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke,
-        Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (dt.: «nach 1375 läßt die Stadt «holsteinische Müntze» schlagen, außerdem gekennzeichnet durch das Wappenzeichen
-        der schauenburgischen Grafen, das Nesselblatt; … nach der Belehnung 1386 jedoch von den zwei schleswigschen Löwen abgelöst»).\nDie späten Datierungen Haubergs und Galsters stimmen nicht zur Kreuzform:
-        dieser Typ trägt nicht den durch den Rezeß 1379 eingeführten Stern, den erst der Witten mit dem Nesselblatt zeigt; [b]Lindahl 1955 (NNÅ 1955, S. 74, Anm. 3)[/b]: [i]«Denne og de følgende typer svarer
-        med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (dt.: «Dieser und die folgenden Typen entsprechen in der Form des Kreuzes genau den lübischen vor und nach dem Rezeß
-        1379»).\n[b]Numista (179715)[/b]: [i]«1359-1378»[/i] — der Beginn nach derselben Nennung von 1359.\nZusammengestellt nach Lindahl 1955 (Beginn um 1350), Nöbbe 1930 und Jesse 1928 (Ende 1379/81);
-        die Datierungen Hauberg 1886 und Galster 1936 sind nicht berücksichtigt."
-      en: "[b]Lindahl 1955 (NNÅ 1955, p. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (transl.: «c. 1350 to the recess of 1379/81»). The start c. 1350 rests on the mention of Flensborg pennies in Wittenborg’s
-        ledger under 1359 (ibid., n. 1); that these were Witten is not known from the sources.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, p. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig.
-        1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (transl.: «Before 1379 the Flensborg Witten (Fig. 1) and the corresponding penny (Fig. 2) were struck»).\n[b]Jesse 1928 (Der wendische Münzverein,
-        p. 80)[/b]: the cross form of this type is the mark [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (transl.: «for all Witten struck before 1379 or 1381 respectively»).\n[b]Hauberg 1886
-        (Aarbøger for nordisk Oldkyndighed 1886, p. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (transl.: «Presumably in the period
-        1388–1395 four-pennies and two-pennies of the same type were struck in Flensborg»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere
-        kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (transl.: «after 1375 the town has «Holstein coin» struck,
-        marked moreover with the arms of the Schauenburg counts, the nettle leaf; … replaced, however, after the enfeoffment of 1386 by the two Schleswig lions»).\nHauberg’s and Galster’s late datings do
-        not fit the form of the cross: this type lacks the star introduced by the recess of 1379, which only the Witten with the nettle leaf shows; [b]Lindahl 1955 (NNÅ 1955, p. 74, n. 3)[/b]: [i]«Denne
-        og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (transl.: «This and the following types correspond exactly, in the form of the cross, to
-        the Lübeck ones before and after the recess of 1379»).\n[b]Numista (179715)[/b]: [i]«1359-1378»[/i] — the start after the same mention of 1359.\nCompiled after Lindahl 1955 (start c. 1350), Nöbbe
-        1930 and Jesse 1928 (end 1379/81); the datings of Hauberg 1886 and Galster 1936 are not used."
-      uk: "[b]Lindahl 1955 (NNÅ 1955, с. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (перекл.: «бл. 1350 р. — до рецесу 1379/81 р.»). Початок бл. 1350 р. спирається на згадку фленсборзьких пфенігів у торговій
-        книзі Wittenborg під 1359 р. (там само, прим. 1); що це були віттени, з джерел не відомо.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, с. 2)[/b]: [i]«Før 1379 er den flensborgske Witten
-        (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (перекл.: «До 1379 р. вибито фленсборзький віттен (рис. 1) і відповідний пфеніг (рис. 2)»).\n[b]Jesse 1928 (Der wendische Münzverein, с.
-        80)[/b]: форма хреста цього типу — ознака [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (перекл.: «для всіх віттенів, викарбуваних до 1379, відповідно 1381 р.»).\n[b]Hauberg 1886 (Aarbøger
-        for nordisk Oldkyndighed 1886, с. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (перекл.: «Імовірно, в 1388–1395 рр. у Flensborg
-        карбували чотирипфеніговики й двопфеніговики того самого типу»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved
-        de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (перекл.: «після 1375 р. місто карбує «гольштейнську монету», позначену ще
-        й гербовим знаком графів Schauenburg — кропивʼяним листком; … проте після надання лену 1386 р. його змінюють два шлезвізькі леви»).\nПізні датування Hauberg і Galster не узгоджуються з формою хреста:
-        на цьому типі немає зірки, запровадженої рецесом 1379 р., — вона є лише на віттені з кропивʼяним листком; [b]Lindahl 1955 (NNÅ 1955, с. 74, прим. 3)[/b]: [i]«Denne og de følgende typer svarer med
-        hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (перекл.: «Цей і наступні типи за формою хреста точно відповідають любецьким до і після рецесу 1379 р.»).\n[b]Numista (179715)[/b]:
-        [i]«1359-1378»[/i] — початок за тією самою згадкою 1359 р.\nЗведено за Lindahl 1955 (початок бл. 1350 р.), Nöbbe 1930 і Jesse 1928 (кінець 1379/81 р.); датування Hauberg 1886 і Galster 1936 не враховано."
-      da: "[b]Lindahl 1955 (NNÅ 1955, s. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i]. Begyndelsen ca. 1350 bygger på omtalen af flensborgske penninge i Wittenborgs handelsbog under 1359 (sst., note 1);
-        at det var witten, vides ikke ud fra kilderne.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, s. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig.
-        2) udmøntet»[/i].\n[b]Jesse 1928 (Der wendische Münzverein, s. 80)[/b]: korsformen af denne type er kendetegnet [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (overs.: «for alle witten,
-        der er slået før 1379 henholdsvis 1381»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, s. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge
-        af samme Typ»[/i].\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet;
-        … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i].\nHaubergs og Galsters sene dateringer passer ikke til korsformen: denne type mangler den stjerne, recessen 1379 indførte, og
-        som først witten med nældebladet viser; [b]Lindahl 1955 (NNÅ 1955, s. 74, note 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i].\n\
-        [b]Numista (179715)[/b]: [i]«1359-1378»[/i] — begyndelsen efter samme omtale fra 1359.\nSammenstillet efter Lindahl 1955 (begyndelse ca. 1350), Nöbbe 1930 og Jesse 1928 (afslutning 1379/81); Hauberg
+      de: "[b]Jensen (Mediaeval Scandinavia, S. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i] (dt.: «Witten finden sich in keiner schriftlichen Quelle vor 1365 erwähnt, und erst 1366 oder 1367 begann man, Witten millionenfach zu prägen»). Ebd., [b]S. 168, Abb. 13[/b], dieser
+        Typ: [i]«Flensborg, witten, c. 1367 (before 1379)»[/i] (dt.: «Flensborg, Witten, um 1367 (vor 1379)»).\n[b]danskmoent.dk (Galster 1972, Valdemar Atterdags mønt)[/b]: [i]«wittenpenningen nævnes ikke
+        i skriftlige kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i] (dt.: «der Wittenpfennig wird in schriftlichen Quellen nicht vor den 1360er Jahren genannt, ebenso wenig erscheint
+        er vorher in den Funden»).\n[b]Märcher 2018 (in: Horsnæs, Moesgaard, Märcher, Denar til daler, S. 345)[/b]: [i]«Omkring 1365 begyndte nordtyske hansestæder at producere witten»[/i] (dt.: «Um 1365
+        begannen norddeutsche Hansestädte, Witten herzustellen»).\n[b]Lindahl 1955 (NNÅ 1955, S. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (dt.: «ca. 1350 bis zum Rezeß 1379/81»). Der Beginn um 1350
+        stützt sich auf die Nennung Flensborger Pfennige im Handlungsbuch Wittenborgs zu 1359 (ebd., Anm. 1); daß dies Witten waren, ist aus den Quellen nicht bekannt.\n[b]Nöbbe 1930 (Numismatisk Forenings
+        Medlemsblad XII, S. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (dt.: «Vor 1379 sind der Flensborger Witten (Abb. 1) und der entsprechende
+        Pfennig (Abb. 2) ausgemüntzt»).\n[b]Jesse 1928 (Der wendische Münzverein, S. 80)[/b]: die Kreuzform dieses Typs gilt als Anhaltspunkt [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i].\n\
+        [b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, S. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (dt.: «Vermutlich
+        in der Zeit 1388–1395 wurden in Flensborg Vierpfennige und Zweipfennige desselben Typs ausgemüntzt»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«Flensborgsk Mønt nævnes allerede
+        1359; det har været smaa, nu ukendte Hulpenninge; efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter
+        Forleningen 1386 af de to slesvigske Løver»[/i] (dt.: «Flensborger Müntze wird schon 1359 genannt; es waren kleine, heute unbekannte Hohlpfennige; nach 1375 läßt die Stadt «holsteinische Müntze»
+        schlagen, außerdem gekennzeichnet durch das Wappenzeichen der schauenburgischen Grafen, das Nesselblatt; … nach der Belehnung 1386 jedoch von den zwei schleswigschen Löwen abgelöst»).\nDie späten
+        Datierungen Haubergs und Galsters stimmen nicht zur Kreuzform: dieser Typ trägt nicht den durch den Rezeß 1379 eingeführten Stern, den erst der Witten mit dem Nesselblatt zeigt; [b]Lindahl 1955
+        (NNÅ 1955, S. 74, Anm. 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (dt.: «Dieser und die folgenden Typen entsprechen
+        in der Form des Kreuzes genau den lübischen vor und nach dem Rezeß 1379»).\n[b]Numista (179715)[/b]: [i]«1359-1378»[/i] — der Beginn nach derselben Nennung von 1359.\nZusammengestellt nach Jensen,
+        Galster 1972 und Märcher 2018 (Beginn um 1365) sowie Lindahl 1955, Nöbbe 1930 und Jesse 1928 (Ende 1379/81); der Beginn um 1350 nach Lindahl 1955 und die Datierungen Hauberg 1886 und Galster 1936
+        sind nicht berücksichtigt."
+      en: "[b]Jensen (Mediaeval Scandinavia, p. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i]. Ibid., [b]p. 168, fig. 13[/b], this type: [i]«Flensborg, witten, c. 1367 (before 1379)»[/i].\n[b]danskmoent.dk (Galster 1972, Valdemar Atterdags mønt)[/b]: [i]«wittenpenningen nævnes
+        ikke i skriftlige kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i] (transl.: «the witten penny is not named in written sources before the 1360s, nor does it appear in the
+        finds before then»).\n[b]Märcher 2018 (in: Horsnæs, Moesgaard, Märcher, Denar til daler, p. 345)[/b]: [i]«Omkring 1365 begyndte nordtyske hansestæder at producere witten»[/i] (transl.: «Around 1365
+        North German Hanseatic towns began to produce witten»).\n[b]Lindahl 1955 (NNÅ 1955, p. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (transl.: «c. 1350 to the recess of 1379/81»). The start c. 1350
+        rests on the mention of Flensborg pennies in Wittenborg’s ledger under 1359 (ibid., n. 1); that these were Witten is not known from the sources.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad
+        XII, p. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (transl.: «Before 1379 the Flensborg Witten (Fig. 1) and the corresponding penny
+        (Fig. 2) were struck»).\n[b]Jesse 1928 (Der wendische Münzverein, p. 80)[/b]: the cross form of this type is the mark [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (transl.: «for all
+        Witten struck before 1379 or 1381 respectively»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, p. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge
+        og Topenninge af samme Typ»[/i] (transl.: «Presumably in the period 1388–1395 four-pennies and two-pennies of the same type were struck in Flensborg»).\n[b]danskmoent.dk (Galster 1936, Danmarks
+        Mønter)[/b]: [i]«Flensborgsk Mønt nævnes allerede 1359; det har været smaa, nu ukendte Hulpenninge; efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers
+        Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (transl.: «Flensborg coin is named as early as 1359; these were small, now unknown hollow pennies; after
+        1375 the town has «Holstein coin» struck, marked moreover with the arms of the Schauenburg counts, the nettle leaf; … replaced, however, after the enfeoffment of 1386 by the two Schleswig lions»).\n\
+        Hauberg’s and Galster’s late datings do not fit the form of the cross: this type lacks the star introduced by the recess of 1379, which only the Witten with the nettle leaf shows; [b]Lindahl 1955
+        (NNÅ 1955, p. 74, n. 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (transl.: «This and the following types correspond
+        exactly, in the form of the cross, to the Lübeck ones before and after the recess of 1379»).\n[b]Numista (179715)[/b]: [i]«1359-1378»[/i] — the start after the same mention of 1359.\nCompiled after
+        Jensen, Galster 1972 and Märcher 2018 (start c. 1365) and Lindahl 1955, Nöbbe 1930 and Jesse 1928 (end 1379/81); the start c. 1350 after Lindahl 1955 and the datings of Hauberg 1886 and Galster
+        1936 are not used."
+      uk: "[b]Jensen (Mediaeval Scandinavia, с. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i] (перекл.: «У жодному писемному джерелі віттени не згадано до 1365 р., і лише 1366 чи 1367 р. їх почали карбувати мільйонами»). Там само, [b]с. 168, рис. 13[/b], цей тип: [i]«Flensborg,
+        witten, c. 1367 (before 1379)»[/i] (перекл.: «Flensborg, віттен, бл. 1367 р. (до 1379 р.)»).\n[b]danskmoent.dk (Galster 1972, Valdemar Atterdags mønt)[/b]: [i]«wittenpenningen nævnes ikke i skriftlige
+        kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i] (перекл.: «пфеніг-віттен не згадується в писемних джерелах до 1360-х рр., так само як і не трапляється раніше в знахідках»).\n\
+        [b]Märcher 2018 (у: Horsnæs, Moesgaard, Märcher, Denar til daler, с. 345)[/b]: [i]«Omkring 1365 begyndte nordtyske hansestæder at producere witten»[/i] (перекл.: «Близько 1365 р. північнонімецькі
+        ганзейські міста почали виготовляти віттени»).\n[b]Lindahl 1955 (NNÅ 1955, с. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (перекл.: «бл. 1350 р. — до рецесу 1379/81 р.»). Початок бл. 1350 р. спирається
+        на згадку фленсборзьких пфенігів у торговій книзі Wittenborg під 1359 р. (там само, прим. 1); що це були віттени, з джерел не відомо.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, с. 2)[/b]:
+        [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (перекл.: «До 1379 р. вибито фленсборзький віттен (рис. 1) і відповідний пфеніг (рис. 2)»).\n[b]Jesse
+        1928 (Der wendische Münzverein, с. 80)[/b]: форма хреста цього типу — ознака [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (перекл.: «для всіх віттенів, викарбуваних до 1379, відповідно
+        1381 р.»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, с. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (перекл.:
+        «Імовірно, в 1388–1395 рр. у Flensborg карбували чотирипфеніговики й двопфеніговики того самого типу»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«Flensborgsk Mønt nævnes allerede
+        1359; det har været smaa, nu ukendte Hulpenninge; efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter
+        Forleningen 1386 af de to slesvigske Løver»[/i] (перекл.: «Фленсборзька монета згадується вже 1359 р.; це були дрібні, нині невідомі порожнисті пфеніги; після 1375 р. місто карбує «гольштейнську
+        монету», позначену ще й гербовим знаком графів Schauenburg — кропивʼяним листком; … проте після надання лену 1386 р. його змінюють два шлезвізькі леви»).\nПізні датування Hauberg і Galster не узгоджуються
+        з формою хреста: на цьому типі немає зірки, запровадженої рецесом 1379 р., — вона є лише на віттені з кропивʼяним листком; [b]Lindahl 1955 (NNÅ 1955, с. 74, прим. 3)[/b]: [i]«Denne og de følgende
+        typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (перекл.: «Цей і наступні типи за формою хреста точно відповідають любецьким до і після рецесу 1379 р.»).\n\
+        [b]Numista (179715)[/b]: [i]«1359-1378»[/i] — початок за тією самою згадкою 1359 р.\nЗведено за Jensen, Galster 1972 і Märcher 2018 (початок бл. 1365 р.) та Lindahl 1955, Nöbbe 1930 і Jesse 1928
+        (кінець 1379/81 р.); початок бл. 1350 р. за Lindahl 1955 і датування Hauberg 1886 та Galster 1936 не враховано."
+      da: "[b]Jensen (Mediaeval Scandinavia, s. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i] (overs.: «Witten nævnes ikke i nogen skriftlig kilde før 1365, og først i 1366 eller 1367 begyndte man at præge witten i millionvis»). Sst., [b]s. 168, fig. 13[/b], denne type: [i]«Flensborg,
+        witten, c. 1367 (before 1379)»[/i] (overs.: «Flensborg, witten, ca. 1367 (før 1379)»).\n[b]danskmoent.dk (Galster 1972, Valdemar Atterdags mønt)[/b]: [i]«wittenpenningen nævnes ikke i skriftlige
+        kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i].\n[b]Märcher 2018 (i: Horsnæs, Moesgaard, Märcher, Denar til daler, s. 345)[/b]: [i]«Omkring 1365 begyndte nordtyske hansestæder
+        at producere witten»[/i].\n[b]Lindahl 1955 (NNÅ 1955, s. 74)[/b]: [i]«ca. 1350 til reces 1379/81»[/i]. Begyndelsen ca. 1350 bygger på omtalen af flensborgske penninge i Wittenborgs handelsbog under
+        1359 (sst., note 1); at det var witten, vides ikke ud fra kilderne.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, s. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende
+        Penning (Fig. 2) udmøntet»[/i].\n[b]Jesse 1928 (Der wendische Münzverein, s. 80)[/b]: korsformen af denne type er kendetegnet [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (overs.: «for
+        alle witten, der er slået før 1379 henholdsvis 1381»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, s. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge
+        og Topenninge af samme Typ»[/i].\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«Flensborgsk Mønt nævnes allerede 1359; det har været smaa, nu ukendte Hulpenninge; efter 1375 lader Byen
+        slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i].\nHaubergs og Galsters sene
+        dateringer passer ikke til korsformen: denne type mangler den stjerne, recessen 1379 indførte, og som først witten med nældebladet viser; [b]Lindahl 1955 (NNÅ 1955, s. 74, note 3)[/b]: [i]«Denne
+        og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i].\n[b]Numista (179715)[/b]: [i]«1359-1378»[/i] — begyndelsen efter samme omtale fra 1359.\n\
+        Sammenstillet efter Jensen, Galster 1972 og Märcher 2018 (begyndelse ca. 1365) samt Lindahl 1955, Nöbbe 1930 og Jesse 1928 (afslutning 1379/81); begyndelsen ca. 1350 efter Lindahl 1955 samt Hauberg
         1886 og Galster 1936 er ikke medregnet."
     year_basis_note:
-      de: "Beginn um 1350:\n[b]Lindahl 1955 (NNÅ 1955, S. 74)[/b]: [i]«ca. 1350»[/i] (dt.: «ca. 1350»)\nEnde 1381 (obere Grenze von «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, S. 74)[/b]: [i]«til reces 1379/81»[/i]
-        (dt.: «bis zum Rezeß 1379/81»)\n[b]Jesse 1928 (Der wendische Münzverein, S. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i]\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, S. 2)[/b]: [i]«Før 1379»[/i]
-        (dt.: «Vor 1379»)"
-      en: "Start c. 1350:\n[b]Lindahl 1955 (NNÅ 1955, p. 74)[/b]: [i]«ca. 1350»[/i] (transl.: «c. 1350»)\nEnd 1381 (upper limit of «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, p. 74)[/b]: [i]«til reces 1379/81»[/i]
-        (transl.: «to the recess of 1379/81»)\n[b]Jesse 1928 (Der wendische Münzverein, p. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (transl.: «before 1379 or 1381 respectively»)\n[b]Nöbbe 1930 (Numismatisk
-        Forenings Medlemsblad XII, p. 2)[/b]: [i]«Før 1379»[/i] (transl.: «Before 1379»)"
-      uk: "Початок бл. 1350 р.:\n[b]Lindahl 1955 (NNÅ 1955, с. 74)[/b]: [i]«ca. 1350»[/i] (перекл.: «бл. 1350 р.»)\nКінець 1381 р. (верхня межа «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, с. 74)[/b]: [i]«til
-        reces 1379/81»[/i] (перекл.: «до рецесу 1379/81 р.»)\n[b]Jesse 1928 (Der wendische Münzverein, с. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (перекл.: «до 1379, відповідно 1381 р.»)\n[b]Nöbbe 1930 (Numismatisk
-        Forenings Medlemsblad XII, с. 2)[/b]: [i]«Før 1379»[/i] (перекл.: «До 1379 р.»)"
-      da: "Begyndelse ca. 1350:\n[b]Lindahl 1955 (NNÅ 1955, s. 74)[/b]: [i]«ca. 1350»[/i]\nAfslutning 1381 (øvre grænse for «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, s. 74)[/b]: [i]«til reces 1379/81»[/i]\n\
+      de: "Beginn um 1365:\n[b]Jensen (Mediaeval Scandinavia, S. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i] (dt.: «Witten finden sich in keiner schriftlichen Quelle
+        vor 1365 erwähnt»)\n[b]Märcher 2018 (Denar til daler, S. 345)[/b]: [i]«Omkring 1365»[/i] (dt.: «Um 1365»)\nEnde 1381 (obere Grenze von «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, S. 74)[/b]: [i]«til
+        reces 1379/81»[/i] (dt.: «bis zum Rezeß 1379/81»)\n[b]Jesse 1928 (Der wendische Münzverein, S. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i]\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, S. 2)[/b]:
+        [i]«Før 1379»[/i] (dt.: «Vor 1379»)"
+      en: "Start c. 1365:\n[b]Jensen (Mediaeval Scandinavia, p. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i]\n[b]Märcher 2018 (Denar til daler, p. 345)[/b]: [i]«Omkring
+        1365»[/i] (transl.: «Around 1365»)\nEnd 1381 (upper limit of «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, p. 74)[/b]: [i]«til reces 1379/81»[/i] (transl.: «to the recess of 1379/81»)\n[b]Jesse 1928 (Der
+        wendische Münzverein, p. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (transl.: «before 1379 or 1381 respectively»)\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, p. 2)[/b]: [i]«Før 1379»[/i] (transl.:
+        «Before 1379»)"
+      uk: "Початок бл. 1365 р.:\n[b]Jensen (Mediaeval Scandinavia, с. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i] (перекл.: «У жодному писемному джерелі віттени
+        не згадано до 1365 р.»)\n[b]Märcher 2018 (Denar til daler, с. 345)[/b]: [i]«Omkring 1365»[/i] (перекл.: «Близько 1365 р.»)\nКінець 1381 р. (верхня межа «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, с.
+        74)[/b]: [i]«til reces 1379/81»[/i] (перекл.: «до рецесу 1379/81 р.»)\n[b]Jesse 1928 (Der wendische Münzverein, с. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (перекл.: «до 1379, відповідно 1381 р.»)\n\
+        [b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, с. 2)[/b]: [i]«Før 1379»[/i] (перекл.: «До 1379 р.»)"
+      da: "Begyndelse ca. 1365:\n[b]Jensen (Mediaeval Scandinavia, s. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i] (overs.: «Witten nævnes ikke i nogen skriftlig
+        kilde før 1365»)\n[b]Märcher 2018 (Denar til daler, s. 345)[/b]: [i]«Omkring 1365»[/i]\nAfslutning 1381 (øvre grænse for «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, s. 74)[/b]: [i]«til reces 1379/81»[/i]\n\
         [b]Jesse 1928 (Der wendische Münzverein, s. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (overs.: «før 1379 henholdsvis 1381»)\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, s. 2)[/b]: [i]«Før 1379»[/i]"
+    year_first_approx: true
     standards:
       - norm: luebeck-witten-1375
         s: 15.34
@@ -478,12 +524,12 @@ coins:
     phase: galster_1942
     kind: kurant
     nominal: ¼ Witten
-    year_first: 1350
+    year_first: 1365
     year_last: 1381
     year_ranges:
-      -   - 1350
+      -   - 1365
           - 1381
-    year_label: 1350-1381
+    year_label: 1365-1381
     mint: Flensburg
     catalog:
       jesse:
@@ -531,9 +577,25 @@ coins:
       year:
         - kind: inferred
           how: compiled
+          source: Jensen, Danish Money in the Fourteenth Century (Mediaeval Scandinavia), cit. danskmoent.dk, s. 165
+          as_printed: We do not find wittens mentioned in any written source before 1365
+          value: 1365-1381
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: 'Märcher, in: Horsnæs, Moesgaard, Märcher (red.), Denar til daler (2018), s. 345'
+          as_printed: Omkring 1365 begyndte nordtyske hansestæder at producere witten
+          value: 1365-1381
+          translation:
+            de: Um 1365 begannen norddeutsche Hansestädte, Witten herzustellen
+            en: Around 1365 North German Hanseatic towns began to produce witten
+            uk: Близько 1365 р. північнонімецькі ганзейські міста почали виготовляти віттени
+          seed: attribution
+        - kind: inferred
+          how: compiled
           source: Lindahl, Danmarks mønter 1377–1448 (Nordisk Numismatisk Årsskrift 1955), s. 75
           as_printed: ca. 1350 til reces 1379/81
-          value: 1350-1381
+          value: 1365-1381
           translation:
             de: ca. 1350 bis zum Rezeß 1379/81
             en: c. 1350 to the recess of 1379/81
@@ -620,60 +682,93 @@ coins:
       - lindahl-1955-flensborg-viertelwitten
       - shm-3222383
     year_note:
-      de: "[b]Lindahl 1955 (NNÅ 1955, S. 75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (dt.: «ca. 1350 bis zum Rezeß 1379/81»). Der Beginn um 1350 stützt sich auf die Nennung Flensborger Pfennige im Handlungsbuch
-        Wittenborgs zu 1359 (ebd., Anm. 1); daß dies Witten waren, ist aus den Quellen nicht bekannt.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, S. 2)[/b]: [i]«Før 1379 er den flensborgske Witten
-        (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (dt.: «Vor 1379 sind der Flensborger Witten (Abb. 1) und der entsprechende Pfennig (Abb. 2) ausgemüntzt»).\n[b]Jesse 1928 (Der wendische
-        Münzverein, S. 80)[/b]: die Viertelwitten folgen dem Typ der Witten, darunter Flensburg; Grenze [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i].\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed
-        1886, S. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (dt.: «Vermutlich in der Zeit 1388–1395 wurden in Flensborg Vierpfennige
-        und Zweipfennige desselben Typs ausgemüntzt»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske
-        Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (dt.: «nach 1375 läßt die Stadt «holsteinische Müntze» schlagen, außerdem gekennzeichnet durch
-        das Wappenzeichen der schauenburgischen Grafen, das Nesselblatt; … nach der Belehnung 1386 jedoch von den zwei schleswigschen Löwen abgelöst»).\nDie späten Datierungen Haubergs und Galsters stimmen
-        nicht zur Kreuzform: dieser Typ trägt nicht den durch den Rezeß 1379 eingeführten Stern, den erst der Witten mit dem Nesselblatt zeigt; [b]Lindahl 1955 (NNÅ 1955, S. 74, Anm. 3)[/b]: [i]«Denne og
-        de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (dt.: «Dieser und die folgenden Typen entsprechen in der Form des Kreuzes genau den lübischen
-        vor und nach dem Rezeß 1379»).\nZusammengestellt nach Lindahl 1955 (Beginn um 1350), Nöbbe 1930 und Jesse 1928 (Ende 1379/81); die Datierungen Hauberg 1886 und Galster 1936 sind nicht berücksichtigt."
-      en: "[b]Lindahl 1955 (NNÅ 1955, p. 75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (transl.: «c. 1350 to the recess of 1379/81»). The start c. 1350 rests on the mention of Flensborg pennies in Wittenborg’s
-        ledger under 1359 (ibid., n. 1); that these were Witten is not known from the sources.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, p. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig.
-        1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (transl.: «Before 1379 the Flensborg Witten (Fig. 1) and the corresponding penny (Fig. 2) were struck»).\n[b]Jesse 1928 (Der wendische Münzverein,
-        p. 80)[/b]: the Viertelwitten follow the type of the Witten, Flensburg among them; limit [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (transl.: «for all Witten struck before 1379 or
-        1381 respectively»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, p. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i]
-        (transl.: «Presumably in the period 1388–1395 four-pennies and two-pennies of the same type were struck in Flensborg»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader
-        Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (transl.: «after 1375
-        the town has «Holstein coin» struck, marked moreover with the arms of the Schauenburg counts, the nettle leaf; … replaced, however, after the enfeoffment of 1386 by the two Schleswig lions»).\n\
-        Hauberg’s and Galster’s late datings do not fit the form of the cross: this type lacks the star introduced by the recess of 1379, which only the Witten with the nettle leaf shows; [b]Lindahl 1955
-        (NNÅ 1955, p. 74, n. 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (transl.: «This and the following types correspond
-        exactly, in the form of the cross, to the Lübeck ones before and after the recess of 1379»).\nCompiled after Lindahl 1955 (start c. 1350), Nöbbe 1930 and Jesse 1928 (end 1379/81); the datings of
-        Hauberg 1886 and Galster 1936 are not used."
-      uk: "[b]Lindahl 1955 (NNÅ 1955, с. 75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (перекл.: «бл. 1350 р. — до рецесу 1379/81 р.»). Початок бл. 1350 р. спирається на згадку фленсборзьких пфенігів у торговій
-        книзі Wittenborg під 1359 р. (там само, прим. 1); що це були віттени, з джерел не відомо.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, с. 2)[/b]: [i]«Før 1379 er den flensborgske Witten
-        (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (перекл.: «До 1379 р. вибито фленсборзький віттен (рис. 1) і відповідний пфеніг (рис. 2)»).\n[b]Jesse 1928 (Der wendische Münzverein, с.
-        80)[/b]: віртельвіттени наслідують тип віттенів, зокрема у Flensburg; межа [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (перекл.: «для всіх віттенів, викарбуваних до 1379, відповідно
-        1381 р.»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, с. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (перекл.:
-        «Імовірно, в 1388–1395 рр. у Flensborg карбували чотирипфеніговики й двопфеніговики того самого типу»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader Byen slaa \"holstensk
-        Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (перекл.: «після 1375 р. місто карбує «гольштейнську
+      de: "[b]Jensen (Mediaeval Scandinavia, S. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i] (dt.: «Witten finden sich in keiner schriftlichen Quelle vor 1365 erwähnt, und erst 1366 oder 1367 begann man, Witten millionenfach zu prägen»).\n[b]danskmoent.dk (Galster 1972, Valdemar
+        Atterdags mønt)[/b]: [i]«wittenpenningen nævnes ikke i skriftlige kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i] (dt.: «der Wittenpfennig wird in schriftlichen Quellen
+        nicht vor den 1360er Jahren genannt, ebenso wenig erscheint er vorher in den Funden»).\n[b]Märcher 2018 (in: Horsnæs, Moesgaard, Märcher, Denar til daler, S. 345)[/b]: [i]«Omkring 1365 begyndte
+        nordtyske hansestæder at producere witten»[/i] (dt.: «Um 1365 begannen norddeutsche Hansestädte, Witten herzustellen»).\nDer Viertelwitten als Viertel des Witten kann nicht älter als der Witten
+        selbst gelten.\n[b]Lindahl 1955 (NNÅ 1955, S. 75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (dt.: «ca. 1350 bis zum Rezeß 1379/81»). Der Beginn um 1350 stützt sich auf die Nennung Flensborger Pfennige
+        im Handlungsbuch Wittenborgs zu 1359 (ebd., Anm. 1); daß dies Witten waren, ist aus den Quellen nicht bekannt.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, S. 2)[/b]: [i]«Før 1379 er den
+        flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (dt.: «Vor 1379 sind der Flensborger Witten (Abb. 1) und der entsprechende Pfennig (Abb. 2) ausgemüntzt»).\n[b]Jesse
+        1928 (Der wendische Münzverein, S. 80)[/b]: die Viertelwitten folgen dem Typ der Witten, darunter Flensburg; Grenze [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i]; ebd.: das Müntzbuch
+        Lübecks, [i]«das aus diesem Jahre und von 1375 die Ausprägung von 9lötigen luttiken platen penninghen notiert»[/i] (gemeint ist 1373).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, S.
+        154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (dt.: «Vermutlich in der Zeit 1388–1395 wurden in Flensborg Vierpfennige und
+        Zweipfennige desselben Typs ausgemüntzt»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«Flensborgsk Mønt nævnes allerede 1359; det har været smaa, nu ukendte Hulpenninge; efter 1375
+        lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (dt.: «Flensborger
+        Müntze wird schon 1359 genannt; es waren kleine, heute unbekannte Hohlpfennige; nach 1375 läßt die Stadt «holsteinische Müntze» schlagen, außerdem gekennzeichnet durch das Wappenzeichen der schauenburgischen
+        Grafen, das Nesselblatt; … nach der Belehnung 1386 jedoch von den zwei schleswigschen Löwen abgelöst»).\nDie späten Datierungen Haubergs und Galsters stimmen nicht zur Kreuzform: dieser Typ trägt
+        nicht den durch den Rezeß 1379 eingeführten Stern, den erst der Witten mit dem Nesselblatt zeigt; [b]Lindahl 1955 (NNÅ 1955, S. 74, Anm. 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn
+        til korsformen nøje til de lybske før og efter recessen 1379»[/i] (dt.: «Dieser und die folgenden Typen entsprechen in der Form des Kreuzes genau den lübischen vor und nach dem Rezeß 1379»).\nZusammengestellt
+        nach Jensen, Galster 1972 und Märcher 2018 (Beginn um 1365) sowie Lindahl 1955, Nöbbe 1930 und Jesse 1928 (Ende 1379/81); der Beginn um 1350 nach Lindahl 1955 und die Datierungen Hauberg 1886 und
+        Galster 1936 sind nicht berücksichtigt."
+      en: "[b]Jensen (Mediaeval Scandinavia, p. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i].\n[b]danskmoent.dk (Galster 1972, Valdemar Atterdags mønt)[/b]: [i]«wittenpenningen nævnes ikke i skriftlige kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i]
+        (transl.: «the witten penny is not named in written sources before the 1360s, nor does it appear in the finds before then»).\n[b]Märcher 2018 (in: Horsnæs, Moesgaard, Märcher, Denar til daler, p.
+        345)[/b]: [i]«Omkring 1365 begyndte nordtyske hansestæder at producere witten»[/i] (transl.: «Around 1365 North German Hanseatic towns began to produce witten»).\nAs a quarter of the Witten, the
+        Viertelwitten can be taken to be no older than the Witten itself.\n[b]Lindahl 1955 (NNÅ 1955, p. 75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (transl.: «c. 1350 to the recess of 1379/81»). The start
+        c. 1350 rests on the mention of Flensborg pennies in Wittenborg’s ledger under 1359 (ibid., n. 1); that these were Witten is not known from the sources.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad
+        XII, p. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i] (transl.: «Before 1379 the Flensborg Witten (Fig. 1) and the corresponding penny
+        (Fig. 2) were struck»).\n[b]Jesse 1928 (Der wendische Münzverein, p. 80)[/b]: the Viertelwitten follow the type of the Witten, Flensburg among them; limit [i]«für alle vor 1379 bzw. 1381 geschlagenen
+        Witten»[/i] (transl.: «for all Witten struck before 1379 or 1381 respectively»); ibid.: Lübeck's mint book, [i]«das aus diesem Jahre und von 1375 die Ausprägung von 9lötigen luttiken platen penninghen
+        notiert»[/i] (transl.: «which records for this year [1373] and for 1375 the striking of 9-lot small flat pennies»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, p. 154)[/b]: [i]«Formentlig
+        i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i] (transl.: «Presumably in the period 1388–1395 four-pennies and two-pennies of the same type were struck
+        in Flensborg»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«Flensborgsk Mønt nævnes allerede 1359; det har været smaa, nu ukendte Hulpenninge; efter 1375 lader Byen slaa \"holstensk
+        Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i] (transl.: «Flensborg coin is named as early
+        as 1359; these were small, now unknown hollow pennies; after 1375 the town has «Holstein coin» struck, marked moreover with the arms of the Schauenburg counts, the nettle leaf; … replaced, however,
+        after the enfeoffment of 1386 by the two Schleswig lions»).\nHauberg’s and Galster’s late datings do not fit the form of the cross: this type lacks the star introduced by the recess of 1379, which
+        only the Witten with the nettle leaf shows; [b]Lindahl 1955 (NNÅ 1955, p. 74, n. 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen
+        1379»[/i] (transl.: «This and the following types correspond exactly, in the form of the cross, to the Lübeck ones before and after the recess of 1379»).\nCompiled after Jensen, Galster 1972 and
+        Märcher 2018 (start c. 1365) and Lindahl 1955, Nöbbe 1930 and Jesse 1928 (end 1379/81); the start c. 1350 after Lindahl 1955 and the datings of Hauberg 1886 and Galster 1936 are not used."
+      uk: "[b]Jensen (Mediaeval Scandinavia, с. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i] (перекл.: «У жодному писемному джерелі віттени не згадано до 1365 р., і лише 1366 чи 1367 р. їх почали карбувати мільйонами»).\n[b]danskmoent.dk (Galster 1972, Valdemar Atterdags mønt)[/b]:
+        [i]«wittenpenningen nævnes ikke i skriftlige kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i] (перекл.: «пфеніг-віттен не згадується в писемних джерелах до 1360-х рр.,
+        так само як і не трапляється раніше в знахідках»).\n[b]Märcher 2018 (у: Horsnæs, Moesgaard, Märcher, Denar til daler, с. 345)[/b]: [i]«Omkring 1365 begyndte nordtyske hansestæder at producere witten»[/i]
+        (перекл.: «Близько 1365 р. північнонімецькі ганзейські міста почали виготовляти віттени»).\nВіртельвіттен як чверть віттена можна вважати не давнішим за сам віттен.\n[b]Lindahl 1955 (NNÅ 1955, с.
+        75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i] (перекл.: «бл. 1350 р. — до рецесу 1379/81 р.»). Початок бл. 1350 р. спирається на згадку фленсборзьких пфенігів у торговій книзі Wittenborg під 1359
+        р. (там само, прим. 1); що це були віттени, з джерел не відомо.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, с. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende
+        Penning (Fig. 2) udmøntet»[/i] (перекл.: «До 1379 р. вибито фленсборзький віттен (рис. 1) і відповідний пфеніг (рис. 2)»).\n[b]Jesse 1928 (Der wendische Münzverein, с. 80)[/b]: віртельвіттени наслідують
+        тип віттенів, зокрема у Flensburg; межа [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (перекл.: «для всіх віттенів, викарбуваних до 1379, відповідно 1381 р.»); там само: монетна книга
+        Lübeck, [i]«das aus diesem Jahre und von 1375 die Ausprägung von 9lötigen luttiken platen penninghen notiert»[/i] (перекл.: «яка відзначає за цей [1373] рік і за 1375 р. карбування 9-лотових малих
+        плоских пфенігів»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, с. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet Firepenninge og Topenninge af samme Typ»[/i]
+        (перекл.: «Імовірно, в 1388–1395 рр. у Flensborg карбували чотирипфеніговики й двопфеніговики того самого типу»).\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«Flensborgsk Mønt nævnes
+        allerede 1359; det har været smaa, nu ukendte Hulpenninge; efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog
+        efter Forleningen 1386 af de to slesvigske Løver»[/i] (перекл.: «Фленсборзька монета згадується вже 1359 р.; це були дрібні, нині невідомі порожнисті пфеніги; після 1375 р. місто карбує «гольштейнську
         монету», позначену ще й гербовим знаком графів Schauenburg — кропивʼяним листком; … проте після надання лену 1386 р. його змінюють два шлезвізькі леви»).\nПізні датування Hauberg і Galster не узгоджуються
         з формою хреста: на цьому типі немає зірки, запровадженої рецесом 1379 р., — вона є лише на віттені з кропивʼяним листком; [b]Lindahl 1955 (NNÅ 1955, с. 74, прим. 3)[/b]: [i]«Denne og de følgende
         typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i] (перекл.: «Цей і наступні типи за формою хреста точно відповідають любецьким до і після рецесу 1379 р.»).\n\
-        Зведено за Lindahl 1955 (початок бл. 1350 р.), Nöbbe 1930 і Jesse 1928 (кінець 1379/81 р.); датування Hauberg 1886 і Galster 1936 не враховано."
-      da: "[b]Lindahl 1955 (NNÅ 1955, s. 75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i]. Begyndelsen ca. 1350 bygger på omtalen af flensborgske penninge i Wittenborgs handelsbog under 1359 (sst., note 1);
-        at det var witten, vides ikke ud fra kilderne.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, s. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig.
-        2) udmøntet»[/i].\n[b]Jesse 1928 (Der wendische Münzverein, s. 80)[/b]: viertelwitten følger wittens type, også i Flensburg; grænse [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (overs.:
-        «for alle witten, der er slået før 1379 henholdsvis 1381»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, s. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg udmyntet
-        Firepenninge og Topenninge af samme Typ»[/i].\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske
-        Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i].\nHaubergs og Galsters sene dateringer passer ikke til korsformen: denne type mangler den stjerne,
-        recessen 1379 indførte, og som først witten med nældebladet viser; [b]Lindahl 1955 (NNÅ 1955, s. 74, note 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn til korsformen nøje til de lybske
-        før og efter recessen 1379»[/i].\nSammenstillet efter Lindahl 1955 (begyndelse ca. 1350), Nöbbe 1930 og Jesse 1928 (afslutning 1379/81); Hauberg 1886 og Galster 1936 er ikke medregnet."
+        Зведено за Jensen, Galster 1972 і Märcher 2018 (початок бл. 1365 р.) та Lindahl 1955, Nöbbe 1930 і Jesse 1928 (кінець 1379/81 р.); початок бл. 1350 р. за Lindahl 1955 і датування Hauberg 1886 та
+        Galster 1936 не враховано."
+      da: "[b]Jensen (Mediaeval Scandinavia, s. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the
+        million»[/i] (overs.: «Witten nævnes ikke i nogen skriftlig kilde før 1365, og først i 1366 eller 1367 begyndte man at præge witten i millionvis»).\n[b]danskmoent.dk (Galster 1972, Valdemar Atterdags
+        mønt)[/b]: [i]«wittenpenningen nævnes ikke i skriftlige kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene»[/i].\n[b]Märcher 2018 (i: Horsnæs, Moesgaard, Märcher, Denar til daler,
+        s. 345)[/b]: [i]«Omkring 1365 begyndte nordtyske hansestæder at producere witten»[/i].\nSom en fjerdedel af witten kan viertelwitten regnes for ikke at være ældre end selve witten.\n[b]Lindahl 1955
+        (NNÅ 1955, s. 75)[/b]: [i]«ca. 1350 til reces 1379/81»[/i]. Begyndelsen ca. 1350 bygger på omtalen af flensborgske penninge i Wittenborgs handelsbog under 1359 (sst., note 1); at det var witten,
+        vides ikke ud fra kilderne.\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, s. 2)[/b]: [i]«Før 1379 er den flensborgske Witten (Fig. 1) og den tilsvarende Penning (Fig. 2) udmøntet»[/i].\n\
+        [b]Jesse 1928 (Der wendische Münzverein, s. 80)[/b]: viertelwitten følger wittens type, også i Flensburg; grænse [i]«für alle vor 1379 bzw. 1381 geschlagenen Witten»[/i] (overs.: «for alle witten,
+        der er slået før 1379 henholdsvis 1381»); sst.: Lübecks møntbog, [i]«das aus diesem Jahre und von 1375 die Ausprägung von 9lötigen luttiken platen penninghen notiert»[/i] (overs.: «som for dette
+        år [1373] og for 1375 noterer udmøntning af 9-lødige små flade penninge»).\n[b]Hauberg 1886 (Aarbøger for nordisk Oldkyndighed 1886, s. 154)[/b]: [i]«Formentlig i Tiden 1388-1395 blev der i Flensborg
+        udmyntet Firepenninge og Topenninge af samme Typ»[/i].\n[b]danskmoent.dk (Galster 1936, Danmarks Mønter)[/b]: [i]«Flensborgsk Mønt nævnes allerede 1359; det har været smaa, nu ukendte Hulpenninge;
+        efter 1375 lader Byen slaa \"holstensk Mønt\", ydermere kendetegnet ved de schauenburgske Grevers Vaabenmærke, Nældebladet; … afløses dog efter Forleningen 1386 af de to slesvigske Løver»[/i].\n\
+        Haubergs og Galsters sene dateringer passer ikke til korsformen: denne type mangler den stjerne, recessen 1379 indførte, og som først witten med nældebladet viser; [b]Lindahl 1955 (NNÅ 1955, s.
+        74, note 3)[/b]: [i]«Denne og de følgende typer svarer med hensyn til korsformen nøje til de lybske før og efter recessen 1379»[/i].\nSammenstillet efter Jensen, Galster 1972 og Märcher 2018 (begyndelse
+        ca. 1365) samt Lindahl 1955, Nöbbe 1930 og Jesse 1928 (afslutning 1379/81); begyndelsen ca. 1350 efter Lindahl 1955 samt Hauberg 1886 og Galster 1936 er ikke medregnet."
     year_basis_note:
-      de: "Beginn um 1350:\n[b]Lindahl 1955 (NNÅ 1955, S. 75)[/b]: [i]«ca. 1350»[/i] (dt.: «ca. 1350»)\nEnde 1381 (obere Grenze von «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, S. 75)[/b]: [i]«til reces 1379/81»[/i]
-        (dt.: «bis zum Rezeß 1379/81»)\n[b]Jesse 1928 (Der wendische Münzverein, S. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i]\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, S. 2)[/b]: [i]«Før 1379»[/i]
-        (dt.: «Vor 1379»)"
-      en: "Start c. 1350:\n[b]Lindahl 1955 (NNÅ 1955, p. 75)[/b]: [i]«ca. 1350»[/i] (transl.: «c. 1350»)\nEnd 1381 (upper limit of «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, p. 75)[/b]: [i]«til reces 1379/81»[/i]
-        (transl.: «to the recess of 1379/81»)\n[b]Jesse 1928 (Der wendische Münzverein, p. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (transl.: «before 1379 or 1381 respectively»)\n[b]Nöbbe 1930 (Numismatisk
-        Forenings Medlemsblad XII, p. 2)[/b]: [i]«Før 1379»[/i] (transl.: «Before 1379»)"
-      uk: "Початок бл. 1350 р.:\n[b]Lindahl 1955 (NNÅ 1955, с. 75)[/b]: [i]«ca. 1350»[/i] (перекл.: «бл. 1350 р.»)\nКінець 1381 р. (верхня межа «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, с. 75)[/b]: [i]«til
-        reces 1379/81»[/i] (перекл.: «до рецесу 1379/81 р.»)\n[b]Jesse 1928 (Der wendische Münzverein, с. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (перекл.: «до 1379, відповідно 1381 р.»)\n[b]Nöbbe 1930 (Numismatisk
-        Forenings Medlemsblad XII, с. 2)[/b]: [i]«Før 1379»[/i] (перекл.: «До 1379 р.»)"
-      da: "Begyndelse ca. 1350:\n[b]Lindahl 1955 (NNÅ 1955, s. 75)[/b]: [i]«ca. 1350»[/i]\nAfslutning 1381 (øvre grænse for «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, s. 75)[/b]: [i]«til reces 1379/81»[/i]\n\
+      de: "Beginn um 1365:\n[b]Jensen (Mediaeval Scandinavia, S. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i] (dt.: «Witten finden sich in keiner schriftlichen Quelle
+        vor 1365 erwähnt»)\n[b]Märcher 2018 (Denar til daler, S. 345)[/b]: [i]«Omkring 1365»[/i] (dt.: «Um 1365»)\nEnde 1381 (obere Grenze von «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, S. 75)[/b]: [i]«til
+        reces 1379/81»[/i] (dt.: «bis zum Rezeß 1379/81»)\n[b]Jesse 1928 (Der wendische Münzverein, S. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i]\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, S. 2)[/b]:
+        [i]«Før 1379»[/i] (dt.: «Vor 1379»)"
+      en: "Start c. 1365:\n[b]Jensen (Mediaeval Scandinavia, p. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i]\n[b]Märcher 2018 (Denar til daler, p. 345)[/b]: [i]«Omkring
+        1365»[/i] (transl.: «Around 1365»)\nEnd 1381 (upper limit of «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, p. 75)[/b]: [i]«til reces 1379/81»[/i] (transl.: «to the recess of 1379/81»)\n[b]Jesse 1928 (Der
+        wendische Münzverein, p. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (transl.: «before 1379 or 1381 respectively»)\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, p. 2)[/b]: [i]«Før 1379»[/i] (transl.:
+        «Before 1379»)"
+      uk: "Початок бл. 1365 р.:\n[b]Jensen (Mediaeval Scandinavia, с. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i] (перекл.: «У жодному писемному джерелі віттени
+        не згадано до 1365 р.»)\n[b]Märcher 2018 (Denar til daler, с. 345)[/b]: [i]«Omkring 1365»[/i] (перекл.: «Близько 1365 р.»)\nКінець 1381 р. (верхня межа «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, с.
+        75)[/b]: [i]«til reces 1379/81»[/i] (перекл.: «до рецесу 1379/81 р.»)\n[b]Jesse 1928 (Der wendische Münzverein, с. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (перекл.: «до 1379, відповідно 1381 р.»)\n\
+        [b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, с. 2)[/b]: [i]«Før 1379»[/i] (перекл.: «До 1379 р.»)"
+      da: "Begyndelse ca. 1365:\n[b]Jensen (Mediaeval Scandinavia, s. 165)[/b]: [i]«We do not find wittens mentioned in any written source before 1365»[/i] (overs.: «Witten nævnes ikke i nogen skriftlig
+        kilde før 1365»)\n[b]Märcher 2018 (Denar til daler, s. 345)[/b]: [i]«Omkring 1365»[/i]\nAfslutning 1381 (øvre grænse for «1379/81»):\n[b]Lindahl 1955 (NNÅ 1955, s. 75)[/b]: [i]«til reces 1379/81»[/i]\n\
         [b]Jesse 1928 (Der wendische Münzverein, s. 80)[/b]: [i]«vor 1379 bzw. 1381»[/i] (overs.: «før 1379 henholdsvis 1381»)\n[b]Nöbbe 1930 (Numismatisk Forenings Medlemsblad XII, s. 2)[/b]: [i]«Før 1379»[/i]"
+    year_first_approx: true
     standards:
       - norm: viertelwitten-540-9
         s: 15.08

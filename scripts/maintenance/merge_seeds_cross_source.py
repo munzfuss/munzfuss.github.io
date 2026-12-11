@@ -5843,6 +5843,8 @@ def validate_attributions_doc(doc: dict, path: str = "<attributions>") -> list[s
             tr = wk.get("translation") if isinstance(wk, dict) else None
             if tr is not None and not (isinstance(tr, dict) and all(tr.get(k) for k in ("de", "en", "uk"))):
                 errs.append(f"{w}.works[{j}] 'translation' needs de/en/uk")
+        if "approx_first" in a and (a.get("field") != "year" or not isinstance(a["approx_first"], bool)):
+            errs.append(f"{w} 'approx_first' is a boolean on a year attribution")
         for nk in ("note", "basis_note"):
             note = a.get(nk)
             if note is not None and not (isinstance(note, dict) and all(note.get(k) for k in ("de", "en", "uk", "da"))):
@@ -5950,6 +5952,11 @@ def apply_attribution(unified: dict, attr: dict) -> None:
         unified["year_basis_note"] = dict(attr["basis_note"])
     else:
         unified.pop("year_basis_note", None)
+    # «~» before the first year (curator 2026-12-11); the label stays plain.
+    if attr.get("approx_first"):
+        unified["year_first_approx"] = True
+    else:
+        unified.pop("year_first_approx", None)
     entries = []
     for wk in attr["works"]:
         # a work may date the type to one part of the class's years

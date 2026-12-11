@@ -51,6 +51,18 @@ class Attributions(unittest.TestCase):
         # a work that dates the type is not a source of specimen data (curator 2026-11-02)
         self.assertEqual(u["sources"], [])
 
+    def test_approx_first_sets_flag_label_stays_plain(self):
+        # «~1365–1381» (curator 2026-12-11): the label stays plain (§3a), the
+        # «~» comes from year_first_approx; without the key the flag is cleared.
+        a = dict(ATTR, basis="compiled", value=[1365, 1381], approx_first=True)
+        u = {"sources": []}
+        M.apply_attribution(u, a)
+        self.assertEqual((u["year_label"], u["year_first_approx"]), ("1365-1381", True))
+        M.apply_attribution(u, dict(ATTR, basis="compiled", value=[1365, 1381]))
+        self.assertNotIn("year_first_approx", u)
+        bad = {"attributions": [dict(ATTR, approx_first="yes")]}
+        self.assertTrue(any("approx_first" in e for e in M.validate_attributions_doc(bad)))
+
     def test_compiled_basis_is_inferred(self):
         a = dict(ATTR, basis="compiled", value=[1373, 1381])
         u = {"sources": []}

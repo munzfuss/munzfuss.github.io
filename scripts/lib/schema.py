@@ -1246,6 +1246,11 @@ class Coin(_StrictBase):
     # The tooltip of the «[ ]» of a compiled hedged range: only the datings the
     # range is taken from (attribution `basis_note`, curator 2026-11-30).
     year_basis_note: I18nText | None = None
+    # The first year is approximate («~1365–1381»): set by the merger from an
+    # attribution's `approx_first: true`, carried to final by absorb, rendered
+    # as «~» before the label. year_label itself stays plain decimal (§3a)
+    # (curator 2026-12-11, Flensborg Witten / Viertelwitten).
+    year_first_approx: bool = False
     # The norms the coin can be regarded as struck to, with S (attribution
     # `field: standard`, applied by the merger, carried to final by absorb).
     # When present, the coin's table row measures Δ against these norms per
