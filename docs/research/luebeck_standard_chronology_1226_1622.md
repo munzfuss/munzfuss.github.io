@@ -281,7 +281,10 @@ source statement. Only the 1373–1376 Viertelwitten admits a firm forecast (c. 
 **The Witten before 1379.** Privilege of Ludwig the Bavarian 1340: Lübeck may strike «*eine größere Silbermünze
 im Werte bis zu 6 Hellern*» (J S. 78); first mentions 1347 (Lübeck) and 1348/49 (Wismar), and the finds give no
 earlier date than the 1340s (J S. 79) — against W's «from 1356» and B / M's «c. 1365», which are later anchors,
-not the start. Physical evidence (J S. 79, Lelkendorf hoard): average weights Hamburg 1,28 g (23 pieces), Lüneburg
+not the start. ⚠ (2026-12-11) Jensen 1973 p. 165 and Galster 1972a reject the 1347 / 1348–49 mentions as a
+misreading (Lüb. UB II 884 says «*denarii argentei Lubecenses*», not Witten): «*We do not find wittens mentioned in
+any written source before 1365*», mass coinage 1366–67, oldest hoard with Witten «*after 1364*» (Berghaus);
+Märcher 2018 s. 345 «*Omkring 1365*». Detail: `luebischer_muenzfuss.md` §3.13a addendum. Physical evidence (J S. 79, Lelkendorf hoard): average weights Hamburg 1,28 g (23 pieces), Lüneburg
 1,28 (27), Lübeck 1,31, Wismar 1,26 (77), Rostock 1,25, Stralsund 1,27 (180); «*Als Feingehalt darf wohl durchweg
 ein Korn von 13—14 Lot angenommen werden*». The Holstein and Mecklenburg mints, Flensburg among them, struck Witten
 «*nach gleichem Typ*» and «*erreichten ähnliche Gewichte*» (J S. 79).

@@ -2033,6 +2033,24 @@ parameters: `luebeck_standard_chronology_1226_1622.md` §2a.
 ⚠ 1358 (Jesse S. 69) vs 1359 (Lindahl n. 1, Nöbbe, Galster): both rest on Wittenborg's ledger. Jesse's 1358 may come
 from Lüb. UB IV 117 (also cited by him for 1360). Not resolved.
 
+**⚠ Addendum 2026-12-11 — the 1347 first mention is disputed in the later literature (curator question on Galster 1972a).**
+Not weighed on 2026-11-29: Jensen 1973 and Galster 1972a, both in the corpus, and the 1347 document itself.
+
+| Evidence | Says | Status |
+|---|---|---|
+| Lüb. UB II Nr. 884 (8 Jul 1347), Jesse's n. 287 document for 1347 | payment of 6000 marks «*in denariis argenteis Lubecensibus et argento puro signo Lubecensi signato, nec non florenis*» — Lübeck silver pennies, the word Witten does not occur | read (text layer, LUB II 2 pdf 230); Mecklb. UB X 6820 (Wismar 1348/49) not held |
+| Jensen 1973, «Danish money in the fourteenth century», p. 165 (`jensen-danish-money-14th-century`, page image) | «*We do not find wittens mentioned in any written source before 1365, and it was not till 1366 or 1367 that wittens began to be coined by the million. The oldest German hoard with wittens has been dated by Berghaus "after 1364". In Denmark wittens are not mentioned before 1378.*» n. 23: the 1340 theory «*founded on an imperial privilege*»; n. 24 Berghaus, Visby-symposiet 1971 (Acta Visbyensia IV, 1973) pp. 87–9, 96; NNÅ 1970 pp. 144, 149 (Kirial) | page image 2026-12-11 |
+| Jensen 1973 p. 170 | Flensborg coins first mentioned 1359 (Wittenborg, Kilder II nr. 446); «*formerly believed that this notice referred to Flensborg wittens … extremely doubtful if wittens were minted at all in this period … tempted to look for the Flensborg coins among the many anepigraphic bracteates*»; Flensborg Witten discussed 1367 and 1369; fig. 13 «*Flensborg, witten, c. 1367 (before 1379)*»; nettle-leaf coins «*after 1380*»; Dreiling «*from 1392 onwards*»; Ribe 1373–1377 (Ernst 1948 p. 13) | page image 2026-12-11 |
+| Galster 1972a, «Valdemar Atterdags mønt» (NNUM 1972 s. 177–185; `galster-1972a-valdemar-atterdag`) | 1347 Lübeck and 1348–49 Wismar «*beror … på en fejlfortolkning af disse breve, og wittenpenningen nævnes ikke i skriftlige kilder før 1360'erne, ligesom den heller ikke før dukker op i fundene*» (after Jensen and Berghaus); Flensborg «*allerede 1359 … slå mønt efter lybsk forbillede*», Ribe followed after 1373 | read in the cache |
+| Märcher 2018 s. 345 | «*Omkring 1365 begyndte nordtyske hansestæder at producere witten*» — a dated start, not the start of the mint book as read on 2026-11-29 | read in the cache |
+| Kilder II nr. 448 (Lüb. UB IV CXVII, 5 Apr 1360, page image) | «*CC marcas in denariis argenti lubicensis et vlensborgensibus*» — one sum in Lübeck and Flensborg silver pennies; neither «Witten» nor «same value» is in the text (Nöbbe's «af samme Værd» and «(Witten)» are his reading) | page image 2026-12-11 |
+
+So two readings stand: Jesse 1928 (Witten from the 1340s, first mention 1347) against Jensen 1973 / Berghaus 1973 /
+Galster 1972a / Märcher 2018 (no Witten before 1365; Flensborg Witten c. 1367). The later school is argued from the
+documents and the hoards; Jesse's 1347 rests on reading «denarii argentei» as Witten. Reading 9 of §3.13b («floor
+from the Lübeck Witten named from 1347») and reading 3 above («Witten explicitly: 1360») hold only under Jesse.
+Card consequences proposed to the curator 2026-12-11 (not applied).
+
 **Ribe's mint before the town Hvid, and Flensborg's as the town's own (2026-12-07, curator question «чи відомо щось
 про привілеї на карбування для флензборг і рібе?» — dossier only, card NOT changed).** No grant of a mint right is
 known for either town. What the corpus adds:
