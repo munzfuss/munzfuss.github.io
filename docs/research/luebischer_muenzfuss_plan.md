@@ -124,6 +124,12 @@
 Basis: `luebischer_muenzfuss.md` §3.13a addendum 2026-12-11. Work in the draft first
 (scratchpad `make2.py` → `site-danskmoent/uk/_draft_C.html`, uk), then to the card in four languages.
 
+Order (dependencies): 9.1 → 9.2 → 9.4 with 9.5 → 9.3 → 9.6. 9.1 sets the floor for 9.4 (no Flensborg Witten before the
+Lübeck Witten) and the source window for 9.2 (≥ 1365). 9.4 and 9.5 bound each other (Ribe «inspired by the Flensborg
+witten», Jensen p. 170, Märcher s. 371; both set the period-0 header and section spans). 9.3 needs 9.4: what the
+1359/1360 Flensborg pennies were, and whether 1360 still falls inside period 0. The «1340–1364 · Witten» row label
+is settled in 9.4.
+
 | ✓ | Step | Output |
 |---|---|---|
 | ☐ | 9.1 (а, agreed) Lübeck row + Lübeck background: Witten in written sources from 1365, in hoards after 1364, mass coinage 1366–67 (Jensen 1973 p. 165); with the sentence «Jesse put the first mention at 1347; Jensen and Berghaus hold these letters misread» (Galster 1972a). New draft keys `jensen-1973-witten-1365`, `galster-1972a-witten-fejlfortolkning` | draft |
