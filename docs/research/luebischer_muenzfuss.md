@@ -2321,6 +2321,29 @@ every non-empty dating with its argument and end with what the range is compiled
 Open: the 1350 floor of 339 / 340 still rests only on the 1359 «penninge» entry (note 5) — a dated record naming
 Flensborg Witten, or Hasse IV / Mollwo 1901 (§3.13a), would settle it.
 
+**Ribe Hvid re-dated, curator decision 2026-12-11 (plan 9.5): 1373 – 1380 → 1373/77–1381** (attribution `first_or`,
+rendered «1373/77–1381»). Start in Lindahl's own form «*Witten (1373/77—96)*» (s. 76, n. 5 → Ernst 1948), read as a
+start within 1373–1377. 1373: Ernst — Erland Kalv «*i 1373 maatte overgive Ribe … til Kongen*», then the council's
+bailiwick «*som det besad vistnok til 1377*», coinage «*1373 eller kort derefter til 1377*»; Galster 1972a (galval,
+read 2026-12-11) puts Ribe's start in Valdemar's lifetime («*Og nu fulgte Ribe … Kong Valdemars indstilling til disse
+nye foreteelser er ukendt … døde kongen uden at have taget sig af dette problem*»; Valdemar † 24 Oct 1375) — an
+inference from the text, no year given. 1377: Märcher s. 372 «*tidligst startede omkring 1377*» (order in Ribe from
+c. 1377; the council then got the bailiwick, back to Riberhus «*senest i 1382*»). Uecker 2023 S. 91 (Vordingborg hoard
+with Ribe J 692 «*um 1377/78 (alt: ab 1379)*») — striking had begun by 1377/78, which excludes a later start.
+End 1381: Ernst — the direct model, the oldest Lüneburg Witten, «*senest ophørte, da Lüneburg tiltraadte Recessen af
+6. April 1381*»; Märcher — no models «*der blev produceret fra 1381*», «*ca. 1376-1381*»; Galster 1942 «*før 1381*».
+«1379/81» was weighed and rejected: Ernst's own 1379 argument (Ribe would have copied the star Witten) is undercut by
+his model point (Lüneburg struck without the star until 1381); Stefke's «*um 1379*» gives no basis; whether Lüneburg
+changed type already in 1379 is unsettled (Uecker reports Stefke's 1379–1381 for J 390, Jesse n. 344 Bahrfeldt's 1398
+for the Lüneburg Witten with the lion in the cross-circle).
+- ⚠ Ernst and Märcher date the council's bailiwick differently — Ernst c. 1373–1377, Märcher c. 1377 – ≤ 1382; both tie
+  the coinage to it, so this is exactly the 1373 / 1377 divergence. Ernst's n. 51 and Märcher's source for the 1377 / 1382
+  bailiwick would settle it.
+- The end is inferred from imitation, not documented: Märcher s. 372 keeps open, as less likely, striking «*et stykke
+  ind i 1380-1390’erne uden at motivet blev ændret*»; Lindahl «—96» and Galster 1947 «*før 1396*» are outer limits only.
+- ⚠ Stefke's «Galster 1972, S. 17 f., 47 Nr. 1» gives «*um 1379*», while Galster 1972a (galval) implies a start before
+  Oct 1375 — two works of 1972 or two datings in one; the work Stefke cites is not in the corpus.
+
 #### Datings against the dates of the candidate norms (2026-12-03, curator question, ANALYSIS — datings NOT changed)
 
 Question: do our datings agree with the dates of the norms the coins may rest on (§3.13), can the norms narrow them, or did
