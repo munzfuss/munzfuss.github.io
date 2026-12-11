@@ -139,6 +139,22 @@ is settled in 9.4.
 | ✓ | 9.5 (д) Ribe dating: Lindahl 1373/77–96, Jensen / Ernst 1373–1377, Märcher c. 1376–1381, Galster 1936 after 1375 — choose the label or show all | draft |
 | ⏸ | 9.6 Carry-over (deferred by the curator 2026-12-11 until periods I and possibly II are revised): the period-0 draft into `fuesse.yml` (de/en/da translations), all draft keys into `refs_pool.yml` via `cite-source`; build danskmoent and read the section | card |
 
+## 10. Period I revision — Erik VII, 1397–1424 (curator 2026-12-11)
+
+Basis: `danish_standard_chronology_1396_1541.md` §2k (events, Lübeck norms, recomputation, our coins, 2026-12-10),
+§2j (Sterling), §2l, §2m (Kobbersterling, Gros); `luebeck_standard_chronology_1226_1622.md` §2. Draft first
+(`make2.py` → `_draft_C.html`, uk), the card later with 9.6. Period II starts with the recess of 8 Oct 1424.
+
+| ✓ | Step | Output |
+|---|---|---|
+| ◐ | 10.1 Period text checked claim by claim against the cited passages (2026-12-11) — findings in the chat report; fixes after the curator's verdict | draft |
+| ☐ | 10.2 Details, left (Lübeck): norms 1398, 6 Feb 1403, 31 Mar 1406, Dec 1410 (draft), 29 Sep 1411, 5 Aug 1422, 16 Jul 1423 — Witten / Hohlpfennig / Scherf rows in the period-0 form, each with its passage | draft |
+| ☐ | 10.3 Details, right (Denmark): Hvid (Galster 3, 2), Skærv (6), Sterling Næstved (4), Sterling Lund (9), Kobbersterling (7/10/14/15), Penning (5) — measured weight / assay with source, then the dated outside evidence (1406 10 lot / 2 Pf, 1410 9¾ lot / 11 ß, 9 lot / 4 Pf before 1424, deeds 1407 / 1410 / 1423) and a hypothetical standard where the figures allow, as in period 0 | draft |
+| ☐ | 10.4 Coin datings: the seven period-I rows (Galster 2–7, 9, 10, 14, 15) — basis of each label checked as in 9.4 / 9.5; Sterling Næstved (Galster 4, 1403–1413) has no attribution yet | attributions |
+| ☐ | 10.5 Gotland: Erik VII's Visby coins (Galster 136, 137, in `seed_unsorted`) — Danish crown from 1408 (D3); inclusion and classification per case | curator |
+| ☐ | 10.6 Open questions from §2k (6): date and source of the 9-lot / 4-Pf step; Galster 1972 s. 19–20 (crown hollow penny ½ Pf 1410); Kobbersterling 1 Pf (Hauberg) or 3 Pf (Märcher); «10 lot» as fine or «lodich» silver | dossier |
+| ☐ | 10.7 Carry-over into `fuesse.yml` / `refs_pool.yml` together with 9.6 | card |
+
 ## Log
 
 - 2026-12-11 — final check of period 0 (draft, coins, tooltips). Curator-approved draft changes for 9.6: Flensborg pennies «не пізніше 1358/59 р.» (the Wittenborg entry is undated, «[1358-59]» per Dipl. Dan.; it gives a terminus ante quem, not a start); Dreiling «з 1380-х рр.», not «від ~1365»; period 0 and its first blocks start «~1350»; Ribe sentence on the unstarred Lüneburg Witten cited to Ernst (new key); «marca puri argenti» translated; Märcher Flensborg cite moved to the clause it backs; «за Jensen» / «можна вважати» hedges. Open for the curator's Note pass: Notes of Jesse 339 / 340 say the cross form matches Lübeck coins «before and after» 1379, Lindahl n. 3 assigns «før» to 339/340 and «efter» to the following type (371).
