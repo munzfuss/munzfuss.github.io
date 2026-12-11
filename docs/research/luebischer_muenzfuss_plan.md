@@ -141,6 +141,8 @@ is settled in 9.4.
 
 ## Log
 
+- 2026-12-11 — final check of period 0 (draft, coins, tooltips). Curator-approved draft changes for 9.6: Flensborg pennies «не пізніше 1358/59 р.» (the Wittenborg entry is undated, «[1358-59]» per Dipl. Dan.; it gives a terminus ante quem, not a start); Dreiling «з 1380-х рр.», not «від ~1365»; period 0 and its first blocks start «~1350»; Ribe sentence on the unstarred Lüneburg Witten cited to Ernst (new key); «marca puri argenti» translated; Märcher Flensborg cite moved to the clause it backs; «за Jensen» / «можна вважати» hedges. Open for the curator's Note pass: Notes of Jesse 339 / 340 say the cross form matches Lübeck coins «before and after» 1379, Lindahl n. 3 assigns «før» to 339/340 and «efter» to the following type (371).
+
 - 2026-12-11 — Flensborg lordship 1340–1375 re-checked: nothing new for 1354–1360; Galster's 1373 and Jensen's 1375 not in conflict (king 1373–1375, counts from 1375); Waitz 1851 does not confirm the king's hold 1373–1375 (⚠ in both dossiers); the dating ~1365–1379/81 is not narrowed.
 
 - 2026-12-11 — 9.5 done: Ribe Hvid 1373–1380 → 1373/77–1381 (Lindahl's start form; end 1381 Ernst / Märcher / Galster 1942; 1379/81 rejected); tooltip adds Galster 1972a, Märcher's start ~1377 and 1380s–90s alternative, Uecker 2023; draft labels updated; dossier §3.13b.
