@@ -764,6 +764,60 @@ Syalendie*» denotes — a deed that names a Danish-struck coin as such before D
 «ca. 1403» start of Næstved beyond the Dec 1403 complaints. (d) Lindahl n. 8's 1411: Luxdorph s. 45 (the 1411 gift)
 and any record of the bishop's mint share after 1402.
 
+#### 2n.1a Addendum to Galster 3 — Hauberg 1899 revises Hauberg 1886 (read 2026-12-11)
+
+Hauberg 1899 (*To Myntfund fra Erik af Pommerns Tid*, Aarbøger 1899; danskmoent pdf2, now in the corpus as
+`hauberg-1899`; page images s. 226–227 read) publishes the Stege hoard and with it the cross type. Two of his 1886
+statements change: (a) the 1402 deed — «*Det har været antaget, at denne Omtale af den hvide, sjællandske Mynt maatte
+gjælde Firepenningen med Bispestaven. Efter Fremkomsten af de nu fundne Firepenninge er det dog mere sandsynligt, at
+Bestemmelsen ved Laanets Ordning har drejet sig om denne Mynt fra Næstved*» (s. 226) — i.e. the deed now taken as the
+CROSS type; (b) the crozier type: «*Udmyntningen er formentlig foretaget ved Aar 1400, og kort Tid derefter er man da
+gaaet over til at udmynte de andre Firepenninge af den yngre Typ*» (s. 227). The 1886 «*nærmest fra Tiden 1400 —
+1402*» is thus narrowed by its author to «ved Aar 1400». The Galster 3 year tooltip (`53199ef`) quotes 1886 only.
+
+#### 2n.2 The Hvid with cross, Galster 2 (`c-11a2b578`, attribution `galster: '2'`, «1403–1405», curator 2026-11-28)
+
+**(1) The coin.** Known to Hauberg 1886 not at all (he knew one Hvid only, the crozier type). First published by
+Hauberg 1899 s. 215 (Stege hoard nr. 8, «*Firepenninge. Adv. Krone. Rev. Kors*», 4 pieces) and s. 226 (figure, «*Vægt
+1,10 Gram*»): «*de fire Firepenninge fra Næstved, udmyntede af samme Typ som Trepenningene (Sterlinge). Denne
+Udmyntning har hidtil været ukjendt*». Lindahl 1955 s. 78: «*Jesse 694 … 1,01 g, gn. 1,10 g … Stege (1898) 4 ex.*»;
+Galster 1966: four pieces, Stege, «*nedlagt omved 1420*», average 1,10 g. Moesgaard 2005: in Lindahl's and Galster's
+time known only with a flower at the start of the legend; since then two pieces with a star (his fig. 3–4) —
+«*Betyder det, at der har været to faser med forskelligt sølvindhold …?*» (a question, not a finding).
+Hoard context: Stege 1898 only, deposited «*omkring Aar 1420*» (Hauberg 1899 s. 227: youngest datable coin Barnim VIII
+and Svantibor II of Barth from 1415; no Queen Philippa coin of 1424). Not in the Flensborg 1897 hoard (deposited
+«*omtrent Aar 1415*», s. 214), which holds 2913 Næstved and 4905 Lund sterlings and no Hvid (s. 207–208, 227).
+The hoard bounds only the end of circulation (≤ c. 1420), not the issue.
+
+**(2) The datings.**
+
+| Source | Dating / sequence | Basis | |
+|---|---|---|---|
+| Hauberg 1899 s. 226–227 | crozier first, then cross, then the sterling of the same type: «*først har foretaget Udmyntningen af Firepenninge med Bispestav og derefter med Kors; senere er man gaaet over til Udmyntning af Trepenninge af samme Typ*»; the cross type struck «*faa Aar, førend man, omtrent 1405, begyndte at udmynte Sterlingen*»; the 1402 deed «*mere sandsynligt*» this type; the crozier «*ved Aar 1400, og kort Tid derefter*» the cross | typology (same type as sterling), the deed | R (image) |
+| Jesse 1928 S. 99 | Margrete «*1396 nach der Krönung … in Nestved [694] Witten schlug*» — Nr. 694 is THIS type | none | R |
+| Galster 1936 | both types «*kort efter Erik af Pommerns Kroning (1397)*» | coronation | R |
+| Lindahl 1955 s. 77–78 | under «*Witten fra Næstved (1397—ca. 1405)*», second; n. 8 «*Måske*» the change crozier → crown marks the queen's buy-out of the bishop's rights at the 1411 gift | hedged | R (image) |
+| Galster 1966 | «*en ganske lignende hvid, blot med et kors*»; then «*Man har øjensynlig ret snart opgivet udmøntningen af hviden til fordel for sterlingen*» | — | R |
+| Moesgaard 2005 | the Hvid (both variants) «*den tidligste … dateres til 1400-tallets allerførste år*»; star / flower variants possibly two phases (question) | — | R |
+| Märcher 2018 | Hvide «*kun i Næstved*», Næstved from c. 1403 (s. 368, 379); the cross type not dated separately | — | R |
+| danskmoent overview / type page | ⚠ «ca. 1400» (overview) vs «ca. 1424» (epomg2), same contradiction as Galster 3 | — | R |
+
+**(3) Bounds.** Start: after the crozier type (Hauberg 1899, Lindahl n. 8 «lidt yngre», Galster 1966). If Hauberg 1899's
+reading of the 1 Oct 1402 deed holds, the cross type was current by Oct 1402 — ⚠ against our 1403 start. The reading
+is Hauberg's (Galster 1966 refers the deed to «the coins» generally; whether «*alba moneta legali Syalendie*» means a
+Danish-struck coin at all is open, §2n (3)). End: before the sterling of the same type — c. 1405 (Hauberg 1899,
+Lindahl, Jesse) or c. 1403 (Märcher, Stefke); Lindahl n. 8 (hedged) would put the type's START at 1411, which no
+other source supports and which conflicts with his own heading «1397—ca. 1405».
+
+**(4) Our row.** «1403–1405»: start = the sterling's start on the 1403 count (no source says the cross Hvid began
+with the sterling; Hauberg 1899 says it preceded it), end = Lindahl's «ca. 1405». Hauberg 1899 (the only source that
+dates this type separately) gives «a few years before c. 1405», after the crozier type of c. 1400, possibly current
+in Oct 1402.
+
+**(5) Open.** (a) Moesgaard 2005 tables 1, 3 and 4 and Galster 1972 s. 18–19 (not held). (b) The star-legend pieces
+(Moesgaard fig. 3–4): provenance and weights. (c) Luxdorph s. 45 (the 1411 gift, Lindahl n. 8) — which Luxdorph work.
+(d) Jensen 1992 *Danmarks middelalderlige skattefund* on the Stege hoard's deposition date.
+
 ## §3. What the series shows [C, «можна вважати»]
 
 1. **Three kinds of tie, in sequence.** (a) 1424: a common formula — Danish coin = Lübeck coin by treaty (the only
