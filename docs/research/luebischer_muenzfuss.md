@@ -2107,6 +2107,17 @@ Jensen p. 170 n. 70 following Galster 1936 p. 160; no specimen identified). Sect
 Flensborg-Ribe **~1365–1379/81**, and Lübeck **1379–1400** / Flensborg **1379/81–1400** — Lübeck was party to the 1379
 recess, so no «/81» on its side. The 1360 sum leaves the rate line; the period text takes the 1369 ban instead.
 
+**«1 Witten = 4 Pfennig» — the earliest source (2026-12-11, plan 9.2).** The value is first STATED in the recess of
+Lübeck, Hamburg and Wismar, 9 Feb 1379 (HR I 2 Nr. 172 § 1, S. 187, after Grautoff 3 S. 176, original lost): «*enen
+penningh van veer penninghen, unde enen penningh van enen penningh*», and «*uppe den penningh van veer penninghe; unde
+schal de schrodinghe holden de weghene mark uppe 3 mark unde 32 penninghe*» (pool `hanserecesse-1-2-1379-witten`).
+The schrot itself confirms ¹⁄₄₈ Mark: 3 Mark = 144 Witten, + 32 = 176, the count Jesse S. 80 gives. Repeated in the
+1387 Mölln recess (Lüneburg UB II Nr. 1063, S. 434: «*enen penningh slan van veer penninghen*») and in 1392 § 7.
+Earlier only implicit: the Lübeck mint book 1375, «*3½ mr. 2 ß 2 Witten*» per mark (Jesse S. 80, paraphrase, the
+entry not read in the original) works out to 176 only with 1 ß = 3 Witten (58 ß × 3 + 2 = 176). The 1365 entry «*174
+dn. debent ponderare 1 mr. lodich*» gives a count, not a value; Dittmer's «3 ℳ 10 ß (174 Witten)» is his own
+conversion. Nothing before 1375 found in the corpus (HR I 2, Lüb. UB, Lüneburg UB 2, Grautoff, Jesse).
+
 **Ribe's mint before the town Hvid, and Flensborg's as the town's own (2026-12-07, curator question «чи відомо щось
 про привілеї на карбування для флензборг і рібе?» — dossier only, card NOT changed).** No grant of a mint right is
 known for either town. What the corpus adds:
