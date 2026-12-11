@@ -77,7 +77,7 @@ carried out (Jesse). A row marked «plan» did not govern any coinage.
 | 1334 (Gd) | «Pfennige zu 14 Loth fein, 42 Schillinge 8 Pfennige auf die Mark löthig» (= 512 per lødig mark) struck «von den Seestädten» | — | Gd «3 ℳ … ß 9 ₰» (OCR garbled) | Gd S. 167 (after Schlesw.-Holst.-Lauenb. Urkundensamml. S. 484 No. XII); Gd dates the first Witten here — J S. 79 rejects that: the «quadrantes» of 1334 / 1336 are ¼-Pfennige |
 | 1346 | Hohlpfennig | — | 3-9-8 (profit 44 ₰) | Grautoff |
 | 1350 | Pfennig 576 / 13¼ | 0,405 / 0,335 | 3-9-11 (silver 3 ℳ 2 ß) | Chronik |
-| 1353 | Viertelwitten (1 Pf) 486 / 11 | 0,48 / 0,33 | 3-10-11 | Lübeck notice (J: «falls … richtig») |
+| 1353 | «*Lutiken platen penninghe*» (J: ¼ Witten) 486 / 11 | 0,48 / 0,33 | 3-10-11 | mint receipt «*Unter den Quittungen der lüb. Münze 1353 die s[anc]te Cecilie*» (Gr S. 125–126 n. 117, page image; not the Liber monetalis), unconfirmed (J n. 267a: «falls … richtig»); ¼ Witten in 1353 conflicts with Jensen's Witten from 1365 — see `luebeck_coins_1346_1403.md` table 2 comment 1 |
 | (1364) | Pfennig 408 / 9 | — | Gd 3-12-5 | Grautoff / Gd S. 168; J S. 74: «Sehr unwahrscheinlich» — not a governing value |
 | 1365 | Witten «174 dn. debent ponderare 1 mr. lodich» (J S. 80); silver 3 ℳ 8 ß | — | 3 ℳ 8 ß 15 ₰ (= 3-9-3) ⚠ (profit 18 ₰) | Lübeckisches Münzbuch |
 | c. 1365–1370 | Schilling 57 / 15 | 4,10 / 3,84 | 3-12-9 | Chronik and Lüb. UB III 529 |
