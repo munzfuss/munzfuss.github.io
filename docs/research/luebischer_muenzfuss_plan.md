@@ -141,6 +141,8 @@ is settled in 9.4.
 
 ## Log
 
+- 2026-12-11 — Flensborg lordship 1340–1375 re-checked: nothing new for 1354–1360; Galster's 1373 and Jensen's 1375 not in conflict (king 1373–1375, counts from 1375); Waitz 1851 does not confirm the king's hold 1373–1375 (⚠ in both dossiers); the dating ~1365–1379/81 is not narrowed.
+
 - 2026-12-11 — 9.5 done: Ribe Hvid 1373–1380 → 1373/77–1381 (Lindahl's start form; end 1381 Ernst / Märcher / Galster 1942; 1379/81 rejected); tooltip adds Galster 1972a, Märcher's start ~1377 and 1380s–90s alternative, Uecker 2023; draft labels updated; dossier §3.13b.
 
 - 2026-12-11 — 9.2 done: «1 Witten = 4 Pfennig» first stated in the recess of 9 Feb 1379 (HR I 2 Nr. 172 § 1), cited by the existing pool key `hanserecesse-1-2-1379-witten` (draft unit row re-pointed from Jesse «1347»); 1375 mint book implicit; dossier §3.13a.

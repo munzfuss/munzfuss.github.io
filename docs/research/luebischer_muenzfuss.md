@@ -2083,11 +2083,21 @@ No source puts 339 between 1375 and 1379: the readings are «before 1379/81» (J
 Jensen) or «after 1386» (Hauberg 1886, Galster 1936), the latter refuted by the cross form. For 371, Galster's «after
 1375» is consistent with 1379/81–1387. «~1365» is a floor (no Witten anywhere before c. 1365), not a dated start: the
 Flensborg start lies somewhere c. 1365–1379.
-- Hypothesis (unverified): the legend MONETA HOLSACIE on 339 implies the counts' lordship; the counts held Flensborg in
-  pledge from 23 Jun 1340, and Galster 1972 has the town «*i kongens besiddelse siden freden med holstenerne 24. januar
-  1373*», while Jensen p. 170 has the counts take it in 1375. If the lordship 1340–1373 was the counts' throughout, 339
-  would fall before 1373 (or after 1375). Settled by the lordship of Flensborg 1340–1375 (Hasse IV, not online; see Open
-  below); the two dates 1373 / 1375 themselves still conflict.
+- Hypothesis (unverified): the legend MONETA HOLSACIE on 339 implies the counts' lordship. Lordship re-checked
+  2026-12-11 (corpus; earlier passes in `luebeck_system_denmark_schleswig_1340_1390.md` §4a and
+  `schleswig_flensborg_status_1350_1460.md` §2): the counts held the town by Feb 1360 (Dipl. Dan. 3. rk. V nr. 289:
+  the king's men «*Flensburgh intrabunt … sine uoluntate dictorum dominorum comitum*»), the duke acted as its lord in
+  Dec 1354 (Dipl. Flensb. I nr. 24–25), the handover between is undocumented; for 1360–1372 nothing contradicts the
+  counts. Galster 1972a «*i kongens besiddelse siden freden med holstenerne 24. januar 1373*» and Jensen p. 170 «*When
+  the counts of Holstein took over the town in 1375*» do NOT conflict (correction of the line written here earlier):
+  king 1373 – 1375, counts from 1375. ⚠ Waitz 1851 does not confirm the king's hold: the peace of 24 Jan 1373 was
+  concluded AT Flensburg (S. 256 «*den Frieden mit den Grafen (Flensburg, im J. 1373, Januar 24)*»), the counts kept
+  «*Gottorp mit allem Zubehör*» (S. 257 — the 1340 pledge clause joined Flensborg to Gottorp), and at Valdemar's death
+  «*Die Holsten hatten den Süden bis Flensburg inne … der König den grösseren Theil des Nordens*» (S. 259) — «bis
+  Flensburg» leaves the town itself open. Even on Galster's reading the hypothesis would exclude only 1373–1375 for
+  the lion type, inside ~1365–1379/81: the lordship does not narrow the dating. The lion type carries Schleswig's arms,
+  not the counts' nettle (§4a there), which weakens the legend hypothesis further. Would settle 1373–1375: the text of
+  the peace of 24 Jan 1373 (Hasse IV, not online) or a royal act issued for Flensborg in 1373–1375.
 
 **The Hanse complaints of 1367–1369 do not name the type** (Kilder II, read 2026-12-11). Nr. 481 (8 Dec 1367, HR I 1 nr.
 420) «*super moneta Flenseburgensi et Kylensi*»; nr. 483 (15 Mar 1368) «*super moneta*»; nr. 488 (11 Mar 1369, HR I 1 nr.

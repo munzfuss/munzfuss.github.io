@@ -53,6 +53,13 @@ gemeinsame Regierung von Dänemark und Schleswig verbot*».
 | 1459 (4 Dec) | Adolf VIII dies; the Schauenburg line in Schleswig extinct | — | — | ADB: «*1459 Dec. 4 des guten Herzogs Tod*» |
 | 1460 (Ribe, 5 Mar) | Christian I elected duke — king and duke in one person | the king-duke | crown | Andersen 1989 (Rigslovgivning 1397-1513), nr. 26, s. 118: «*Kristian 1.s privilegium til Slesvig, Holsten og Stormarn*» (5 marts 1460) |
 
+⚠ 1372–1375 (added 2026-12-11): Galster 1972a (galval) also has Flensborg «*i kongens besiddelse siden freden med
+holstenerne 24. januar 1373*», and Jensen 1973 p. 170 has the counts take the town in 1375 — consistent with this row.
+Waitz 1851 does not confirm it: the peace was concluded at Flensburg (S. 256), the counts kept «*Gottorp mit allem
+Zubehör*» (S. 257), and in 1375 «*Die Holsten hatten den Süden bis Flensburg inne … der König den grösseren Theil des
+Nordens*» (S. 259). The row rests on Dengang.dk and Galster 1972a, neither citing a document; the text of the 1373 peace
+(Hasse IV) would settle it.
+
 **Summary for the town, by title:**
 
 | Years | Flensborg under | Tie to the Danish crown |
