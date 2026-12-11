@@ -119,7 +119,23 @@
 
 | ⏸ | 8.4 (curator 2026-11-24, deferred until the card's denominations section exists) One sentence there on Hvid = Witten (4 Pf) in period 0: Flensborg rows carry the German names (Witten / Dreiling / Penning — Holstein counts' coinage «efter hanseatisk Mønster», Nöbbe 1930 s. 2), the Ribe row the Danish «Hvid» (town coin of the kingdom; Galster 1, Märcher «Ribe-hvid»). Märcher 2018 s. 371 draws the same line in one sentence: «Denne produktion af hvide var nok foranlediget af Flensburgs udmøntninger af witten». Nominals stay as they are (curator agreed); no unification. Cite via `cite-source` (new key for the Märcher s. 371 passage) | fuesse.yml card (denominations), refs_pool |
 
+## 9. Period 0 revision — the Witten start after Jensen 1973 / Galster 1972a (curator 2026-12-11)
+
+Basis: `luebischer_muenzfuss.md` §3.13a addendum 2026-12-11. Work in the draft first
+(scratchpad `make2.py` → `site-danskmoent/uk/_draft_C.html`, uk), then to the card in four languages.
+
+| ✓ | Step | Output |
+|---|---|---|
+| ☐ | 9.1 (а, agreed) Lübeck row + Lübeck background: Witten in written sources from 1365, in hoards after 1364, mass coinage 1366–67 (Jensen 1973 p. 165); with the sentence «Jesse put the first mention at 1347; Jensen and Berghaus hold these letters misread» (Galster 1972a). New draft keys `jensen-1973-witten-1365`, `galster-1972a-witten-fejlfortolkning` | draft |
+| ☐ | 9.2 (б, agreed) «1 Witten = 4 Pfennig»: a source older than 1392 if one exists (mint book 1365–76, recesses 1379 / 1381 / 1387, Kilder II 1365–1391), else 1392 § 7 «*des penninges van veer penninghen*» | draft key |
+| ☐ | 9.3 (в, agreed to fix) the 1360 «rate» row (draft AND production card, four languages): what Lüb. UB IV CXVII (Kilder II nr. 448) actually is — one sum in Lübeck and Flensborg silver pennies; decide whether it belongs under «Курс і обіг» at all, and what replaces it | draft, then `fuesse.yml` |
+| ☐ | 9.4 (г, to change after a full review) period-0 start «1350» and the Flensborg Witten / Viertelwitten labels: every argument for each dating — Lindahl 1955 (1359 note), Jesse 1928, Nöbbe 1930, Hauberg 1884/1886, Galster 1936, Galster 1967 *Flensborg mønt* (not held), Jensen 1973, Galster 1972a, Märcher 2018, Berghaus 1973 and Kirial NNÅ 1970 (not held), the hoards (Lelkendorf, Eltang c. 1370, Slagelse after 1372, Aarhus), our own fit of the Flensborg assays to the Lübeck norms of 1365–1376 (§3.13 / S analysis) — as a table, then the curator's choice. Coin year_labels (Lindahl) are a separate decision | analysis in the dossier, then draft |
+| ☐ | 9.5 (д) Ribe dating: Lindahl 1373/77–96, Jensen / Ernst 1373–1377, Märcher c. 1376–1381, Galster 1936 after 1375 — choose the label or show all | draft |
+| ☐ | 9.6 Carry-over: the period-0 draft into `fuesse.yml` (de/en/da translations), all draft keys into `refs_pool.yml` via `cite-source`; build danskmoent and read the section | card |
+
 ## Log
+
+- 2026-12-11 — §9 added: period-0 revision after Jensen 1973 / Galster 1972a (curator: а and б agreed, в to fix, г to review in depth).
 
 - 2026-11-24 — 8.4 added: Hvid vs Witten naming in period 0 kept as is; explanatory sentence deferred to the denominations section.
 
