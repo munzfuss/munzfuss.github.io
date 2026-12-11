@@ -552,7 +552,8 @@ def fetch_all(force: bool = False) -> None:
     print(f"\n  Done: fetched={fetched}, skipped={skipped}, failed={failed}")
 
 
-NARRATIVE_PAGES = ("galkult", "galtysk")   # Galster, «Danmarks Mønter» (da) + German version
+NARRATIVE_PAGES = ("galkult", "galtysk",   # Galster, «Danmarks Mønter» (da) + German version
+                   "galval")               # Galster, «Valdemar Atterdags mønt» (NNUM 1972)
 
 
 def fetch_narrative(force: bool = False) -> None:
