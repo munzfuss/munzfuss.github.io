@@ -2056,12 +2056,56 @@ documents and the hoards; Jesse's 1347 rests on reading «denarii argentei» as 
 from the Lübeck Witten named from 1347») and reading 3 above («Witten explicitly: 1360») hold only under Jesse.
 Card consequences proposed to the curator 2026-12-11 (not applied).
 
-**Curator decision 2026-12-11.** Coins Jesse 339 (Lange 6a) and 340 / 340a / 340b (Lange 6c / 6d) dated **~1365–1381**
-(attribution `approx_first`, rendered «~»; commit `e43f972`): start after Jensen p. 165 (no Witten in writing before 1365),
+**Curator decision 2026-12-11.** Coins Jesse 339 (Lange 6a) and 340 / 340a / 340b (Lange 6c / 6d) dated **~1365–1379/81**
+(attribution `approx_first` and `last_or`, rendered «~» and «1379/81»; commits `e43f972`, `73bb1e3`; the Witten Jesse 371
+shown **1379/81–1387**, Jensen p. 170 «*Coins with this device date from after 1380*» added to its tooltip): start after Jensen p. 165 (no Witten in writing before 1365),
 Jensen p. 168 fig. 13 (= Aarhus hoard no. 2 = Jesse 339, «*c. 1367 (before 1379)*»), Galster 1972, Märcher s. 345;
 the Viertelwitten no older than the Witten. Lindahl's «ca. 1350» not used. Period 0 and the Fuß keep **~1350**: Flensborg
 coin is documented from 1359 (Kilder II 446; Galster 1936 «*smaa, nu ukendte Hulpenninge*», Galster 1972 «*slå mønt efter
 lybsk forbillede*»), with no specimen data for the table — a separate block 1350–1365 will carry it.
+
+**Galster 1936's «after 1375» examined (2026-12-11, curator question «збери за і проти обох датувань віттена для
+флензборг 1365 vs 1375»).** Galster 1936 (danskmoent, *Danmarks Mønter*): «*efter 1375 lader Byen slaa "holstensk Mønt",
+ydermere kendetegnet ved … Nældebladet; dette afløses dog efter Forleningen 1386 af de to slesvigske Løver. Det er Witten
+og 1/4 Witten, som i det ydre svarede nøje til de samtidige lybske*». His order is nettle-leaf (after 1375) → lions (after
+1386); the grounds given are heraldic-political only (the counts take the town 1375; the duchy enfeoffed 1386), no hoard
+or typological argument. Hauberg 1886 s. 154 has the same order («*Formentlig i Tiden 1388-1395*» for the lion type).
+So his «after 1375» dates the nettle-leaf Witten (Jesse 371), and he puts 339 / 340 AFTER 1386. Against it:
+- the cross of 339 (quatrefoil with dot, no star) is the Lübeck form before the recess of 1379 (Jesse S. 80 «*für alle vor
+  1379 bzw. 1381 geschlagenen Witten*»); the recess star appears on the Flensborg nettle-leaf Witten 371 only (Jesse S. 86;
+  Lindahl s. 74 n. 3) — the lion type is older than the nettle type, not younger;
+- internal: his own «*svarede nøje til de samtidige lybske*» fails for lions after 1386, when the Lübeck Witten carried
+  the star;
+- Galster himself left the scheme: 1942 (`galster-1942-aarhus`, gals1908.txt l. 32) «*FLENSBORG Witten (før 1379/81).
+  Jesse 339*»; 1967 *Flensborg mønt* s. 10 took the 1359 notice for Witten (known only from Jensen p. 170 n. 69 — work
+  not held); 1972 (galval) Flensborg 1359 «*slå mønt efter lybsk forbillede*», Witten in writing from the 1360s.
+No source puts 339 between 1375 and 1379: the readings are «before 1379/81» (Jesse, Nöbbe, Galster 1942 / 1972, Lindahl,
+Jensen) or «after 1386» (Hauberg 1886, Galster 1936), the latter refuted by the cross form. For 371, Galster's «after
+1375» is consistent with 1379/81–1387. «~1365» is a floor (no Witten anywhere before c. 1365), not a dated start: the
+Flensborg start lies somewhere c. 1365–1379.
+- Hypothesis (unverified): the legend MONETA HOLSACIE on 339 implies the counts' lordship; the counts held Flensborg in
+  pledge from 23 Jun 1340, and Galster 1972 has the town «*i kongens besiddelse siden freden med holstenerne 24. januar
+  1373*», while Jensen p. 170 has the counts take it in 1375. If the lordship 1340–1373 was the counts' throughout, 339
+  would fall before 1373 (or after 1375). Settled by the lordship of Flensborg 1340–1375 (Hasse IV, not online; see Open
+  below); the two dates 1373 / 1375 themselves still conflict.
+
+**The Hanse complaints of 1367–1369 do not name the type** (Kilder II, read 2026-12-11). Nr. 481 (8 Dec 1367, HR I 1 nr.
+420) «*super moneta Flenseburgensi et Kylensi*»; nr. 483 (15 Mar 1368) «*super moneta*»; nr. 488 (11 Mar 1369, HR I 1 nr.
+489; Kilder II s. 52): «*denarii Kylensium, Flenzeburgensium et de Idzeho non debent recipi in civitatibus suis*», and
+«*si alia aliqua civitas fabricaret vel inceperit fabricare denarios ita viles, sicut isti sunt, quod similiter
+prohibeantur*» — the «*ita viles*» clause is the threat to other towns, not the description of the Flensborg coin.
+«Denarius» is coin in general; a text that means hollow pennies can say so — the earliest such Danish record in Kilder
+is Rep. 3216, 6 May 1378 (nr. 509): «*in moneta alba … et 10 mr. in moneta concava*» (Kilder index s. 200, «concava»). Jesse S. 86 attaches «das Flensburger [339. 340] … Geld» to the 1367 record and Jensen p. 170 has «*no
+doubt*» these were Witten — both readings, the text gives no type. Usable for «Flensborg coin was held worse than the
+Lübeck one», not for the date of the Witten nor as a bracteate witness.
+
+**Card structure, curator decision 2026-12-11** (draft only, card NOT changed): the period-0 details get a block
+**1350–1365** (Lübeck: Hohlpfennig, text only — Jensen p. 168 fig. 4 «*Lübeck, bracteate before 1365*»; Jesse / Techen
+1347–1349 and its refutation; no parameters: the chronicle 576 / 13¼ is undated, the 1353 receipt and the 1364 note are
+Grautoff only and doubted by Jesse) beside **1350 – ~1365 · Flensborg** (pennies 1359 / 1360, Galster 1936 / 1972,
+Jensen p. 170 n. 70 following Galster 1936 p. 160; no specimen identified). Sections then run Lübeck **1365–1379** /
+Flensborg-Ribe **~1365–1379/81**, and Lübeck **1379–1400** / Flensborg **1379/81–1400** — Lübeck was party to the 1379
+recess, so no «/81» on its side. The 1360 sum leaves the rate line; the period text takes the 1369 ban instead.
 
 **Ribe's mint before the town Hvid, and Flensborg's as the town's own (2026-12-07, curator question «чи відомо щось
 про привілеї на карбування для флензборг і рібе?» — dossier only, card NOT changed).** No grant of a mint right is
