@@ -63,6 +63,18 @@ class Attributions(unittest.TestCase):
         bad = {"attributions": [dict(ATTR, approx_first="yes")]}
         self.assertTrue(any("approx_first" in e for e in M.validate_attributions_doc(bad)))
 
+    def test_or_bounds_flag_and_render(self):
+        from lib.render import year_part
+        a = dict(ATTR, basis="compiled", value=[1365, 1381], last_or=1379)
+        u = {"sources": []}
+        M.apply_attribution(u, a)
+        self.assertEqual((u["year_label"], u["year_last_or"]), ("1365-1381", 1379))
+        self.assertEqual(year_part(u["year_label"], u, True, True), "1365-1379/81")
+        v = {"year_first": 1379, "year_last": 1387, "year_first_or": 1381}
+        self.assertEqual(year_part("1379-1387", v, True, True), "1379/81-1387")
+        bad = {"attributions": [dict(ATTR, basis="compiled", value=[1365, 1381], last_or=1390)]}
+        self.assertTrue(any("last_or" in e for e in M.validate_attributions_doc(bad)))
+
     def test_compiled_basis_is_inferred(self):
         a = dict(ATTR, basis="compiled", value=[1373, 1381])
         u = {"sources": []}

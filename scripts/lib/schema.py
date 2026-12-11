@@ -1251,6 +1251,11 @@ class Coin(_StrictBase):
     # as «~» before the label. year_label itself stays plain decimal (§3a)
     # (curator 2026-12-11, Flensborg Witten / Viertelwitten).
     year_first_approx: bool = False
+    # A bound the works give as one of two years («1379/81» — the recess of
+    # 1379 or of 1381): the other year, shown as «1379/81» in place of the
+    # bound; year_first / year_last keep the outer year (curator 2026-12-11).
+    year_first_or: int | None = None
+    year_last_or: int | None = None
     # The norms the coin can be regarded as struck to, with S (attribution
     # `field: standard`, applied by the merger, carried to final by absorb).
     # When present, the coin's table row measures Δ against these norms per

@@ -78,6 +78,7 @@ def build_env(template_dir: str) -> Environment:
     env.filters["ruler"] = ruler_for_lang
     env.filters["ruler_regent"] = ruler_regent
     env.filters["nominal_nbsp"] = nominal_nbsp
+    env.filters["year_part"] = year_part
     env.filters["mint_label"] = mint_label
     env.filters["nb_dashes"] = nb_dashes
     env.filters["nb_units"] = nb_units
@@ -178,6 +179,26 @@ def fin_txt(value, decimals: int = 3) -> str:
     if v >= 1:
         return f"{v:.{d}f}"
     return f"{v:.{d}f}"[1:]
+
+
+def _or_years(a: int, b: int) -> str:
+    lo, hi = sorted((a, b))
+    return f"{lo}/{str(hi)[2:]}" if str(lo)[:2] == str(hi)[:2] else f"{lo}/{hi}"
+
+
+def year_part(part: str, raw, is_first: bool, is_last: bool) -> str:
+    """One chunk of the year label, with a bound the works give as one of two
+    years shown as «1379/81» (Coin.year_first_or / year_last_or; curator
+    2026-12-11). The label itself stays plain decimal (§3a)."""
+    get = raw.get if isinstance(raw, dict) else (lambda k: getattr(raw, k, None))
+    s = part
+    yf, yfo = get("year_first"), get("year_first_or")
+    if is_first and yf and yfo and s.startswith(str(yf)):
+        s = _or_years(yf, yfo) + s[len(str(yf)):]
+    yl, ylo = get("year_last"), get("year_last_or")
+    if is_last and yl and ylo and s.endswith(str(yl)):
+        s = s[:-len(str(yl))] + _or_years(yl, ylo)
+    return s
 
 
 def nominal_nbsp(s: str | None) -> str:

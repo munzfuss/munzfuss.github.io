@@ -230,7 +230,7 @@
     {#- The (?) sits INSIDE the last chunk: `.yr-chunk` is display:block, so a
         sibling after it starts a new line whatever space precedes it. -#}
     {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified else none -%}{#- A curated year note replaces the tooltip; a compiled hedged range keeps its «[ ]» (curator 2026-11-30). -#}{%- if coin.raw.year_note -%}{%- set _yu = {'kind': 'hedged', 'bracket': True, 'tip': coin.raw.year_note|t(lang), 'btip': (coin.raw.year_basis_note|t(lang) if coin.raw.year_basis_note else none)} if _yu and _yu.bracket else none -%}{%- endif -%}
-    {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% if coin.raw.year_first_approx %}~{% endif %}{% endif %}{{ p.strip() }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
+    {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% if coin.raw.year_first_approx %}~{% endif %}{% endif %}{{ p.strip()|year_part(coin.raw, loop.first, loop.last) }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
     {%- set shown = parts|map('trim')|list -%}
     {%- for a in coin.raw.year_alts or [] if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
   {%- endif -%}</td>
@@ -560,7 +560,7 @@
     {#- The (?) sits INSIDE the last chunk: `.yr-chunk` is display:block, so a
         sibling after it starts a new line whatever space precedes it. -#}
     {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified else none -%}{#- A curated year note replaces the tooltip; a compiled hedged range keeps its «[ ]» (curator 2026-11-30). -#}{%- if coin.raw.year_note -%}{%- set _yu = {'kind': 'hedged', 'bracket': True, 'tip': coin.raw.year_note|t(lang), 'btip': (coin.raw.year_basis_note|t(lang) if coin.raw.year_basis_note else none)} if _yu and _yu.bracket else none -%}{%- endif -%}
-    {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% if coin.raw.year_first_approx %}~{% endif %}{% endif %}{{ p.strip() }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
+    {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% if coin.raw.year_first_approx %}~{% endif %}{% endif %}{{ p.strip()|year_part(coin.raw, loop.first, loop.last) }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
     {%- set shown = parts|map('trim')|list -%}
     {%- for a in coin.raw.year_alts or [] if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
   {%- endif -%}</td>

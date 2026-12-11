@@ -5845,6 +5845,13 @@ def validate_attributions_doc(doc: dict, path: str = "<attributions>") -> list[s
                 errs.append(f"{w}.works[{j}] 'translation' needs de/en/uk")
         if "approx_first" in a and (a.get("field") != "year" or not isinstance(a["approx_first"], bool)):
             errs.append(f"{w} 'approx_first' is a boolean on a year attribution")
+        rr = _attribution_year_ranges(a.get("value")) if a.get("field") == "year" else None
+        if "first_or" in a and not (rr and isinstance(a["first_or"], int) and not isinstance(a["first_or"], bool)
+                                     and rr[0][0] < a["first_or"] <= max(r[1] for r in rr)):
+            errs.append(f"{w} 'first_or' must be a later year inside the year value")
+        if "last_or" in a and not (rr and isinstance(a["last_or"], int) and not isinstance(a["last_or"], bool)
+                                    and rr[0][0] <= a["last_or"] < max(r[1] for r in rr)):
+            errs.append(f"{w} 'last_or' must be an earlier year inside the year value")
         for nk in ("note", "basis_note"):
             note = a.get(nk)
             if note is not None and not (isinstance(note, dict) and all(note.get(k) for k in ("de", "en", "uk", "da"))):
@@ -5957,6 +5964,12 @@ def apply_attribution(unified: dict, attr: dict) -> None:
         unified["year_first_approx"] = True
     else:
         unified.pop("year_first_approx", None)
+    # «1379/81» as a bound: the other of the two years (curator 2026-12-11).
+    for k, f in (("first_or", "year_first_or"), ("last_or", "year_last_or")):
+        if attr.get(k):
+            unified[f] = attr[k]
+        else:
+            unified.pop(f, None)
     entries = []
     for wk in attr["works"]:
         # a work may date the type to one part of the class's years
