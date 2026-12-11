@@ -690,6 +690,78 @@ from it; the Hvid never reached the Lübeck Witten (0,355 g) and was valued as a
 the frame and the Danish tiers as executed below it — the role of the Hvid is that of small
 change (Wilcke 7-1 s. 36: «*kun Skillemønt*»).
 
+### 2n. Period I coin datings (plan step 10.4) — 1. the Hvid with crozier, Galster 3 (2026-12-11, curator request)
+
+Scope: every dating of the type that the sources give, with its stated basis; what bounds the start and the end;
+what our row shows (`c-e1012e0e`, «1397–1403», attribution `galster: '3'` in `data/v2/attributions/danish_realm.yml`,
+curator 2026-11-28). The cross Hvid (Galster 2), the Skærv, the Sterlinge and the Penning follow in 2n.2 ff.
+
+**(1) The coin.** One specimen, Den kgl. Mønt- og Medaillesamling, acquired 1874, in no hoard (Hauberg 1886 s. 159
+«*Firepenningen fra Næstved er ikke forekommet i noget Fund. Den kjendes kun i et Exemplar, som Aar 1874 kom til den
+kgl. Mynt- og Medaille-Samling*»; Galster 1966; Märcher 2018 s. 360 fig. 6.6 «*Mønten kendes kun i ét eneste
+eksemplar*»). Obv. crown, «ERICUS REX D S N»; rev. crozier dividing «MONETA NESTWEDE». 1,15 g, damaged at the edge,
+«*oprindelig veiet c. 1,25 Gr.*» (Hauberg s. 159 n. 2). No hoard context: every dating below is typological or
+documentary, none rests on a find.
+
+**(2) The datings in the sources (read 2026-12-11; R = read in text / page image).**
+
+| Source | Dating of THIS type | Stated basis | |
+|---|---|---|---|
+| Hauberg 1886 s. 159 | «*nærmest fra Tiden 1400 — 1402*»; «*utvivlsomt udgaaet herfra før Aar 1405*» | the title of king of three realms → «*yngre end Rigernes Forening 1397*»; the deed of Oct 1402 («*alba moneta legali Syalandie*») read as this Witten («*da den benævnes »moneta alba« uden Tilføielse af »concava«*»); technical likeness to the sterling («*næsten samtidige*»), the 4-penny piece older than the 3-penny one; sterling «*fra c. Aar 1405*» | R |
+| Hauberg 1886 s. 160–161 | the clergy's mint share withdrawn «*i Aarene 1402—1405*» | the crozier = the Roskilde bishop's third; no clerical mark on the sterling | R |
+| Jesse 1928 S. 99 | Margrete «*dann 1396 nach der Krönung ihres Großneffen … in Nestved [694] Witten schlug*» | none given; the text cites only Nr. 694 (cross type); Nr. 693 (this type) is catalogued S. 267 as «*Sechsling v. Nestved*» (Lindahl n. 9: «*Af Jesse urigtigt betegnet som søsling*») | R |
+| Galster 1936 (*Nordisk Kultur*, danskmoent galkult) | «*Den nye Mønt, som blev slaaet i Næstved kort efter Erik af Pommerns Kroning (1397) og i hans Navn, var Witten … to forskellige Typer, hvoraf den ene … bærer en Bispestav*» | coronation; no document | R |
+| Lindahl 1955 s. 77 | heading «*Witten fra Næstved (1397—ca. 1405)*» over both types; this one first | the 1397 start is not argued in the text read; n. 7 refers to Aarb. 1899 s. 215, 226, Loll.-Falst. Aarb. 1924 s. 115, 125, Nordisk Kultur 1936 s. 161 (= Galster 1936 above) | R (page image s. 77–78) |
+| Lindahl 1955 s. 77 n. 8 | ⚠ «*Måske skal den følgende lidt yngre witten med krone i stedet for krumstav være et vidnesbyrd om, at dronning Margrethe, som i 1411 skænkede jordegods til Roskilde-bispen (Luxdorph s. 45) på dette tidspunkt har udkøbt denne af rettighederne*» | hedged («*Måske*»): the crozier would end at the bishop's buy-out, possibly 1411 — this would carry the type well past his own «ca. 1405» | R |
+| Galster 1966 (*Næstved mønt*, danskmoent) | «*Den muligvis ældste Næstved-mønt*»; «*Hvornår udmøntningen i Næstved er kommet i gang … kan ikke siges helt nøjagtigt. De findes med sikkerhed første gang nævnt i et københavnsk pantebrev af 1. oktober 1402*» | the 1402 deed; crozier = Bishop Peder Jensen Lodehat's ownership of the mint house; «*Det er ukendt, om Roskildebispen har beholdt sin andel*» | R |
+| Galster 1972 (*Unionstidens udmøntninger*) | not held (paper) | — | gap |
+| Moesgaard 2005 (NNUM, danskmoent pommjcm) | the Hvid (both types) with the crown hollow penny «*den tidligste af Erik af Pommerns mønter. Den dateres til 1400-tallets allerførste år*» | not stated (his tables 1 and 3, the chronology after Lindahl / Galster 1972 and his own, are not reproduced on danskmoent) | R |
+| Märcher 2018 s. 360, fig. 6.6 | «*Fra mønten i Næstved ca. 1403-1413 findes en type hvid med krone på forsiden og bispestav på bagsiden*» — the span of the MINT, the type placed inside it | s. 368 «*ca. 1403, hvor udmøntningerne i Næstved startede*»; s. 379 «*Først i 1403 er der med sikkerhed møntproduktion i gang i riget, for i det år begyndte en længere række hanseatiske klager*»; the 1396 plan «*formentlig ikke umiddelbart til noget*» | R (page image s. 360) |
+| danskmoent.dk, Erik VII overview (`erikpomm.htm`) | «*ca. 1400 (Unik), Næstved … bispestav (Galster 3)*» | — | R |
+| danskmoent.dk, type page (`epomg3.htm`) | ⚠ «*Hvid, ca. 1424, Næstved (Unik)*» | none; the same site's overview says «ca. 1400», and «ca. 1424» is the dating its pages give the Lebard (Galster 8, 12). The type page contradicts the overview of the same site; no source on the page supports 1424 (Galster 1966, Hauberg, Lindahl, Stefke listed, none dates it so). Hypothesis, unverified: a carry-over between page templates | R |
+| Stefke 1995 | does not discuss the Hvid (text searched for Hvid / Witten / Krummstab) | — | R |
+
+**(3) What bounds the start.**
+- *Floor, documentary-typological:* the legend names Erik king of Denmark, Sweden and Norway; Hauberg puts the coin
+  after «*Rigernes Forening 1397*», Galster 1936 «*kort efter … Kroning (1397)*». Jesse's 1396 is the year of the
+  levy (Viborg forordning 24 Jan 1396, §2k), not of a coin.
+- *First record of a Sjælland white coin:* 1 Oct 1402, Kjøbenhavns Dipl. II 17 = Kilder 1989 nr. 567:
+  «*in triginta duabus marcis argenti in alba moneta legali Syalendie et datiua*». ⚠ Whether this is a DANISH-STRUCK
+  coin is Hauberg's and Galster's reading. The deed of 2 Feb 1403 (Kilder nr. 568, Rep. 4553) has «*in bonis albis
+  denariis, cum quibus mercator possit alteri mercatori in Syælandia satisfacere*» — white pennies current in
+  Sjælland. Deeds of 1380–1397 (Hauberg s. 139 n. 2) reckon white pennies at 4 Lübeck Pf — 1397 «*X mr. argenti in
+  albis denariis legalibus et dativis, qvemlibet album pro IV Lubicensibus computando*» — before any Danish Hvid
+  existed, i.e. Hanseatic Witten; Kilder nr. 560 (1398) and 564 (1401) name white pennies without a rate. «*legalis … Syalendie*» can be read either way; the 1402 deed is a terminus
+  ante quem for the Danish restart only on Hauberg's reading.
+- *Märcher's 1403:* production «*med sikkerhed*» from the Hanseatic complaints of Dec 1403 (HR I 5 Nr. 158, 162 =
+  Kilder nr. 569–570). That is a terminus ante quem for Danish coinage, not a start; Märcher's «ca. 1403» start of
+  Næstved goes one step further and is not argued in the passages read.
+- No source read attests Danish coining in 1397–1401. Lindahl's and Galster 1936's 1397 is the floor taken as the
+  start.
+
+**(4) What bounds the end.**
+- The type is followed by the cross Hvid (Galster 2), whose crown and legends the sterling repeats (Galster 1966
+  «*af ganske samme præg og omskrifter som den sidst nævnte hvid*»; Hauberg «*næsten samtidige*»). The crozier type
+  therefore ends no later than the cross type begins, which no source dates on its own.
+- The sterling's start: c. 1405 (Hauberg s. 159 «*fra c. Aar 1405*»; Jesse S. 100 «*seit 1405*»; Lindahl s. 78
+  «*efter ca. 1405*») against c. 1403 (Märcher s. 379; Stefke, after Moesgaard 2005 «*som han i øvrigt lader begynde i
+  1403*»; danskmoent «*ca. 1403-1412/13*»).
+- Hauberg: before 1405, nearer 1400–1402; the clerical share gone 1402–1405. Lindahl n. 8 (hedged): the change of
+  device could mark a buy-out in 1411.
+
+**(5) Our row against this.** «1397–1403» = floor (Lindahl, Galster 1936) to the sterling's start on the 1403 count
+(Märcher). Not contradicted by a source: Hauberg's 1400–1402 lies inside; Moesgaard's «first years of the 1400s»
+lies inside. Contradicted or not covered: Märcher's fig. 6.6 (the type inside 1403–1413, i.e. not before c. 1403);
+Lindahl's own n. 8 hypothesis (end possibly 1411); danskmoent's type page «ca. 1424» (self-contradicted, unsourced).
+The year tooltip (attribution `note`) cites Lindahl, Galster 1966, Märcher s. 379 and Moesgaard; it does not cite
+Hauberg 1886, Jesse 1928, Galster 1936, Märcher fig. 6.6 or Lindahl n. 8.
+
+**(6) Open, with what would settle it.** (a) Galster 1972 *Unionstidens udmøntninger* s. 18–19 (Moesgaard n. 2) and
+Moesgaard 2005 tables 1 and 3 — the printed NNUM 2/2005 s. 79–86 or the book. (b) What «*alba moneta legali
+Syalendie*» denotes — a deed that names a Danish-struck coin as such before Dec 1403. (c) The basis of Märcher's
+«ca. 1403» start of Næstved beyond the Dec 1403 complaints. (d) Lindahl n. 8's 1411: Luxdorph s. 45 (the 1411 gift)
+and any record of the bishop's mint share after 1402.
+
 ## §3. What the series shows [C, «можна вважати»]
 
 1. **Three kinds of tie, in sequence.** (a) 1424: a common formula — Danish coin = Lübeck coin by treaty (the only
