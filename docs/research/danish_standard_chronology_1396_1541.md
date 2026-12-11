@@ -753,8 +753,10 @@ documentary, none rests on a find.
 (Märcher). Not contradicted by a source: Hauberg's 1400–1402 lies inside; Moesgaard's «first years of the 1400s»
 lies inside. Contradicted or not covered: Märcher's fig. 6.6 (the type inside 1403–1413, i.e. not before c. 1403);
 Lindahl's own n. 8 hypothesis (end possibly 1411); danskmoent's type page «ca. 1424» (self-contradicted, unsourced).
-The year tooltip (attribution `note`) cites Lindahl, Galster 1966, Märcher s. 379 and Moesgaard; it does not cite
-Hauberg 1886, Jesse 1928, Galster 1936, Märcher fig. 6.6 or Lindahl n. 8.
+Curator 2026-12-11: «1397–1403» kept (variant A); the year tooltip extended to quote, beside Lindahl, Galster 1966,
+Märcher s. 379 and Moesgaard, also Lindahl n. 8, Galster 1936, Jesse 1928 S. 99 / Nr. 693, Hauberg 1886 s. 159, the
+1402 deed (Kilder nr. 567, its reading attributed to Hauberg and Galster) and Märcher fig. 6.6. The danskmoent type
+page «ca. 1424» is not in the tooltip.
 
 **(6) Open, with what would settle it.** (a) Galster 1972 *Unionstidens udmøntninger* s. 18–19 (Moesgaard n. 2) and
 Moesgaard 2005 tables 1 and 3 — the printed NNUM 2/2005 s. 79–86 or the book. (b) What «*alba moneta legali
