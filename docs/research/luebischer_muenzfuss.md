@@ -2056,6 +2056,13 @@ documents and the hoards; Jesse's 1347 rests on reading «denarii argentei» as 
 from the Lübeck Witten named from 1347») and reading 3 above («Witten explicitly: 1360») hold only under Jesse.
 Card consequences proposed to the curator 2026-12-11 (not applied).
 
+**Curator decision 2026-12-11.** Coins Jesse 339 (Lange 6a) and 340 / 340a / 340b (Lange 6c / 6d) dated **~1365–1381**
+(attribution `approx_first`, rendered «~»; commit `e43f972`): start after Jensen p. 165 (no Witten in writing before 1365),
+Jensen p. 168 fig. 13 (= Aarhus hoard no. 2 = Jesse 339, «*c. 1367 (before 1379)*»), Galster 1972, Märcher s. 345;
+the Viertelwitten no older than the Witten. Lindahl's «ca. 1350» not used. Period 0 and the Fuß keep **~1350**: Flensborg
+coin is documented from 1359 (Kilder II 446; Galster 1936 «*smaa, nu ukendte Hulpenninge*», Galster 1972 «*slå mønt efter
+lybsk forbillede*»), with no specimen data for the table — a separate block 1350–1365 will carry it.
+
 **Ribe's mint before the town Hvid, and Flensborg's as the town's own (2026-12-07, curator question «чи відомо щось
 про привілеї на карбування для флензборг і рібе?» — dossier only, card NOT changed).** No grant of a mint right is
 known for either town. What the corpus adds:

@@ -141,6 +141,8 @@ is settled in 9.4.
 
 ## Log
 
+- 2026-12-11 — 9.4 coins: Jesse 339 / 340 → ~1365–1381 (`e43f972`); period 0 and the Fuß stay ~1350; next: draft block 1350–1365 (Flensborg pennies 1359/60; Lübeck side to propose), sections «1350–1379» → ~1365.
+
 - 2026-12-11 — §9 added: period-0 revision after Jensen 1973 / Galster 1972a (curator: а and б agreed, в to fix, г to review in depth).
 
 - 2026-11-24 — 8.4 added: Hvid vs Witten naming in period 0 kept as is; explanatory sentence deferred to the denominations section.
