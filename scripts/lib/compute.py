@@ -373,6 +373,10 @@ def _seg_rle(rows: list[dict], field: str, ndigits: int, base_dec: int = 0,
         if group_field is not None:
             gv = r.get(group_field)
             gkey = round(gv, 5) if gv is not None else None
+            # a whole coin's value is not merged with a fragment's equal one:
+            # the «(f)» would cover both
+            if key is not None:
+                gkey = (gkey, bool(r.get("frag")))
         if segs and segs[-1]["_key"] == key and segs[-1]["_gkey"] == gkey:
             segs[-1]["span"] += 1
             for s in r.get(src_field) or []:
@@ -482,10 +486,13 @@ def _build_measurement_rows(cc, fineness_pairs, grid_unit_g=None, frac_k=1.0) ->
         })
     # Dedup TRUE duplicates (identical across all four fields) — union every
     # per-column source list so a merged sub-row keeps all its provenance.
+    # A fragment's sub-row stays apart from an unmarked one of equal weight.
     deduped: list[dict] = []
     for r in rows:
-        k = tuple(round(r[f], 5) if r[f] is not None else None
-                  for f in ("rough", "fine", "delta", "fineness"))
+        r["frag"] = any((cc.weight_marks.get(s) or ("",))[0] == "fragment"
+                        for s in r["sources"])
+        k = (*(round(r[f], 5) if r[f] is not None else None
+               for f in ("rough", "fine", "delta", "fineness")), r["frag"])
         for d in deduped:
             if d["_k"] == k:
                 for sf in ("sources", "fine_src", "delta_src", "fin_anchor"):
@@ -508,7 +515,7 @@ def _build_measurement_rows(cc, fineness_pairs, grid_unit_g=None, frac_k=1.0) ->
     # 2026-11-03); elsewhere it still sorts last.
     _nofin = COPPER_MAX_FINENESS if cc.raw.metal in ("silver", "billon", "silver_billon") else 0.0
     deduped.sort(key=lambda r: (-(r["fineness"] if r["fineness"] is not None else _nofin),
-                                -(r["rough"] or 0.0)))
+                                -(r["rough"] or 0.0), r["frag"]))
     cc.msr_n = len(deduped)
     # N/Marck per specimen (fraction-normalised): grid_unit_g / (weight / k),
     # one from the rough weight, one from the fine. Same source/anchor keys as

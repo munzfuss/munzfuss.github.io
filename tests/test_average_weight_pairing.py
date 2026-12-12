@@ -77,6 +77,15 @@ class AveragePairing(unittest.TestCase):
         self.assertNotIn(round(0.174 * 0.545, 5), _fine(cc))
         self.assertIn(0.174, [round(g.value, 5) for g in cc.weight_groups])
 
+    def test_a_fragment_of_equal_weight_keeps_its_own_row(self):
+        why = {"de": "x", "en": "x", "uk": "x", "da": "x"}
+        cc = compute._compute_coin(_coin(
+            [{"value": 0.3, "source": "numista"}, {"value": 0.4, "source": "shm"},
+             {"value": 0.3, "source": "shm", "fragment": why}], None, None), _fuss())
+        rows = [(s["value"], [(cc.weight_marks.get(a) or ("",))[0] for a in s["anchor"]])
+                for s in cc.msr_weight_segs]
+        self.assertEqual(rows, [(0.4, [""]), (0.3, [""]), (0.3, ["fragment"])])
+
     def test_average_reason_quotes_and_translates(self):
         why = average_reason("Lindahl 1955 (NNÅ 1955), s. 78", "gn. 0,70 g", 0.7)
         self.assertEqual(why["da"], "[b]Lindahl 1955 (NNÅ 1955), s. 78[/b] angiver "
