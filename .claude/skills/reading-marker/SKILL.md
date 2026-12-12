@@ -57,7 +57,11 @@ and pre-commit Check 10 all read that one list.
 | `suspect` | (*) | struck through | kept | kept | never dropped |
 | `template` | (§) | normal | kept (Δ ≈ 0 by construction) | kept | never dropped |
 | `approximate` | (~) | normal (muted sign) | kept | kept | never dropped |
-| `fragment` | (f) | struck through (muted) | kept | kept | never dropped |
+| `fragment` | (f) | struck through (muted) | kept | kept | never dropped (five or more SHM fragments on one coin: lightest / middle / heaviest shown, the rest `display: false`) |
+
+A `fragment` reading and an unmarked one of the same source and value stay TWO readings (a whole coin can
+weigh the same); for the other kinds the mark wins over an unmarked duplicate. SHM fragments are marked by
+`build_shm_seed.py` from the record's own words — never by hand.
 
 Precedence in one display group: erroneous > suspect > fragment > template > approximate. The tooltip
 opens with a generic bold headline per kind («Помилкове / Підозріле / Шаблонне

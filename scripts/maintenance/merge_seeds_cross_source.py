@@ -3913,7 +3913,7 @@ def _collect_field_list(members: list[dict], field: str,
             # gives).
             if entry["source"] in shared and m.get("id"):
                 entry["specimen"] = m["id"]
-            key = (entry["value"], entry["source"], entry.get("specimen"))
+            key = _reading_key(entry)
             if key not in seen:
                 seen.add(key)
                 out.append(entry)
@@ -3983,13 +3983,17 @@ def _collect_field_list(members: list[dict], field: str,
                 # «heaviest / lightest piece of the type» (FieldValue.extreme)
                 if item.get("extreme"):
                     entry["extreme"] = item["extreme"]
-                key = (entry["value"], entry["source"], entry.get("specimen"))
+                # `fragment` is no disbelief in the figure: a fragment and a
+                # whole coin of one source can weigh the same (SHM, Galster 5:
+                # 12 such weights), and the whole coin's reading stays unmarked
+                # — so the two are separate readings (curator 2026-12-12).
+                key = _reading_key(entry)
                 if key not in seen:
                     seen.add(key)
                     out.append(entry)
                 elif any(entry.get(_mk) for _mk in _CURATION_MARK_KEYS):
                     for prior in out:
-                        if (prior["value"], prior["source"], prior.get("specimen")) == key:
+                        if _reading_key(prior) == key:
                             for _mk in _CURATION_MARK_KEYS:
                                 if entry.get(_mk):
                                     prior.setdefault(_mk, entry[_mk])
@@ -4044,8 +4048,14 @@ def _collect_field_list(members: list[dict], field: str,
         else:
             nested_pruned.extend(entries)
     # Deterministic order: by value, then source, then specimen
-    nested_pruned.sort(key=lambda e: (e["value"], e["source"], e.get("specimen") or ""))
+    nested_pruned.sort(key=lambda e: (e["value"], e["source"], e.get("specimen") or "",
+                                      bool(e.get("fragment"))))
     return nested_pruned
+
+
+def _reading_key(e: dict) -> tuple:
+    """Identity of a measured reading inside one class's list."""
+    return (e["value"], e["source"], e.get("specimen"), bool(e.get("fragment")))
 
 
 _MEASURE_FIELDS = ("weight_rough_g", "fineness", "diameter_mm")

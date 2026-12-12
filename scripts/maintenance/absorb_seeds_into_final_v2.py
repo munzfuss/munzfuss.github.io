@@ -549,27 +549,38 @@ def _suppress_weightless_museum_overcollection(coin: dict) -> int:
 # heaviest, the rest hidden, nothing deleted — but computed AFTER the weight
 # thinning, so the citations shown are those of the readings shown.
 _SHM_KEEP_IMAGE_ONLY = 3
-_SHM_WEIGHTS: dict[str, float] | None = None
+_SHM_INDEX: dict[str, dict] | None = None
 
 
-def _shm_weights() -> dict[str, float]:
-    """Object uuid (lower case) → weight, from `shm/_parsed_index.json`."""
-    global _SHM_WEIGHTS
-    if _SHM_WEIGHTS is None:
+def _shm_index() -> dict[str, dict]:
+    """Object uuid (lower case) → its record in `shm/_parsed_index.json`."""
+    global _SHM_INDEX
+    if _SHM_INDEX is None:
         from lib.paths import SHM_CACHE
         try:
             idx = _json.loads((SHM_CACHE / "_parsed_index.json").read_text(encoding="utf-8"))
         except FileNotFoundError:
             idx = {}
-        _SHM_WEIGHTS = {r["uuid"].lower(): r["weight_g"] for r in idx.values()
-                        if r.get("weight_g") is not None}
-    return _SHM_WEIGHTS
+        _SHM_INDEX = {r["uuid"].lower(): r for r in idx.values()}
+    return _SHM_INDEX
+
+
+def _shm_weights() -> dict[str, float]:
+    return {u: r["weight_g"] for u, r in _shm_index().items()
+            if r.get("weight_g") is not None}
+
+
+def _shm_fragments() -> set[str]:
+    """Objects the record calls a fragment (`parse_shm.fragment_raw`)."""
+    return {u for u, r in _shm_index().items() if r.get("fragment")}
 
 
 def _suppress_shm_overcollection(coin: dict) -> int:
     """Hide surplus SHM citations (and, where the §9a thinner left five or more
     readings because the coin's fineness readings differ, surplus SHM weights:
-    SHM gives no fineness, so its own readings are one bucket). Kept: per
+    SHM gives no fineness, so its own readings are one bucket). The weights of
+    fragments («(f)») are a second bucket, hidden by the same rule and never
+    counted among the whole coins (curator 2026-12-12). Kept: per
     weight shown one citation, a photographed specimen first; without any
     weight, three with a photograph, else one unless another resource attests
     the coin. Recomputed from scratch on every run. Returns the count hidden."""
@@ -577,16 +588,18 @@ def _suppress_shm_overcollection(coin: dict) -> int:
              and "samlingar.shm.se/object/" in (s.get("url") or "")]
     if not cites:
         return 0
-    weights = _shm_weights()
-    by_value: dict[float, list[dict]] = {}
+    weights, fragments = _shm_weights(), _shm_fragments()
+    # keyed by (weight, is a fragment): a citation stands for its own kind
+    by_value: dict[tuple, list[dict]] = {}
     bare: list[dict] = []
     for s in sorted(cites, key=lambda s: (not s.get("image"), str(s.get("ref")))):
         s.pop("display", None)
-        w = weights.get(s["url"].rsplit("/", 1)[1].lower())
+        uuid = s["url"].rsplit("/", 1)[1].lower()
+        w = weights.get(uuid)
         if w is None:
             bare.append(s)
         else:
-            by_value.setdefault(round(float(w), 5), []).append(s)
+            by_value.setdefault((round(float(w), 5), uuid in fragments), []).append(s)
 
     field = coin.get("weight_rough_g")
     readings = [fv for fv in (field if isinstance(field, list) else [])
@@ -594,17 +607,18 @@ def _suppress_shm_overcollection(coin: dict) -> int:
                 and isinstance(fv.get("value"), (int, float))]
     for fv in readings:
         fv.pop("display", None)
-    shown = {round(float(fv["value"]), 5) for fv in readings}
-    plain = sorted((fv for fv in readings
-                    if not any(fv.get(k) for k in _CURATION_MARK_KEYS)),
-                   key=lambda fv: fv["value"])
-    if len(plain) >= 5:
-        keep = {0, len(plain) // 2, len(plain) - 1}
-        for i, fv in enumerate(plain):
-            if i not in keep:
-                fv["display"] = False
-        shown = {round(float(fv["value"]), 5) for fv in readings
-                 if fv.get("display") is not False}
+    def marks(fv):
+        return [k for k in _CURATION_MARK_KEYS if fv.get(k)]
+    for bucket in ([], ["fragment"]):
+        group = sorted((fv for fv in readings if marks(fv) == bucket),
+                       key=lambda fv: fv["value"])
+        if len(group) >= 5:
+            keep = {0, len(group) // 2, len(group) - 1}
+            for i, fv in enumerate(group):
+                if i not in keep:
+                    fv["display"] = False
+    shown = {(round(float(fv["value"]), 5), bool(fv.get("fragment")))
+             for fv in readings if fv.get("display") is not False}
 
     visible = [group[0] for value, group in by_value.items() if value in shown]
     if not visible:

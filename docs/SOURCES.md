@@ -1184,6 +1184,12 @@ entity from the production place via the mint registry. First objects:
 SHM 3395588 and 3395589, Flensburg wittens Jesse 339 from the Ven/Tuna hoard
 (acc. 6550; 1,28 and 1,38 g), merged automatically into the Jesse 339 class.
 
+**Fragments** (since 2026-12-12). The word stands in one of two places: the
+description («fragment») or the object name («Obestämt myntfragment»). Both put
+the mark «(f)» on the weight. «fragmenterad», «6 fragment» and the field «Antal
+fragment» (number of fragments) do not: they describe a coin in pieces, which
+may have been weighed whole.
+
 ### 8.5 museum-digital — `global.museum-digital.org` (harvested since 2026-12-09)
 
 The German-led aggregator through which many museums publish their

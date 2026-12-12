@@ -207,6 +207,26 @@ class SeedForms(unittest.TestCase):
         self.assertEqual(set(bs.entry_for(side)["weight_rough_g"][0]["suspect"]),
                          {"de", "en", "uk", "da"})
 
+    def test_fragment_weight(self):
+        def of(descriptions=None, names=("Mynt",)):
+            rec = _record(objectNames={"value": [{"value": n} for n in names]})
+            rec["descriptions"] = descriptions
+            side = ps.parse_record(rec)
+            return side.get("fragment_raw"), bs.entry_for(side)["weight_rough_g"][0].get("fragment")
+        for d, raw in ((["fragment"], "fragment"),
+                       (["Fragment. Krona inom strålring "], "Fragment"),
+                       (["fragmenterad, fragment"], "fragment")):
+            got, why = of(d)
+            self.assertEqual(got, raw)
+            self.assertEqual(set(why), {"de", "en", "uk", "da"})
+            self.assertIn(f"«{raw}»", why["uk"])
+        got, why = of(names=("Mynt", "Obestämt myntfragment"))
+        self.assertEqual(got, "Obestämt myntfragment")
+        self.assertIn("overs.", why["da"])
+        # a coin in pieces is not said to be a fragment
+        for d in (None, ["fragmenterad"], ["6 fragment"], ["kantskada"]):
+            self.assertEqual(of(d), (None, None))
+
     def test_cabinet_number(self):
         e = self.entry(objectNumber={"value": "302226_KMK"}, documentation=None)
         self.assertEqual((e["id"], e["catalog"]), ("shm-302226-kmk", {}))
@@ -302,6 +322,28 @@ class MergeRules(unittest.TestCase):
                          "confident")
 
 
+class FragmentReadings(unittest.TestCase):
+    """A fragment and a whole coin can weigh the same; only the fragment is (f)."""
+
+    @staticmethod
+    def seed(cid, *readings):
+        return {"id": cid, "weight_rough_g": [dict(r, source="shm") for r in readings]}
+
+    def test_equal_weights_stay_two_readings(self):
+        whole, frag = {"value": 0.28}, {"value": 0.28, "fragment": {"de": "x"}}
+        for order in ((whole, frag, frag), (frag, whole, whole)):
+            got = merge._collect_field_list(
+                [self.seed(f"shm-{i}", r) for i, r in enumerate(order)], "weight_rough_g")
+            self.assertEqual([bool(e.get("fragment")) for e in got], [False, True])
+
+    def test_a_disbelief_still_wins(self):
+        got = merge._collect_field_list(
+            [self.seed("shm-1", {"value": 7.0}),
+             self.seed("shm-2", {"value": 7.0, "erroneous": {"de": "x"}})], "weight_rough_g")
+        self.assertEqual(len(got), 1)
+        self.assertTrue(got[0]["erroneous"])
+
+
 class SurplusCitations(unittest.TestCase):
     """Hundreds of hoard coins of one type: the page shows the citations of the
     weights it shows, a photographed specimen first; nothing is deleted."""
@@ -326,6 +368,24 @@ class SurplusCitations(unittest.TestCase):
     def test_unthinned_list_is_cut_to_three(self):
         spec = [(w, True) for w in (1.0, 1.1, 1.2, 1.3, 1.4)]
         self.assertEqual(self.run_on(spec, [w for w, _ in spec]), ([0, 2, 4], [1.0, 1.2, 1.4]))
+
+    def test_fragments_are_their_own_bucket(self):
+        frags = [0.1, 0.12, 0.14, 0.16, 0.3]
+        wholes = [0.3, 0.4]
+        srcs = [{"type": "museum", "ref": f"SHM {i}", "image": True,
+                 "url": f"https://samlingar.shm.se/object/U{i}"} for i in range(7)]
+        coin = {"sources": srcs, "weight_rough_g": [
+            *({"value": w, "source": "shm", "fragment": {"de": "x"}} for w in frags),
+            *({"value": w, "source": "shm"} for w in wholes)]}
+        index = {f"u{i}": {"weight_g": w, **({"fragment": True} if i < 5 else {})}
+                 for i, w in enumerate(frags + wholes)}
+        with mock.patch.object(absorb, "_shm_index", lambda: index):
+            absorb._suppress_shm_overcollection(coin)
+        self.assertEqual([(w["value"], "fragment" in w) for w in coin["weight_rough_g"]
+                          if w.get("display") is not False],
+                         [(0.1, True), (0.14, True), (0.3, True), (0.3, False), (0.4, False)])
+        self.assertEqual([i for i, s in enumerate(srcs) if s.get("display") is not False],
+                         [0, 2, 4, 5, 6])
 
     def test_without_weight(self):
         self.assertEqual(self.run_on([(None, True)] * 5, [])[0], [0, 1, 2])

@@ -15,7 +15,8 @@ Fields as the record gives them:
 * metal    — ``materials`` (Silver / Guld / Koppar / Billon)
 * weight   — «Vikt 1.38 g», a reading labelled ``shm``; diameter likewise
   when the record gives one. A record of several pieces (``parts``) gives none:
-  the figure would be theirs together
+  the figure would be theirs together. The weight of a piece the record calls a
+  fragment (``fragment_raw``) carries the mark «(f)»
 * years    — ``productionDates`` as printed («1359 – 1378»); the museum's
   «(Cirka)» is its own reservation → ``year_verified: false`` + `circa`
 * ruler    — the issuer (``creators``, «Myntherre») in the project's form
@@ -112,6 +113,27 @@ _SUSPECT_WEIGHTS = {
         "da": "Dobbelt så tung som typen. Posten angiver 1,43 g for ét stykke; de øvrige 573 vejede sterlinge Galster 4 i SHM Stockholm vejer 0,30–1,08 g, med en median på 0,72 g. Om det er en skrivefejl, to stykker vejet sammen eller et overvægtigt stykke, er ikke afklaret.",
     },
 }
+
+# The weight of a piece the record itself calls a fragment (curator 2026-12-12).
+# The record's words → their translation; in Danish «fragment» needs none.
+_FRAGMENT_TERMS = {
+    "fragment": {"de": "Fragment", "en": "fragment", "uk": "фрагмент"},
+    "obestämt myntfragment": {
+        "de": "unbestimmtes Münzfragment", "en": "undetermined coin fragment",
+        "uk": "невизначений монетний фрагмент", "da": "ubestemt møntfragment"},
+}
+
+
+def _fragment_weight(raw: str) -> dict:
+    tr = _FRAGMENT_TERMS[raw.lower()]        # a new wording must be translated
+    da = f" (overs.: «{tr['da']}»)" if "da" in tr else ""
+    return {
+        "de": f"SHM Stockholm beschreibt das Stück als «{raw}» (dt.: «{tr['de']}»). Das Gewicht ist das des Fragments, nicht einer ganzen Münze.",
+        "en": f"SHM Stockholm describes the piece as «{raw}» (transl.: «{tr['en']}»). The weight is that of the fragment, not of a whole coin.",
+        "uk": f"SHM Stockholm описує екземпляр як «{raw}» (перекл.: «{tr['uk']}»). Вага належить фрагменту, а не цілій монеті.",
+        "da": f"SHM Stockholm beskriver stykket som «{raw}»{da}. Vægten er fragmentets, ikke en hel mønts.",
+    }
+
 
 _NOMINAL_RE = re.compile(r"^(\d[\d/ ]*)\s+(.+)$")
 
@@ -356,6 +378,8 @@ def entry_for(side: dict) -> dict:
         e["weight_rough_verified"] = False
     elif w is not None and side["object_number"] in _SUSPECT_WEIGHTS:
         e["weight_rough_g"][0]["suspect"] = dict(_SUSPECT_WEIGHTS[side["object_number"]])
+    elif w is not None and side.get("fragment_raw"):
+        e["weight_rough_g"][0]["fragment"] = _fragment_weight(side["fragment_raw"])
     marks = _open_marks(side.get("literature") or [], e["catalog"])
     if marks:
         e["catalog_marks"] = marks

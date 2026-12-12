@@ -22,6 +22,13 @@ in the record's own words, next to the values read from them:
                     («20/23», «5?», «155, 157-160») has ``open_number`` instead
                     of ``number``; «23c-d» gives the base number «23»; a «Jfr.»
                     (cf.) reference gives neither
+* ``descriptions``  the free description, when the record has one
+* ``fragment_raw``  the words with which the record calls the object a fragment:
+                    «fragment» in the description, or the object name
+                    «Obestämt myntfragment»; absent otherwise. NOT read as one:
+                    «fragmenterad», «6 fragment» and the field «Antal fragment»
+                    — a coin in pieces, whose weight may be that of the whole
+                    (curator 2026-12-12: only where the source says fragment)
 * ``accession``     förvärvsnummer, ``sub_number`` from «Undernummer: 53»
 * ``find_place``    the fieldCollectionPlaces text
 * ``images``        image URLs with credits and licence; ``has_image`` says whether
@@ -58,6 +65,9 @@ _QUAL = (r"(?:\s*\((cirka|cika|\?|januari|februari|mars|april|maj|juni|juli|augu
          r"september|oktober|november|december)\))?")
 _DATES_RE = re.compile(rf"^(\d{{3,4}}){_QUAL}(?:\s*[–-]\s*(\d{{3,4}}){_QUAL})?$", re.I)
 _SUBNUM_RE = re.compile(r"^Undernummer:\s*(\S+)$", re.I)
+# «fragment», «Fragment. Krona inom strålring», «fragmenterad, fragment»;
+# not «fragmenterad» alone, not «6 fragment»
+_FRAGMENT_RE = re.compile(r"(?<!\d )\bfragment\b", re.I)
 # «Der wendische Münzverein, 1928, Jesse 339 (Jesse, Wilhelm)»
 _LIT_RE = re.compile(r"^(?P<title>.+?),\s*(?P<year>\d{4}),\s*(?P<locator>.+?)"
                      r"(?:\s*\((?P<author>[^()]+)\))?$")
@@ -79,6 +89,14 @@ def _value(fields: dict, key: str):
 
 def _terms(v) -> list[str]:
     return [t.get("value") for t in (v or []) if isinstance(t, dict) and t.get("value")]
+
+
+def fragment_raw(descriptions: list[str], object_names: list[str]) -> str | None:
+    """The record's own words for «this object is a fragment», else None."""
+    for d in descriptions:
+        if (m := _FRAGMENT_RE.search(d)):
+            return m[0]
+    return next((n for n in object_names if n.lower().endswith("myntfragment")), None)
 
 
 def parse_literature(line: str) -> dict:
@@ -129,12 +147,17 @@ def parse_record(rec: dict) -> dict:
                "license": (im.get("license") or {}).get("code")}
               for im in ([rec.get("featuredImage")] + (rec.get("images") or []))
               if isinstance(im, dict) and im.get("url")]
+    descriptions = [d.strip() for d in rec.get("descriptions") or [] if d and d.strip()]
+    names = _terms(_value(f, "objectNames"))
+    frag = fragment_raw(descriptions, names)
     return {
         "uuid": rec["id"],
         "object_number": _value(f, "objectNumber"),
         "url": _value(f, "uri") or f"https://samlingar.shm.se/object/{rec['id']}",
         "museum": _value(f, "managingInstitution"),
-        "object_names": _terms(_value(f, "objectNames")),
+        "object_names": names,
+        **({"descriptions": descriptions} if descriptions else {}),
+        **({"fragment_raw": frag} if frag else {}),
         "categories": _terms(_value(f, "objectCategories")),
         "nominal_raw": _value(f, "nominalValues") or [],
         "materials": _terms(_value(f, "materials")),
@@ -175,7 +198,8 @@ def main() -> int:
             json.dumps(side, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         index[num] = {"uuid": side["uuid"], "nominal_raw": side["nominal_raw"],
                       "places": side["places"], "dates_raw": side["dates_raw"],
-                      "weight_g": side["weight_g"], "has_image": side["has_image"]}
+                      "weight_g": side["weight_g"], "has_image": side["has_image"],
+                      **({"fragment": True} if side.get("fragment_raw") else {})}
         print(f"  {num}  {side['nominal_raw']}  {side['places']}  "
               f"{side['dates_raw']}  {side['weight_g']} g")
     INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
