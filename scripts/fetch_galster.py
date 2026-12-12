@@ -553,7 +553,10 @@ def fetch_all(force: bool = False) -> None:
 
 
 NARRATIVE_PAGES = ("galkult", "galtysk",   # Galster, «Danmarks Mønter» (da) + German version
-                   "galval")               # Galster, «Valdemar Atterdags mønt» (NNUM 1972)
+                   "galval",               # Galster, «Valdemar Atterdags mønt» (NNUM 1972)
+                   "skaerv",               # Galster, «Skærv» (NNUM 1971)
+                   # outside galster/: give the folder
+                   "artikler/kghunion")    # Grinder-Hansen, Kalmar-Unionen til 1448
 
 
 def fetch_narrative(force: bool = False) -> None:
@@ -563,11 +566,13 @@ def fetch_narrative(force: bool = False) -> None:
     import html as _html
     opener = _make_session()
     for name in NARRATIVE_PAGES:
-        dst = CACHE_DIR / f"galster_{name}.htm"
+        folder, _, page_name = name.rpartition("/")
+        folder = folder or "galster"
+        dst = CACHE_DIR / f"{folder}_{page_name}.htm"
         if dst.exists() and not force:
             print(f"  cached: {dst.name}")
             continue
-        page = _try_fetch(opener, f"{BASE}/galster/{name}.htm")
+        page = _try_fetch(opener, f"{BASE}/{folder}/{page_name}.htm")
         if not page or "Security Incident" in page[:400]:
             print(f"  ✗ {name}: not fetched", file=sys.stderr)
             continue
@@ -576,7 +581,7 @@ def fetch_narrative(force: bool = False) -> None:
         txt = re.sub(r"(?i)<br\s*/?>|</p>|</tr>|</h\d>", "\n", txt)
         txt = _html.unescape(re.sub(r"<[^>]+>", "", txt))
         txt = re.sub(r"\n\s*\n+", "\n\n", re.sub(r"[ \t\xa0]+", " ", txt))
-        (CACHE_DIR / f"galster_{name}.extract.txt").write_text(txt, encoding="utf-8")
+        (CACHE_DIR / f"{folder}_{page_name}.extract.txt").write_text(txt, encoding="utf-8")
         print(f"  ✓ {name}: {len(page)} bytes")
         time.sleep(SLEEP_SECS)
 

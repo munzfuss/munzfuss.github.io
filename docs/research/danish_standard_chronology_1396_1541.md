@@ -841,9 +841,11 @@ average; Bruun 3751 0,12 g (Lindahl FL 33a); Numista 0,14 g; SHM 0,1 g, which SH
 |---|---|---|---|
 | Hauberg 1886, 1899; Jesse 1928 | do not know the type. The crown penny: contemporary with the sterling (Hauberg s. 167); «*nicht viel später*» than the 1405 sterling (Jesse S. 100) | — | R |
 | Lindahl 1955 s. 79 | «*Hulpenning fra Næstved og Lund? (efter ca. 1405, før 1424)*», no. 33a under that heading; fig. 11 «*Begyndelsen af 1400-tallet*» | written before the Nakskov hoard was found (1959) | R (image) |
-| Lindahl 1960 (NNÅ 1960 s. 84–97), the hoard's publication | not held; title «*Et Nakskov-møntfund fra dronning Margrethes tid*» (so before Oct 1412) | — | gap |
+| Lindahl 1960 (NNÅ 1960 s. 84–97), the hoard's publication | not held — not listed in danskmoent's bibliography (littl.htm, checked 2026-12-12), so not online there; title «*Et Nakskov-møntfund fra dronning Margrethes tid*» (so before Oct 1412) | — | gap |
 | Galster 1966 | no date of its own; the penning and halvpenning «*foruden sterlingen*»; coin in Erik's name after the 1397 coronation | — | R |
-| Galster 1971 «Skærv» (NNUM 1971 s. 222–225), Galster 1972 | not held | — | gap |
+| Galster 1971 «Skærv» (NNUM 1971 s. 222–225, danskmoent skaerv; read 2026-12-12) | no years; the word «*højst sandsynligt … gængs allerede i Erik af Pommerns dage*»; the Nakskov find with «*711 halvpenninge fra den vendiske møntunion*» | — | R |
+| Grinder-Hansen 1996 (danskmoent kghunion; read 2026-12-12) | on the whole restart: «*Først et par år ind i 1400-tallet reetableredes et samlet dansk møntvæsen*»; «*i Næstved, formodentlig i 1403*»; no skærv date | hedged, no argument given | R |
+| Galster 1972; Bendixen 1966 (addendum to the Nakskov find, NNUM Jan. 1966 s. 3–4) | not held | — | gap |
 | Jensen 1973 s. 167 | hoard «*deposited in 1403 or very little later*» (n. 44 → Lindahl 1960) | the hoard | R (image) |
 | Moesgaard 2005 | «*Den findes kun i ét tidligt fund … alle høj sølvholdighed … derfor sandsynligvis kun præget i begyndelsen af Eriks udmøntning*»; the crown penny, with the Hvid, «*1400-tallets allerførste år*» | one early find + fineness | R |
 | Heljeback 2016 | tab. 1 («*fritt efter Moesgaard 2005*»): halvpenning under «*ca 1400*» AND under «*ca 1405–1420*», Næstved, (Lund); s. 3 «*kan också ha börjat präglas under denna period*»; s. 8 «*under en kort period*», hoard «*t.p.q. 1403*» | few pieces, the hoard | R |
@@ -871,13 +873,21 @@ average; Bruun 3751 0,12 g (Lindahl FL 33a); Numista 0,14 g; SHM 0,1 g, which SH
 > before the debasement, but as the peer of the early pennies, not as finer than every penny.
 
 > ⚠ **The two assays are Lindahl's, not Galster's.** Heljeback cites them to «*Lindahl 1961, 94*» (= NNÅ 1960): 41,3 % and
-> 33,4 %. Galster 1966 reports them («*to prøver*»); one reading, two places.
+> 33,4 %. Galster 1966 and 1971 report them; one reading, three places. Galster 1971 settles whose assays they are:
+> the twelve Nakskov pieces «*holdt 0.334 og 0.413 for to prøvede eksemplarer, altså i finvægt 0.05g og 0.06g — kun det
+> halve af, hvad den samtidige lybske skærv holdt*» (Lübeck 1398 and 1403: 1152 from the 8-lot mark, 0,10 g fine).
 
 > ⚠ **Size of the hoard:** 926 coins (Jensen 1973) against 941 = 12 + 929 (Märcher tab. 6.4, fig. 6.24). Moesgaard's «one
-> find» and the «15 ex. i fynden» leave three pieces without a known context.
+> find» and the «15 ex. i fynden» leave three pieces without a known context. Jensen's «three-quarters» agrees with Galster's
+> 711 (77 % of 926).
 
 **(4) Our row.** «1397–1405» is contradicted by none of the works written after the find. Wider: danskmoent and
-Heljeback's second period (to 1420). Against the start: only Lindahl 1955, superseded by the hoard published by the same author.
+Heljeback's second period (to 1420). Against the
+start: Lindahl 1955, superseded by the hoard published by the same author; ⚠ and the works that put the first coin of
+Næstved at 1403 (Grinder-Hansen «formodentlig», Märcher «ca. 1403») — these bear equally on Galster 3 «1397–1403».
+Curator 2026-12-12: «1397–1405» kept (variant A). The year tooltip now quotes Lindahl 1955, Galster 1966, Jensen 1973,
+Moesgaard, Heljeback, Märcher and danskmoent; the end is tied to Moesgaard's conclusion and the type's absence from the
+later hoards, the Nakskov hoard only to the type's existence by c. 1403. The SHM weight 0,1 g is marked «(f)» (fragment).
 
 **(5) Open.** (a) The basis of «1403» — Lindahl 1960 / DMS 241. Hypothesis: Witten of the recess of 6 Feb 1403 (Jesse S. 93–94),
 whose new type (town arms on both sides) gives exactly that t.p.q. (b) The three finds outside Nakskov — Galster 1972 s. 48.

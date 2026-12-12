@@ -270,8 +270,8 @@ Caveats: the 1440 Søsling and the 1448 Skilling are single pieces; XRF surface 
 for blanched billon (chronology §2i (3) 4); undated types give the dates only to within a reign or a mint's
 active years; the 1406 level rests on SH's emendation of the count (chronology §4). Open: the dating basis of
 the Nakskov hoard (DMS 241, Lindahl 1960 — not in the corpus); the Latin text of the 1402 deed (Kbh. Dipl.
-II nr. 30) and Hauberg 1899 on the Stege hoard; Galster 1971 «Skærv» (NNUM 1971 s. 222–225 — Moesgaard's
-n. 11 for the assays) and Galster 1972, whose note after 9A gives danskmoent's Lund skærv (would settle
+II nr. 30) and Hauberg 1899 on the Stege hoard; Galster 1971 «Skærv» (read 2026-12-12: the assays are of
+two Nakskov pieces; chronology §2n.3); Galster 1972, whose note after 9A gives danskmoent's Lund skærv (would settle
 whether any piece is attributed to Lund on its own evidence); whether Galster's «9¾ lod» (1410) and «4 Pf»
 revaluation come from a recess text (his source is not given — would be settled by HR I 5–6).
 
