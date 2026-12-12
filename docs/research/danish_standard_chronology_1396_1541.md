@@ -827,6 +827,62 @@ Galster 1936, Lindahl n. 8, the 1402 deed, the star / flower variants (Moesgaard
 (Moesgaard fig. 3–4): provenance and weights. (c) Luxdorph s. 45 (the 1411 gift, Lindahl n. 8) — which Luxdorph work.
 (d) Jensen 1992 *Danmarks middelalderlige skattefund* on the Stege hoard's deposition date.
 
+#### 2n.3 The Skærv (half penning), Galster 6 (`c-b55315e2`, attribution `galster: '6'`, «1397–1405», curator 2026-11-28)
+
+**(1) The coin.** Uniface bracteate, the crown hollow penny's design on a smaller flan. Known in two pieces until the
+Nakskov hoard (Gåsetorvet, Sept 1959) brought twelve (Galster 1966); «*129 resp. 15 ex. i fynden*» for penning and
+halvpenning (Heljeback 2016 s. 8, after Galster 1972 s. 48 — the 129 equals the sum of Lindahl 1955 s. 79's hoard list). Our row
+adds SHM 3221764, a church find (Hagby kyrka, Småland; no hoard context). Weights: twelve Nakskov pieces 0,145 g on
+average; Bruun 3751 0,12 g (Lindahl FL 33a); Numista 0,14 g; SHM 0,1 g, which SHM describes as «*fragment*».
+
+**(2) The datings (R = read in text / page image).**
+
+| Source | Dating | Basis | |
+|---|---|---|---|
+| Hauberg 1886, 1899; Jesse 1928 | do not know the type. The crown penny: contemporary with the sterling (Hauberg s. 167); «*nicht viel später*» than the 1405 sterling (Jesse S. 100) | — | R |
+| Lindahl 1955 s. 79 | «*Hulpenning fra Næstved og Lund? (efter ca. 1405, før 1424)*», no. 33a under that heading; fig. 11 «*Begyndelsen af 1400-tallet*» | written before the Nakskov hoard was found (1959) | R (image) |
+| Lindahl 1960 (NNÅ 1960 s. 84–97), the hoard's publication | not held; title «*Et Nakskov-møntfund fra dronning Margrethes tid*» (so before Oct 1412) | — | gap |
+| Galster 1966 | no date of its own; the penning and halvpenning «*foruden sterlingen*»; coin in Erik's name after the 1397 coronation | — | R |
+| Galster 1971 «Skærv» (NNUM 1971 s. 222–225), Galster 1972 | not held | — | gap |
+| Jensen 1973 s. 167 | hoard «*deposited in 1403 or very little later*» (n. 44 → Lindahl 1960) | the hoard | R (image) |
+| Moesgaard 2005 | «*Den findes kun i ét tidligt fund … alle høj sølvholdighed … derfor sandsynligvis kun præget i begyndelsen af Eriks udmøntning*»; the crown penny, with the Hvid, «*1400-tallets allerførste år*» | one early find + fineness | R |
+| Heljeback 2016 | tab. 1 («*fritt efter Moesgaard 2005*»): halvpenning under «*ca 1400*» AND under «*ca 1405–1420*», Næstved, (Lund); s. 3 «*kan också ha börjat präglas under denna period*»; s. 8 «*under en kort period*», hoard «*t.p.q. 1403*» | few pieces, the hoard | R |
+| Märcher 2018 s. 368, 378 | Næstved only, very rare; hoard «*Ca. 1400-1405*» (DMS 241) | — | R (image) |
+| danskmoent.dk; SHM; Numista | «*ca. 1400-1420*», Næstved and Lund; «1400 (cirka) – 1420 (cirka)»; 1396–1439 (the reign) | — | R |
+
+**(3) Bounds.**
+- *Start.* The hoard proves the type existed when it was buried, 1403 or shortly after: a terminus ante quem for the
+  START. In the works read it is the only type of the restored coinage with so early a find. Nothing attests 1397; it is the floor (coin in
+  Erik's name after the coronation), as for Galster 3.
+- The hoard's twelve Danish coins are all skærve: no Hvid, no sterling, no crown penny (Märcher tab. 6.4). The crown
+  penny first appears in Meløse (c. 1405–1410). The skærv is thus the first royal type attested by a find [C, our
+  observation from tab. 6.4; a hoard of small change need not represent every type in use].
+- *End.* ⚠ **The hoard does not bound the end.** «1405» is the hoard's upper deposition estimate (Märcher) used as the end
+  of Moesgaard's «*i begyndelsen*». The indirect support: no skærv is listed in the nine hoards with 129 crown pennies
+  (Lindahl 1955 s. 79), among them Meløse (35, c. 1405–1410), Bösarp (17), Roskilde (35) and Korsør (30).
+- An end by c. 1405 also settles the mint: Lund struck only from c. 1412/13 on Stefke's count, so Næstved alone
+  (Märcher s. 368) agrees with it, danskmoent's «and Lund» does not.
+
+> ⚠ **The fineness half of Moesgaard's argument is weaker since Heljeback 2016.** In 2005 the known crown-penny assays were
+> 0–212 ‰ (Lindahl) and 263 ‰ (Galster 1972), so 334 / 413 ‰ stood above all of them. Heljeback's XRF gives crown pennies up to
+> 676 ‰ (tab. 6), so the skærv lies inside the penny's range. (Surface XRF can overstate silver; the skærv itself was
+> not measured.) Recomputed [C]: skærv 0,145 g × 0,334–0,413 = 0,048–0,060 g fine, doubled 0,097–0,120 g; the pennies at 38–61 %
+> hold c. 0,11–0,13 g, those at 18–36 % c. 0,065–0,10 g (Heljeback pairs ranges, not single pieces). The skærv matches half of a BETTER penny, so it still belongs
+> before the debasement, but as the peer of the early pennies, not as finer than every penny.
+
+> ⚠ **The two assays are Lindahl's, not Galster's.** Heljeback cites them to «*Lindahl 1961, 94*» (= NNÅ 1960): 41,3 % and
+> 33,4 %. Galster 1966 reports them («*to prøver*»); one reading, two places.
+
+> ⚠ **Size of the hoard:** 926 coins (Jensen 1973) against 941 = 12 + 929 (Märcher tab. 6.4, fig. 6.24). Moesgaard's «one
+> find» and the «15 ex. i fynden» leave three pieces without a known context.
+
+**(4) Our row.** «1397–1405» is contradicted by none of the works written after the find. Wider: danskmoent and
+Heljeback's second period (to 1420). Against the start: only Lindahl 1955, superseded by the hoard published by the same author.
+
+**(5) Open.** (a) The basis of «1403» — Lindahl 1960 / DMS 241. Hypothesis: Witten of the recess of 6 Feb 1403 (Jesse S. 93–94),
+whose new type (town arms on both sides) gives exactly that t.p.q. (b) The three finds outside Nakskov — Galster 1972 s. 48.
+(c) Galster's note after 9A, from which danskmoent takes the Lund skærv. (d) Moesgaard 2005 tables 1, 3, 4.
+
 ## §3. What the series shows [C, «можна вважати»]
 
 1. **Three kinds of tie, in sequence.** (a) 1424: a common formula — Danish coin = Lübeck coin by treaty (the only

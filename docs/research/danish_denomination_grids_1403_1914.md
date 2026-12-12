@@ -212,7 +212,8 @@ blevet kronet i Kalmar*» (Galster); Comhaer's arrival after Nov 1397 is only Ga
 nothing. Upper bound: the 1402 deed already reckons in Hvide. «1403» (Märcher, Stefke) is the first
 certain year, not the start. The first issue was the Hvid with the crozier and the skærv (Nakskov
 «ca. 1400–1405» holds skærve only; the two skærv assays, 334 and 413 ‰ (Galster), are better than any
-hollow penny, 0–212 ‰ (L s. 79) — Moesgaard draws «*kun præget i begyndelsen*» from them). From the start
+hollow penny, 0–212 ‰ (L s. 79) — Moesgaard draws «*kun præget i begyndelsen*» from them; ⚠ no longer
+above every penny: Heljeback 2016 measures crown pennies up to 676 ‰, see the chronology §2n.3). From the start
 of the sterling, c. 1403, the Hvid with the cross replaced the crozier type and soon gave way to the
 sterling. No royal coin before 1397 is attested. Adopted on the coin tables (curator 2026-11-28):
 Galster 3 1397–1403, Galster 2 1403–1405, Galster 6 skærv 1397–1405, Næstved only (danskmoent's «Næstved og
