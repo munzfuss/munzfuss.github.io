@@ -215,7 +215,8 @@ class SeedForms(unittest.TestCase):
             return side.get("fragment_raw"), bs.entry_for(side)["weight_rough_g"][0].get("fragment")
         for d, raw in ((["fragment"], "fragment"),
                        (["Fragment. Krona inom strålring "], "Fragment"),
-                       (["fragmenterad, fragment"], "fragment")):
+                       (["fragmenterad, fragment"], "fragment"),
+                       (["fragmenterad"], "fragmenterad")):
             got, why = of(d)
             self.assertEqual(got, raw)
             self.assertEqual(set(why), {"de", "en", "uk", "da"})
@@ -224,7 +225,7 @@ class SeedForms(unittest.TestCase):
         self.assertEqual(got, "Obestämt myntfragment")
         self.assertIn("overs.", why["da"])
         # a coin in pieces is not said to be a fragment
-        for d in (None, ["fragmenterad"], ["6 fragment"], ["kantskada"]):
+        for d in (None, ["6 fragment"], ["kantskada"]):
             self.assertEqual(of(d), (None, None))
 
     def test_cabinet_number(self):

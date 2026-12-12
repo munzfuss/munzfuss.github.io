@@ -121,17 +121,27 @@ _FRAGMENT_TERMS = {
     "obestämt myntfragment": {
         "de": "unbestimmtes Münzfragment", "en": "undetermined coin fragment",
         "uk": "невизначений монетний фрагмент", "da": "ubestemt møntfragment"},
+    "fragmenterad": {"de": "fragmentiert", "en": "fragmented",
+                     "uk": "фрагментований", "da": "fragmenteret"},
+}
+# whose weight it is: the fragment's, or the fragmented piece's
+_FRAGMENT_OF = {
+    "fragment": {"de": "des Fragments", "en": "of the fragment",
+                 "uk": "фрагменту", "da": "fragmentets"},
+    "piece": {"de": "des fragmentierten Stücks", "en": "of the fragmented piece",
+              "uk": "фрагментованому екземпляру", "da": "det fragmenterede stykkes"},
 }
 
 
 def _fragment_weight(raw: str) -> dict:
     tr = _FRAGMENT_TERMS[raw.lower()]        # a new wording must be translated
     da = f" (overs.: «{tr['da']}»)" if "da" in tr else ""
+    of = _FRAGMENT_OF["piece" if raw.lower() == "fragmenterad" else "fragment"]
     return {
-        "de": f"SHM Stockholm beschreibt das Stück als «{raw}» (dt.: «{tr['de']}»). Das Gewicht ist das des Fragments, nicht einer ganzen Münze.",
-        "en": f"SHM Stockholm describes the piece as «{raw}» (transl.: «{tr['en']}»). The weight is that of the fragment, not of a whole coin.",
-        "uk": f"SHM Stockholm описує екземпляр як «{raw}» (перекл.: «{tr['uk']}»). Вага належить фрагменту, а не цілій монеті.",
-        "da": f"SHM Stockholm beskriver stykket som «{raw}»{da}. Vægten er fragmentets, ikke en hel mønts.",
+        "de": f"SHM Stockholm beschreibt das Stück als «{raw}» (dt.: «{tr['de']}»). Das Gewicht ist das {of['de']}, nicht einer ganzen Münze.",
+        "en": f"SHM Stockholm describes the piece as «{raw}» (transl.: «{tr['en']}»). The weight is that {of['en']}, not of a whole coin.",
+        "uk": f"SHM Stockholm описує екземпляр як «{raw}» (перекл.: «{tr['uk']}»). Вага належить {of['uk']}, а не цілій монеті.",
+        "da": f"SHM Stockholm beskriver stykket som «{raw}»{da}. Vægten er {of['da']}, ikke en hel mønts.",
     }
 
 
