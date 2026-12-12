@@ -179,6 +179,16 @@ def weight_extremes(readings, ranges) -> dict[str, str]:
     return out
 
 
+def whole_first(field):
+    """The weight readings with those of fragments («(f)») moved to the end.
+    The first reading stands for the coin where a fineness comes without a
+    weight of its own; a fragment's weight must not (Galster 9: Hauberg's
+    assay beside SHM's 0,174 g; 2026-12-12)."""
+    if not isinstance(field, list):
+        return field
+    return sorted(field, key=lambda fv: getattr(fv, "fragment", None) is not None)
+
+
 def primary_value(field) -> float | None:
     """The first value in a measurement field. For scalar form it's the
     only value; for list form it's the first list entry (treated as the
@@ -1657,20 +1667,21 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
     # → single (value, None) reading; list form → one entry per source.
     # A catalogue's type range counts as two readings, lower + upper bound
     # (curator 2026-10-21); a single figure as one (lib/weight_range).
-    weight_pairs   = normalise_field(coin.weight_rough_g)
+    w_field        = whole_first(coin.weight_rough_g)
+    weight_pairs   = normalise_field(w_field)
     n_specimen_w   = len(weight_pairs)   # indices from here on are range bounds
     weight_pairs  += range_pairs(coin.weight_range_g)
     fineness_pairs = normalise_field(coin.fineness)
     # The specimen each reading belongs to (FieldValue.specimen — set by the
     # merger only where two members share a source label); a range bound
     # names none.
-    weight_specs   = normalise_specimens(coin.weight_rough_g)
+    weight_specs   = normalise_specimens(w_field)
     weight_specs  += [None] * (len(weight_pairs) - len(weight_specs))
     fineness_specs = normalise_specimens(coin.fineness)
     diameter_pairs = normalise_field(coin.diameter_mm)
 
     # Per-source markers — the readings themselves compute as normal.
-    cc.weight_marks   = marker_reasons(coin.weight_rough_g)
+    cc.weight_marks   = marker_reasons(w_field)
     # A «ca.» type range: «(~)» on its readings (curator 2026-11-28).
     cc.weight_marks.update({k: v for k, v in range_marks(coin.weight_range_g).items()
                             if k not in cc.weight_marks})
@@ -1679,7 +1690,7 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
     # the fineness it used, so both readings' marks reach it (see `_anch`).
     cc.weight_marks.update({f"fin:{k}": v for k, v in cc.fineness_marks.items()})
     cc.diameter_marks = marker_reasons(coin.diameter_mm)
-    cc.weight_extremes = weight_extremes(coin.weight_rough_g, coin.weight_range_g)
+    cc.weight_extremes = weight_extremes(w_field, coin.weight_range_g)
 
     # Primary values (first list entry) drive the table's main display
     # and the "primary" Feingewicht/delta computation.

@@ -66,6 +66,17 @@ class AveragePairing(unittest.TestCase):
         self.assertEqual(_fine(cc), sorted({round(w * f, 5) for w in (0.5, 1.0)
                                             for f in (0.606, 0.857)}))
 
+    def test_a_fragment_does_not_stand_for_the_coin(self):
+        frag = {"value": 0.174, "source": "shm",
+                "fragment": {"de": "x", "en": "x", "uk": "x", "da": "x"}}
+        whole = {"value": 0.34, "source": "shm"}
+        fins = [{"value": 0.545, "source": "Hauberg 1886"}, {"value": 0.8, "source": "B"},
+                {"value": 0.7, "source": "C"}]      # three: no weight borrows one
+        cc = compute._compute_coin(_coin([frag, whole], fins, None), _fuss())
+        self.assertIn(round(0.34 * 0.545, 5), _fine(cc))
+        self.assertNotIn(round(0.174 * 0.545, 5), _fine(cc))
+        self.assertIn(0.174, [round(g.value, 5) for g in cc.weight_groups])
+
     def test_average_reason_quotes_and_translates(self):
         why = average_reason("Lindahl 1955 (NNÅ 1955), s. 78", "gn. 0,70 g", 0.7)
         self.assertEqual(why["da"], "[b]Lindahl 1955 (NNÅ 1955), s. 78[/b] angiver "

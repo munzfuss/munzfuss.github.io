@@ -40,6 +40,8 @@ class MergerCarriesEveryMark(unittest.TestCase):
 
     def test_mark_wins_over_unmarked_duplicate(self):
         for kind in _CURATION_MARK_KEYS:
+            if kind == "fragment":      # no disbelief in the figure: a whole coin can
+                continue                # weigh the same (test_shm_source.FragmentReadings)
             with self.subTest(kind=kind):
                 members = [
                     {"id": "dk-galster-f1g-45",
