@@ -773,7 +773,8 @@ gjælde Firepenningen med Bispestaven. Efter Fremkomsten af de nu fundne Firepen
 Bestemmelsen ved Laanets Ordning har drejet sig om denne Mynt fra Næstved*» (s. 226) — i.e. the deed now taken as the
 CROSS type; (b) the crozier type: «*Udmyntningen er formentlig foretaget ved Aar 1400, og kort Tid derefter er man da
 gaaet over til at udmynte de andre Firepenninge af den yngre Typ*» (s. 227). The 1886 «*nærmest fra Tiden 1400 —
-1402*» is thus narrowed by its author to «ved Aar 1400». The Galster 3 year tooltip (`53199ef`) quotes 1886 only.
+1402*» is thus narrowed by its author to «ved Aar 1400». The Galster 3 year tooltip quotes both works (curator
+2026-12-12).
 
 #### 2n.2 The Hvid with cross, Galster 2 (`c-11a2b578`, attribution `galster: '2'`, «1403–1405», curator 2026-11-28)
 
@@ -813,6 +814,14 @@ other source supports and which conflicts with his own heading «1397—ca. 1405
 with the sterling; Hauberg 1899 says it preceded it), end = Lindahl's «ca. 1405». Hauberg 1899 (the only source that
 dates this type separately) gives «a few years before c. 1405», after the crozier type of c. 1400, possibly current
 in Oct 1402.
+What the 1402 deed can and cannot give: it names no coin type, no mint and no Danish striking; on Hauberg's reading it
+is a terminus ante quem for the START of the cross type (start ≤ Oct 1402), not a start year. «*legalis et dativus*»
+is also said of foreign coin: 1382 «*in Sterlingis antiqvis et Lubicensibus coronatis, vndique in Dacia legalibus et
+datiuis*» (Hauberg 1886 s. 139 n. 1), so the white coin of 1402 can be the Hanseatic Witten.
+Curator 2026-12-12: «1403–1405» kept (variant A), the crozier type «1397–1403» likewise. The start 1403 rests on the
+first year of certain coin production (Märcher s. 379), not on a joint start with the sterling; both year tooltips
+are worded so. Added to the Galster 2 tooltip: Hauberg 1899 s. 226–227 with the Stege hoard, Jesse S. 99 [694],
+Galster 1936, Lindahl n. 8, the 1402 deed, the star / flower variants (Moesgaard).
 
 **(5) Open.** (a) Moesgaard 2005 tables 1, 3 and 4 and Galster 1972 s. 18–19 (not held). (b) The star-legend pieces
 (Moesgaard fig. 3–4): provenance and weights. (c) Luxdorph s. 45 (the 1411 gift, Lindahl n. 8) — which Luxdorph work.
