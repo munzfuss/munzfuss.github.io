@@ -888,6 +888,12 @@ halvpenning (Heljeback 2016 s. 8, after Galster 1972 s. 48 — the 129 equals th
 adds SHM 3221764, a church find (Hagby kyrka, Småland; no hoard context). Weights: twelve Nakskov pieces 0,145 g on
 average; Bruun 3751 0,12 g (Lindahl FL 33a); Numista 0,14 g; SHM 0,1 g, which SHM describes as «*fragment*».
 
+The twelve are KMM objects 418649–418651 and 418668–418676 (FP 2642.1.1–12, find-spot «*Gåsetorvet, Nakskov*», type «*G. 6; NNÅ s. 79,
+33a*», read 2026-12-13; not in our `kmk` seed). Only one record carries a weight: KMM 418676 (FP 2642.1.1), 0,125 g. So the range of the
+twelve is not known from what we hold; with one piece at 0,125 g and a mean of 0,145 g at least one must weigh more than 0,145 g [C].
+**Gap:** the single weights, if printed, would be in Lindahl 1960, s. 86 nr. 1 (Galster 1971 n. 7 points there). KMM has two more
+pieces of the type, church finds without weight: 344657 (Sdr. Asmindrup) and 354465 (Gundsømagle).
+
 **(2) The datings (R = read in text / page image).**
 
 | Source | Dating | Basis | |
