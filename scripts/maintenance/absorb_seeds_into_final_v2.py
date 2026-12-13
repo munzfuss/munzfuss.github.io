@@ -357,17 +357,26 @@ def _kmm_nid_from_url(url):
 
 
 def _kmm_web_record(nid: str) -> dict | None:
-    """The cached natmus object page (`kmk/web/<nid>.json`) when it describes
+    """The cached natmus object page (`kmk/web/<nid>.json` or `.html`) when it describes
     the SAME object as the API record, else None. The seed builder fills
     weight from this page when the API record has none (`_raadata_enrich`),
     so a reading in `weight_rough_g` can come from here — and the citation
     selection below must see it too (2026-10-20: Galster 36 showed four KMM
     weights and none of their four citations; all four live only on the
     page). Same-object test is the builder's own."""
+    web = _KMK_CACHE_DIR / "web"
     try:
-        rd = _json.loads((_KMK_CACHE_DIR / "web" / f"{nid}.json").read_text())
+        rd = _json.loads((web / f"{nid}.json").read_text())
     except (FileNotFoundError, ValueError):
-        return None
+        # A page saved whole (`fetch_kmk_web.py <id>` without --bulk) holds the
+        # same record; the seed builder reads it, so this must too.
+        from fetch_kmk_web import parse_raadata  # noqa: E402
+        try:
+            rd = parse_raadata((web / f"{nid}.html").read_text("utf-8"))
+        except FileNotFoundError:
+            return None
+        if rd is None:
+            return None
     try:
         src = _json.loads((_KMK_CACHE_DIR / f"{nid}.json").read_text())
     except (FileNotFoundError, ValueError):

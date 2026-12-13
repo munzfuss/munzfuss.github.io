@@ -1,8 +1,8 @@
 # V2 seed_unified for political entity `royal_holstein`.
-# Generated 2026-11-24 by scripts/maintenance/merge_seeds_cross_source.py
+# Generated 2026-12-13 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/royal_holstein.yml across all sources.
 #
-# Input: 1512 per-source seed entries.
+# Input: 1514 per-source seed entries.
 # Output: 248 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
@@ -11,7 +11,7 @@
 # every reading per CLAUDE.md §9a. `sources[]` is the union.
 
 id: royal_holstein
-generated_at: '2026-11-24'
+generated_at: '2026-12-13'
 coins:
   - id: c-553f1cb6
     class_id: c-553f1cb6
@@ -3666,8 +3666,12 @@ coins:
         source: kmk
       - value: 0.6
         source: kmk
+      - value: 0.62
+        source: kmk
       - value: 0.64
         source: numista
+      - value: 0.67
+        source: kmk
     sources:
       - type: literature
         url: https://www.danskmoent.dk/chr/c4h171.htm
@@ -3675,6 +3679,12 @@ coins:
       - type: literature
         url: https://en.numista.com/313335
         ref: Numista N#313335 — 1 Sechsling - Christian IV
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/157965
+        ref: KMM 157965 (Inv. FP 1466.67)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/157966
+        ref: KMM 157966 (Inv. FP 1466.66)
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/166953
         ref: KMM 166953 (Inv. FP 1780.49)
@@ -3748,6 +3758,8 @@ coins:
     composed_of:
       - dk-hede-c4h171
       - dk-numista-313335
+      - kmk-157965
+      - kmk-157966
       - kmk-166953
       - kmk-166955
       - kmk-166957

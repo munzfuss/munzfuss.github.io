@@ -34,6 +34,14 @@ class WebOnlyRecord(unittest.TestCase):
         self.assertEqual(absorb._kmm_specimen_weight("900000001"), 3.61)
         self.assertTrue(absorb._kmm_specimen_has_image("900000001"))
 
+    def test_a_page_saved_whole_is_read_too(self):
+        rec = json.dumps({"id": 900000003, "maalinger": [{"vaerdi": 1.25, "enhed": "g"}],
+                          "billeder": [{"id": "KMM-2"}]})
+        (absorb._KMK_CACHE_DIR / "web" / "900000003.html").write_text(
+            "<h3>Rådata</h3><pre>" + rec.replace('"', "&quot;") + "</pre>", "utf-8")
+        self.assertEqual(absorb._kmm_specimen_weight("900000003"), 1.25)
+        self.assertTrue(absorb._kmm_specimen_has_image("900000003"))
+
     def test_uncached_object_has_neither(self):
         self.assertIsNone(absorb._kmm_specimen_weight("900000002"))
         self.assertFalse(absorb._kmm_specimen_has_image("900000002"))

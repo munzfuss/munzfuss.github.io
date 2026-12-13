@@ -771,6 +771,11 @@ coins:
           source: kmk
           value: '1545'
           seed: kmk-83085
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: '1545'
+          seed: kmk-853381
     mint: Flensburg
     catalog:
       hede:
@@ -810,9 +815,9 @@ coins:
     weight_rough_g:
       - value: 0.85
         source: kmk
-      - value: 0.99
+      - value: 1.08
         source: kmk
-      - value: 1.16
+      - value: 1.25
         source: kmk
       - value: 1.292
         source: hede
@@ -834,19 +839,23 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/291045
         ref: KMM 291045 (Inv. KP 1590.25)
+        display: false
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/411793
         ref: KMM 411793 (Inv. FP 2950.2)
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/692608
         ref: KMM 692608 (Inv. FP 129.164)
-        display: false
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/83085
         ref: KMM 83085 (Inv. GP 982.109)
+        display: false
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/150119
         ref: KMM 150119 (Inv. KP 1656.194)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/853381
+        ref: KMM 853381 (Inv. RP 1740.4)
     verification_note:
       de: 'Hede-Seed: Müntzfuß-Zuordnung, Phase und Per-Münze-Verifikation stehen noch aus; Daten direkt aus danskmoent.dk übernommen.'
       en: 'Hede seed: coinage-standard assignment, phase and per-coin verification are still outstanding; data lifted directly from danskmoent.dk.'
@@ -865,7 +874,10 @@ coins:
       - value: 0.86
         source: kmk
         display: false
-      - value: 1.08
+      - value: 0.99
+        source: kmk
+        display: false
+      - value: 1.16
         source: kmk
         display: false
   - fuss: 8_daler_lybsk_fod
@@ -888,7 +900,9 @@ coins:
     year_label: 1546, 1550-1551, 1553-1554
     mint: Flensburg
     catalog:
-      hede: '22'
+      hede:
+        - '22'
+        - 22C
       hede_volume: c3h
       schou:
         - '1'
@@ -900,6 +914,8 @@ coins:
       sieg:
         - '45.1'
         - '45.2'
+      others:
+        - B# 171a
     metal: silver
     metal_verified: true
     fineness_verified: true
@@ -910,12 +926,17 @@ coins:
       - value: 0.406
         source: hede
     weight_rough_g:
+      - value: 1.12
+        source: kmk
       - value: 1.292
         source: hede
     sources:
       - type: literature
         url: https://www.danskmoent.dk/chr/c3h22.htm
         ref: danskmoent.dk (Hede c3h22)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/651644
+        ref: KMM 651644 (Inv. BP 205.1)
     verification_note:
       de: 'Hede-Seed: Müntzfuß-Zuordnung, Phase und Per-Münze-Verifikation stehen noch aus; Daten direkt aus danskmoent.dk übernommen.'
       en: 'Hede seed: coinage-standard assignment, phase and per-coin verification are still outstanding; data lifted directly from danskmoent.dk.'
