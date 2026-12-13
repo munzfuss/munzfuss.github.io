@@ -202,7 +202,7 @@ copied from the rows of §2a–2f and from the dossiers named in the source colu
 | **31 Mar 1406** | W | act + rate | Münzrecess; Danish money assayed and rated — the first Hanseatic statement of Danish parameters | Witten 196 / 12. Danish: «*dat Densche geldt holt 10 lot … de penningh 2 penninghe*» — the Danish penny (sterling) rated at 2 Lübeck Pf, not 3 | 5,44 / 16,2 ed. (⚠ §4) | HR I 5 Nr. 310, S. 230–231 |
 | 1410 | W→D | tie / rate | the sterling again rated at 2 Lübeck Pf, the crown hollow penny at ½ | M s. 381: «*den i riget udbredte sterling (=tre penninge) kun vurderet til to lybske penninge … kronehulpenning kun … ½ lybsk penning*» | — | M s. 381 (n. 32 → Johansen 1961 nr. 630, not cached) |
 | Dec 1410 (P) · 29 Sep 1411 | W | plan · act | draft recess, then Münzrecess of three towns | Witten 200 / 12 (draft); Witten 208 / 12 | 5,6 → 5,8 / — | HR I 5, I 6; J S. 96 |
-| 5 Aug 1422 | W | act | Münzrecess of the four towns | Witten, Sechslinge, Dreilinge «*in der bisherigen Weise*»; Hohlpfennig 684 / 8 | 7,1 / — | HR I 7 Nr. 527 + J |
+| 5 Aug 1422 | W | act | Münzrecess of the four towns | Witten, Sechslinge, Dreilinge in circulation kept «*by dem werde, dar se up geschlagen sint*», no new rule (⚠ «*in der bisherigen Weise*» is J's paraphrase, S. 98); Hohlpfennig 684 / 8 | 7,1 / — | HR I 7 Nr. 527 + J |
 | **c. 1422 – Whitsun 1423** | D | no text | Erik's Kobbersterling at four mints (Lund, Næstved, Odense, Randers) — a copper coin at a decreed value, in place of the 9-lod sterling | no act; Hb s. 170: «*han lod slaa Kobbermynt, skjøndt Riget havde en god 9-lødig Mynt*»; withdrawal 1423: «*und de copperpenning schal in den vorscr. riken gåen bette to pinxten*». ⚠ value 1 Pf (Hb) or 3 Pf (M s. 385 «*udgivet som en sterling*») | — (copper) | Hb s. 170 (Bunge V 958); M s. 385; `luebischer_muenzfuss.md` §3.11 (Erik VII) |
 | 16 Jul 1423 | W | act | Recess § 12 | Sechsling 168 / 12 | 7,0 / — | HR I 7 |
 | **8 Oct 1424** | W + D | act | **Danish–Hanseatic Münzrezess** (Queen Philippa and the four towns) — the only common formula | Sechsling 168 / 11¼, Hohlpfennig 696 / 7¼, to circulate «*in allen drei Reichen außer in Bergen gleichmäßig*»; old Danish 4-Pf pieces cut to 2 new Pf, crown hollow pennies to ½ | **7,47 / 7,47** (T) | J (via `mark_lybsk_mark_dansk.md` §4); M s. 390–392 |
@@ -490,7 +490,7 @@ reckoning in Danish deeds — never a mint instruction.
 | 31 Mar 1406 | 196 / 12 | 576 / 9 | — | 5 ℳ 7 ß |
 | Dec 1410 (draft) | 200 / 12 | forbidden | — | 5 ℳ 8 ß 10⅔ Pf (HR ed.) |
 | 29 Sep 1411 | 208 / 12 | — | — | 5-12-4 |
-| 5 Aug 1422 | «in der bisherigen Weise» | 684 / 8 | — | 7 ℳ 2 ß |
+| 5 Aug 1422 | no new rule; existing pieces keep their value | 684 / 8 | — | 7 ℳ 2 ß |
 | 16 Jul 1423 | Sechsling 168 / 12 | — | — | 7 |
 
 **(4) Recomputed [C].**
