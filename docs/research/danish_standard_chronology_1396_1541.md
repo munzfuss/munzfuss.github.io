@@ -966,6 +966,52 @@ first striking is not documented.
 **(6) Open.** (a) Stefke's manuscript of 1994 — the reasons for 1403. (b) Galster 1972 s. 18–19, 48. (c) DMS 1992 nr. 248 — the
 dating of Meløse. (d) A die study of the sterlings: «*findes endnu ikke*» (Märcher s. 380).
 
+#### 2n.5 The Sterling of Lund, Galster 9 (`c-3f22c79f`, attribution `galster: '9'`, «1412–1420», curator 2026-11-02; end re-examined 2026-12-13)
+
+**(1) The question.** The start is settled with Næstved (§2n.4): Stefke «*nicht vor Ende 1412*», Märcher «*omkring 1412-1413*»;
+the older works give c. 1405 for both mints. What the attribution did not say is what the end rests on.
+
+**(2) The end in the sources (R = read in text / page image).**
+
+| Source | End of the silver sterling | Basis | |
+|---|---|---|---|
+| Hauberg 1886 s. 169–170 | no year; the copper coin «*har saaledes utvivlsomt afløst Sterlingen*», «*Vistnok fra Aaret 1422*» → to c. 1422 | the 1439 complaint | R |
+| Galster 1966 | «*1422 greb kongen til den uhørte udvej at lade den slå af rent kobber*» → to 1422 | narrative | R |
+| Galster 1972 (via Stefke) | «*ca. 1405-20*», both mints | not stated in Stefke | not held |
+| Stefke 1995, n. 112, 122 | no year; the nine-lot coin existed «*(vor 1422)*», copper «*der Jahre 1422/23*» | the 1439 complaint | R |
+| Moesgaard 2005 | «*udskiftning i møntomløbet ca. 1420*»; copper «*ca. 1420-1430/35*» | hoards, detector finds | R |
+| Märcher 2018 s. 379, 380 (fig. 6.25) | «*De prægedes fra ca. 1403-1420*» | none given; s. 388: Lund went over to copper «*med en eller anden overgangsfase*»; s. 389: copper from c. 1422, «*måske*» c. 1420 | R |
+| danskmoent (epomg9) | «*ca. 1413-1420*» | none | R |
+| Numista 76322, IKMK 18206588 | 1420 | none | R |
+
+Two groups: an explicit end only as «ca. 1420» (Galster 1972 onward), and an end implied by the copper coin of 1422
+(Hauberg, Galster 1966, Stefke). Nobody argues the gap 1420–22.
+
+**(3) The written evidence.** None names the end of minting; all concern the coin in payments.
+- 2 June 1421 (Skåne), «*11 lødige mk. i scanische ængilsche*» (Kilder nr. 646, page image s. 10); 13 Nov 1421 «*i siælandz
+  ængilskæ*» (nr. 647) — sterlings of the two mints told apart, no word of copper.
+- 6 Feb 1422 (Halland), «*i gamle hvide penninge og kronede ængliska*» (nr. 648).
+- Summer 1422: the Wendish towns stop trade with the north, the copper coin being one cause (Lindahl 1955 s. 80 n. 12) —
+  so copper was out by then.
+- 9 July 1423: white sterlings as they were «*antequam cuprei sterlingi moderni cudebantur*» (nr. 658).
+- 10 Aug 1425: «*200 lødige mk. i hvide engelska, som gænge var i Scone og Siælland nu over 4 vintre*» (nr. 672, page image
+  s. 18; Rep. nr. 6205). Counting back four winters from August 1425 gives the summer or autumn of 1421 [C] as the last time
+  the white sterling was the current coin in Skåne and Sjælland. Hypothesis: the wording is the Repertorium's Danish
+  regest, and «*nu over 4 Vintre*» may be a round figure. Would settle: the original of Rep. nr. 6205. Same reading in
+  `danish_denomination_grids_1403_1914.md` §3b.
+
+So the silver coin left ordinary circulation between c. 1420 and mid-1422, and minting stopped no later than that.
+
+**(4) Hoards do not narrow it.** Stege 1898 (c. 1420) holds 366 Lund sterlings and no copper; Stege Rådhusgade (Märcher tab. 6.4,
+«*Ca. 1420-1430*») seven sterlings and one copper — but Stefke (n. 86) doubts that this find of 1908 is one closed hoard.
+
+**(5) Our row.** «1412–1420» is the range of the works that print an end. 1422 is the upper bound, reached only through the
+start of the copper coin; our copper Sterling is dated 1422, so the page shows 1420–22 without a sterling, which is the
+difference between two circa dates, not a documented pause.
+
+**(6) Open.** (a) The original wording of Rep. nr. 6205. (b) Galster 1972 s. 18–19, 48 — the ground for «ca. 1405-20».
+(c) A die study of Lund (Märcher s. 380: «*findes endnu ikke*»).
+
 ## §3. What the series shows [C, «можна вважати»]
 
 1. **Three kinds of tie, in sequence.** (a) 1424: a common formula — Danish coin = Lübeck coin by treaty (the only
