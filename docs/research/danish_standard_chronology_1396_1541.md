@@ -600,6 +600,11 @@ Standards that follow: Næstved **296 / 10 lot** (1406; 0,79005 g, 0,49378 g fin
 **296 / 9 lot** (lot from the 1439 complaint; 0,79005 g, 0,44441 g fine). Lindahl's 532 ‰ answers 9 lot at 15,13-lot «fine» silver, Groth's
 545 ‰ at 15,50; Næstved 606 ‰ answers 10 lot at 15,51, 629 ‰ at pure silver.
 
+*An earlier, finer Sterling of Næstved (curator 2026-12-13: a fineness above the norm is not chance, so a norm must have set it).* 10 lot explains neither Lindahl's 857 ‰ (s. 78) nor
+Heljeback's Næstved pieces at 792 and 810 ‰. 13 lot (812,5 ‰) is below 857 ‰ and cannot be the top norm; **14 lot** gives 857 ‰ at 15,67-lot silver, and Heljeback s. 8 has the coinage begin «*på en mycket hög nivå
+på 14 lod*», then lowered in steps (his own analyses reach 13). With 296 pieces: 0,79005 g, **0,69129 g fine = +0,9 % to three Lübeck hollow pennies** of 1398–1406 (0,68513 g), i.e. a Sterling struck at par for 3 Pf; by 1406
+(0,49378 g) it was worth 2. Weak points: one assay, method not stated; no count before 1406; XRF on the surface may overstate silver. 13 lot would be the next step (0,64192 g).
+
 *Hvid — the Witten norm of its years, not ⁴⁄₃ of the Sterling.* ⁴⁄₃ Sterling at 296 would be 222 pieces, 1,053 g; both types are heavier. Hauberg 1899
 s. 226 says the cross type was struck «*til en med de nordtydske Wittenpfennige stemmende Værdi*». Crozier type 1,15 g: −5,1 % to 193 / 13 lot
 (1398; 1,21169 g, 0,98450 g fine). Cross type: heaviest 1,16 g −4,8 %, Hauberg's 1,10 g −9,7 % to 192 / 12½ (1403; 1,218 g, 0,95156 g fine).
@@ -613,7 +618,7 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 
 | Step | Norm | Rough / fine | What carries it | Weak point |
 |---|---|---|---|---|
-| top assay, 676 ‰ | 11 lot, c. 768 (4 ℳ) | 0,3045 / 0,20934 g | 11 lot at 15,73-lot silver (Heljeback's own class: 11 lod); Lindahl's mean 0,29 g is −4,8 % to 768; 22 % of 133 whole SHM pieces reach 0,3045 g and their upper quartile (0,295 g) is −3,1 %, as 25 % and 0,0 % for the Næstved Sterling at 296; −8 % to the fine content of the Lübeck penny | the piece is a fragment; both weight series mix all alloys; +27 % against ⅓ of a 10-lot Sterling, −2 % against ⅓ of a 13-lot one (0,21397 g) |
+| top assay, 676 ‰ | 11 lot, c. 768 (4 ℳ) | 0,3045 / 0,20934 g | 11 lot at 15,73-lot silver (Heljeback's own class: 11 lod); Lindahl's mean 0,29 g is −4,8 % to 768; 22 % of 133 whole SHM pieces reach 0,3045 g and their upper quartile (0,295 g) is −3,1 %, as 25 % and 0,0 % for the Næstved Sterling at 296; −8 % to the fine content of the Lübeck penny | the piece is a fragment; both weight series mix all alloys; +27 % against ⅓ of a 10-lot Sterling, −9 % against ⅓ of the 14-lot one (0,23043 g) |
 | Lübeck Hohlpfennig 1398–1406 | 9 lot, 576 | 0,406 / 0,22838 g | 9 lot lies in the assay range; 7 of the 133 weigh 0,40–0,48 g | no assay at 9 lot (nearest 595, 484 ‰); the mean weight is 38 % below |
 | bottom assay, 182 ‰ | 3 lot, 576 | 0,406 / 0,07613 g | 3 lot at 15,53-lot silver; the two poorest pieces are whole, 0,41 and 0,36 g (Nr 33, 34), mean −5,2 % to 576; Hauberg s. 167 «*3 Lod 10 Gren*» (222 ‰) | Nr 33 itself is nearer 4 lot (15,22-lot silver) |
 
