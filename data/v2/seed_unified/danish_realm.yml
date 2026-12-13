@@ -2,7 +2,7 @@
 # Generated 2026-12-13 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/danish_realm.yml across all sources.
 #
-# Input: 11077 per-source seed entries.
+# Input: 11078 per-source seed entries.
 # Output: 1599 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
@@ -16777,6 +16777,8 @@ coins:
           da: SHM Stockholm beskriver stykket som «fragment». Vægten er fragmentets, ikke en hel mønts.
       - value: 0.12
         source: Lindahl 1955 (NNÅ 1955), s. 79
+      - value: 0.125
+        source: kmk
       - value: 0.14
         source: numista
       - value: 0.145
@@ -16857,6 +16859,11 @@ coins:
           value: 1396-1439
           seed: dk-numista-143452
         - kind: hedged
+          how: museum
+          source: kmk
+          value: 1400-1420
+          seed: kmk-418676
+        - kind: hedged
           how: after
           source: lindahl
           as_printed: efter ca. 1405, før 1424
@@ -16890,6 +16897,9 @@ coins:
       - type: literature
         url: https://en.numista.com/143452
         ref: Numista N#143452 — Skærv - Erik of Pommern - Denmark
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/418676
+        ref: KMM 418676 (Inv. FP 2642.1.1)
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 79; FL 33a
@@ -16906,6 +16916,7 @@ coins:
     composed_of:
       - dk-galster-epomg-6
       - dk-numista-143452
+      - kmk-418676
       - lindahl-1955-halvpenning
       - shm-3221764
     year_note:

@@ -1134,9 +1134,16 @@ _RAADATA_NOMINAL_RE = re.compile(
 
 
 def _raadata_nominal(beskrivelser) -> str | None:
-    for line in beskrivelser or []:
-        if isinstance(line, str) and _RAADATA_NOMINAL_RE.match(line.strip()):
-            return line.strip()
+    # A trailing quoted gloss is not part of the denomination («1/2 penning;
+    # "skærv"», KMM 418676).
+    lines = [re.sub(r'\s*;\s*"[^"]*"$', "", line.strip())
+             for line in beskrivelser or [] if isinstance(line, str)]
+    hits = [ln for ln in lines if _RAADATA_NOMINAL_RE.match(ln)]
+    # A bare «krone» is also a motif line (the crown on the coin); another
+    # denomination line of the same record outranks it.
+    hits.sort(key=lambda ln: ln.lower() == "krone")
+    if hits:
+        return hits[0]
     # «motif / denomination» — one line naming both («kors, løve i hver
     # vinkel / witten», KMM 168622): the last part alone is the denomination.
     for line in beskrivelser or []:
