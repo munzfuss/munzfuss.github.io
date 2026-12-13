@@ -1070,7 +1070,14 @@ Lindahl's trade ban of summer 1422.
 #### 2n.6 The crown hollow penny, Galster 5 — one type, two metals: billon 1403–1420 (`c-e1a1f8b6`), copper 1420–1424 (`c-f23676de`) (curator 2026-12-13)
 
 **(1) The coin.** Uniface bracteate, crown in a ring of rays; no legend, so the mint (Næstved, Lund) cannot be read off the coin
-(Galster 1966: «*Man kan ikke skelne mellem dem*»). One number in every catalogue: Galster 5, Jesse 696, Lindahl 33, Sieg 2.
+(Galster 1966: «*Man kan ikke skelne mellem dem*»). One number for both metals: Galster 5, Jesse 696, Lindahl 33 (their
+fineness ranges start at 0). Three further references stand with the billon penny only (checked 2026-12-13):
+- *Numista 475742* describes a silver coin.
+- *Sieg 2* comes from that Numista page alone («SIEG# 2»); whether Sieg gives the copper penny the same number is not known.
+  ⚠ Numista gives the Skærv (143452) «SIEG# E7-2», so two coins carry Sieg 2 in our data; hypothesis: two editions. A Sieg
+  catalogue would settle both points.
+- *Thomsen 11095 / 11097* are pieces of one collection, cited by Jesse S. 267 without their metal; the volume is not readable
+  online (archive.org `cataloguedelacol00krer`, restricted).
 
 **(2) Is the billon penny separable from the copper one? Yes — by metal and date, not by design.** Four works separate them
 (R = read in text; I = page image):
