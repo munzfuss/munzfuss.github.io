@@ -1036,7 +1036,11 @@ separate alloy, the same as the copper sterling's (0,42–0,52 %).
 
 **(4) The same three objects stand twice in our data.** Heljeback Nr 35 / 36 / 37 = SHM 3490160 / 3490166 / 3490159 (Hamneda church,
 acc. 21742): weight (0,14 / 0,28 / 0,31 g), outline and holes agree on the photographs (appendix s. 3 against the museum's);
-Heljeback s. 7 names 24 of his pieces from Hamneda. SHM tags them «Silver, Koppar»; their seeds carry copper, after the assay. More of the 24 are probably doubled in other types — not checked.
+Heljeback s. 7 names 24 of his pieces from Hamneda. SHM tags them «Silver, Koppar»; their seeds carry copper, after the assay. The other Hamneda
+pieces are doubled too (25 pairs on the photographs, list in `instruments/FUSS_REVIEW_FINDINGS.md`); their weights stay (curator 2026-12-13).
+
+> ⚠ **SHM 3490157 prints Galster 8 but is a crown penny**, the same piece as Heljeback Nr 31 (hole, cracks, edge; 32,55 % Ag, while his
+> four leopard pennies hold 60–67 %). Its weight is 0,30 g at the museum, 0,21 g in Heljeback; not resolved, both kept.
 
 > ⚠ **The «Koppar» of SHM 3259348 is right**, though the other 148 records of the type say «Silver»: with (2) it is the museum's own
 > copper penny, dated apart.
