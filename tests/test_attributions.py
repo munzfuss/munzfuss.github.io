@@ -35,6 +35,20 @@ class Attributions(unittest.TestCase):
         other = dict(ATTR, type={"hede": "24", "ruler": "Christian IV"})
         self.assertFalse(M._attribution_matches(other, members, "royal_slesvig"))
 
+    def test_metal_tells_two_issues_of_one_number_apart(self):
+        # Galster 5: billon and copper penny under one number (2026-12-13).
+        def members(metal):
+            return [{"id": "dk-galster-x", "ruler": "Hans", "metal": metal,
+                     "metal_verified": True,
+                     "catalog": {"galster": "27", "galster_volume": "hg"}},
+                    {"id": "kmk-1", "ruler": "Hans", "catalog": {"galster": "27"}}]
+        billon = dict(ATTR, type={**ATTR["type"], "metal": "billon"})
+        copper = dict(ATTR, type={**ATTR["type"], "metal": "copper"})
+        for metal, b, c in (("silver", True, False), ("silver_billon", True, False),
+                            ("copper", False, True)):
+            self.assertEqual(M._attribution_matches(billon, members(metal), "danish_realm"), b)
+            self.assertEqual(M._attribution_matches(copper, members(metal), "danish_realm"), c)
+
     def test_other_volume_does_not_match(self):
         members = [{"id": "x", "ruler": "Christian III",
                     "catalog": {"galster": "27", "galster_volume": "c3g"}}]

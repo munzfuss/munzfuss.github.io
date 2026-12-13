@@ -3937,6 +3937,11 @@ def _collect_field_list(members: list[dict], field: str,
                             if isinstance(it, dict)
                             and isinstance(it.get("value"), (int, float))
                             and it["value"] > 0}
+                # On a coin attested as copper the 0 is the alloy itself (the
+                # copper issue of Galster 5; curator 2026-12-13).
+                if m.get("metal") == "copper" and m.get("metal_verified"):
+                    _zero_ok |= {it.get("source") for it in val
+                                 if isinstance(it, dict)}
             for item in val:
                 if not isinstance(item, dict):
                     continue
@@ -5910,6 +5915,11 @@ def _attribution_year_ranges(v) -> list[list[int]] | None:
     return None
 
 
+def _metal_group(metal: str) -> str:
+    """silver / billon / silver_billon are one group, the rest themselves."""
+    return "silver" if metal in _SILVER_BILLON else metal
+
+
 def _attribution_matches(attr: dict, member_coins: list[dict], entity_id: str) -> bool:
     """Every catalogue register the attribution names is carried, with the
     same type-level number, by some member of the class."""
@@ -5920,6 +5930,14 @@ def _attribution_matches(attr: dict, member_coins: list[dict], entity_id: str) -
     # («hede/christian iii»), not by the volume code («hede/c3h»).
     cat = dict(attr["type"])
     ruler = cat.pop("ruler", None)
+    # Nor is `metal`: it tells apart two issues under one catalogue number
+    # (Galster 5, billon and copper; curator 2026-12-13).
+    metal = cat.pop("metal", None)
+    if metal is not None:
+        mets = {_metal_group(m["metal"]) for m in member_coins
+                if m.get("metal") and m.get("metal_verified")}
+        if mets != {_metal_group(metal)}:
+            return False
     spec = _catalog_refs({"catalog": cat, **({"ruler": ruler} if ruler else {})},
                          entity_id, fresh=True)
     if not spec:
@@ -7463,6 +7481,16 @@ def process_entity(entity_id: str,
             if len(_bases) != 1:
                 continue
             _hosts = {uf.find(h) for h in _type_class.get(next(iter(_bases)), ())}
+            # two issues of one number in different metals (Galster 5, billon
+            # and copper): only the one whose metal the records can have
+            _own = {_metal_group(seeds_by_id[m]["metal"]) for m in _ms
+                    if seeds_by_id[m].get("metal") and seeds_by_id[m].get("metal_verified")}
+            if len(_hosts) > 1 and len(_own) == 1:
+                _hosts = {h for h in _hosts
+                          if {_metal_group(seeds_by_id[m]["metal"])
+                              for m in uf._class_members(h)
+                              if seeds_by_id[m].get("metal")
+                              and seeds_by_id[m].get("metal_verified")} <= _own}
             if len(_hosts) > 1:
                 _hosts = {h for h in _hosts if any(
                     m.startswith("dk-galster-") for m in uf._class_members(h))}

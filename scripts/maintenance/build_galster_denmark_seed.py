@@ -270,6 +270,30 @@ def parse_year_ranges(year_label: str | None) -> list[list[int]]:
     return ranges
 
 
+# One Galster number, two issues in different metals (curator 2026-12-13):
+# Galster 5, «Finhed: 0,000-0,212» — the billon hollow penny and the later
+# copper one. The 0 goes to an entry of its own; the page's weights are the
+# type's and stay with the billon one.
+_COPPER_ISSUE = {"dk-galster-epomg-5"}
+
+
+def _split_copper(entry: dict) -> dict:
+    import copy
+    zero = [f for f in entry["fineness"] if f["value"] == 0]
+    if len(zero) != 1:
+        raise SystemExit(f"{entry['id']}: expected one zero fineness, got {zero}")
+    copper = copy.deepcopy(entry)
+    copper["id"] += "-kobber"
+    copper["metal"], copper["metal_verified"] = "copper", True
+    copper["fineness"] = zero
+    entry["fineness"] = [f for f in entry["fineness"] if f["value"] != 0]
+    for k in ("weight_rough_g", "weight_range_g"):
+        copper.pop(k, None)
+    copper["weight_rough_verified"] = False
+    copper["uncertainty"].pop("metal", None)
+    return copper
+
+
 def detect_metal(denom: str | None) -> str:
     if not denom:
         return "silver"
@@ -1276,6 +1300,8 @@ def collect_entries() -> list[dict]:
         entry = build_entry(data)
         if entry:
             entries.append(entry)
+            if entry["id"] in _COPPER_ISSUE:
+                entries.append(_split_copper(entry))
         # A second Galster number on the same page (chr/c2g82.htm also
         # carries Galster 83, one bullet each — parse_galster).
         for extra in data.get("extra_coins") or []:

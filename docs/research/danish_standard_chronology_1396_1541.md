@@ -1014,7 +1014,7 @@ Kilder nr. 622 / 646 / 672 and the copper coin of 1422 as the upper limit.
 **(6) Open.** (a) The original wording of Rep. nr. 6205. (b) Galster 1972 s. 18–19, 48 — the ground for «ca. 1405-20».
 (c) A die study of Lund (Märcher s. 380: «*findes endnu ikke*»).
 
-#### 2n.6 The crown hollow penny, Galster 5 (`c-e1a1f8b6`, attribution `galster: '5'`, «1403–1424») — one type, two metals (2026-12-13, curator question)
+#### 2n.6 The crown hollow penny, Galster 5 — one type, two metals: billon 1403–1420 (`c-e1a1f8b6`), copper 1420–1424 (`c-f23676de`) (curator 2026-12-13)
 
 **(1) The coin.** Uniface bracteate, crown in a ring of rays; no legend, so the mint (Næstved, Lund) cannot be read off the coin
 (Galster 1966: «*Man kan ikke skelne mellem dem*»). One number in every catalogue: Galster 5, Jesse 696, Lindahl 33, Sieg 2.
@@ -1036,11 +1036,10 @@ separate alloy, the same as the copper sterling's (0,42–0,52 %).
 
 **(4) The same three objects stand twice in our data.** Heljeback Nr 35 / 36 / 37 = SHM 3490160 / 3490166 / 3490159 (Hamneda church,
 acc. 21742): weight (0,14 / 0,28 / 0,31 g), outline and holes agree on the photographs (appendix s. 3 against the museum's);
-Heljeback s. 7 names 24 of his pieces from Hamneda. SHM tags them «Silver, Koppar», so the seeds carry no metal
-for them. More of the 24 are probably doubled in other types — not checked.
+Heljeback s. 7 names 24 of his pieces from Hamneda. SHM tags them «Silver, Koppar»; their seeds carry copper, after the assay. More of the 24 are probably doubled in other types — not checked.
 
-> ⚠ **SHM 3259348 was not a wrong metal.** The seed builder drops its «Koppar» as doubtful (`_DOUBTED_METAL`, because the other 148
-> records of the type say «Silver»). With (2) the record is the museum's own copper penny, dated apart.
+> ⚠ **The «Koppar» of SHM 3259348 is right**, though the other 148 records of the type say «Silver»: with (2) it is the museum's own
+> copper penny, dated apart.
 
 **(5) When the copper one was struck — the bounds.**
 - *After* c. 1420: by analogy with the copper sterling (Heljeback, Moesgaard), from the fall of the billon.
@@ -1051,11 +1050,15 @@ for them. More of the 24 are probably doubled in other types — not checked.
 - *After 1424:* hoards closed c. 1420–1440 hold crown pennies beside copper sterlings (Roskilde 35 + 55, Antvorskov 5 + 39, Assens
   2 + 50) and beside the Gros (Korsør 30 + 46). Their alloy is not published, so they show use, not minting.
 
-**(6) The start** does not change: crown pennies in Meløse (35) and Bösarp (17), c. 1405–1415; Moesgaard puts them with the Hvid
+**(6) The start of the billon penny:** crown pennies in Meløse (35) and Bösarp (17), c. 1405–1415; Moesgaard puts them with the Hvid
 among Erik's first coins; our 1403 rests on the opening of Næstved (Märcher s. 368). The small Nakskov hoard (c. 1400–1405) has only
 the half penny.
 
-**(7) Open.** (a) The alloy of the crown pennies in Roskilde 1838, Korsør 1856, Antvorskov 1887 — would show whether the copper one ran on
+**(7) What belongs to which.** Copper: Heljeback Nr 35–37, the four SHM records, the 0 ‰ end of Lindahl's and danskmoent's range. The
+weight ranges and averages of both works are given for the type, not by metal; they stand with the billon penny. The years
+1420–1424 follow Heljeback and Lindahl's «*før 1424*»; the longer datings (Jensen, SHM: to 1439) are named in the tooltip.
+
+**(8) Open.** (a) The alloy of the crown pennies in Roskilde 1838, Korsør 1856, Antvorskov 1887 — would show whether the copper one ran on
 after 1424. (b) Skaare, NNÅ 1981 s. 141–143. (c) Fridh 2012 (275 Swedish single finds). (d) Galster 1972 s. 48.
 
 ## §3. What the series shows [C, «можна вважати»]

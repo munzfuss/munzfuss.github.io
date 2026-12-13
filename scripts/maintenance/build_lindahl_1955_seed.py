@@ -83,7 +83,12 @@ TYPES = [
     ("sterling-fl32", "1 Sterling", "Erik VII", None, (1405, 1405), 78, ["695"], "32",
      (0.50, 1.00, 0.70), None, [], None, True, None),
     ("hulpenning", "1 Hulpenning", "Erik VII", ["Næstved", "Lund"], (1405, 1424), 79, ["696"], "33",
-     (0.21, 0.37, 0.29), None, [0, 212], None, False, None),
+     (0.21, 0.37, 0.29), None, [212], None, False, None),
+    # The same entry, its copper specimens: Lindahl's «0/1000—212/1000» runs
+    # from the later copper penny to the billon one (curator 2026-12-13). His
+    # weights are the type's and stay with the billon one.
+    ("hulpenning-kobber", "1 Hulpenning", "Erik VII", ["Næstved", "Lund"], (1405, 1424), 79, ["696"], "33",
+     None, None, [0], None, False, None),
     ("halvpenning", "½ Penning", "Erik VII", None, (1405, 1424), 79, [], "33a",
      None, 0.12, [], None, True, None),
     ("lund-kobbersterling", "1 Kobbersterling", "Erik VII", "Lund", (1422, 1422), 80, ["697", "698"], "34-41",
@@ -133,6 +138,7 @@ _DATING_PRINTED = {
     "naestved-sterling": ("after", "efter ca. 1405"),
     "sterling-fl32": ("after", "efter ca. 1405"),
     "hulpenning": ("after", "efter ca. 1405, før 1424"),
+    "hulpenning-kobber": ("after", "efter ca. 1405, før 1424"),
     "halvpenning": ("after", "efter ca. 1405, før 1424"),
     "lund-kobbersterling": ("circa", "ca. 1422"),
     "naestved-kobbersterling": ("circa", "ca. 1422"),
@@ -153,7 +159,7 @@ def _metal(fins: list[int], note) -> str | None:
     """Metal from Lindahl's assays by the curator's 50 % line (2026-10-26, as
     for the Metallanalyser assays): ≥ 500 ‰ silver, below billon, both
     silver_billon; the Kobbersterling («spor af sølv») copper; no assay, none."""
-    if note is _TRACES:
+    if note is _TRACES or fins == [0]:
         return "copper"
     kinds = {"silver" if f >= 500 else "billon" for f in fins}
     if len(kinds) > 1:

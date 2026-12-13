@@ -3,7 +3,7 @@
 # One record per cross-source class: an opaque immutable id, the class's
 # specimens (seed ids incl. those folded by §9a thinning), its lineage
 # (merged_into / split_into) and the mutable `label` (the unified id).
-# 1598 active, 5165 retired.
+# 1599 active, 5165 retired.
 
 id: danish_realm
 classes:
@@ -25667,6 +25667,8 @@ classes:
     created: '2026-10-22'
     label: unified-dk-galster-epomg-5
     legacy_id: unified-metallanalyser-2016-1-g5-nastved-lund-penning
+    split_into:
+      - c-f23676de
     members:
       - dk-galster-epomg-5
       - dk-numista-475742
@@ -25753,7 +25755,6 @@ classes:
       - shm-3259345
       - shm-3259346
       - shm-3259347
-      - shm-3259348
       - shm-3259349
       - shm-3259350
       - shm-3259351
@@ -25820,13 +25821,10 @@ classes:
       - shm-3490153
       - shm-3490156
       - shm-3490158
-      - shm-3490159
-      - shm-3490160
       - shm-3490161
       - shm-3490162
       - shm-3490163
       - shm-3490165
-      - shm-3490166
   - id: c-e1bf466d
     status: active
     created: '2026-10-22'
@@ -27715,6 +27713,18 @@ classes:
     members:
       - kmk-156595
       - kmk-156598
+  - id: c-f23676de
+    status: active
+    created: '2026-12-13'
+    label: unified-dk-galster-epomg-5-kobber
+    members:
+      - dk-galster-epomg-5-kobber
+      - lindahl-1955-hulpenning-kobber
+      - metallanalyser-2016-1-g5-nastved-lund-penning-kobber
+      - shm-3259348
+      - shm-3490159
+      - shm-3490160
+      - shm-3490166
   - id: c-f253278d
     status: active
     created: '2026-10-22'

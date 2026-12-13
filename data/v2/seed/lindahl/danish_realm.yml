@@ -1,6 +1,6 @@
 status: seed
 source: lindahl
-generated_at: '2026-12-13T06:56:21Z'
+generated_at: '2026-12-13T08:58:12Z'
 entity: danish_realm
 scope_note: 'Lindahl, Fritze: Danmarks mønter 1377-1448, Nordisk Numismatisk Årsskrift 1955, s. 73-93 — weight ranges and assays per coin type (danskmoent.dk pdf2/NNA_1955_Lindahl.pdf).'
 coins:
@@ -146,8 +146,6 @@ coins:
         - Fritze Lindahl# 33
       jesse: '696'
     fineness:
-      - value: 0.0
-        source: Lindahl 1955 (NNÅ 1955), s. 79
       - value: 0.212
         source: Lindahl 1955 (NNÅ 1955), s. 79
     fineness_verified: true
@@ -172,6 +170,48 @@ coins:
         source: Lindahl 1955 (NNÅ 1955), s. 79
     metal: billon
     metal_verified: true
+    uncertainty:
+      year:
+        - kind: hedged
+          how: after
+          source: lindahl
+          as_printed: efter ca. 1405, før 1424
+          value: 1405-1424
+  - id: lindahl-1955-hulpenning-kobber
+    fuss: seed_unsorted
+    phase: lindahl
+    kind: kurant
+    nominal: 1 Hulpenning
+    year_label: 1405-1424
+    year_first: 1405
+    year_last: 1424
+    year_ranges:
+      -   - 1405
+          - 1424
+    year_verified: false
+    ruler: Erik VII
+    mint:
+      - Lund
+      - Næstved
+    mint_verified: false
+    catalog:
+      jesse: '696'
+      others:
+        - Fritze Lindahl# 33
+    metal: copper
+    metal_verified: true
+    fineness:
+      - value: 0.0
+        source: Lindahl 1955 (NNÅ 1955), s. 79
+    fineness_verified: true
+    weight_rough_g:
+    weight_rough_verified: false
+    issuing_entity: danish_realm
+    verified: false
+    sources:
+      - type: literature
+        url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
+        ref: Lindahl 1955 (NNÅ 1955), s. 79; FL 33
     uncertainty:
       year:
         - kind: hedged

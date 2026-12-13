@@ -1,6 +1,6 @@
 status: seed
 source: metallanalyser
-generated_at: '2026-10-31T12:13:46Z'
+generated_at: '2026-12-13T08:58:11Z'
 entity: danish_realm
 scope_note: Metallanalyser av mynt (Numismatiska forskningsgruppen, Stockholm University) — per-coin XRF assays from the appendices of 2017:1 (Eriksson, Denmark 1448-1523) and 2017:3 (Lindblad, 
   Gotland).
@@ -1874,12 +1874,6 @@ coins:
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 33
       - value: 0.1821
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 34
-      - value: 0.0054
-        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 35
-      - value: 0.0051
-        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 36
-      - value: 0.0047
-        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 37
     weight_rough_g:
       - value: 0.15
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 23
@@ -1940,17 +1934,6 @@ coins:
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 33
       - value: 0.36
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 34
-      - value: 0.14
-        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 35
-        fragment:
-          de: 'Anhang, Abkürzungsliste: «f fragment». Das Gewicht ist das des Fragments, nicht einer ganzen Münze.'
-          en: 'Appendix, list of abbreviations: «f fragment». The weight is that of the fragment, not of a whole coin.'
-          uk: 'Додаток, список скорочень: «f fragment». Вага належить фрагменту, а не цілій монеті.'
-          da: 'Appendiks, forkortelsesliste: «f fragment». Vægten er fragmentets, ikke en hel mønts.'
-      - value: 0.28
-        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 36
-      - value: 0.31
-        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 37
     issuing_entity: danish_realm
     verified: false
     fineness_verified: true
@@ -2029,6 +2012,71 @@ coins:
       - 2016:1 nr 37
     metal: silver_billon
     metal_verified: true
+  - id: metallanalyser-2016-1-g5-nastved-lund-penning-kobber
+    fuss: seed_unsorted
+    phase: metallanalyser
+    kind: kurant
+    nominal: 1 Penning
+    year_label:
+    year_first:
+    year_last:
+    year_ranges:
+    ruler: Erik VII
+    mint:
+      - Lund
+      - Næstved
+    catalog:
+      galster: '5'
+      galster_volume: galster1972-erik7
+    metal: copper
+    fineness:
+      - value: 0.0054
+        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 35
+      - value: 0.0051
+        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 36
+      - value: 0.0047
+        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 37
+    weight_rough_g:
+      - value: 0.14
+        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 35
+        fragment:
+          de: 'Anhang, Abkürzungsliste: «f fragment». Das Gewicht ist das des Fragments, nicht einer ganzen Münze.'
+          en: 'Appendix, list of abbreviations: «f fragment». The weight is that of the fragment, not of a whole coin.'
+          uk: 'Додаток, список скорочень: «f fragment». Вага належить фрагменту, а не цілій монеті.'
+          da: 'Appendiks, forkortelsesliste: «f fragment». Vægten er fragmentets, ikke en hel mønts.'
+      - value: 0.28
+        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 36
+      - value: 0.31
+        source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 37
+    issuing_entity: danish_realm
+    verified: false
+    fineness_verified: true
+    metal_verified: true
+    weight_rough_verified: true
+    mint_verified: true
+    sources:
+      - type: literature
+        url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
+        ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 35, Appendix (XRF)
+      - type: literature
+        url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
+        ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 36, Appendix (XRF)
+      - type: literature
+        url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
+        ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 37, Appendix (XRF)
+    verification_note:
+      de: Röntgenfluoreszenzanalyse (XRF) der Oberfläche, Stücke aus dem Königlichen Münzkabinett Stockholm; kalibriert ist nur das Silber (Fehlergrenze ±0,8 %). Gewicht und Feingehalt jedes Stücks 
+        stammen aus dem Anhang der Veröffentlichung.
+      en: Surface X-ray fluorescence (XRF) of pieces in the Royal Coin Cabinet, Stockholm; only silver is calibrated (error margin ±0.8 %). Weight and fineness of each piece come from the 
+        publication's appendix.
+      uk: Рентгенофлуоресцентний аналіз (XRF) поверхні, монети з Королівського монетного кабінету в Стокгольмі; калібровано лише срібло (похибка ±0,8 %). Вага і проба кожної монети взяті з додатка до 
+        публікації.
+      da: Røntgenfluorescensanalyse (XRF) af overfladen, stykker fra Kungliga Myntkabinettet i Stockholm; kun sølvet er kalibreret (fejlmargin ±0,8 %). Vægt og finhed for hvert stykke stammer fra 
+        publikationens appendiks.
+    _metallanalyser_rows:
+      - 2016:1 nr 35
+      - 2016:1 nr 36
+      - 2016:1 nr 37
   - id: metallanalyser-2016-1-g7-10-14-15-nastved-lund-odense-randers-kopparsterling
     fuss: seed_unsorted
     phase: metallanalyser

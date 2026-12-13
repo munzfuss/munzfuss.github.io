@@ -279,6 +279,14 @@ def _copper_type(rows: list[dict], cite: str) -> dict:
     return {"metal": "copper", "metal_verified": True}
 
 
+# Galster 5, the crown hollow penny, stands for two issues: the billon one and
+# the later copper one (curator 2026-12-13). Heljeback s. 9 sets the latter,
+# «i mer eller mindre ren koppar», apart; his Nr 35-37 hold about 0,5 % Ag
+# against 67,6-18,2 % for Nr 23-34, nothing between.
+_COPPER_PENNING = ("2016_1", "5")
+_COPPER_PENNING_MAX_AG = 1.0
+
+
 def _row_key(issue: str, row: dict) -> str:
     """«2016:1 nr 38» — the issue as the series prints it plus the row number.
     Not «2016_1:38»: YAML 1.1 readers (PyYAML) resolve that as a base-60
@@ -325,11 +333,13 @@ def collect() -> tuple[list[dict], list[str]]:
             # group by the NORMALISED mint: «Naestved» / «Næstved» (and the
             # «Maestved» typo) are one mint, not three groups
             mint_key = "/".join(_MINT[m] for m in r["mint"].split("/"))
+            copper = ((issue, base) == _COPPER_PENNING and r["ag_pct"] is not None
+                      and r["ag_pct"] < _COPPER_PENNING_MAX_AG)
             groups[(issue, base, ruler_code, mint_key,
-                    r["denom"].lower())].append(r)
+                    r["denom"].lower(), copper)].append(r)
 
     coins: list[dict] = []
-    for (issue, base, ruler_code, mint, denom), rows in sorted(groups.items()):
+    for (issue, base, ruler_code, mint, denom, copper), rows in sorted(groups.items()):
         meta = _ISSUE[issue]
         lagerqvist = rows[0].get("_ll")
         if lagerqvist is not None:
@@ -383,7 +393,8 @@ def collect() -> tuple[list[dict], list[str]]:
             "id": f"{SOURCE}-{issue.replace('_', '-')}-"
                   + (base if lagerqvist is not None else f"g{base}")
                   + ("" if ruler_code else "-gotland")
-                  + (f"-{_slug(mint)}-{_slug(denom)}" if issue == "2016_1" else ""),
+                  + (f"-{_slug(mint)}-{_slug(denom)}" if issue == "2016_1" else "")
+                  + ("-kobber" if copper else ""),
             "fuss": "seed_unsorted",
             "phase": SOURCE,
             "kind": "kurant",
@@ -412,7 +423,7 @@ def collect() -> tuple[list[dict], list[str]]:
             "verified": False,
             "fineness_verified": bool(finenesses),
             "metal_verified": bool(finenesses),
-            **(_copper_type(rows, meta["cite"]) if denom.lower() == "kopparsterling" else {}),
+            **(_copper_type(rows, meta["cite"]) if copper or denom.lower() == "kopparsterling" else {}),
             "weight_rough_verified": True,
             "mint_verified": not conflict,
             "sources": sources,

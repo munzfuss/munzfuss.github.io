@@ -228,7 +228,7 @@ The museum attests the piece, its weight, its number and its find. Everything el
 | a record with neither image nor catalogue number: `undocumented_stub` in `data/v2/exclusions/`, a weight does not save it (curator 2026-12-03; 18 records) | `coin-exclusion` skill |
 | a doubtful piece, poorly preserved, of a type other specimens document: `undocumented_stub`, see «Quality first» below (curator 2026-12-03; 201 records) | `coin-exclusion` skill |
 | hvid above 5 g (3420546: 368 g, 3335685: 85 g, 3421290: 7 g): erroneous «(!)» | builder `_wrong_weight` |
-| «Silver» on a kopparsterling: unverified; «Koppar» on SHM 3259348 (Galster 5) and 302225 (Galster 142, assayed pieces are billon): no metal, `_DOUBTED_METAL` | builder |
+| «Silver» on a kopparsterling: unverified; «Koppar» on SHM 302225 (Galster 142, assayed pieces are billon): no metal, `_DOUBTED_METAL`. SHM 3259348 (Galster 5) keeps its «Koppar»: the copper issue of the type (2026-12-13) | builder |
 
 Result for the 2 923:
 

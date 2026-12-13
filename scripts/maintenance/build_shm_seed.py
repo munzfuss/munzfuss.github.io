@@ -83,11 +83,18 @@ _TYPED = {"jesse": "jesse", "hauberg": "hauberg", "galster": "galster",
 # «Litteratur» register → the name our `others` use for the same work
 _OTHERS = {"ll": "Lagerqvist"}          # «LL 7b», Lagerqvist 1970
 
-# Records whose metal cannot stand beside the type they cite. SHM 3259348 has
-# «Koppar» on a «Galster 5», the silver penny; its 148 other records of the type
-# have «Silver» → no metal, the type's own stands. SHM 302225 has «Koppar» on the
-# hvid Galster 142, whose assayed specimens (Lindblad 2017) are billon → the same. (A «kopparsterling» of «Silver», 3 records, is caught by name.)
-_DOUBTED_METAL = {"3259348", "302225_KMK"}
+# Records whose metal cannot stand beside the type they cite. SHM 302225 has
+# «Koppar» on the hvid Galster 142, whose assayed specimens (Lindblad 2017) are
+# billon → no metal, the type's own stands. (SHM 3259348, «Koppar» on Galster 5,
+# is the copper issue of that penny: kept, curator 2026-12-13. A «kopparsterling» of «Silver», 3 records, is caught by name.)
+_DOUBTED_METAL = {"302225_KMK"}
+
+# «Silver, Koppar» in the record, about 0,5 % Ag in the assay of the very same
+# piece: SHM 3490160 / 3490166 / 3490159 are Heljeback 2016:1 Nr 35 / 36 / 37
+# (weight, outline and holes agree on the photographs) — the copper issue of
+# Galster 5 (curator 2026-12-13). One piece counts once: its weight stands with
+# the assay it pairs with, the SHM record adds the museum citation and photo.
+_ASSAYED_METAL = {"3490160": "copper", "3490166": "copper", "3490159": "copper"}
 
 # Weights no hvid can have (368, 85 and 7 g; the museum's other hvide weigh
 # 0.07–1.8 g): kept as printed, marked «(!)» and out of all arithmetic.
@@ -354,12 +361,15 @@ def entry_for(side: dict) -> dict:
     if rulers == ["Erik VII"]:
         nominal = _ERIK_VII_WORTH.get(nominal, nominal)
     metal = (None if side["object_number"] in _DOUBTED_METAL
-             else _metal(side.get("materials") or []))
+             else _ASSAYED_METAL.get(side["object_number"])
+             or _metal(side.get("materials") or []))
     w, d = side.get("weight_g"), side.get("diameter_mm")
     if str(side.get("parts") or "1") != "1":      # «1» — a string in the API
         print(f"  SHM {side['object_number']}: {side['parts']} pieces, "
               "measurements left out", file=sys.stderr)
         w = d = None
+    if side["object_number"] in _ASSAYED_METAL:
+        w = None
     e = {
         "id": f"{SOURCE}-{side['object_number'].lower().replace('_', '-')}",
         "fuss": "seed_unsorted",
