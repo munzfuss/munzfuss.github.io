@@ -893,18 +893,18 @@ later hoards, the Nakskov hoard only to the type's existence by c. 1403. The SHM
 whose new type (town arms on both sides) gives exactly that t.p.q. (b) The three finds outside Nakskov — Galster 1972 s. 48.
 (c) Galster's note after 9A, from which danskmoent takes the Lund skærv. (d) Moesgaard 2005 tables 1, 3, 4.
 
-#### 2n.4 The Sterling of Næstved, Galster 4 (`c-c5d732b6`, «1403–1413», no attribution yet)
+#### 2n.4 The Sterling of Næstved, Galster 4 (`c-c5d732b6`, attribution `galster: '4'`, «1403–1413», curator 2026-12-13)
 
 **(1) The coin.** Crown / cross, the type of the cross Hvid on a smaller flan; reverse legend names Næstved, a star opens
 the legend (Lund: rose, clover or cross — Hauberg 1886 s. 166; Moesgaard 2005). Struck in mass: 538 in Bösarp, 1015 in
-Törnebyslätt, 1779 in Svendborg, 2910 in Flensborg. Our years come from the members (danskmoent «ca. 1403-1412/13»,
-Numista 1404–1413, Hauberg «vistnok fra Aar 1405», Lindahl «efter ca. 1405»), not from a curated dating.
+Törnebyslätt, 1779 in Svendborg, 2910 in Flensborg. The member records give danskmoent «ca. 1403-1412/13»,
+Numista 1404–1413, Hauberg «vistnok fra Aar 1405», Lindahl «efter ca. 1405».
 
 **(2) The datings (R = read in text / page image).**
 
 | Source | Start | End | Basis | |
 |---|---|---|---|---|
-| Hauberg 1886 s. 163 | «*vistnok fra Aar 1405, saavel i Næstved som i Lund*» | not given | not stated; s. 161: the coin of the Dec 1403 complaint «*kan ikke være Sterlingen, der omtales saaledes*», possibly an unknown issue | R (image s. 163) |
+| Hauberg 1886 s. 163 | «*vistnok fra Aar 1405, saavel i Næstved som i Lund*» | not given | not stated; s. 161: the coin of the Dec 1403 complaint «*da det ikke kan være Sterlingen, der omtales saaledes*», possibly an unknown issue | R (image s. 163) |
 | Hauberg 1899 s. 213, 227 | «*vistnok i Aaret 1405 og fortsattes derpaa gjennem en længere Aarrække*»; «*omtrent 1405*» | a longer run of years | wear and clipping in the Flensborg hoard (for the length) | R |
 | Jesse 1928 S. 100 | «*seit 1405*», Lund and Næstved | — | none | R |
 | Lindahl 1955 s. 78 | «*efter ca. 1405*», both mints | — | none | R |
@@ -959,6 +959,9 @@ Numista 1404–1413, Hauberg «vistnok fra Aar 1405», Lindahl «efter ca. 1405�
 **(5) Our row against this.** «1403–1413» is the range of the works written after the hoard analysis (Stefke, Märcher fig. 6.6,
 danskmoent). Older works start c. 1405 and, up to Galster 1972, let Næstved run beside Lund to c. 1420. The one-year
 overlap with Lund «1412–1420» renders the sources' «1412/13», not two mints at work.
+Curator 2026-12-13: «1403–1413» kept (variant A), recorded as an attribution. The year tooltip quotes Hauberg 1886, Jesse,
+Lindahl, Jensen 1973, Kilder nr. 582 / 588 / 622, Stefke, Moesgaard, Märcher and danskmoent, and says that the year of the
+first striking is not documented.
 
 **(6) Open.** (a) Stefke's manuscript of 1994 — the reasons for 1403. (b) Galster 1972 s. 18–19, 48. (c) DMS 1992 nr. 248 — the
 dating of Meløse. (d) A die study of the sterlings: «*findes endnu ikke*» (Märcher s. 380).
