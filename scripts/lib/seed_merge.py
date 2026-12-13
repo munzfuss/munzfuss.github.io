@@ -494,11 +494,12 @@ _CURATION_MARK_KEYS = ("suspect", "erroneous", "fragment", "template", "approxim
 
 def _carries_curation_mark(value) -> bool:
     """True when `value` is a list-form measurement whose any entry carries a
-    truthy `suspect`, `erroneous` or `template` annotation."""
+    curation mark or a `misprint` (schema FieldValue.misprint)."""
     if not isinstance(value, list):
         return False
     return any(
-        isinstance(entry, dict) and any(entry.get(k) for k in _CURATION_MARK_KEYS)
+        isinstance(entry, dict) and any(
+            entry.get(k) for k in (*_CURATION_MARK_KEYS, "misprint"))
         for entry in value
     )
 

@@ -476,9 +476,19 @@ def _suppress_weightless_museum_overcollection(coin: dict) -> int:
            if isinstance(s, dict) and _kmm_nid_from_url(s.get("url"))]
     if not kmm:
         return 0
+    # A specimen whose page misprints the weight (FieldValue.misprint, label
+    # «KMM <object id> (…)»): its citation is always shown, as a marked reading
+    # is never thinned, and the misprinted figure is no bound of the envelope.
+    misprinted = {m.group(1) for fv in (coin.get("weight_rough_g") or [])
+                  if isinstance(fv, dict) and fv.get("misprint")
+                  and (m := re.match(r"KMM (\d+)\b", str(fv.get("source"))))} \
+        if isinstance(coin.get("weight_rough_g"), list) else set()
     weight_giving, image_only, pure = [], [], []
     for s in kmm:
         nid = _kmm_nid_from_url(s["url"])
+        if nid in misprinted:
+            s.pop("display", None)
+            continue
         w = _kmm_specimen_weight(nid)
         if w is not None:
             weight_giving.append((s, nid, w))
@@ -523,7 +533,8 @@ def _suppress_weightless_museum_overcollection(coin: dict) -> int:
     # no source from another resource, no KMM specimen with weight or photo.
     other_resource = any(isinstance(x, dict) and not _kmm_nid_from_url(x.get("url"))
                          for x in srcs)
-    _cap(pure, 0 if (other_resource or weight_giving or image_only) else _KEEP_KMM_PURE)
+    _cap(pure, 0 if (other_resource or weight_giving or image_only or misprinted)
+         else _KEEP_KMM_PURE)
 
     # Hide the weight_rough_g readings of the dropped KMM specimens. The
     # KMM weight entries carry source label "kmk" with no nid, so we match

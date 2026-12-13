@@ -216,6 +216,19 @@ class CatalogUnverified(_StrictBase):
     options: list[str] | None = None
 
 
+class Misprint(_StrictBase):
+    """The figure a source prints for a specimen where a better record of the
+    SAME specimen gives another one — KMM 264809: the web page «1,92 g», the
+    museum's own coin ticket on its photo «1,29». It hangs on the right
+    reading (`FieldValue.misprint`), so the cell shows both on one line,
+    «1,29 ~~1,92~~ (!)», and only the right one is computed (curator
+    2026-12-13). Without a better record of the specimen the mark is
+    `FieldValue.erroneous`, on a reading of its own."""
+    value: float = Field(..., gt=0)
+    # Reader-facing, shown in the «(!)» tooltip (§0z).
+    reason: I18nText
+
+
 class FieldValue(_StrictBase):
     """A single measurement reading attributed to one source. Used as
     elements in list-form measurement fields (weight_rough_g,
@@ -343,6 +356,9 @@ class FieldValue(_StrictBase):
     # sign a weight-range bound carries; the meaning goes in the triangle's
     # tooltip, not in the source label (curator 2026-12-09).
     extreme: Literal["max", "min"] | None = None
+    # The wrong figure printed for this same specimen — see Misprint. Never a
+    # reading: no Feingewicht, no Δ, no part in thinning or matching.
+    misprint: Misprint | None = None
 
 
 class FinenessTrace(_StrictBase):

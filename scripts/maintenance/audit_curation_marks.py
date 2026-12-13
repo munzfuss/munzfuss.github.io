@@ -69,6 +69,9 @@ def _marked_readings(coin: dict, final: bool = False):
             for k in _CURATION_MARK_KEYS:
                 if e.get(k):
                     yield (f, _key(e.get("value")), e.get("source"), k)
+            if e.get("misprint"):
+                yield (f, _key(e.get("value")), e.get("source"),
+                       f"misprint {_key(e['misprint'].get('value'))}")
     # Catalogue-number marks (schema Coin.catalog_marks on the seed). On a
     # final a «(*)» / «(!)» number is a `catalog_alts` entry; an «unverified»
     # number either keeps its «(?)» or was confirmed by another member — both
@@ -94,7 +97,7 @@ def _marked_readings(coin: dict, final: bool = False):
 
 def check_marks() -> list[str]:
     # Seeds: only files that mention a mark key at all (cheap text prefilter).
-    needles = tuple(f"{k}:" for k in _CURATION_MARK_KEYS) + ("catalog_marks:",)
+    needles = tuple(f"{k}:" for k in _CURATION_MARK_KEYS) + ("misprint:", "catalog_marks:")
     marked: dict[str, set] = {}
     for p in sorted((V2 / "seed").glob("*/*.yml")):
         if not any(n in p.read_text(encoding="utf-8") for n in needles):
