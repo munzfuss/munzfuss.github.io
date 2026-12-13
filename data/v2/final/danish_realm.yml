@@ -41742,6 +41742,14 @@ coins:
         ref: KMM 733107 (Inv. FP 12666.8)
         display: false
       - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872057
+        ref: KMM 872057 (Inv. FP 18222.91)
+        display: false
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872058
+        ref: KMM 872058 (Inv. FP 18222.92)
+        display: false
+      - type: museum
         url: https://samlingar.shm.se/object/1350e5ec-5fb7-447a-a23b-9cc6cda9098b
         ref: SHM 3408275 (acc. 2901, sub-no. 30)
         image: true
@@ -41862,6 +41870,12 @@ coins:
     label: unified-dk-numista-152060
     origin: promoted
     _weights_thinned:
+      - value: 1.35
+        source: kmk
+        display: false
+      - value: 1.62
+        source: kmk
+        display: false
       - value: 1.25
         source: shm
       - value: 1.5
@@ -42194,18 +42208,27 @@ coins:
       - value: 0.3417
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 105
     weight_rough_g:
-      - value: 1.25
+      - value: 1.12
         source: kmk
-      - value: 1.29
-        source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 108
-      - value: 1.62
+      - value: 1.2
         source: kmk
         display: false
+      - value: 1.25
+        source: kmk
+        display: false
+      - value: 1.29
+        source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 108
+      - value: 1.51
+        source: kmk
+        display: false
+      - value: 1.62
+        source: kmk
       - value: 1.68
         source: kmk
         display: false
       - value: 1.71
         source: kmk
+        display: false
       - value: 1.77
         source: kmk
         display: false
@@ -42647,6 +42670,7 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/279034
         ref: KMM 279034 (Inv. FP 7946.6)
+        display: false
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/307932
         ref: KMM 307932 (Inv. FP 7628.2)
@@ -42666,7 +42690,6 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/279035
         ref: KMM 279035 (Inv. FP 7946.5)
-        display: false
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/295053
         ref: KMM 295053 (Inv. FP 9212.6)
@@ -42822,6 +42845,7 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/352446
         ref: KMM 352446 (Inv. FP 5136.7)
+        display: false
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/140144
         ref: KMM 140144 (Inv. FP 7550.2)
@@ -42979,6 +43003,17 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/741208
         ref: KMM 741208 (Inv. FP 10935.1)
+        display: false
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872040
+        ref: KMM 872040 (Inv. FP 18222.74)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872041
+        ref: KMM 872041 (Inv. FP 18222.75)
+        display: false
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872043
+        ref: KMM 872043 (Inv. FP 18222.77)
         display: false
     note:
       de: Stehender geharnischter König Christian II. in langem Mantel, Zepter und Globus Cruciger haltend. / Gekrönter Schild mit drei Löwen. Klipping, mit Skilling-Stempeln 
@@ -159180,7 +159215,6 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/139716
         ref: KMM 139716 (Inv. KP 1715.400)
-        display: false
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/157278
         ref: KMM 157278 (Inv. FP 2491.16)
@@ -161941,6 +161975,8 @@ coins:
           da: '[b]danskmoent.dk (Galster 18)[/b] angiver typens gennemsnitsvægt: [i]«gennemsnit: 2,11g»[/i].'
       - value: 2.15
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 70
+      - value: 2.15
+        source: kmk
       - value: 2.23
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 69
       - value: 2.25
@@ -161970,9 +162006,11 @@ coins:
         url:
         ref: Jesse 1928, S. 268, Nr. 705
       - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264820
+        ref: KMM 264820 (Inv. RP 597.1)
+      - type: museum
         url: https://samlinger.natmus.dk/KMM/object/264821
         ref: KMM 264821 (Inv. RP 598.1)
-        display: false
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 84
@@ -162046,6 +162084,11 @@ coins:
           as_printed: 1440—48
           value: 1440-1448
           seed: jesse-1928-skilling-christoffer
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1440-1442
+          seed: kmk-264820
         - kind: hedged
           how: museum
           source: kmk
@@ -162180,7 +162223,6 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/264822
         ref: KMM 264822 (Inv. RP 599.1)
-        display: false
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 85
@@ -167589,7 +167631,6 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/418676
         ref: KMM 418676 (Inv. FP 2642.1.1)
-        display: false
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 79; FL 33a
@@ -174154,6 +174195,8 @@ coins:
     weight_rough_g:
       - value: 2.72
         source: bruun
+      - value: 2.833
+        source: kmk
       - value: 3.32
         source: galster
       - value: 3.32
@@ -174175,6 +174218,9 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/156739
         ref: KMM 156739 (Inv. RP 379.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/873685
+        ref: KMM 873685 (Inv. FP 18370.9)
     note:
       de: Buchstabe C und Müntzzeichen über dem Wappen des Herzogtums Holstein, das Datum an den Seiten geteilt. / Leer.
       en: Letter C and mintmark above the arms of the Duchy of Holstein, the date divided at the sides. / Blank.

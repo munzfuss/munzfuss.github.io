@@ -1723,7 +1723,9 @@ def _web_only_sources(es_ids: set[str]) -> list[dict]:
                   if h.get("titel") == "Fremstilling"]
         loc = (((fremst[0].get("lokalitet") or {}).get("angivelser") or "")
                if fremst else "")
-        nation = loc.split(" - ")[0].strip() if " - " in loc else ""
+        # «Danmark - Flensborg» → the head; a bare «Danmark» (KMM 651168, no
+        # mint recorded) is the realm itself.
+        nation = loc.split(" - ")[0].strip()
         out.append({
             "id": int(rid),
             "collection": "KMM",

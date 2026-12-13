@@ -366,9 +366,12 @@ def _kmm_web_record(nid: str) -> dict | None:
     page). Same-object test is the builder's own."""
     try:
         rd = _json.loads((_KMK_CACHE_DIR / "web" / f"{nid}.json").read_text())
-        src = _json.loads((_KMK_CACHE_DIR / f"{nid}.json").read_text())
     except (FileNotFoundError, ValueError):
         return None
+    try:
+        src = _json.loads((_KMK_CACHE_DIR / f"{nid}.json").read_text())
+    except (FileNotFoundError, ValueError):
+        return rd    # cached only as a web page: there is no API record to differ from
     from build_kmk_seed import _raadata_other_object  # noqa: E402
     return None if _raadata_other_object(src, rd) else rd
 

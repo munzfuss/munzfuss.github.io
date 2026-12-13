@@ -2,7 +2,7 @@
 # Generated 2026-12-13 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/danish_realm.yml across all sources.
 #
-# Input: 11081 per-source seed entries.
+# Input: 11088 per-source seed entries.
 # Output: 1599 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
@@ -2374,6 +2374,8 @@ coins:
           da: '[b]danskmoent.dk (Galster 18)[/b] angiver typens gennemsnitsvægt: [i]«gennemsnit: 2,11g»[/i].'
       - value: 2.15
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 70
+      - value: 2.15
+        source: kmk
       - value: 2.23
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 69
       - value: 2.25
@@ -2416,6 +2418,11 @@ coins:
           as_printed: 1440—48
           value: 1440-1448
           seed: jesse-1928-skilling-christoffer
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1440-1442
+          seed: kmk-264820
         - kind: hedged
           how: museum
           source: kmk
@@ -2475,6 +2482,9 @@ coins:
         url:
         ref: Jesse 1928, S. 268, Nr. 705
       - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264820
+        ref: KMM 264820 (Inv. RP 597.1)
+      - type: museum
         url: https://samlinger.natmus.dk/KMM/object/264821
         ref: KMM 264821 (Inv. RP 598.1)
       - type: literature
@@ -2522,6 +2532,7 @@ coins:
       - hauberg-1886-skilling-christopher
       - ikmk-18206589
       - jesse-1928-skilling-christoffer
+      - kmk-264820
       - kmk-264821
       - lindahl-1955-skilling-christopher
       - metallanalyser-2016-1-g18-lund-skilling
@@ -6446,10 +6457,16 @@ coins:
       - value: 0.3417
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 105
     weight_rough_g:
+      - value: 1.12
+        source: kmk
+      - value: 1.2
+        source: kmk
       - value: 1.25
         source: kmk
       - value: 1.29
         source: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 108
+      - value: 1.51
+        source: kmk
       - value: 1.62
         source: kmk
       - value: 1.68
@@ -6862,6 +6879,15 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/662331
         ref: KMM 662331 (Inv. FP 11992.12)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872040
+        ref: KMM 872040 (Inv. FP 18222.74)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872041
+        ref: KMM 872041 (Inv. FP 18222.75)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872043
+        ref: KMM 872043 (Inv. FP 18222.77)
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247cb/1759930031611/Metallanalyser%20av%20mynt%202017:1_APPENDIXMetallanalyser%20av%20mynt_2017_1_APPENDIX.pdf
         ref: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 105, Appendix (XRF)
@@ -6926,6 +6952,9 @@ coins:
       - kmk-656015
       - kmk-659589
       - kmk-662331
+      - kmk-872040
+      - kmk-872041
+      - kmk-872043
       - metallanalyser-2017-1-g42
   - id: c-e34f6c42
     class_id: c-e34f6c42
@@ -7515,6 +7544,8 @@ coins:
         source: kmk
       - value: 1.25
         source: shm
+      - value: 1.35
+        source: kmk
       - value: 1.49
         source: kmk
       - value: 1.5
@@ -7525,6 +7556,8 @@ coins:
         source: shm
       - value: 1.59
         source: shm
+      - value: 1.62
+        source: kmk
       - value: 1.64
         source: shm
       - value: 1.67
@@ -7680,6 +7713,12 @@ coins:
         url: https://samlinger.natmus.dk/KMM/object/733107
         ref: KMM 733107 (Inv. FP 12666.8)
       - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872057
+        ref: KMM 872057 (Inv. FP 18222.91)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/872058
+        ref: KMM 872058 (Inv. FP 18222.92)
+      - type: museum
         url: https://samlingar.shm.se/object/1350e5ec-5fb7-447a-a23b-9cc6cda9098b
         ref: SHM 3408275 (acc. 2901, sub-no. 30)
         image: true
@@ -7778,6 +7817,8 @@ coins:
       - kmk-350001
       - kmk-368279
       - kmk-533321
+      - kmk-872057
+      - kmk-872058
       - shm-3408275
       - shm-3408276
       - shm-3408277
@@ -8500,6 +8541,8 @@ coins:
     weight_rough_g:
       - value: 2.72
         source: bruun
+      - value: 2.833
+        source: kmk
       - value: 3.32
         source: galster
       - value: 3.32
@@ -8535,12 +8578,16 @@ coins:
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/156739
         ref: KMM 156739 (Inv. RP 379.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/873685
+        ref: KMM 873685 (Inv. FP 18370.9)
     issuing_entity: danish_realm
     composed_of:
       - dk-bruun-4156
       - dk-galster-c3g-93
       - dk-numista-476670
       - kmk-156739
+      - kmk-873685
   - id: c-fb6512b2
     class_id: c-fb6512b2
     label: unified-dk-galster-c3g-94
