@@ -1074,8 +1074,10 @@ Lindahl's trade ban of summer 1422.
 fineness ranges start at 0). Three further references stand with the billon penny only (checked 2026-12-13):
 - *Numista 475742* describes a silver coin.
 - *Sieg 2* comes from that Numista page alone («SIEG# 2»); whether Sieg gives the copper penny the same number is not known.
-  ⚠ Numista gives the Skærv (143452) «SIEG# E7-2», so two coins carry Sieg 2 in our data; hypothesis: two editions. A Sieg
-  catalogue would settle both points.
+  ⚠ Numista gives the Skærv (143452) «SIEG# E7-2», so two coins carry Sieg 2 in our data. One number for
+  both is not Sieg's practice: each denomination has its own, by rising value within the ruler (`docs/SOURCES.md` §13.12), and Erik's known
+  numbers fit (2 Skærv, 5–6 Sterling, 11 Hvid, 13.1 Søsling, 14–15 Gros). So the Penning's «2» is from another edition or wrong
+  (hypothesis). A Sieg catalogue would settle both points.
 - *Thomsen 11095 / 11097* are pieces of one collection, cited by Jesse S. 267 without their metal; the volume is not readable
   online (archive.org `cataloguedelacol00krer`, restricted).
 
