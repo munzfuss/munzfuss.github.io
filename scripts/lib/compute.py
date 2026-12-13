@@ -157,6 +157,17 @@ def marker_reasons(v) -> dict[str, tuple[str, object]]:
     return out
 
 
+def weight_misprints(readings) -> dict[str, object]:
+    """{label: Misprint} for the weight readings of a specimen whose source
+    misprints its weight (`FieldValue.misprint`), keyed by the labels
+    `normalise_field` gives them. Shown beside the reading, never computed."""
+    if not isinstance(readings, list):
+        return {}
+    shown = [fv for fv in readings if getattr(fv, "display", True) is not False]
+    return {lab: fv.misprint for fv, lab in zip(shown, _reading_labels(shown))
+            if lab and getattr(fv, "misprint", None)}
+
+
 def weight_extremes(readings, ranges) -> dict[str, str]:
     """{label: kind} for the weight readings a source names as the heaviest /
     lightest of the type (`FieldValue.extreme` → «max» / «min») and for the
@@ -856,6 +867,9 @@ class ComputedCoin:
     # the type: {label: "max" | "min" | "range_max" | "range_min"} — a
     # FieldValue.extreme, or a bound of a weight_range_g. Rendered ▲ / ▼.
     weight_extremes: dict[str, str] = field(default_factory=dict)
+    # {label: Misprint} — the wrong figure a source prints for the same
+    # specimen, shown beside the right one with «(!)».
+    weight_misprints: dict[str, object] = field(default_factory=dict)
     weight_fein_groups: list[DisplayGroup] = field(default_factory=list)
     # Per-source Δ values, collapsed by rounded delta_g. Each group carries
     # delta_pct on it (computed from the canonical value ÷ soll_fein) so
@@ -1710,6 +1724,7 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
     cc.weight_marks.update({f"fin:{k}": v for k, v in cc.fineness_marks.items()})
     cc.diameter_marks = marker_reasons(coin.diameter_mm)
     cc.weight_extremes = weight_extremes(w_field, coin.weight_range_g)
+    cc.weight_misprints = weight_misprints(w_field)
 
     # Primary values (first list entry) drive the table's main display
     # and the "primary" Feingewicht/delta computation.

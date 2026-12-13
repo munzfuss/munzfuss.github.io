@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib.paths import IKMK_CACHE as CACHE_DIR  # noqa: E402
 
 MANIFEST = CACHE_DIR / "_manifest.json"
-USER_AGENT = "Mozilla/5.0 (research; muentzfuesse project; serhii)"
+USER_AGENT = "Mozilla/5.0 (research; numismatic register)"
 SLEEP_SECS = 0.5
 
 # Scope note (curator 2026-05-29). The keep-scope is multi-level:

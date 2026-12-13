@@ -3988,6 +3988,9 @@ def _collect_field_list(members: list[dict], field: str,
                 # «heaviest / lightest piece of the type» (FieldValue.extreme)
                 if item.get("extreme"):
                     entry["extreme"] = item["extreme"]
+                # the wrong figure printed for the same specimen
+                if item.get("misprint"):
+                    entry["misprint"] = item["misprint"]
                 # `fragment` is no disbelief in the figure: a fragment and a
                 # whole coin of one source can weigh the same (SHM, Galster 5:
                 # 12 such weights), and the whole coin's reading stays unmarked

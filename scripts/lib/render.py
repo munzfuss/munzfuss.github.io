@@ -570,6 +570,10 @@ def resolve_tips(items, ui: dict, lang: str) -> str:
     if any(UI_KEY_MARK in o for o in out):
         pat = re.compile(re.escape(UI_KEY_MARK) + r"([\w.]+)" + re.escape(UI_KEY_MARK))
         out = [pat.sub(lambda m: i18n.ui_get(ui, m.group(1), lang), o) for o in out]
+    # «{source.<key>}» in a source label: a word of the label that needs the
+    # reader's language («KMM 264809 ({source.museum_ticket})»).
+    out = [re.sub(r"\{(source\.\w+)\}", lambda m: i18n.ui_get(ui, m.group(1), lang), o)
+           if isinstance(o, str) else o for o in out]
     return "\n".join(out)
 
 

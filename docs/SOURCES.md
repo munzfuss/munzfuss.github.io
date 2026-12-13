@@ -2657,3 +2657,23 @@ eller Zellerfeld», «Serridslev/Roskilde», «Hamar/Oslo», «København ell. A
   file (the old `scripts/cache/` prefix is accepted); `library.py fetch <rel>`
   restores a missing one from the release backup or the origin. Text layers
   (`pages/*.txt`, `*.extract.txt`) are still in the cache.
+
+### 13.32 KMM object page — the weight can be mistyped; the ticket on the photo has the original (2026-12-13)
+
+- **Symptom.** A weight outside its type: KMM 264809, copper sterling of Næstved
+  (Galster 7), «1,92 g», where the heaviest other piece is 1.38 g.
+- **Cause.** The page disagrees with the museum's old coin ticket, photographed
+  with the coin (the image whose `filnavn` ends in `_c.tif` or `_d.tif`). The
+  ticket of 264809 says «1,29» (hypothesis: digits swapped in data entry). The pages of two Gurre grosses
+  have each other's weight: 264816 page «1,58 g», ticket «1,05»; 175324 page
+  «1,05 g», ticket «1,58»; 264811 (the gold off-strike of the Lund sterling, not in our
+  tables): page «9,85 g», ticket «9,55», as Jensen 1975 and Denar til daler 2018
+  s. 378 print. The other 12 photographed pieces checked the same day agree with
+  their tickets within 0.02 g.
+- **Fix.** Before using an odd KMM weight, look at the ticket:
+  `https://samlinger.natmus.dk/kmm/asset/<n>.jpg`, `<n>` from the page's
+  `billeder[].id` («KMM-57017»). Compare the inventory number on the ticket
+  with the page's. A confirmed misprint goes into the seed as `misprint` on
+  the right reading (`reading-marker` skill).
+- **Not a misprint.** One ticket can serve two pieces and then lists both weights
+  (264814 / 264815: «0,79», «0,85»).

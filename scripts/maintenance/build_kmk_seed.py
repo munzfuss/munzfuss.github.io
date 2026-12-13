@@ -331,7 +331,18 @@ _KMM_LOCALITY_NOT_MINT = {168042, 168043, 83151}
 # Frederik II's Hede 9, 11, 12 and 14, and Hede's header for all four names
 # København alone. The museum's attestation is kept, both mints, but marked
 # unverified so the disagreement shows as (?) (curator 2026-10-06).
-_KMM_DISPUTED_JOINT_MINTS = {frozenset({"kopenhagen", "frederiksborg"})}
+# «Gurre og Lund» on every gros of Erik VII (KMM 264816, 175324; 176124, 264817):
+# Galster, Lindahl, Jesse and Hauberg give one mint per type, Gurre for Galster 16,
+# Lund for Galster 13.
+_KMM_DISPUTED_JOINT_MINTS = {frozenset({"kopenhagen", "frederiksborg"}),
+                             frozenset({"gurre", "lund"})}
+
+
+def _is_disputed_joint(mint) -> bool:
+    """`mint` is a list, or still one string «Gurre og Lund» that only the
+    seed writer splits."""
+    parts = mint if isinstance(mint, list) else re.split(r"\s+og\s+", mint or "")
+    return frozenset(canon_for_alias(m) for m in parts) in _KMM_DISPUTED_JOINT_MINTS
 
 
 # A KMM `place` that is a whole COUNTRY, not a mint: «Tysk» («German») on the
@@ -1127,7 +1138,7 @@ def _raadata_other_object(src: dict, rd: dict) -> bool:
 _RAADATA_NOMINAL_RE = re.compile(
     r"^(?:\d+|½|¼|⅛|\d+/\d+)?[ -]?"
     r"(?:skilling|søsling|hvid|penning|gylden|dukat|speciedaler|specie|"
-    r"rigsdaler|daler|mark|øre|kroner?|(?:viertel ?)?witten|hulpenning)"
+    r"sterling|rigsdaler|daler|mark|øre|kroner?|(?:viertel ?)?witten|hulpenning)"
     r"(?:[ -](?:rigsmønt|lybsk|danske?|kurant|courant|banco|rigsbank))?$",
     re.IGNORECASE,
 )
@@ -1528,8 +1539,7 @@ def build_entry(src) -> dict | None:
         "metal_verified": metal is not None,
         "mint": mint,
         "mint_verified": mint is not None and not _alt_place and not (
-            isinstance(mint, list)
-            and frozenset(canon_for_alias(m) for m in mint) in _KMM_DISPUTED_JOINT_MINTS),
+            _is_disputed_joint(mint)),
         "ruler": _ruler(src),
         "mintmaster": mintmaster,
         "year_first": yf,
@@ -1723,7 +1733,9 @@ def _web_only_sources(es_ids: set[str]) -> list[dict]:
                   if h.get("titel") == "Fremstilling"]
         loc = (((fremst[0].get("lokalitet") or {}).get("angivelser") or "")
                if fremst else "")
-        nation = loc.split(" - ")[0].strip() if " - " in loc else ""
+        # «Danmark - Flensborg» → the head; a bare «Danmark» (KMM 651168, no
+        # mint recorded) is the realm itself.
+        nation = loc.split(" - ")[0].strip()
         out.append({
             "id": int(rid),
             "collection": "KMM",

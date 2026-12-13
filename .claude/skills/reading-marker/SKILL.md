@@ -102,6 +102,31 @@ opens with a generic bold headline per kind («Помилкове / Підозр
 Removing a mark is the same procedure with step 4 replaced by deleting the key
 from the seed reading.
 
+## A misprinted weight beside the right one of the SAME specimen
+
+When a better record of the very same specimen gives another weight (the museum's
+own ticket on the KMM photo against the figure on the object page), do not make
+two readings. The seed reading is the right one, and the wrong figure hangs on it
+(schema `Misprint`, curator 2026-12-13):
+
+```yaml
+weight_rough_g:
+  - value: 1.29
+    source: KMM 264809 ({source.museum_ticket})   # ui.yml key, shown in the reader's language
+    misprint:
+      value: 1.92
+      reason: {de, en, uk, da}
+```
+
+One line in the cell, «1,29 ~~1,92~~ (!)»; fine weight, pieces per mark, Δ, matching
+and thinning use the right figure only, and the specimen's citation is never
+thinned (the label must start with «KMM <object id>»). It survives a re-seed. An
+erratum is not used: it would remove the printed figure from the page. Needs the
+curator's «так», like any «(!)». Without a better record of the specimen use
+`erroneous` on the reading itself; that reading is still computed and shown on a
+line of its own (curator 2026-09-04, `compute.marker_reasons`), whatever the
+table above says about arithmetic.
+
 ## A mark on the YEAR (not on a measurement)
 
 A source's year that must not drive the displayed year, but must stay visible
