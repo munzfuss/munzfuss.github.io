@@ -1006,8 +1006,7 @@ So the silver coin left ordinary circulation between c. 1420 and mid-1422, and m
 «*Ca. 1420-1430*») seven sterlings and one copper — but Stefke (n. 86) doubts that this find of 1908 is one closed hoard.
 
 **(5) Our row.** «1412–1420» is the range of the works that print an end. 1422 is the upper bound, reached only through the
-start of the copper coin; our copper Sterling is dated 1422, so the page shows 1420–22 without a sterling, which is the
-difference between two circa dates, not a documented pause.
+start of the copper coin; since 2026-12-13 our copper Sterling starts in 1420 (§2n.7), so the two rows meet.
 Curator 2026-12-13: «1412–1420» kept (variant A); the year tooltip extended with the older datings (c. 1405), the hoards,
 Kilder nr. 622 / 646 / 672 and the copper coin of 1422 as the upper limit.
 
@@ -1061,7 +1060,7 @@ weight ranges and averages of both works are given for the type, not by metal; t
 **(8) Open.** (a) The alloy of the crown pennies in Roskilde 1838, Korsør 1856, Antvorskov 1887 — would show whether the copper one ran on
 after 1424. (b) Skaare, NNÅ 1981 s. 141–143. (c) Fridh 2012 (275 Swedish single finds). (d) Galster 1972 s. 48.
 
-#### 2n.7 The copper sterling, Galster 7 / 10 / 14 / 15 (`c-01a90515`, dated 1422) (2026-12-13, curator request; PROPOSAL, no data changed)
+#### 2n.7 The copper sterling, Galster 7 / 10 / 14 / 15 (`c-01a90515`, 1420–1424, 1426–1430/35) (curator 2026-12-13)
 
 **(1) The coin.** Crowned E / cross; Lund, Næstved, Odense, Randers; no date on the coin. One class for the four mints (§2m).
 
@@ -1073,7 +1072,7 @@ after 1424. (b) Skaare, NNÅ 1981 s. 141–143. (c) Fridh 2012 (275 Swedish sing
 | Jesse 1928 S. 101 | «*Der Beginn … fällt ungefähr ins Jahr 1422*»; «*die schlechte Münze der Jahre 1422—24*» | the same, plus Wismar 1424 |
 | Lindahl 1955 s. 80 n. 12 | «ca. 1422»; «*Hvor længe disse mønter egentlig er blevet slået, er svært at få rede på*» | written sources |
 | Galster 1966, 1972; danskmoent | «ca. 1422» | written sources |
-| Jensen 1990 (Hikuin 17) s. 80 | «*o. 1420-O. 1440*», with a break o. 1424; «*forsøgsvis*» | the number of finds |
+| Jensen 1990 (Hikuin 17) s. 80 | «*o. 1420-o. 1440*», with a break o. 1424; «*forsøgsvis*» | the number of finds |
 | Stefke 1995 | 1422/23 (Næstved) | not argued separately |
 | **Moesgaard 2005** | «*ca. 1420-1430/35*», with a break 1424–1425 | hoards and single finds |
 | Jensen 2008 (Hikuin 35) s. 158; Hedin 2023 s. 31 | 1420–1430/35, after Moesgaard | not independent of him |
@@ -1123,8 +1122,9 @@ is Moesgaard's, c. 1420–1430/35, accepted by Jensen and Hedin and used by the 
 **(8) The span against the period boundary, 8 Oct 1424.** The recess that opens period II falls inside the break: good coin was struck
 «*I 1424-25*», and copper again «*efter det kortvarige forsøg med fuldgod mønt 1424-1425*» (Moesgaard). One unbroken span 1420–1430/35
 would show copper running through the union, which the sources deny. So the years are better given in two parts:
-- **1420–1423** — first issue; it ends with the promise of 1423. Minting into 1424 is not excluded (Galster 1966; Heljeback and some SHM
-  records have 1424), but by June 1424 the coin was current nowhere.
+- **1420–1424** — first issue. Its currency was to end at Whitsun 1423, but Galster 1966 thinks minting went on «*indtil der kom en ny
+  møntordning*», that is to the recess of 8 Oct 1424; Heljeback tab. 17 «*ca 1420-1424*». By June 1424 the coin was current nowhere
+  (Wismar), so an end in 1423 is not excluded.
 - **1426–1430/35** — second issue, after Moesgaard's two years of good coin; Märcher s. 392 ends the good coinage «*i 1425-1426*» and puts
   the copper in the second half of the 1420s.
 
@@ -1132,9 +1132,8 @@ Not two rows: both issues have one design, no work gives a mark that tells them 
 s. 388; Heljeback tab. 17 gives the second issue to «Lund, (Næstved)» without argument). Weights, finds and catalogue numbers could not be
 divided. This differs from the crown penny (§2n.6), where the metal separates the pieces. One row stands in period I, by first year.
 
-**Options.** A: one row, 1420–1423, 1426–1430/35 (recommended; replaces the single span proposed first). B: one row, 1420–1430/35, break in
-the tooltip only. C: 1420–1423/24 alone, as the documents attest, the later issue in the tooltip. D: 1422 kept.
-Under A the period texts need a sentence each: period I says copper began in 1422 (Galster), period II names no copper after 1425.
+**Set by the curator (2026-12-13):** one row in period I, 1420–1424, 1426–1430/35. The period texts still need a sentence each: period I
+says copper began in 1422 (Galster), period II names no copper after 1425.
 
 **(9) Open.** (a) The 1422/23 instrument on the coin. (b) A die study — would show whether there were two issues. (c) Moesgaard's tables
 1–4 are missing from our copy of the web reproduction (print: NNUM 2005 s. 79–86).

@@ -159941,9 +159941,9 @@ coins:
     ruler: Erik VII
     issuing_entity: danish_realm
     id: c-01a90515
-    year_first: 1422
-    year_last: 1422
-    year_label: '1422'
+    year_first: 1420
+    year_last: 1435
+    year_label: 1420-1424, 1426-1435
     year_verified: false
     mint:
       - Lund
@@ -160306,18 +160306,89 @@ coins:
         source: Lindahl 1955 (NNÅ 1955), s. 80
     uncertainty:
       year:
-        - kind: hedged
-          how: circa
+        - kind: inferred
+          how: compiled
           source: danskmoent.dk (Galster 10)
           as_printed: Erik af Pommern Kobbersterling, Lund, ca. 1422
-          value: '1422'
+          value: 1420-1424, 1426-1435
           translation:
             de: Erik von Pommern, Kupfersterling, Lund, ca. 1422
             en: Erik of Pomerania, copper sterling, Lund, c. 1422
             uk: Ерік Померанський, мідний стерлінг, Lund, бл. 1422
           seed: attribution
-        - kind: hedged
-          how: circa
+        - kind: inferred
+          how: compiled
+          source: Koppmann (ed.), Hanserecesse I 7 (Leipzig 1893), Nr. 572, s. 378
+          as_printed: Unde de copperpennyng schal in den vorscreven riken gan bette to pinxte
+          value: '1423'
+          translation:
+            de: Und der Kupferpfennig soll in den genannten Reichen bis Pfingsten gehen
+            en: And the copper penny shall be current in the said realms until Whitsun
+            uk: А мідний пфеніг має ходити в названих королівствах до Трійці
+            da: Og kobberpenningen skal gælde i de nævnte riger indtil pinse
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: Galster, Næstved mønt (Næstved 1966), cit. danskmoent.dk
+          as_printed: Snarest er udmøntningen blevet fortsat endnu nogen tid, indtil der kom en ny møntordning
+          value: '1424'
+          translation:
+            de: Am ehesten wurde die Ausmüntzung noch einige Zeit fortgesetzt, bis eine neue Müntzordnung kam
+            en: Most likely the minting was continued for some time yet, until a new coinage ordinance came
+            uk: Найімовірніше, карбування тривало ще деякий час, доки не зʼявився новий монетний порядок
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: Heljeback, Haltanalyser av danska mynt ca 1400–1448 (Metallanalyser av mynt 2016:1), s. 14
+          as_printed: ca 1420-1424
+          value: 1420-1424
+          translation:
+            de: ca 1420-1424
+            en: ca 1420-1424
+            uk: ca 1420-1424
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: Moesgaard, Erik af Pommerns danske mønter (NNUM 2005), cit. danskmoent.dk
+          as_printed: Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35
+          value: 1420-1435
+          translation:
+            de: Der Kupfersterling ist folglich auf ca. 1420–1430/35 zu datieren
+            en: The copper sterling should consequently be dated to c. 1420–1430/35
+            uk: Отже, мідний стерлінг слід датувати бл. 1420–1430/35
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: Moesgaard, Erik af Pommerns danske mønter (NNUM 2005), cit. danskmoent.dk
+          as_printed: efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge have været genoptaget og fortsat over en længere periode
+          value: 1426-1435
+          translation:
+            de: nach dem kurzen Versuch mit vollwertiger Münze 1424–1425 könnte die Prägung der Kupfersterlinge wieder aufgenommen und über einen längeren Zeitraum fortgesetzt worden sein
+            en: after the brief attempt at full-value coin in 1424–1425 the striking of copper sterlings could have been resumed and continued over a longer period
+            uk: після короткої спроби з повноцінною монетою 1424–1425 рр. карбування мідних стерлінгів могли відновити й продовжувати довший час
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: 'Märcher, in: Horsnæs, Moesgaard, Märcher (red.), Denar til daler (2018), s. 392'
+          as_printed: produktionen af dem blev genoptaget i anden halvdel af 1420’erne
+          value: 1426-1435
+          translation:
+            de: ihre Produktion in der zweiten Hälfte der 1420er Jahre wieder aufgenommen wurde
+            en: their production was resumed in the second half of the 1420s
+            uk: їх виробництво відновили в другій половині 1420-х рр.
+          seed: attribution
+        - kind: inferred
+          how: compiled
+          source: Jensen, Senmiddelalderlige mønters brugbarhed som dateringsgrundlag ved kirkefund (Hikuin 17, 1990), s. 80
+          as_printed: forsøgsvis sat dateringen af disse kobbersterlinge til o. 1420-o. 1440
+          value: 1420-1440
+          translation:
+            de: die Datierung dieser Kupfersterlinge versuchsweise auf ca. 1420–ca. 1440 gesetzt
+            en: tentatively set the dating of these copper sterlings at c. 1420–c. 1440
+            uk: датування цих мідних стерлінгів попередньо визначено як бл. 1420–бл. 1440
+          seed: attribution
+        - kind: inferred
+          how: compiled
           source: Hedin, Cirkulationen av Erik av Pommerns kopparsterling i medeltida Danmark (Myntstudier 2023:1), s. 31
           as_printed: den inte förkommer tillsammans med gros-mynt (1430-talet), vilket gör att dateringen blir ca 1420–30/35
           value: 1420-1435
@@ -160469,18 +160540,81 @@ coins:
       en: 3 Pennings (accounting equivalent)
       uk: 3 Pennings (розрахунковий еквівалент)
     year_note:
-      de: "Das Jahr nach [b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i] (Übers.: «Erik von Pommern, Kupfersterling, Lund, ca. 1422»); ebenso auf den Seiten zu
-        Galster 7, 14 und 15.\n[b]Hedin 2023 (Myntstudier 2023:1, S. 31)[/b] nach Moesgaard 2005: [i]«den inte förkommer tillsammans med gros-mynt (1430-talet), vilket gör att dateringen blir ca 1420–30/35»[/i]
-        (Übers.: «er kommt nicht zusammen mit Gros-Münzen (1430er Jahre) vor, wodurch sich die Datierung ca. 1420–30/35 ergibt»)."
-      en: "The year after [b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i] (transl.: «Erik of Pomerania, copper sterling, Lund, c. 1422»); likewise on the pages
-        for Galster 7, 14 and 15.\n[b]Hedin 2023 (Myntstudier 2023:1, p. 31)[/b] after Moesgaard 2005: [i]«den inte förkommer tillsammans med gros-mynt (1430-talet), vilket gör att dateringen blir ca 1420–30/35»[/i]
-        (transl.: «it does not occur together with gros coins (1430s), which gives the dating c. 1420–30/35»)."
-      uk: "Рік за [b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i] (перекл.: «Ерік Померанський, мідний стерлінг, Lund, бл. 1422»); так само на сторінках Galster
-        7, 14 і 15.\n[b]Hedin 2023 (Myntstudier 2023:1, с. 31)[/b] за Moesgaard 2005: [i]«den inte förkommer tillsammans med gros-mynt (1430-talet), vilket gör att dateringen blir ca 1420–30/35»[/i] (перекл.:
-        «він не трапляється разом із монетами gros (1430-ті роки), тож датування виходить бл. 1420–30/35»)."
-      da: "Året efter [b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i]; ligeså på siderne for Galster 7, 14 og 15.\n[b]Hedin 2023 (Myntstudier 2023:1, s. 31)[/b]
-        efter Moesgaard 2005: [i]«den inte förkommer tillsammans med gros-mynt (1430-talet), vilket gör att dateringen blir ca 1420–30/35»[/i] (overs.: «den forekommer ikke sammen med grosmønter (1430’erne),
-        hvilket giver dateringen ca. 1420–30/35»)."
+      de: "[b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i] (dt.: «Erik von Pommern, Kupfersterling, Lund, ca. 1422»); ebenso auf den Seiten zu Galster 7, 14 und
+        15.\n[b]Hanserecesse I 7, Nr. 572 (S. 378)[/b], Brief der hansischen Gesandten vom 22. Januar 1423: [i]«Unde de copperpennyng schal in den vorscreven riken gan bette to pinxte»[/i] (dt.: «Und der
+        Kupferpfennig soll in den genannten Reichen bis Pfingsten gehen»).\n[b]Galster 1966 (Næstved mønt)[/b], nach dem Versprechen des Königs, die Kupfermünze nur bis Pfingsten 1423 gelten zu lassen:
+        [i]«Snarest er udmøntningen blevet fortsat endnu nogen tid, indtil der kom en ny møntordning»[/i] (dt.: «Am ehesten wurde die Ausmüntzung noch einige Zeit fortgesetzt, bis eine neue Müntzordnung
+        kam»).\n[b]Heljeback 2016 (Tab. 17, S. 14)[/b]: [i]«ca 1420-1424»[/i].\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge
+        have været genoptaget og fortsat over en længere periode»[/i] (dt.: «nach dem kurzen Versuch mit vollwertiger Münze 1424–1425 könnte die Prägung der Kupfersterlinge wieder aufgenommen und über einen
+        längeren Zeitraum fortgesetzt worden sein»); [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (dt.: «Der Kupfersterling ist folglich auf ca. 1420–1430/35 zu datieren»).\n[b]Märcher
+        2018 (Denar til daler, Kap. 6, S. 392)[/b]: [i]«produktionen af dem blev genoptaget i anden halvdel af 1420’erne»[/i] (dt.: «ihre Produktion in der zweiten Hälfte der 1420er Jahre wieder aufgenommen
+        wurde»).\n[b]Jensen 1990 (Hikuin 17, S. 80)[/b]: [i]«forsøgsvis sat dateringen af disse kobbersterlinge til o. 1420-o. 1440»[/i] (dt.: «die Datierung dieser Kupfersterlinge versuchsweise auf ca.
+        1420–ca. 1440 gesetzt»).\nDaraus läßt sich der Zeitraum 1420–1424 und 1426–1430/35 ableiten. Die Unterbrechung folgt aus der Münzunion vom 8. Oktober 1424 mit den Hansestädten, nach der gute Silbermünze
+        geprägt wurde. Die Wiederaufnahme ist wahrscheinlich und beruht auf der Menge der Funde, nicht auf einer Urkunde; an den Münzen selbst lassen sich die beiden Ausgaben nicht unterscheiden."
+      en: "[b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i] (transl.: «Erik of Pomerania, copper sterling, Lund, c. 1422»); likewise on the pages for Galster 7,
+        14 and 15.\n[b]Hanserecesse I 7, Nr. 572 (p. 378)[/b], letter of the Hanseatic envoys, 22 January 1423: [i]«Unde de copperpennyng schal in den vorscreven riken gan bette to pinxte»[/i] (transl.:
+        «And the copper penny shall be current in the said realms until Whitsun»).\n[b]Galster 1966 (Næstved mønt)[/b], after the king’s promise that the copper coin would be current only until Whitsun
+        1423: [i]«Snarest er udmøntningen blevet fortsat endnu nogen tid, indtil der kom en ny møntordning»[/i] (transl.: «Most likely the minting was continued for some time yet, until a new coinage ordinance
+        came»).\n[b]Heljeback 2016 (table 17, p. 14)[/b]: [i]«ca 1420-1424»[/i].\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge
+        have været genoptaget og fortsat over en længere periode»[/i] (transl.: «after the brief attempt at full-value coin in 1424–1425 the striking of copper sterlings could have been resumed and continued
+        over a longer period»); [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (transl.: «The copper sterling should consequently be dated to c. 1420–1430/35»).\n[b]Märcher 2018 (Denar
+        til daler, ch. 6, p. 392)[/b]: [i]«produktionen af dem blev genoptaget i anden halvdel af 1420’erne»[/i] (transl.: «their production was resumed in the second half of the 1420s»).\n[b]Jensen 1990
+        (Hikuin 17, p. 80)[/b]: [i]«forsøgsvis sat dateringen af disse kobbersterlinge til o. 1420-o. 1440»[/i] (transl.: «tentatively set the dating of these copper sterlings at c. 1420–c. 1440»).\nFrom
+        these the period 1420–1424 and 1426–1430/35 can be derived. The break follows from the coinage union of 8 October 1424 with the Hanseatic towns, under which good silver coin was struck. The resumption
+        is probable and rests on the number of finds, not on a document; the two issues cannot be told apart on the coins themselves."
+      uk: "[b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i] (перекл.: «Ерік Померанський, мідний стерлінг, Lund, бл. 1422»); так само на сторінках Galster 7, 14
+        і 15.\n[b]Hanserecesse I 7, Nr. 572 (с. 378)[/b], лист ганзейських посланців від 22 січня 1423 р.: [i]«Unde de copperpennyng schal in den vorscreven riken gan bette to pinxte»[/i] (перекл.: «А мідний
+        пфеніг має ходити в названих королівствах до Трійці»).\n[b]Galster 1966 (Næstved mønt)[/b], після обіцянки короля, що мідна монета ходитиме лише до Трійці 1423 р.: [i]«Snarest er udmøntningen blevet
+        fortsat endnu nogen tid, indtil der kom en ny møntordning»[/i] (перекл.: «Найімовірніше, карбування тривало ще деякий час, доки не зʼявився новий монетний порядок»).\n[b]Heljeback 2016 (табл. 17,
+        с. 14)[/b]: [i]«ca 1420-1424»[/i].\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge have været genoptaget og fortsat
+        over en længere periode»[/i] (перекл.: «після короткої спроби з повноцінною монетою 1424–1425 рр. карбування мідних стерлінгів могли відновити й продовжувати довший час»); [i]«Kobbersterlingen bør
+        følgeligt dateres til ca. 1420-1430/35»[/i] (перекл.: «Отже, мідний стерлінг слід датувати бл. 1420–1430/35»).\n[b]Märcher 2018 (Denar til daler, розд. 6, с. 392)[/b]: [i]«produktionen af dem blev
+        genoptaget i anden halvdel af 1420’erne»[/i] (перекл.: «їх виробництво відновили в другій половині 1420-х рр.»).\n[b]Jensen 1990 (Hikuin 17, с. 80)[/b]: [i]«forsøgsvis sat dateringen af disse kobbersterlinge
+        til o. 1420-o. 1440»[/i] (перекл.: «датування цих мідних стерлінгів попередньо визначено як бл. 1420–бл. 1440»).\nЗвідси можна вивести період 1420–1424 і 1426–1430/35. Перерва випливає з монетної
+        унії з ганзейськими містами від 8 жовтня 1424 р., за якою карбували добру срібну монету. Відновлення карбування ймовірне й спирається на кількість знахідок, а не на документ; за самими монетами
+        два випуски розрізнити не можна."
+      da: "[b]danskmoent.dk (Galster 10)[/b]: [i]«Erik af Pommern Kobbersterling, Lund, ca. 1422»[/i]; ligeså på siderne for Galster 7, 14 og 15.\n[b]Hanserecesse I 7, Nr. 572 (s. 378)[/b], brev fra hansestædernes
+        udsendinge, 22. januar 1423: [i]«Unde de copperpennyng schal in den vorscreven riken gan bette to pinxte»[/i] (overs.: «Og kobberpenningen skal gælde i de nævnte riger indtil pinse»).\n[b]Galster
+        1966 (Næstved mønt)[/b], efter kongens løfte om, at kobbermønten kun skulle gælde til pinse 1423: [i]«Snarest er udmøntningen blevet fortsat endnu nogen tid, indtil der kom en ny møntordning»[/i].\n\
+        [b]Heljeback 2016 (tabel 17, s. 14)[/b]: [i]«ca 1420-1424»[/i].\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge
+        have været genoptaget og fortsat over en længere periode»[/i]; [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i].\n[b]Märcher 2018 (Denar til daler, kap. 6, s. 392)[/b]: [i]«produktionen
+        af dem blev genoptaget i anden halvdel af 1420’erne»[/i].\n[b]Jensen 1990 (Hikuin 17, s. 80)[/b]: [i]«forsøgsvis sat dateringen af disse kobbersterlinge til o. 1420-o. 1440»[/i].\nHeraf kan perioden
+        1420–1424 og 1426–1430/35 udledes. Afbrydelsen følger af møntunionen af 8. oktober 1424 med hansestæderne, hvorefter der blev præget god sølvmønt. Genoptagelsen er sandsynlig og hviler på antallet
+        af fund, ikke på et dokument; de to udmøntninger kan ikke skelnes på selve mønterne."
+    year_ranges:
+      -   - 1420
+          - 1424
+      -   - 1426
+          - 1435
+    year_basis_note:
+      de: "Beginn 1420:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (dt.: «Der Kupfersterling ist folglich auf ca. 1420–1430/35 zu datieren»)\n\
+        Ende der ersten Ausgabe 1424:\n[b]Heljeback 2016 (Tab. 17, S. 14)[/b]: [i]«ca 1420-1424»[/i]\n[b]Galster 1966 (Næstved mønt)[/b], nach dem Versprechen des Königs, die Kupfermünze nur bis Pfingsten
+        1423 gelten zu lassen: [i]«Snarest er udmøntningen blevet fortsat endnu nogen tid, indtil der kom en ny møntordning»[/i] (dt.: «Am ehesten wurde die Ausmüntzung noch einige Zeit fortgesetzt, bis
+        eine neue Müntzordnung kam»)\nWiederaufnahme 1426:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge have været genoptaget
+        og fortsat over en længere periode»[/i] (dt.: «nach dem kurzen Versuch mit vollwertiger Münze 1424–1425 könnte die Prägung der Kupfersterlinge wieder aufgenommen und über einen längeren Zeitraum
+        fortgesetzt worden sein»)\n[b]Märcher 2018 (Denar til daler, Kap. 6, S. 392)[/b]: [i]«produktionen af dem blev genoptaget i anden halvdel af 1420’erne»[/i] (dt.: «ihre Produktion in der zweiten
+        Hälfte der 1420er Jahre wieder aufgenommen wurde»)\nEnde 1430/35:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (dt.: «Der Kupfersterling
+        ist folglich auf ca. 1420–1430/35 zu datieren»)"
+      en: "Start 1420:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (transl.: «The copper sterling should consequently be dated to c. 1420–1430/35»)\n\
+        End of the first issue 1424:\n[b]Heljeback 2016 (table 17, p. 14)[/b]: [i]«ca 1420-1424»[/i]\n[b]Galster 1966 (Næstved mønt)[/b], after the king’s promise that the copper coin would be current only
+        until Whitsun 1423: [i]«Snarest er udmøntningen blevet fortsat endnu nogen tid, indtil der kom en ny møntordning»[/i] (transl.: «Most likely the minting was continued for some time yet, until a
+        new coinage ordinance came»)\nResumption 1426:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge have været genoptaget
+        og fortsat over en længere periode»[/i] (transl.: «after the brief attempt at full-value coin in 1424–1425 the striking of copper sterlings could have been resumed and continued over a longer period»)\n\
+        [b]Märcher 2018 (Denar til daler, ch. 6, p. 392)[/b]: [i]«produktionen af dem blev genoptaget i anden halvdel af 1420’erne»[/i] (transl.: «their production was resumed in the second half of the
+        1420s»)\nEnd 1430/35:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (transl.: «The copper sterling should consequently be dated to c. 1420–1430/35»)"
+      uk: "Початок 1420 р.:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (перекл.: «Отже, мідний стерлінг слід датувати бл. 1420–1430/35»)\nКінець
+        першого випуску 1424 р.:\n[b]Heljeback 2016 (табл. 17, с. 14)[/b]: [i]«ca 1420-1424»[/i]\n[b]Galster 1966 (Næstved mønt)[/b], після обіцянки короля, що мідна монета ходитиме лише до Трійці 1423
+        р.: [i]«Snarest er udmøntningen blevet fortsat endnu nogen tid, indtil der kom en ny møntordning»[/i] (перекл.: «Найімовірніше, карбування тривало ще деякий час, доки не зʼявився новий монетний
+        порядок»)\nВідновлення 1426 р.:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge have været genoptaget og fortsat
+        over en længere periode»[/i] (перекл.: «після короткої спроби з повноцінною монетою 1424–1425 рр. карбування мідних стерлінгів могли відновити й продовжувати довший час»)\n[b]Märcher 2018 (Denar
+        til daler, розд. 6, с. 392)[/b]: [i]«produktionen af dem blev genoptaget i anden halvdel af 1420’erne»[/i] (перекл.: «їх виробництво відновили в другій половині 1420-х рр.»)\nКінець 1430/35 рр.:\n\
+        [b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i] (перекл.: «Отже, мідний стерлінг слід датувати бл. 1420–1430/35»)"
+      da: "Begyndelse 1420:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i]\nAfslutning på første udmøntning 1424:\n[b]Heljeback 2016 (tabel 17,
+        s. 14)[/b]: [i]«ca 1420-1424»[/i]\n[b]Galster 1966 (Næstved mønt)[/b], efter kongens løfte om, at kobbermønten kun skulle gælde til pinse 1423: [i]«Snarest er udmøntningen blevet fortsat endnu nogen
+        tid, indtil der kom en ny møntordning»[/i]\nGenoptagelse 1426:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«efter det kortvarige forsøg med fuldgod mønt 1424-1425 kunne prægningen af kobbersterlinge
+        have været genoptaget og fortsat over en længere periode»[/i]\n[b]Märcher 2018 (Denar til daler, kap. 6, s. 392)[/b]: [i]«produktionen af dem blev genoptaget i anden halvdel af 1420’erne»[/i]\n\
+        Afslutning 1430/35:\n[b]Moesgaard 2005 (NNUM 2005)[/b]: [i]«Kobbersterlingen bør følgeligt dateres til ca. 1420-1430/35»[/i]"
+    year_last_or: 1430
   - fuss: luebischer_muenzfuss
     phase: II
     kind: kurant
