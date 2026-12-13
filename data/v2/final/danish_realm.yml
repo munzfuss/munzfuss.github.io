@@ -103028,6 +103028,7 @@ coins:
         - '20'
         - '34'
         - '54'
+        - '63'
     metal: billon
     metal_verified: true
     fineness_verified: true
@@ -103184,6 +103185,8 @@ coins:
         source: shm
         display: false
       - value: 0.65
+        source: kmk
+      - value: 0.65
         source: shm
         display: false
       - value: 0.66
@@ -103197,6 +103200,8 @@ coins:
       - value: 0.68
         source: shm
         display: false
+      - value: 0.69
+        source: kmk
       - value: 0.69
         source: shm
         display: false
@@ -103463,6 +103468,12 @@ coins:
         url: https://samlinger.natmus.dk/KMM/object/355631
         ref: KMM 355631 (Inv. FP 4781.5)
         display: false
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/333074
+        ref: KMM 333074 (Inv. FP 10352.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/333075
+        ref: KMM 333075 (Inv. FP 10352.2)
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247cb/1759930031611/Metallanalyser%20av%20mynt%202017:1_APPENDIXMetallanalyser%20av%20mynt_2017_1_APPENDIX.pdf
         ref: Eriksson 2017 (Metallanalyser av mynt 2017:1), Nr 1, Appendix (XRF)
@@ -105174,6 +105185,16 @@ coins:
           source: kmk
           value: 1448-1481
           seed: kmk-139318
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1448-1481
+          seed: kmk-333074
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1448-1481
+          seed: kmk-333075
       metal:
         - kind: inferred
           how: from_name
@@ -160067,12 +160088,19 @@ coins:
       - value: 0.78
         source: shm
         display: false
+      - value: 0.79
+        source: kmk
       - value: 0.8
         source: numista
       - value: 0.812
         source: shm
+      - value: 0.82
+        source: kmk
+        display: false
       - value: 0.84
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 38
+      - value: 0.85
+        source: kmk
       - value: 0.86
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 41
       - value: 0.86
@@ -160087,8 +160115,13 @@ coins:
       - value: 0.91
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 40
       - value: 0.91
+        source: kmk
+        display: false
+      - value: 0.91
         source: shm
         display: false
+      - value: 0.93
+        source: kmk
       - value: 0.96
         source: shm
         display: false
@@ -160141,6 +160174,19 @@ coins:
       - value: 1.25
         source: shm
         display: false
+      - value: 1.29
+        source: KMM 264809 ({source.museum_ticket})
+        misprint:
+          value: 1.92
+          reason:
+            de: "Das Gewicht auf der Objektseite der KMM widerspricht dem Sammlungszettel derselben Münze.\n[b]KMM, Objektseite[/b]: [i]«1,92 g»[/i].\n[b]Sammlungszettel, Foto der KMM[/b] (Inv. RP 588):
+              [i]«1,29»[/i].\nGerechnet wird mit dem Gewicht des Zettels."
+            en: "The weight on the KMM object page contradicts the museum ticket of the same coin.\n[b]KMM, object page[/b]: [i]«1,92 g»[/i].\n[b]Museum ticket, KMM photo[/b] (inv. RP 588): [i]«1,29»[/i].\n\
+              The calculations use the weight on the ticket."
+            uk: "Вага на сторінці KMM суперечить музейному ярлику тієї самої монети.\n[b]KMM, сторінка обʼєкта[/b]: [i]«1,92 g»[/i].\n[b]Музейний ярлик, фото KMM[/b] (інв. RP 588): [i]«1,29»[/i].\nДля обрахунків
+              узято вагу з ярлика."
+            da: "Vægten på KMM's objektside er i strid med museets møntseddel til samme mønt.\n[b]KMM, objektside[/b]: [i]«1,92 g»[/i].\n[b]Museets møntseddel, KMM-foto[/b] (inv. RP 588): [i]«1,29»[/i].\n\
+              Beregningerne bruger vægten på sedlen."
       - value: 1.37
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 44
       - value: 1.38
@@ -160182,6 +160228,26 @@ coins:
       - type: literature
         url:
         ref: Jesse 1928, S. 267, Nr. 698
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/175245
+        ref: KMM 175245 (Inv. FP 664.5)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264809
+        ref: KMM 264809 (Inv. RP 588.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264814
+        ref: KMM 264814 (Inv. RP 592.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264815
+        ref: KMM 264815 (Inv. RP 593.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264818
+        ref: KMM 264818 (Inv. RP 596.1)
+        display: false
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/81356
+        ref: KMM 81356 (Inv. GP 882.1)
+        display: false
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 80; FL 34-41
@@ -160526,6 +160592,36 @@ coins:
           value: 1396-1439
           seed: jesse-1928-naestved-kobbersterling
         - kind: hedged
+          how: museum
+          source: kmk
+          value: 1396-1430
+          seed: kmk-175245
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1420-1440
+          seed: kmk-264809
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1420-1430
+          seed: kmk-264814
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1420-1430
+          seed: kmk-264815
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1420-1440
+          seed: kmk-264818
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1420-1440
+          seed: kmk-81356
+        - kind: hedged
           how: circa
           source: lindahl
           as_printed: ca. 1422
@@ -160711,6 +160807,8 @@ coins:
     weight_rough_g:
       - value: 1.09
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 47
+      - value: 1.14
+        source: kmk
       - value: 1.2
         source: Hauberg 1886 (Aarbøger 1886), s. 173
       - value: 1.2
@@ -160738,6 +160836,9 @@ coins:
       - type: literature
         url:
         ref: Jesse 1928, S. 250, Nr. 484
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/177878
+        ref: KMM 177878 (Inv. BP 139.1)
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 81; FL 59-62
@@ -160789,6 +160890,11 @@ coins:
           as_printed: 13. Prägungen nach den Verträgen von 1424/25
           value: '1424'
           seed: jesse-1928-lund-soesling
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1424-1430
+          seed: kmk-177878
         - kind: hedged
           how: after
           source: lindahl
@@ -161349,6 +161455,19 @@ coins:
       - value: 1.04
         source: shm
         display: false
+      - value: 1.05
+        source: KMM 264816 ({source.museum_ticket})
+        misprint:
+          value: 1.58
+          reason:
+            de: "Das Gewicht auf der Objektseite der KMM widerspricht dem Sammlungszettel derselben Münze.\n[b]KMM, Objektseite[/b]: [i]«1,58 g»[/i].\n[b]Sammlungszettel, Foto der KMM[/b] (Inv. RP 594):
+              [i]«1,05»[/i].\nGerechnet wird mit dem Gewicht des Zettels."
+            en: "The weight on the KMM object page contradicts the museum ticket of the same coin.\n[b]KMM, object page[/b]: [i]«1,58 g»[/i].\n[b]Museum ticket, KMM photo[/b] (inv. RP 594): [i]«1,05»[/i].\n\
+              The calculations use the weight on the ticket."
+            uk: "Вага на сторінці KMM суперечить музейному ярлику тієї самої монети.\n[b]KMM, сторінка обʼєкта[/b]: [i]«1,58 g»[/i].\n[b]Музейний ярлик, фото KMM[/b] (інв. RP 594): [i]«1,05»[/i].\nДля обрахунків
+              узято вагу з ярлика."
+            da: "Vægten på KMM's objektside er i strid med museets møntseddel til samme mønt.\n[b]KMM, objektside[/b]: [i]«1,58 g»[/i].\n[b]Museets møntseddel, KMM-foto[/b] (inv. RP 594): [i]«1,05»[/i].\n\
+              Beregningerne bruger vægten på sedlen."
       - value: 1.07
         source: shm
         display: false
@@ -161446,6 +161565,9 @@ coins:
       - type: literature
         url:
         ref: Jesse 1928, S. 267, Nr. 699
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264816
+        ref: KMM 264816 (Inv. RP 594.1)
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 82–83; FL 75-99
@@ -161771,6 +161893,11 @@ coins:
           as_printed: 1396—1439
           value: 1396-1439
           seed: jesse-1928-gurre-gros
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1430-1439
+          seed: kmk-264816
         - kind: hedged
           how: decade
           source: lindahl
@@ -163294,6 +163421,8 @@ coins:
         source: shm
         display: false
       - value: 0.63
+        source: kmk
+      - value: 0.63
         source: shm
         display: false
       - value: 0.64
@@ -163452,6 +163581,9 @@ coins:
       - type: literature
         url: https://archive.org/details/y1886a87aarbger00norduoft
         ref: Hauberg 1886 (Aarbøger 1886), s. 162, Fig. 8 («Sterling eller Engelsk. Trepenning»), 12 Omskrifter
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/257148
+        ref: KMM 257148 (Inv. RP 587.1)
       - type: literature
         url: https://www.su.se/download/18.7e388b91199a31e65d247cd/1759930032121/Metallanalyser%20av%20mynt%202016:1%20APPENDIXMetallanalyser%20av%20mynt_2016_1_APPENDIX.pdf
         ref: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 3, Appendix (XRF); Stjärna
@@ -166468,6 +166600,11 @@ coins:
           value: '1405'
           seed: hauberg-1886-naestved-sterling
         - kind: hedged
+          how: museum
+          source: kmk
+          value: 1405-1420
+          seed: kmk-257148
+        - kind: hedged
           how: after
           source: lindahl
           as_printed: efter ca. 1405
@@ -167786,6 +167923,11 @@ coins:
           value: 1396-1424
           seed: jesse-1928-hulpenning
         - kind: hedged
+          how: museum
+          source: kmk
+          value: 1400-1405
+          seed: kmk-264813
+        - kind: hedged
           how: after
           source: lindahl
           as_printed: efter ca. 1405, før 1424
@@ -168110,6 +168252,8 @@ coins:
         source: shm
         display: false
       - value: 0.32
+        source: kmk
+      - value: 0.32
         source: shm
         display: false
       - value: 0.33
@@ -168179,6 +168323,9 @@ coins:
       - type: literature
         url:
         ref: Jesse 1928, S. 267, Nr. 696
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264813
+        ref: KMM 264813 (Inv. RP 471.43)
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 79; FL 33
@@ -169167,6 +169314,16 @@ coins:
           value: 1396-1439
           seed: jesse-1928-lund-sterling
         - kind: hedged
+          how: museum
+          source: kmk
+          value: 1404-1420
+          seed: kmk-264810
+        - kind: hedged
+          how: museum
+          source: kmk
+          value: 1405-1420
+          seed: kmk-709863
+        - kind: hedged
           how: after
           source: lindahl
           as_printed: efter ca. 1405
@@ -169195,6 +169352,7 @@ coins:
       jesse: '695'
       thomsen: '11079'
       others:
+        - B# 73
         - Jesse# 695
         - Fritze Lindahl# 3-15
         - Fritze Lindahl# 32
@@ -169324,11 +169482,15 @@ coins:
       - value: 0.72
         source: shm
         display: false
+      - value: 0.73
+        source: kmk
       - value: 0.74
         source: Heljeback 2016 (Metallanalyser av mynt 2016:1), Nr 2
       - value: 0.74
         source: shm
         display: false
+      - value: 0.75
+        source: kmk
       - value: 0.75
         source: shm
         display: false
@@ -169393,6 +169555,12 @@ coins:
       - type: literature
         url:
         ref: Jesse 1928, S. 267, Nr. 695
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/264810
+        ref: KMM 264810 (Inv. RP 589.1)
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/709863
+        ref: KMM 709863 (Inv. FP 12338.1)
       - type: literature
         url: https://www.danskmoent.dk/pdf2/NNA_1955_Lindahl.pdf
         ref: Lindahl 1955 (NNÅ 1955), s. 78; FL 3-15

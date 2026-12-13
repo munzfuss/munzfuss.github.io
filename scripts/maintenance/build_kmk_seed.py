@@ -331,7 +331,10 @@ _KMM_LOCALITY_NOT_MINT = {168042, 168043, 83151}
 # Frederik II's Hede 9, 11, 12 and 14, and Hede's header for all four names
 # København alone. The museum's attestation is kept, both mints, but marked
 # unverified so the disagreement shows as (?) (curator 2026-10-06).
-_KMM_DISPUTED_JOINT_MINTS = {frozenset({"kopenhagen", "frederiksborg"})}
+# «Gurre og Lund» on the Gros Galster 16 (KMM 264816): Galster, Lindahl, Jesse
+# and Hauberg name Gurre alone; Lund is the other gros, Galster 13.
+_KMM_DISPUTED_JOINT_MINTS = {frozenset({"kopenhagen", "frederiksborg"}),
+                             frozenset({"gurre", "lund"})}
 
 
 # A KMM `place` that is a whole COUNTRY, not a mint: «Tysk» («German») on the

@@ -16,6 +16,16 @@
 > `docs/TODO.md` (with full context).
 
 
+## 2026-12-13 — weighed KMM pieces, Erik VII – Christian I (branch `claude/serene-margulis-68d4e1`, unpushed)
+
+- **Done.** The KMM search was enumerated for coins with a weight and a type number; 1874 object pages read. Added:
+  14 photographed pieces of Galster 4, 5, 7, 9, 11, 14–16, 23, and before them 16 others (Galster 6, 18, 19, 22, 42,
+  85, 93, 105, 143). New on a weight reading: `misprint` (SOURCES §13.32, `reading-marker` skill).
+- **Left out on purpose** (curator saw the list): 356132, 371065 (worn flat); 13 without a photo — 130742, 131780,
+  158220, 368000, 394509, 395278, 656021, 659590, 660157, 660158, 733116, 872030, 872033; the gold off-strike 264811.
+- **Not covered:** KMM pieces with no ruler on the page; Christian I pieces dated by unusual years.
+- **Cache pointer** in the superproject is not bumped; the pages are committed inside `scripts/cache`.
+
 ## 2026-12-09 — museum-digital harvester (branch `claude/awesome-snyder-3343a1`, unpushed)
 
 - **New source** museum-digital (`global.museum-digital.org`, public JSON API, CC BY-NC-SA): `fetch_museum_digital.py`
