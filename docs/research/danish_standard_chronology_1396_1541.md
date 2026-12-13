@@ -893,6 +893,76 @@ later hoards, the Nakskov hoard only to the type's existence by c. 1403. The SHM
 whose new type (town arms on both sides) gives exactly that t.p.q. (b) The three finds outside Nakskov — Galster 1972 s. 48.
 (c) Galster's note after 9A, from which danskmoent takes the Lund skærv. (d) Moesgaard 2005 tables 1, 3, 4.
 
+#### 2n.4 The Sterling of Næstved, Galster 4 (`c-c5d732b6`, «1403–1413», no attribution yet)
+
+**(1) The coin.** Crown / cross, the type of the cross Hvid on a smaller flan; reverse legend names Næstved, a star opens
+the legend (Lund: rose, clover or cross — Hauberg 1886 s. 166; Moesgaard 2005). Struck in mass: 538 in Bösarp, 1015 in
+Törnebyslätt, 1779 in Svendborg, 2910 in Flensborg. Our years come from the members (danskmoent «ca. 1403-1412/13»,
+Numista 1404–1413, Hauberg «vistnok fra Aar 1405», Lindahl «efter ca. 1405»), not from a curated dating.
+
+**(2) The datings (R = read in text / page image).**
+
+| Source | Start | End | Basis | |
+|---|---|---|---|---|
+| Hauberg 1886 s. 163 | «*vistnok fra Aar 1405, saavel i Næstved som i Lund*» | not given | not stated; s. 161: the coin of the Dec 1403 complaint «*kan ikke være Sterlingen, der omtales saaledes*», possibly an unknown issue | R (image s. 163) |
+| Hauberg 1899 s. 213, 227 | «*vistnok i Aaret 1405 og fortsattes derpaa gjennem en længere Aarrække*»; «*omtrent 1405*» | a longer run of years | wear and clipping in the Flensborg hoard (for the length) | R |
+| Jesse 1928 S. 100 | «*seit 1405*», Lund and Næstved | — | none | R |
+| Lindahl 1955 s. 78 | «*efter ca. 1405*», both mints | — | none | R |
+| Galster 1966 | soon after the Hvid; the Dec 1403 complaint told together with the light 3-penny pieces | both mints to 1422 | narrative | R |
+| Galster 1972 (via Stefke) | «*ca. 1405-20*», both mints alike in the catalogue; s. 18–19: Næstved seems to have worked before Lund (Bösarp) | c. 1420 | hoard | not held |
+| Jensen 1973 s. 171 | «*probably in 1405 or a little earlier*», «*and soon in Lund as well*» | — | none | R |
+| Stefke 1995 | **1403** (n. 129: argued in an unpublished manuscript of 1994) | **1412/13** | hoards, the mintmasters (below) | R |
+| Moesgaard 2005 | reports 1405 and Stefke's 1403 | Stefke's closure: «*mange indicier*», but «*kan nok næppe endegyldigt bevises*» | hoards | R |
+| Märcher 2018 s. 379–380, 382 | «*fra ca. 1403*»; the complaints of 1403 «*drejede sig formentlig om sterlinge fra Næstved*» | «*formentlig omkring 1412-1413*» | complaints; hoards; the Comhaer | R |
+| danskmoent (epomg4, overview) | ca. 1403 | 1412/13 | Stefke | R |
+| Numista 143451 | 1404 | 1413 | none | R |
+
+**(3) What bounds the start.**
+- *Terminus ante quem, certain:* 31 March 1406 — the Danish piece assayed at 10 lot and rated at 2 Lübeck Pf, i.e. the
+  sterling (§2a, §4).
+- *Danish coin in general:* 6 Dec 1403 (HR I 5 Nr. 158 § 8), «*dat pagyment, dat in Denemarken geslagen wert*»; no
+  denomination named. ⚠ The two readings contradict each other: Hauberg — not the sterling; Märcher — «*formentlig*»
+  the sterling. Deed of 25 March 1405: 400 Lübeck marks «*i danske Pendinge*» (Kilder nr. 577).
+- *The word «sterling» does not decide it.* 1 May 1404 (Lund) «*viginti quatuor sterlingi*» (Kilder nr. 573); 29 March 1405
+  (Sjælland) «*in 100 mr. lubic. in sterlingis*» (nr. 578); the Copenhagen bakers' statute dated 1403 «*two engelske*»
+  (nr. 571). English pennies bore the name before and it was also a unit of account for 3 Pf (Galster 1966), so none
+  of the three proves the Danish coin.
+- So 1403 is a hypothesis of Stefke and Märcher, 1405 one of Hauberg repeated by Jesse and Lindahl; no source states
+  the year of the first striking.
+
+**(4) What bounds the end.** No document names the closure. The indirect case (Stefke, accepted by Märcher):
+
+| Hoard | Closed (Stefke) | Næstved | Lund | Lund share [C] |
+|---|---|---|---|---|
+| Bösarp 1896 | c. 1410 | 538 | 0 | 0 % |
+| Meløse 1866 | c. 1415 | 120 | 5 | 4 % |
+| Helsingør 1952 | c. 1415–17 | 9 | 0 | 0 % |
+| Törnebyslätt 1934 | a little later | 1015 | 435 | 30 % |
+| Stege 1898 | c. 1420 | 327 | 366 | 53 % |
+| Svendborg 1885 | c. 1425 (gold from 1419) | 1779 | 1971 | 53 % |
+| Flensborg 1897 | 2nd half of the 1420s | 2910 | 4905 | 63 % |
+| Växjö 1912 | c. 1430 or later | 226 [C] | 340 | 60 % |
+
+- *Mintmaster:* Gert Comhaer is «*Muntmester to Nestwede*» on 27 May 1407 (Kilder nr. 588), seals at Lund on
+  31 Jan 1412 without a title, and is mintmaster «*to Lunden*» on 29 Nov 1413 (Stefke: or 1 Dec).
+- *His gravestone at Lund:* «*monetarius regni Dacie*», with no second mintmaster known (Stefke: a weak indication).
+- *Reservation:* «*Man kann nicht mit Sicherheit ausschließen, daß die Münzstätte Næstved noch ein paar Jahre lang
+  kümmerlich fortexistiert hat*» (Stefke) — «*irgendwelche Indizien dafür gibt es nicht*».
+
+> ⚠ **The Meløse hoard is dated differently.** Stefke: around 1415; Märcher tab. 6.4: «*Ca. 1405-1410*». With five Lund
+> sterlings in it, the earlier date would put Lund before 1412/13, against Märcher's own text (s. 380). Stefke's
+> argument is the Stralsund Witten Jesse 443, 8 of 11 identified.
+
+> ⚠ **Counts differ between works:** Bösarp 538 (Stefke, from the original) / 521 (Lindahl); Flensborg Næstved 2910 (Stefke,
+> Lindahl) / 2913 (Hauberg 1899, table).
+
+**(5) Our row against this.** «1403–1413» is the range of the works written after the hoard analysis (Stefke, Märcher fig. 6.6,
+danskmoent). Older works start c. 1405 and, up to Galster 1972, let Næstved run beside Lund to c. 1420. The one-year
+overlap with Lund «1412–1420» renders the sources' «1412/13», not two mints at work.
+
+**(6) Open.** (a) Stefke's manuscript of 1994 — the reasons for 1403. (b) Galster 1972 s. 18–19, 48. (c) DMS 1992 nr. 248 — the
+dating of Meløse. (d) A die study of the sterlings: «*findes endnu ikke*» (Märcher s. 380).
+
 ## §3. What the series shows [C, «можна вважати»]
 
 1. **Three kinds of tie, in sequence.** (a) 1424: a common formula — Danish coin = Lübeck coin by treaty (the only
