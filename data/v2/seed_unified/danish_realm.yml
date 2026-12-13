@@ -2,8 +2,8 @@
 # Generated 2026-12-13 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/danish_realm.yml across all sources.
 #
-# Input: 11108 per-source seed entries.
-# Output: 1599 unified entries (one per physical coin).
+# Input: 11109 per-source seed entries.
+# Output: 1600 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
 # it absorbed via the §5.2 match hierarchy. `weight_rough_g[]`,
@@ -143511,6 +143511,33 @@ coins:
     issuing_entity: danish_realm
     composed_of:
       - kmk-78438
+  - id: c-a3562bf4
+    class_id: c-a3562bf4
+    label: unified-kmk-784784
+    fuss: seed_unsorted
+    phase: kmk
+    kind: kurant
+    nominal: sechsling/søsling
+    year_first: 1546
+    year_last: 1546
+    year_label: '1546'
+    catalog:
+      hede: 21C
+      schou: '1'
+    metal_verified: false
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.94
+        source: kmk
+    sources:
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/784784
+        ref: KMM 784784 (Inv. FP 186.1)
+    issuing_entity: danish_realm
+    composed_of:
+      - kmk-784784
   - id: c-8f95a327
     class_id: c-8f95a327
     label: unified-kmk-78510

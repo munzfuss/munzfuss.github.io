@@ -1,9 +1,9 @@
 # V2 seed_unified for political entity `danish_norway`.
-# Generated 2026-12-12 by scripts/maintenance/merge_seeds_cross_source.py
+# Generated 2026-12-13 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/danish_norway.yml across all sources.
 #
-# Input: 2851 per-source seed entries.
-# Output: 556 unified entries (one per physical coin).
+# Input: 2852 per-source seed entries.
+# Output: 557 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
 # it absorbed via the §5.2 match hierarchy. `weight_rough_g[]`,
@@ -11,7 +11,7 @@
 # every reading per CLAUDE.md §9a. `sources[]` is the union.
 
 id: danish_norway
-generated_at: '2026-12-12'
+generated_at: '2026-12-13'
 coins:
   - id: c-aad58b83
     class_id: c-aad58b83
@@ -43283,6 +43283,35 @@ coins:
     issuing_entity: danish_norway
     composed_of:
       - ikmk-18244029
+  - id: c-c091d911
+    class_id: c-c091d911
+    label: unified-kmk-104375
+    fuss: seed_unsorted
+    phase: kmk
+    kind: kurant
+    nominal: dobbelt hvid
+    year_first: 1523
+    year_last: 1524
+    year_ranges:
+      -   - 1523
+          - 1524
+    year_label: 1523-1524
+    catalog:
+      schou: '3'
+    metal_verified: false
+    weight_rough_verified: true
+    mint_verified: false
+    verified: false
+    weight_rough_g:
+      - value: 0.67
+        source: kmk
+    sources:
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/104375
+        ref: KMM 104375 (Inv. GP 2369.10)
+    issuing_entity: danish_norway
+    composed_of:
+      - kmk-104375
   - id: c-8458c886
     class_id: c-8458c886
     label: unified-kmk-122078

@@ -1137,7 +1137,8 @@ def _raadata_other_object(src: dict, rd: dict) -> bool:
 # rigsmønt»).
 _RAADATA_NOMINAL_RE = re.compile(
     r"^(?:\d+|½|¼|⅛|\d+/\d+)?[ -]?"
-    r"(?:skilling|søsling|hvid|penning|gylden|dukat|speciedaler|specie|"
+    r"(?:skilling|sechsling/søsling|søsling|dobbelt[ -]?hvid|hvid|penning|"
+    r"gylden|dukat|speciedaler|specie|"
     r"sterling|rigsdaler|daler|mark|øre|kroner?|(?:viertel ?)?witten|hulpenning)"
     r"(?:[ -](?:rigsmønt|lybsk|danske?|kurant|courant|banco|rigsbank))?$",
     re.IGNORECASE,

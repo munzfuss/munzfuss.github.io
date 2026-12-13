@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts" / "maintenance")]
 
 import absorb_seeds_into_final_v2 as absorb  # noqa: E402
+import build_kmk_seed as builder  # noqa: E402
 
 
 class WebOnlyRecord(unittest.TestCase):
@@ -36,6 +37,11 @@ class WebOnlyRecord(unittest.TestCase):
     def test_uncached_object_has_neither(self):
         self.assertIsNone(absorb._kmm_specimen_weight("900000002"))
         self.assertFalse(absorb._kmm_specimen_has_image("900000002"))
+
+    def test_two_word_denominations_are_read(self):
+        self.assertEqual(builder._raadata_nominal([" dobbelt hvid"]), "dobbelt hvid")
+        self.assertEqual(builder._raadata_nominal(["Sechsling/søsling", "B 171a"]),
+                         "Sechsling/søsling")
 
 
 if __name__ == "__main__":
