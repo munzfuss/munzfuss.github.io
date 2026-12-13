@@ -224,7 +224,7 @@
 {%- endif -%}
 {%- set _rcls = (_rw ~ (' msr-sh' if coin.msr_short_n else ''))|trim -%}
 <tr{% if _rcls %} class="{{ _rcls }}"{% endif %}>
-  <td class="c-nom">{%- if coin.raw.kind == 'gedenk' %}<span class="ged-mark" data-tooltip="{{ ui_get('label.gedenk') }}">✦</span>&nbsp;{% endif -%}{%- set _nu = umark(coin.raw, 'nominal') if not coin.raw.nominal_verified else none -%}{{ uopen(_nu) }}{{ coin.raw.nominal|nominal_nbsp|safe }}{% if not coin.raw.nominal_verified %}{{ uq(_nu) }}{% endif %}{%- for a in coin.raw.nominal_alts or [] if a.value != coin.raw.nominal %} <span class="nominal-alt">{{ a.value|nominal_nbsp|safe }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
+  <td class="c-nom">{%- if coin.raw.kind == 'gedenk' %}<span class="ged-mark" data-tooltip="{{ ui_get('label.gedenk') }}">✦</span>&nbsp;{% endif -%}{%- set _nu = umark(coin.raw, 'nominal') if not coin.raw.nominal_verified else none -%}{{ uopen(_nu) }}{{ coin.raw.nominal|nominal_nbsp|safe }}{% if not coin.raw.nominal_verified %}{{ uq(_nu) }}{% endif %}{%- for a in coin.raw.nominal_alts|group_alts(lang) if a.value != coin.raw.nominal %} <span class="nominal-alt">{{ a.value|nominal_nbsp|safe }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
   <td class="c-year">{%- if coin.raw.year_label -%}
     {%- set parts = coin.raw.year_label.split(',') -%}
     {#- The (?) sits INSIDE the last chunk: `.yr-chunk` is display:block, so a
@@ -232,10 +232,10 @@
     {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified else none -%}{#- A curated year note replaces the tooltip; a compiled hedged range keeps its «[ ]» (curator 2026-11-30). -#}{%- if coin.raw.year_note -%}{%- set _yu = {'kind': 'hedged', 'bracket': True, 'tip': coin.raw.year_note|t(lang), 'btip': (coin.raw.year_basis_note|t(lang) if coin.raw.year_basis_note else none)} if _yu and _yu.bracket else none -%}{%- endif -%}
     {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% if coin.raw.year_first_approx %}~{% endif %}{% endif %}{{ p.strip()|year_part(coin.raw, loop.first, loop.last) }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
     {%- set shown = parts|map('trim')|list -%}
-    {%- for a in coin.raw.year_alts or [] if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
+    {%- for a in coin.raw.year_alts|group_alts(lang) if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
   {%- endif -%}</td>
   <td class="c-ruler">{%- set _ru = umark(coin.raw, 'ruler') if not coin.raw.ruler_verified else none -%}{{ uopen(_ru) }}{{ coin.raw.ruler|ruler(lang, coin.raw.fuss) }}{%- set _rg = coin.raw|ruler_regent(lang) %}{% if _rg %} <span class="regent" data-tooltip="{{ ui_get(_rg[1]) }}">({{ _rg[0] }})</span>{% endif -%}{%- if not coin.raw.ruler_verified %}{{ uq(_ru) }}{% endif -%}
-    {%- for a in coin.raw.ruler_alts or [] if a.value != coin.raw.ruler %} <span class="ruler-alt">{{ a.value|ruler(lang, coin.raw.fuss) }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
+    {%- for a in coin.raw.ruler_alts|group_alts(lang) if a.value != coin.raw.ruler %} <span class="ruler-alt">{{ a.value|ruler(lang, coin.raw.fuss) }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
   <td class="c-entity">
     {# V2 issuing_entity may be a list (joint-jurisdiction coins per V2_PIPELINE.md
        §3.10). Render one badge per entity in order; scalar shows a single badge. #}
@@ -295,8 +295,8 @@
       {#- No «(?)» / «[ ]» on the metal: not useful to the reader (curator
           2026-10-29); metal_verified and Coin.uncertainty stay in the data. -#}
       <span class="nw">{{ metals[coin.raw.metal] }}</span>
-      {%- for a in coin.raw.metal_alts or [] if a.value != coin.raw.metal and a.kind == 'variant' %}, <span class="nw variant-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ (metals[a.value] if a.value in metals else a.value)|lower }}</span>{% endfor -%}
-      {%- for a in coin.raw.metal_alts or [] if a.value != coin.raw.metal and a.kind != 'variant' %} <span class="mint-alt">{{ metals[a.value] if a.value in metals else a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
+      {%- for a in coin.raw.metal_alts|group_alts(lang) if a.value != coin.raw.metal and a.kind == 'variant' %}, <span class="nw variant-mark" data-tooltip="{{ a.tip }}">{{ (metals[a.value] if a.value in metals else a.value)|lower }}</span>{% endfor -%}
+      {%- for a in coin.raw.metal_alts|group_alts(lang) if a.value != coin.raw.metal and a.kind != 'variant' %} <span class="mint-alt">{{ metals[a.value] if a.value in metals else a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
     {%- else -%}{{ nv() }}{%- endif -%}
   </td>
   {%- if std_table %}{{ std_cells(coin) }}{% else %}
@@ -490,7 +490,7 @@
       {%- if not coin.raw.mint_verified %}{{ uq(_nu) }}{% endif -%}
     {%- else -%}{{ nv() }}{%- endif -%}
     {%- set _mints = coin.raw.mint if coin.raw.mint is not string else [coin.raw.mint] -%}
-    {%- for a in coin.raw.mint_alts or [] if a.value not in (_mints or []) %} <span class="mint-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
+    {%- for a in coin.raw.mint_alts|group_alts(lang) if a.value not in (_mints or []) %} <span class="mint-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
     {%- set _hma = mint_hedged_alts(coin.raw) -%}{%- if _hma %}{% set _hmu = umark(coin.raw, 'mint') %}{% for m in _hma %} <span class="mint-alt">{{ m|mint_label(coin.raw.year_first) }}{{ uq(_hmu) }}</span>{% endfor %}{% endif -%}
   </td>
   <td class="c-note">{%- if coin.raw.nominal_equiv -%}<span class="nom-equiv nw">{{ coin.raw.nominal }} = {{ coin.raw.nominal_equiv }}</span>{%- if coin.raw.note %}<br>{% endif -%}{%- endif -%}{{ (coin.raw.note|t(lang))|safe if coin.raw.note else '' }}</td>
@@ -554,7 +554,7 @@
    are dropped entirely. Fine-weight column is also omitted (always zero for copper). #}
 {%- macro coin_row_copper(coin) %}
 <tr class="rw-cp">
-  <td class="c-nom">{%- set _nu = umark(coin.raw, 'nominal') if not coin.raw.nominal_verified else none -%}{{ uopen(_nu) }}{{ coin.raw.nominal|nominal_nbsp|safe }}{% if not coin.raw.nominal_verified %}{{ uq(_nu) }}{% endif %}{%- for a in coin.raw.nominal_alts or [] if a.value != coin.raw.nominal %} <span class="nominal-alt">{{ a.value|nominal_nbsp|safe }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
+  <td class="c-nom">{%- set _nu = umark(coin.raw, 'nominal') if not coin.raw.nominal_verified else none -%}{{ uopen(_nu) }}{{ coin.raw.nominal|nominal_nbsp|safe }}{% if not coin.raw.nominal_verified %}{{ uq(_nu) }}{% endif %}{%- for a in coin.raw.nominal_alts|group_alts(lang) if a.value != coin.raw.nominal %} <span class="nominal-alt">{{ a.value|nominal_nbsp|safe }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
   <td class="c-year">{%- if coin.raw.year_label -%}
     {%- set parts = coin.raw.year_label.split(',') -%}
     {#- The (?) sits INSIDE the last chunk: `.yr-chunk` is display:block, so a
@@ -562,10 +562,10 @@
     {%- set _yu = umark(coin.raw, 'year') if not coin.raw.year_verified else none -%}{#- A curated year note replaces the tooltip; a compiled hedged range keeps its «[ ]» (curator 2026-11-30). -#}{%- if coin.raw.year_note -%}{%- set _yu = {'kind': 'hedged', 'bracket': True, 'tip': coin.raw.year_note|t(lang), 'btip': (coin.raw.year_basis_note|t(lang) if coin.raw.year_basis_note else none)} if _yu and _yu.bracket else none -%}{%- endif -%}
     {%- for p in parts %}<span class="yr-chunk">{% if loop.first %}{{ uopen(_yu) }}{% if coin.raw.year_first_approx %}~{% endif %}{% endif %}{{ p.strip()|year_part(coin.raw, loop.first, loop.last) }}{% if not loop.last %},{% elif not coin.raw.year_verified %}{{ uq(_yu, fallback=(coin.raw.year_note|t(lang) if coin.raw.year_note else none)) }}{% endif %}</span>{% endfor -%}
     {%- set shown = parts|map('trim')|list -%}
-    {%- for a in coin.raw.year_alts or [] if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
+    {%- for a in coin.raw.year_alts|group_alts(lang) if a.value not in shown %} <span class="yr-chunk yr-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
   {%- endif -%}</td>
   <td class="c-ruler">{%- set _ru = umark(coin.raw, 'ruler') if not coin.raw.ruler_verified else none -%}{{ uopen(_ru) }}{{ coin.raw.ruler|ruler(lang, coin.raw.fuss) }}{%- set _rg = coin.raw|ruler_regent(lang) %}{% if _rg %} <span class="regent" data-tooltip="{{ ui_get(_rg[1]) }}">({{ _rg[0] }})</span>{% endif -%}{%- if not coin.raw.ruler_verified %}{{ uq(_ru) }}{% endif -%}
-    {%- for a in coin.raw.ruler_alts or [] if a.value != coin.raw.ruler %} <span class="ruler-alt">{{ a.value|ruler(lang, coin.raw.fuss) }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
+    {%- for a in coin.raw.ruler_alts|group_alts(lang) if a.value != coin.raw.ruler %} <span class="ruler-alt">{{ a.value|ruler(lang, coin.raw.fuss) }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}</td>
   <td class="c-entity">
     {# V2 list-form aware (same shape as the silver coin_row macro above). #}
     {%- set ie_raw = coin.raw.issuing_entity -%}
@@ -608,8 +608,8 @@
       'brass':  ui_get('metal.brass')
     } -%}
     {{ metals[coin.raw.metal] if coin.raw.metal in metals else coin.raw.metal }}
-    {%- for a in coin.raw.metal_alts or [] if a.value != coin.raw.metal and a.kind == 'variant' %}, <span class="nw variant-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ (metals[a.value] if a.value in metals else a.value)|lower }}</span>{% endfor -%}
-    {%- for a in coin.raw.metal_alts or [] if a.value != coin.raw.metal and a.kind != 'variant' %} <span class="mint-alt">{{ metals[a.value] if a.value in metals else a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor %}
+    {%- for a in coin.raw.metal_alts|group_alts(lang) if a.value != coin.raw.metal and a.kind == 'variant' %}, <span class="nw variant-mark" data-tooltip="{{ a.tip }}">{{ (metals[a.value] if a.value in metals else a.value)|lower }}</span>{% endfor -%}
+    {%- for a in coin.raw.metal_alts|group_alts(lang) if a.value != coin.raw.metal and a.kind != 'variant' %} <span class="mint-alt">{{ metals[a.value] if a.value in metals else a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor %}
   </td>
   <td class="c-w{% if coin.msr_n > 1 %} c-msr{% endif %}">
     {%- if coin.msr_n > 1 -%}
@@ -648,7 +648,7 @@
       {%- if not coin.raw.mint_verified %}{{ uq(_nu) }}{% endif -%}
     {%- else -%}—{%- endif -%}
     {%- set _mints = coin.raw.mint if coin.raw.mint is not string else [coin.raw.mint] -%}
-    {%- for a in coin.raw.mint_alts or [] if a.value not in (_mints or []) %} <span class="mint-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.reason|t(lang) }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
+    {%- for a in coin.raw.mint_alts|group_alts(lang) if a.value not in (_mints or []) %} <span class="mint-alt">{{ a.value }}&nbsp;<span class="{{ a.kind }}-mark" data-tooltip="{{ a.tip }}">{{ msign[a.kind] }}</span></span>{% endfor -%}
     {%- set _hma = mint_hedged_alts(coin.raw) -%}{%- if _hma %}{% set _hmu = umark(coin.raw, 'mint') %}{% for m in _hma %} <span class="mint-alt">{{ m|mint_label(coin.raw.year_first) }}{{ uq(_hmu) }}</span>{% endfor %}{% endif -%}
   </td>
   <td class="c-note">{%- if coin.raw.nominal_equiv -%}<span class="nom-equiv nw">{{ coin.raw.nominal }} = {{ coin.raw.nominal_equiv }}</span>{%- if coin.raw.note %}<br>{% endif -%}{%- endif -%}{{ (coin.raw.note|t(lang))|safe if coin.raw.note else '' }}</td>

@@ -64,6 +64,7 @@ def build_env(template_dir: str) -> Environment:
 
     # Register filters
     env.filters["t"] = i18n.t
+    env.filters["group_alts"] = group_alts
     from .sites import sister_site_url
     env.globals["sister_site_url"] = sister_site_url
     env.globals["rebuild_scope"] = _rebuild_scope()
@@ -1042,6 +1043,39 @@ def derived_mark(raw, ui: dict, lang: str) -> dict | None:
             return None
         tips.append(m["tip"])
     return {"kind": "derived", "tip": "\n".join(tips)}
+
+
+def _union_tip_lines(tips: list[str]) -> str:
+    """One tooltip out of several: every distinct line once. A line new to the
+    result goes before the next line both share, so a common heading stays
+    first and a common closing source last."""
+    out: list[str] = []
+    for tip in tips:
+        lines = tip.split("\n")
+        for i, line in enumerate(lines):
+            if line in out:
+                continue
+            at = next((out.index(x) for x in lines[i + 1:] if x in out), len(out))
+            out.insert(at, line)
+    return "\n".join(out)
+
+
+def group_alts(alts, lang: str) -> list[dict]:
+    """A `*_alts` list for display: one entry per (value, mark kind).
+
+    The data keeps one entry per source (§9a); sources that give the same
+    marked value would otherwise repeat it in the cell («1448 (!)» three
+    times). Their reasons are united in the one tooltip (curator
+    2026-12-13). Returns [{value, kind, tip}] in first-seen order."""
+    def _get(o, k):
+        return o.get(k) if isinstance(o, dict) else getattr(o, k, None)
+
+    groups: dict[tuple, list[str]] = {}
+    for a in alts or []:
+        groups.setdefault((_get(a, "value"), _get(a, "kind")), []).append(
+            i18n.t(_get(a, "reason"), lang) or "")
+    return [{"value": v, "kind": k, "tip": _union_tip_lines(tips)}
+            for (v, k), tips in groups.items()]
 
 
 def mint_hedged_alts(raw) -> list[str]:
