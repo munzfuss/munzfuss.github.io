@@ -1008,7 +1008,8 @@ So the silver coin left ordinary circulation between c. 1420 and mid-1422, and m
 **(5) Our row.** «1412–1420» is the range of the works that print an end. 1422 is the upper bound, reached only through the
 start of the copper coin; since 2026-12-13 our copper Sterling starts in 1420 (§2n.7), so the two rows meet.
 Curator 2026-12-13: «1412–1420» kept (variant A); the year tooltip extended with the older datings (c. 1405), the hoards,
-Kilder nr. 622 / 646 / 672 and the copper coin of 1422 as the upper limit.
+Kilder nr. 622 / 646 / 672; its upper limit is the copper coin, first certainly attested on 22 Jan 1423 (§2n.7 (3)), not
+Lindahl's trade ban of summer 1422.
 
 **(6) Open.** (a) The original wording of Rep. nr. 6205. (b) Galster 1972 s. 18–19, 48 — the ground for «ca. 1405-20».
 (c) A die study of Lund (Märcher s. 380: «*findes endnu ikke*»).
