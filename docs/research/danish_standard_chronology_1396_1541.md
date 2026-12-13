@@ -605,9 +605,22 @@ s. 226 says the cross type was struck «*til en med de nordtydske Wittenpfennige
 (1398; 1,21169 g, 0,98450 g fine). Cross type: heaviest 1,16 g −4,8 %, Hauberg's 1,10 g −9,7 % to 192 / 12½ (1403; 1,218 g, 0,95156 g fine).
 No assay of either type exists, so the fineness is the norm's, untested.
 
-*Skærv and crown penny — no standard.* Mean 0,145 g and 0,29 g are exactly 1 : 2, and both lie 4,8 % under 1536 and 768 pieces (4 ℳ from the mark), but no
-text has such a count. The skærv's two assays (334, 413 ‰) span 5⅓–6⅗ lot, the penny's 182–676 ‰ no single norm. Copper pieces: no norm for
-weight is known.
+*Crown penny (billon), three hypothetical standards (curator 2026-12-13).* The twelve assays (Heljeback Nr 23–34) run from 676 to 182 ‰, so one norm cannot
+cover them; they are taken at the top, at the Lübeck norm and at the bottom. The first draft of this section said «no standard» — withdrawn: the bottom step has
+whole, weighed pieces and an outside check.
+
+| Step | Norm | Rough / fine | What carries it | Weak point |
+|---|---|---|---|---|
+| top assay, 676 ‰ | 11 lot, c. 960 (5 ℳ) | 0,2436 / 0,16748 g | 11 lot at 15,73-lot silver (Heljeback's own class: 11 lod); fine content +1,8 % to ⅓ Næstved Sterling (0,16459 g) | the piece is a fragment; the count comes from the median of 133 whole SHM pieces of all alloys (0,24 g; mean 0,25; an outlier of 0,92 g left out). 10 lot / 888 would be ⅓ Sterling exactly and fits Nr 24–25 (607, 595 ‰) |
+| Lübeck Hohlpfennig 1398–1406 | 9 lot, 576 | 0,406 / 0,22838 g | 9 lot lies in the assay range; 7 of the 133 weigh 0,40–0,48 g | no assay at 9 lot (nearest 595, 484 ‰); the mean weight is 38 % below |
+| bottom assay, 182 ‰ | 3 lot, 576 | 0,406 / 0,07613 g | 3 lot at 15,53-lot silver; the two poorest pieces are whole, 0,41 and 0,36 g (Nr 33, 34), mean −5,2 % to 576; Hauberg s. 167 «*3 Lod 10 Gren*» (222 ‰) | Nr 33 itself is nearer 4 lot (15,22-lot silver) |
+
+The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
+enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
+same recess rates the sterling (2 new Pf, 0,30450 g) well below its fine content (0,44441 g).
+
+*Skærv and copper coins — no standard.* Skærv and crown penny means, 0,145 g and 0,29 g, are exactly 1 : 2, but the skærv's two assays (334, 413 ‰) span 5⅓–6⅗ lot and no
+text has a count. For copper no norm of weight is known.
 
 ### 2l. Erik VII and Christoffer III, c. 1396–1448 — Lindahl 1955, Galster «Næstved Mønt», the gold off-strike (2026-10-26)
 
