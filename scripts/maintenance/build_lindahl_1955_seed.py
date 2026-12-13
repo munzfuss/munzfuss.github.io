@@ -94,23 +94,27 @@ TYPES = [
      (0.75, 1.33, 1.01), None, [], None, True, _TRACES),
     ("randers-kobbersterling", "1 Kobbersterling", "Erik VII", "Randers", (1422, 1422), 80, ["697", "698"], "54-58",
      (0.75, 1.33, 1.01), None, [], None, True, _TRACES),
-    ("lund-soesling", "1 Søsling", "Erik VII", "Lund", (1424, 1424), 82, ["484"], "59-62",
+    ("lund-soesling", "1 Søsling", "Erik VII", "Lund", (1424, 1424), 81, ["484"], "59-62",
      (1.00, 1.34, None), None, [703], None, True, None),
     ("lebard", "1 Lebard", "Erik VII", ["Lund", "Næstved"], (1424, 1424), 82, ["485"], None,
      (0.20, 0.39, 0.27), None, [453], None, True, None),
-    ("lund-gros", "1 Gros", "Erik VII", "Lund", (1430, 1439), 83, ["699"], "64-74",
+    ("lund-gros", "1 Gros", "Erik VII", "Lund", (1430, 1439), 82, ["699"], "64-74",
      (0.93, 1.75, 1.27), None, [232], "Rasmusson", True, None),
-    ("gurre-gros", "1 Gros", "Erik VII", "Gurre", (1430, 1439), 83, ["699"], "75-99",
+    ("gurre-gros", "1 Gros", "Erik VII", "Gurre", (1430, 1439), 82, ["699"], "75-99",
      (0.93, 1.75, 1.27), None, [415], None, True, None),
     ("lund-soesling-christopher", "1 Søsling", "Christoffer III", "Lund", (1440, 1440), 84, [], None,
      None, 1.04, [750], "Rasmusson", True, None),
-    ("skilling-christopher", "1 Skilling", "Christoffer III", ["Lund", "Malmø"], (1440, 1448), 85, ["705"], None,
+    ("skilling-christopher", "1 Skilling", "Christoffer III", ["Lund", "Malmø"], (1440, 1448), 84, ["705"], None,
      (1.87, 2.38, 2.11), None, [500], "Rasmusson", False, None),
     ("malmoe-sterling", "1 Sterling", "Christoffer III", "Malmø", (1444, 1444), 85, ["704"], None,
      (0.61, 0.73, 0.67), None, [], None, True, None),
     ("malmoe-hvid", "1 Hvid", "Christoffer III", "Malmø", (1444, 1444), 86, ["703"], None,
      (0.48, 1.06, 0.79), None, [370, 400], None, True, None),
 ]
+
+
+# The assay printed on another page than the type's heading and weight.
+_FIN_PAGE = {"gurre-gros": 83}
 
 
 # Lindahl's own dating of each type, verbatim from the extract (the heading in
@@ -174,7 +178,9 @@ def collect() -> list[dict]:
         # Jesse in the named register, as Bruun writes it; Lindahl's legend
         # numbers in `others` under the name the Galster seeds use.
         others = [f"Fritze Lindahl# {fl}"] if fl else []
-        fin_label = f"{label} (after Rasmusson)" if assayer == "Rasmusson" else label
+        fin_label = _label(_FIN_PAGE.get(key, page))
+        if assayer == "Rasmusson":
+            fin_label += " (after Rasmusson)"
         entry = {
             "id": f"{SOURCE}-1955-{key}",
             "fuss": "seed_unsorted",
@@ -202,7 +208,8 @@ def collect() -> list[dict]:
                                else "danish_realm"),
             "verified": False,
             "sources": [{"type": "literature", "url": URL,
-                         "ref": label + (f"; FL {fl}" if fl else "")}],
+                         "ref": (label + (f"–{_FIN_PAGE[key]}" if key in _FIN_PAGE else "")
+                                 + (f"; FL {fl}" if fl else ""))}],
         }
         if rng:
             entry["weight_range_g"] = [{"min": rng[0], "max": rng[1], "source": label}]

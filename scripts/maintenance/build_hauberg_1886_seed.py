@@ -177,6 +177,17 @@ _MINT_FROM_TEXT = {
                             "eneste Myntsted",
 }
 
+# An assay Hauberg states only of the better pieces, not of the type: «(~)»
+# with his words (s. 167; curator 2026-12-13).
+_FIN_APPROX = {
+    "brakteat-krone": {
+        "de": f"[b]{CITE}, s. 167[/b] gibt den Wert für die besseren Stücke, nicht für den ganzen Typ: [i]«Krone-Brakteater af forholdsvis god Gehalt ere kun 3 Lod 10 Gren lødige»[/i] (dt.: «Kronenbrakteaten von verhältnismäßig gutem Gehalt sind nur 3 Lot 10 Grän fein»); einige sind [i]«endog af næsten rent Kobber»[/i] (dt.: «sogar aus fast reinem Kupfer»).",
+        "en": f"[b]{CITE}, s. 167[/b] gives the value for the better pieces, not for the whole type: [i]«Krone-Brakteater af forholdsvis god Gehalt ere kun 3 Lod 10 Gren lødige»[/i] (transl.: «crown bracteates of relatively good alloy are only 3 Lod 10 Gren fine»); some are [i]«endog af næsten rent Kobber»[/i] (transl.: «even of almost pure copper»).",
+        "uk": f"[b]{CITE}, s. 167[/b] подає значення для кращих монет, а не для всього типу: [i]«Krone-Brakteater af forholdsvis god Gehalt ere kun 3 Lod 10 Gren lødige»[/i] (перекл.: «брактеати з короною порівняно доброї проби мають лише 3 лоти 10 гренів»); деякі [i]«endog af næsten rent Kobber»[/i] (перекл.: «навіть з майже чистої міді»).",
+        "da": f"[b]{CITE}, s. 167[/b] angiver værdien for de bedre stykker, ikke for hele typen: [i]«Krone-Brakteater af forholdsvis god Gehalt ere kun 3 Lod 10 Gren lødige»[/i]; nogle er [i]«endog af næsten rent Kobber»[/i].",
+    },
+}
+
 _COPPER_PRINTED = "Penning af Kobber"
 
 
@@ -216,7 +227,9 @@ def collect() -> list[dict]:
             "mint_verified": bool(mint and mint_on_coin),
             "metal": metal,
             "metal_verified": metal is not None,
-            "fineness": [{"value": v, "source": f"{CITE}, s. {p}"}
+            "fineness": [{"value": v, "source": f"{CITE}, s. {p}",
+                          **({"approximate": dict(_FIN_APPROX[key])}
+                             if key in _FIN_APPROX else {})}
                          for v, p, _ in fins] or None,
             "fineness_verified": bool(fins),
             "weight_rough_g": (None if isinstance(weight, tuple)

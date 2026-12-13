@@ -110,6 +110,21 @@ def average_reason(source: str, printed: str, value: float) -> dict:
     }
 
 
+def find_average_reason(source: str, find: str, group: str, count: int,
+                        printed: str, value: float) -> dict:
+    """The reason of the «(~)» mark on the average weight a source gives for
+    ONE GROUP of a find (danskmoent hansg31: the pieces of one Schou number in
+    the Assens hoard), as against `average_reason`, the average of the type.
+    `printed` = the source's column head («Vægt, gennemsnit»)."""
+    v_c, v_p = f"{value:.2f}".replace(".", ","), f"{value:.2f}"
+    return {
+        "de": f"[b]{source}[/b] gibt das Durchschnittsgewicht der {count} Stücke {group} aus dem Fund von {find}: [i]«{printed}»[/i] (dt.: «Gewicht, Durchschnitt»), {v_c} g.",
+        "en": f"[b]{source}[/b] gives the average weight of the {count} pieces of {group} in the {find} hoard: [i]«{printed}»[/i] (transl.: «weight, average»), {v_p} g.",
+        "uk": f"[b]{source}[/b] подає середню вагу {count} монет {group} зі скарбу з {find}: [i]«{printed}»[/i] (перекл.: «вага, середня»), {v_c} г.",
+        "da": f"[b]{source}[/b] angiver gennemsnitsvægten af de {count} stykker {group} i fundet fra {find}: [i]«{printed}»[/i], {v_c} g.",
+    }
+
+
 def range_pairs(ranges) -> list[tuple[float, str]]:
     """Expand `weight_range_g` into (value, source-label) weight readings:
     a range → lower bound + upper bound; a single figure → one reading.

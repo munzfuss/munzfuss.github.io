@@ -533,7 +533,7 @@ the standards table (compare the 1403 Witten text, `luebeck_standard_chronology`
 
 **The restored coinage, 1396 [A, secondary].** «*fik hun på landstingene bevilget en ekstraskat til at
 genoptage møntprægningen … På Fyn vedtog man at udrede 10 lødige mark sølv fra hvert sogn*» (L11). In
-Jutland the levy was «*8 grot til Midfaste og 4 grot til Mortensdag af hvert hus*» (Lindahl s. 83). Galster's
+Jutland the levy was «*8 grot til Midfaste og 4 grot til Mortensdag af hvert hus*» (Lindahl s. 82). Galster's
 total («*omved 20.000 lødige mark eller omtrent 4.600 kg sølv*») is his extrapolation («*Hvis skatten har
 været ligeså høj i de øvrige landsdele*»), not a recorded sum.
 
@@ -562,12 +562,12 @@ our reading (by mint, denomination, date). Seeded as `data/v2/seed/lindahl/` (no
 | 78 | Sterling, Næstved, FL 16–31 | same | 629–857 | G 4: Galster 606 (page «0,606–0,857»); Heljeback 659–810 |
 | 79 | Hulpenning, Næstved and Lund?, Jesse 696, FL 33 | 0,21–0,37 (0,29) | 0–212 | G 5: Heljeback 5–676; Galster page «0,000–0,212» not in our data |
 | 80 | Kobbersterling c. 1422, Jesse 697–698, FL 34–58 | 0,75–1,33 (1,01) | «*spor af sølv*» | G 10: Heljeback 4–5; G 7 / 14 / 15 none |
-| 82 | Søsling, Lund, after 1424, Jesse 484, FL 59–62 | 1,00–1,34 | 703 | G 11: Heljeback 762–798 |
+| 81 | Søsling, Lund, after 1424, Jesse 484, FL 59–62 | 1,00–1,34 | 703 | G 11: Heljeback 762–798 |
 | 82 | Lebard, Lund and Næstved, after 1424, Jesse 485 | 0,20–0,39 (0,27) | 453 | G 8, G 8/12: Heljeback 604–667 |
-| 83 | Gros, Lund, 1430s, Jesse 699, FL 64–74 | 0,93–1,75 (1,27) | 232 (Rasmusson) | G 13: Numista 232; Heljeback 175–251 |
-| 83 | Gros, Gurre, FL 75–99 | same | 415 | G 16: Heljeback 25–255 |
+| 82 | Gros, Lund, 1430s, Jesse 699, FL 64–74 | 0,93–1,75 (1,27) | 232 (Rasmusson) | G 13: Numista 232; Heljeback 175–251 |
+| 82–83 | Gros, Gurre, FL 75–99 | same | 415 | G 16: Heljeback 25–255 |
 | 84 | Søsling?, Lund, c. 1440 (Christopher) | 1,04 | 750 (Rasmusson) | G 17: Heljeback 594 |
-| 85 | Skilling, Lund or Malmø (Christopher), Jesse 705 | 1,87–2,38 (2,11) | 500 (Rasmusson) | G 18: Heljeback 435–720 |
+| 84 | Skilling, Lund or Malmø (Christopher), Jesse 705 | 1,87–2,38 (2,11) | 500 (Rasmusson) | G 18: Heljeback 435–720 |
 | 85 | Sterling, Malmø c. 1444, Jesse 704 | 0,61–0,73 (0,67) | — | — |
 | 86 | Hvid, Malmø after 1444, Jesse 703 | 0,48–1,06 (0,79) | 370–400 | G 20: Heljeback 7–598 |
 

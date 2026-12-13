@@ -179,6 +179,18 @@ def weight_extremes(readings, ranges) -> dict[str, str]:
     return out
 
 
+# A label that cites another work's page for the figure it gives: the figure is
+# that work's reading («Jesse 1928, S. 267 (Aarb. 1886 S. 166, 10)» = Hauberg).
+_QUOTED_WORKS = (("Aarb. 1886 S.", "Hauberg 1886 (Aarbøger 1886)"),)
+# «…, s. 165», «…, s. 84 (after Rasmusson)» — the page closing a label.
+_PAGE_TAIL_RE = re.compile(r",\s+[sSp]\.\s*\d[^,]*$")
+
+
+def _work_of(token: str) -> str | None:
+    """The work a paged source label names, without the page; None without one."""
+    return _PAGE_TAIL_RE.sub("", token) if _PAGE_TAIL_RE.search(token) else None
+
+
 def whole_first(field):
     """The weight readings with those of fragments («(f)») moved to the end.
     The first reading stands for the coin where a fineness comes without a
@@ -1770,6 +1782,36 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
                 if i not in _bare
                 and wsrc and ft & _toks(wsrc) and _same_spec(f_spec, weight_specs[i])]
 
+    # One WORK may print a type's weight on one page and its assay on another
+    # (Hauberg 1886: «V. 0,75—1 Gr.» s. 162, «8 Lod 13 Gren» s. 165), so the
+    # full labels differ. An assay whose label has no weight pairs with the
+    # weight of its work — only when the work gives ONE weight of the coin (a
+    # figure, a range, or an average beside its range); with several the assay
+    # cannot be told to belong to all (curator 2026-12-13). A label citing that
+    # work for the same figure shares the pairing.
+    def _work_pairs() -> dict[int, list[int]]:
+        out: dict[int, list[int]] = {}
+        works = [{w for t in _toks(s) if (w := _work_of(t))} for _, s in weight_pairs]
+        for j, (_fv, f_src) in enumerate(fineness_pairs):
+            if _w_idx_for(f_src, fineness_specs[j]):
+                continue
+            fw = {w for t in _toks(f_src) if (w := _work_of(t))}
+            own = [i for i in range(len(weight_pairs)) if i not in _bare and fw & works[i]]
+            given = ({weight_pairs[i][0] for i in own if i < n_specimen_w}
+                     | {("range", t) for i in own if i >= n_specimen_w
+                        for t in _toks(weight_pairs[i][1])})
+            if len(given) != 1:
+                continue
+            values = {weight_pairs[i][0] for i in own}
+            quoting = [i for i, (v, s) in enumerate(weight_pairs)
+                       if i not in own and v in values
+                       and any(mark in (s or "") and work in fw
+                               for mark, work in _QUOTED_WORKS)]
+            for i in own + quoting:
+                out.setdefault(i, []).append(j)
+        return out
+    _by_work = _work_pairs()
+
     def _fineness_for(w_src, w_spec=None):
         js = _fin_idx_for(w_src, w_spec)
         return fineness_pairs[js[0]] if js else (None, None)
@@ -1788,6 +1830,8 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
             return []
         w_src, w_spec = weight_pairs[i_w][1], weight_specs[i_w]
         js = _fin_idx_for(w_src, w_spec)
+        if not js:
+            return _by_work.get(i_w, [])[1:]
         if len(js) < 2:
             return []
         # A bound of a printed weight RANGE is a statement about the type,
@@ -1835,6 +1879,8 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
         fallback_f, fallback_f_src = None, None
     _own_pf, _own_pf_src = (_fineness_for(cc.primary_weight_source, weight_specs[0])
                             if weight_pairs else (None, None))
+    if _own_pf is None and 0 in _by_work:
+        _own_pf, _own_pf_src = fineness_pairs[_by_work[0][0]]
     if _own_pf is not None:
         primary_f_used, primary_f_used_src = _own_pf, _own_pf_src
     else:
@@ -2036,6 +2082,19 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
         ca.weight_rough_g = w
         own_f, own_f_src = ((None, None) if i_w in _bare
                             else _fineness_for(w_src, weight_specs[i_w]))
+        if own_f is None and i_w in _by_work:
+            own_f, own_f_src = fineness_pairs[_by_work[i_w][0]]
+            # The weight of the very piece another source assayed (Galster 17,
+            # a unicum) stays with that assay too.
+            if fallback_f is not None and any(
+                    v == w and _toks(s) & _toks(fallback_f_src)
+                    for v, s in weight_pairs):
+                cb = ComputedAlt(source=w_src or "")
+                cb.weight_rough_g = w
+                _fill_alt_derived(cb, w, fallback_f)
+                cb.derived_source = _derived_label(w_src, fallback_f_src)
+                cb.fin_source = fallback_f_src
+                cc.alts.append(cb)
         if i_w in _bare:
             f_used, f_used_src = None, None
         elif own_f is not None:
@@ -2062,6 +2121,8 @@ def _compute_coin(coin: Coin, fuss: Fuss, location_km_register: str | None = Non
         if not f_src or f_src in seen_f_srcs:
             continue
         if _weight_for(f_src, fineness_specs[j_f])[0] is not None:
+            continue
+        if any(j_f in js for js in _by_work.values()):
             continue
         ca = ComputedAlt(source=f_src)
         ca.fineness = fv

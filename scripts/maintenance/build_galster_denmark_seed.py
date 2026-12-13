@@ -1079,7 +1079,8 @@ def build_entry(data: dict) -> dict | None:
     #                   page gives no «Finhed» (curator: an assay of one
     #                   sub-type stands in only where nothing else does);
     #   the Assens-find table (hansg31) → each group's fineness, labelled by
-    #                   its Schou number.
+    #                   its Schou number, and each group's average weight
+    #                   under the same label, «(~)» (curator 2026-12-13);
     #   average weight → a weight reading marked «(~)» (below).
     gnum = data.get("galster_number")
     label = f"danskmoent.dk (Galster {gnum})"
@@ -1121,6 +1122,16 @@ def build_entry(data: dict) -> dict | None:
         if f_list:
             entry["fineness"] = f_list
             entry["fineness_verified"] = True
+    if specs.get("schou_find_table") and not entry.get("weight_rough_g"):
+        from lib.weight_range import find_average_reason
+        w_list = [{"value": float(row["avg_g"]), "source": f"{label}, Schou {row['schou']}",
+                   "approximate": find_average_reason(
+                       label, "Assens", f"Schou {row['schou']}", row["count"],
+                       "Vægt, gennemsnit", float(row["avg_g"]))}
+                  for row in specs["schou_find_table"] if row.get("avg_g")]
+        if w_list:
+            entry["weight_rough_g"] = w_list
+            entry["weight_rough_verified"] = True
 
     if page_mark:
         entry["year_mark"] = {"kind": page_mark["kind"], "value": page_mark["printed"],
@@ -1449,7 +1460,11 @@ def apply_caption_ranges(entries: list[dict], captions: dict[str, list[dict]],
     held = held or {}
     n = 0
     for e in entries:
-        if e.get("weight_rough_g") is not None:
+        w = e.get("weight_rough_g")
+        # The averages of a find's groups («…, Schou 125», hansg31) are not the
+        # type's single weight: the caption stays beside them.
+        if w is not None and not (isinstance(w, list) and all(
+                ", Schou " in (r.get("source") or "") for r in w)):
             continue
         if "weight_rough_g" in held.get(e.get("id"), ()):
             continue
