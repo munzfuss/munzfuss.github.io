@@ -2,7 +2,7 @@
 # Generated 2026-12-13 by scripts/maintenance/merge_seeds_cross_source.py
 # from data/v2/seed/<source>/danish_realm.yml across all sources.
 #
-# Input: 11080 per-source seed entries.
+# Input: 11081 per-source seed entries.
 # Output: 1599 unified entries (one per physical coin).
 #
 # Each unified entry's `composed_of` lists the per-source seeds
@@ -28745,7 +28745,9 @@ coins:
     catalog:
       galster: '22'
       numista: '142836'
-      schou: '13'
+      schou:
+        - '13'
+        - '14'
     metal: billon
     metal_verified: true
     fineness_verified: true
@@ -28820,6 +28822,8 @@ coins:
         source: shm
       - value: 0.79
         source: shm
+      - value: 0.8
+        source: kmk
       - value: 0.8
         source: numista
       - value: 0.81
@@ -28900,6 +28904,21 @@ coins:
             1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (перекл.: «Данська державна рада в 1448 році карбувала лише скілінги, а в 1481–83 роках — лише гвіди»)."
           da: "Ældre datering.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i]\n[b]Stefke 1995[/b]:
             [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i]."
+      - value: 1448-1481
+        source: kmk
+        kind: erroneous
+        reason:
+          de: "Ältere Datierung.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (dt.: «Dieser Hvid
+            wurde lange dem Interregnum 1448 zugewiesen, scheint nun aber vom Reichsrat in der Zeit 1481–1483 vor König Hans geprägt.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i 1448 kun ladet præge
+            skillinge og 1481-83 kun hvide»[/i] (dt.: «Der dänische Reichsrat hat 1448 nur Skillinge und 1481–83 nur Hvide prägen lassen»)."
+          en: "Older dating.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (transl.: «This hvid
+            was long assigned to the interregnum of 1448, but now appears to have been struck by the Council of the Realm in the period 1481–1483, before King Hans.»)\n[b]Stefke 1995[/b]: [i]«Det danske
+            rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (transl.: «The Danish Council of the Realm had only skillings struck in 1448 and only hvide in 1481–83»)."
+          uk: "Старе датування.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i] (перекл.: «Цей гвід
+            довго відносили до міжкоролів’я 1448 року, але тепер видається, що його карбувала державна рада в період 1481–1483 років, до короля Ганса.»)\n[b]Stefke 1995[/b]: [i]«Det danske rigsråd har i
+            1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i] (перекл.: «Данська державна рада в 1448 році карбувала лише скілінги, а в 1481–83 роках — лише гвіди»)."
+          da: "Ældre datering.\n[b]danskmoent.dk[/b]: [i]«Denne hvid henførtes længe til interregnet 1448, men synes nu præget af rigsrådet i perioden 1481-1483 inden kong Hans.»[/i]\n[b]Stefke 1995[/b]:
+            [i]«Det danske rigsråd har i 1448 kun ladet præge skillinge og 1481-83 kun hvide»[/i]."
       - value: '1448'
         source: shm
         kind: erroneous
@@ -28945,6 +28964,9 @@ coins:
       - type: literature
         url: https://archive.org/details/y1886a87aarbger00norduoft
         ref: Hauberg 1886 (Aarbøger 1886), s. 184, Fig. 24 («Hvid»), 4 Omskrifter
+      - type: museum
+        url: https://samlinger.natmus.dk/KMM/object/139716
+        ref: KMM 139716 (Inv. KP 1715.400)
       - type: museum
         url: https://samlinger.natmus.dk/KMM/object/157278
         ref: KMM 157278 (Inv. FP 2491.16)
@@ -29483,6 +29505,7 @@ coins:
       - dk-galster-rigsraad-22
       - dk-numista-142836
       - hauberg-1886-interregnum-malmoe-hvid
+      - kmk-139716
       - kmk-157278
       - metallanalyser-2017-1-g22
       - shm-3221769
