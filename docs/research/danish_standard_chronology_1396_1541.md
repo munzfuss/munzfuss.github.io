@@ -1061,6 +1061,72 @@ weight ranges and averages of both works are given for the type, not by metal; t
 **(8) Open.** (a) The alloy of the crown pennies in Roskilde 1838, Korsør 1856, Antvorskov 1887 — would show whether the copper one ran on
 after 1424. (b) Skaare, NNÅ 1981 s. 141–143. (c) Fridh 2012 (275 Swedish single finds). (d) Galster 1972 s. 48.
 
+#### 2n.7 The copper sterling, Galster 7 / 10 / 14 / 15 (`c-01a90515`, dated 1422) (2026-12-13, curator request; PROPOSAL, no data changed)
+
+**(1) The coin.** Crowned E / cross; Lund, Næstved, Odense, Randers; no date on the coin. One class for the four mints (§2m).
+
+**(2) Datings in the literature.** All read in text.
+
+| Source | Dating | Rests on |
+|---|---|---|
+| Hauberg 1886 s. 170 | «*Vistnok fra Aaret 1422*» | the 1423 documents |
+| Jesse 1928 S. 101 | «*Der Beginn … fällt ungefähr ins Jahr 1422*»; «*die schlechte Münze der Jahre 1422—24*» | the same, plus Wismar 1424 |
+| Lindahl 1955 s. 80 n. 12 | «ca. 1422»; «*Hvor længe disse mønter egentlig er blevet slået, er svært at få rede på*» | written sources |
+| Galster 1966, 1972; danskmoent | «ca. 1422» | written sources |
+| Jensen 1990 (Hikuin 17) s. 80 | «*o. 1420-O. 1440*», with a break o. 1424; «*forsøgsvis*» | the number of finds |
+| Stefke 1995 | 1422/23 (Næstved) | not argued separately |
+| **Moesgaard 2005** | «*ca. 1420-1430/35*», with a break 1424–1425 | hoards and single finds |
+| Jensen 2008 (Hikuin 35) s. 158; Hedin 2023 s. 31 | 1420–1430/35, after Moesgaard | not independent of him |
+| Märcher 2018 s. 388–394 | «*formentlig i mere end halvdelen af 1420-1430’erne*»; start c. 1422, perhaps c. 1420; «*Skellet må ligge i 1430’erne*» | documents, finds, mints |
+| SHM Stockholm (37 records) | 22 of them 1420–1435; the rest 1420–1424, 1422–1424 or 1422 | museum |
+
+**(3) The start: between c. 1420 and January 1423.**
+- *Latest:* 22 Jan 1423, the envoys' letter to the Livonian towns: «*Unde de copperpennyng schal in den vorscreven riken gan bette to
+  pinxte*» (HR I 7 nr. 572, S. 378; Kilder 1989 nr. 653). The coin was then current, so it was struck by 1422.
+- *Earliest:* the silver sterling of Lund ends c. 1420 (§2n.5), and the copper one replaces it. A lost deed of 1420 on the
+  «*mynthergaarden*» in Odense (Kilder nr. 643): Märcher s. 389 takes it as a possible hint, «*Det er usikkert*».
+- 1422 itself is stated by no document; it is inferred from the complaints of 1423.
+
+> ⚠ **Märcher s. 389: the first certain mention is «*i juli 1423*».** The letter of 22 Jan 1423 is earlier (above); Hauberg's 6 Jan is a
+> confusion of two feasts (Kilder nr. 653, note). Also before July: the herald Simon, 29 Mar 1423, «*kopperghelt*» (nr. 656).
+
+> ⚠ **Lindahl n. 12: the copper coin helped cause the trade ban of summer 1422.** The recess (Rostock, 22 Jul 1422, HR I 7 nr. 517,
+> S. 327–329) gives other grounds, the merchants' safety and seized goods; it names no coin. Nor does a word search of the 1422 acts in
+> HR I 7. So the ban does not date the coin.
+
+**(4) The break, 1423–1425.** The king promised in January 1423 to end the coin's currency at Whitsun (23 May), and in May that no
+merchant need take it (HR I 8 nr. 1154 § 18, S. 743). Wismar, June 1424: «*cupreos Danenses denarios jam nullibi currentes*» (Kilder
+nr. 670). The good Søsling and leopard penny follow from 8 Oct 1424. Galster 1966 doubts that minting stopped at Whitsun 1423. No source
+gives the day on which it stopped.
+
+**(5) The resumption after 1425 — probable, from finds, not from a document.**
+- Too many single finds for a coinage of a year or two (Moesgaard; Jensen; Märcher s. 392: «*der absolut er grund til at formode, at
+  produktionen af dem blev genoptaget i anden halvdel af 1420’erne*»).
+- Huitfeldt puts «*en ond Mynt … af Kaaber*» after the king's return (May 1425); Märcher takes this as support.
+
+> ⚠ **The chronicles of 1425 are weak support.** Korner and Huitfeldt go on to say that Queen Philippa then struck a better coin, which is
+> the Søsling of 1424; the editors of Kilder (nr. 675, note) therefore place them «*vel snarere til i 1422—1424*». The resumption rests
+> on the finds alone.
+
+**(6) The end: the first half of the 1430s.**
+- Ten hoards with many copper sterlings hold no Gros, three Gros hoards hold no copper sterling (Moesgaard). The Gros is of the 1430s.
+- 6 Jun 1438: «*kobberpenge undtagne, om de vorder gængse*» (Kilder nr. 708) — not current then.
+- 6 Jul 1439: the Council speaks of the copper coin in the past, of the Gros as «*nu ere genge*» (nr. 711 and note).
+- Mints: Odense and Randers closed before the Gros began at Lund and Gurre (Märcher s. 393, «*kun et indicium*»).
+
+> ⚠ **Heljeback 2016 gives three end dates for the second issue:** «ca 1425-1439» (s. 9, s. 14 text), «ca 1425- ca 1430/35» (tab. 1,
+> after Moesgaard), «ca 1425-1430» (tab. 17). Not used as a witness for the end.
+
+**(7) Conclusion (C, our reading).** «1422» is the year of the written complaints, not the span of the coinage. The best-supported span
+is Moesgaard's, c. 1420–1430/35, accepted by Jensen and Hedin and used by the museum in Stockholm; Märcher agrees in substance. The
+break of 1423/24–1425 is real as a policy, but its limits for this coin are not documented, so two spans would claim more than is known.
+
+**(8) Options.** A: 1420–1430/35, one span, the break named in the tooltip. B: 1420–1424, 1425–1435 (Heljeback's scheme). C: 1422 kept.
+Under A the coin starts in period I and runs into period II; its place (phase I, by first year) does not change.
+
+**(9) Open.** (a) The 1422/23 instrument on the coin. (b) A die study — would show whether there were two issues. (c) Moesgaard's tables
+1–4 are missing from our copy of the web reproduction (print: NNUM 2005 s. 79–86).
+
 ## §3. What the series shows [C, «можна вважати»]
 
 1. **Three kinds of tie, in sequence.** (a) 1424: a common formula — Danish coin = Lübeck coin by treaty (the only
