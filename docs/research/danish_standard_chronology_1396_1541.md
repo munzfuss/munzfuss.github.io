@@ -608,10 +608,12 @@ No assay of either type exists, so the fineness is the norm's, untested.
 *Crown penny (billon), three hypothetical standards (curator 2026-12-13).* The twelve assays (Heljeback Nr 23–34) run from 676 to 182 ‰, so one norm cannot
 cover them; they are taken at the top, at the Lübeck norm and at the bottom. The first draft of this section said «no standard» — withdrawn: the bottom step has
 whole, weighed pieces and an outside check.
+A count of 960 (from the SHM median, 0,24 g) was tried for the top step and dropped the same day: 47 % of the pieces would exceed such a norm, and a median of worn single finds is
+not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, exactly ⅓ Sterling, was also dropped: it leaves the 676 ‰ piece without a norm (curator).
 
 | Step | Norm | Rough / fine | What carries it | Weak point |
 |---|---|---|---|---|
-| top assay, 676 ‰ | 11 lot, c. 960 (5 ℳ) | 0,2436 / 0,16748 g | 11 lot at 15,73-lot silver (Heljeback's own class: 11 lod); fine content +1,8 % to ⅓ Næstved Sterling (0,16459 g) | the piece is a fragment; the count comes from the median of 133 whole SHM pieces of all alloys (0,24 g; mean 0,25; an outlier of 0,92 g left out). 10 lot / 888 would be ⅓ Sterling exactly and fits Nr 24–25 (607, 595 ‰) |
+| top assay, 676 ‰ | 11 lot, c. 768 (4 ℳ) | 0,3045 / 0,20934 g | 11 lot at 15,73-lot silver (Heljeback's own class: 11 lod); Lindahl's mean 0,29 g is −4,8 % to 768; 22 % of 133 whole SHM pieces reach 0,3045 g and their upper quartile (0,295 g) is −3,1 %, as 25 % and 0,0 % for the Næstved Sterling at 296; −8 % to the fine content of the Lübeck penny | the piece is a fragment; both weight series mix all alloys; +27 % against ⅓ of a 10-lot Sterling, −2 % against ⅓ of a 13-lot one (0,21397 g) |
 | Lübeck Hohlpfennig 1398–1406 | 9 lot, 576 | 0,406 / 0,22838 g | 9 lot lies in the assay range; 7 of the 133 weigh 0,40–0,48 g | no assay at 9 lot (nearest 595, 484 ‰); the mean weight is 38 % below |
 | bottom assay, 182 ‰ | 3 lot, 576 | 0,406 / 0,07613 g | 3 lot at 15,53-lot silver; the two poorest pieces are whole, 0,41 and 0,36 g (Nr 33, 34), mean −5,2 % to 576; Hauberg s. 167 «*3 Lod 10 Gren*» (222 ‰) | Nr 33 itself is nearer 4 lot (15,22-lot silver) |
 
