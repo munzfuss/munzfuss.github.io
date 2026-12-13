@@ -580,6 +580,35 @@ n. 110), Groth's piece at 606 ‰ = 9,69 lot. [C] As fine: 10 lot = 625 ‰, 9¾
 = 12 fine): 600 and 585 ‰. The two readings lie 24–25 ‰ apart, less than the scatter of single pieces, so the assays favour «fine» but do not prove
 it. Read as fine, as in the Lübeck rows of the same years; if the silver was «lodich», the fine content is 4 % lower (6 % at 15-lot silver).
 
+**(8) Which standards the coins allow (plan step 10.3, 2026-12-13, ANALYSIS [C]; proposals, not facts).** Method as in period 0: the
+heaviest whole pieces or the mean against the counts known for the time; measured fineness against a norm in lots.
+
+*Sterling — the 1406 count of 296 (4½ ℳ 2 ß, SH's emendation, §2j (5)) is carried by the weights.*
+
+| Evidence | n | Weight | Against 296 (0,790 g) | Against 320 (0,731 g) |
+|---|---|---|---|---|
+| Flensborg hoard 1897, whole find «*c. 8100 Stkr. og havde en Vægt af 6294 Gram*» (Hauberg 1899 s. 206, page image); 7818 of 8061 listed pieces are Erik's sterlings (s. 212), 4905 Lund : 2910 Næstved | 8061–8100 | 0,777–0,781 g mean; 0,77–0,78 g for the sterlings alone, with the 243 others put at 0,95–1,2 g | −1,2 … −2,8 % | +5 … +6 % |
+| SHM Stockholm, Galster 4 (cache, without fragments) | 573 | median 0,72 g; upper quartile 0,79 g; 145 pieces ≥ 0,79 g | −8,9 % (median) | −1,5 % |
+| SHM Stockholm, Galster 9 | 24 | median 0,67 g; maximum 0,90 g | −15 % | −8 % |
+| Lindahl 1955 s. 78, both mints | ? | mean 0,70 g | −11,4 % | −4,2 % |
+
+The hoard mean already includes clipped pieces (down to 0,60–0,65 g, s. 213) and fragments counted as whole coins (s. 206), so it is a lower
+bound for the struck mean. It supports SH's emendation independently of his own argument, and speaks against his assumed 320 for
+the Lund mint, which gives most of the hoard. ⚠ Limits: Hauberg does not say whether the 6294 g were weighed before or after cleaning (dirt
+would raise the mean), and the museum pieces are lighter. 296 is the only count that any text carries.
+Standards that follow: Næstved **296 / 10 lot** (1406; 0,79005 g, 0,49378 g fine) and, at the 1410 assay, 9¾ lot (0,48144 g); Lund
+**296 / 9 lot** (lot from the 1439 complaint; 0,79005 g, 0,44441 g fine). Lindahl's 532 ‰ answers 9 lot at 15,13-lot «fine» silver, Groth's
+545 ‰ at 15,50; Næstved 606 ‰ answers 10 lot at 15,51, 629 ‰ at pure silver.
+
+*Hvid — the Witten norm of its years, not ⁴⁄₃ of the Sterling.* ⁴⁄₃ Sterling at 296 would be 222 pieces, 1,053 g; both types are heavier. Hauberg 1899
+s. 226 says the cross type was struck «*til en med de nordtydske Wittenpfennige stemmende Værdi*». Crozier type 1,15 g: −5,1 % to 193 / 13 lot
+(1398; 1,21169 g, 0,98450 g fine). Cross type: heaviest 1,16 g −4,8 %, Hauberg's 1,10 g −9,7 % to 192 / 12½ (1403; 1,218 g, 0,95156 g fine).
+No assay of either type exists, so the fineness is the norm's, untested.
+
+*Skærv and crown penny — no standard.* Mean 0,145 g and 0,29 g are exactly 1 : 2, and both lie 4,8 % under 1536 and 768 pieces (4 ℳ from the mark), but no
+text has such a count. The skærv's two assays (334, 413 ‰) span 5⅓–6⅗ lot, the penny's 182–676 ‰ no single norm. Copper pieces: no norm for
+weight is known.
+
 ### 2l. Erik VII and Christoffer III, c. 1396–1448 — Lindahl 1955, Galster «Næstved Mønt», the gold off-strike (2026-10-26)
 
 > *Moved 2026-12-10 from `luebischer_muenzfuss.md` §3.12 (Danish material, not the Lübeck system; curator). Bare «§» references in this section point to that file unless another file is named.*
