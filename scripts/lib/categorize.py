@@ -388,6 +388,8 @@ def categorize(
             # which mean «4 Skilling», not «4 units of the fuss» — interleave
             # with the processed ones, where they would compare against a
             # different scale entirely.
+            lead = {cid: n for n, cid in enumerate(phase.lead_coins or [])}
+
             def _row_order(c):
                 frac = _fraction_value(getattr(c.raw, "fraction", None))
                 mag = _nominal_magnitude(c.raw.nominal)
@@ -397,7 +399,8 @@ def categorize(
                 # Same first year → the shorter span first (1481-1483 before
                 # 1481-1513); a single year counts as ending in that year.
                 yl = c.raw.year_last if c.raw.year_last is not None else c.raw.year_first
-                return (c.raw.year_first is None,
+                return (lead.get(c.raw.id, len(lead)),  # curator's own order first
+                        c.raw.year_first is None,
                         c.raw.year_first or 0,
                         yl or 0,
                         frac is None,

@@ -124,6 +124,29 @@ class TestTheRegressionCase(unittest.TestCase):
         self.assertEqual([r[2] for r in rows], ["a-id", "z-id"])
 
 
+class TestLeadCoins(unittest.TestCase):
+    def test_every_lead_coin_is_a_coin_of_its_phase(self):
+        """`lead_coins` names class ids; a merge may retire one silently."""
+        import yaml
+        root = Path(__file__).resolve().parents[1] / "data" / "v2"
+        loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+        wanted = []
+        for f in (root / "locations").glob("*.yml"):
+            loc = yaml.load(f.read_text(), Loader=loader) or {}
+            for fuss, phases in (loc.get("phases") or {}).items():
+                for ph in phases:
+                    wanted += [(cid, fuss, ph["id"])
+                               for cid in ph.get("lead_coins") or []]
+        have = set()
+        for f in (root / "final").glob("*.yml"):
+            text = f.read_text()
+            if any(cid in text for cid, _, _ in wanted):
+                have |= {(c["id"], c.get("fuss"), c.get("phase"))
+                         for c in yaml.load(text, Loader=loader)["coins"]}
+        self.assertTrue(wanted)
+        self.assertEqual([w for w in wanted if w not in have], [])
+
+
 class TestLiveOrdering(unittest.TestCase):
     def test_the_dalerfod_table_is_ascending_in_the_built_page(self):
         """Read the nominal CELLS, not the page.

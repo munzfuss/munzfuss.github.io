@@ -787,6 +787,9 @@ class Phase(_StrictBase):
     description: I18nText | None = None     # short .phd tagline under the .ph header
     context: I18nText | None = None         # <details>Kontext und Details</details> rich-HTML block
     mt_caption: I18nText | None = None      # caption rendered above the first coin table
+    # Class ids (`c-…`) of coins whose rows open this phase's table, in the order
+    # given; every other row follows in the normal order (categorize._row_order).
+    lead_coins: list[str] | None = None
 
     @model_validator(mode="after")
     def check_year_order(self):
