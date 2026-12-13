@@ -16,7 +16,7 @@
 > `docs/TODO.md` (with full context).
 
 
-## 2026-12-13 — weighed KMM pieces, Erik VII – Christian I (branch `claude/serene-margulis-68d4e1`, unpushed)
+## 2026-12-13 — weighed KMM pieces, Erik VII – Christian I (merged into main `82fc4bc`, unpushed)
 
 - **Done.** The KMM search was enumerated for coins with a weight and a type number; 1874 object pages read. Added:
   14 photographed pieces of Galster 4, 5, 7, 9, 11, 14–16, 23, and before them 16 others (Galster 6, 18, 19, 22, 42,
@@ -26,12 +26,12 @@
 - **Then** the 624 weighed or numbered pages without a matching ruler name were read (almost all foreign): 6 photographed
   pieces added — 91364 (Galster 20), 175324 (16), 176124 and 264817 (13), 177886 (11), 66600 (10). Not added: 91365 (no
   photo), 855410 (looks like the same coin as 66600), 257145 (lion bracteate, type not found in our sources), the Visby
-  hvide 139329, 420674, 490772. Later pieces with weight, number and photo, not compared with our rows: 104375, 157965,
-  157966, 651644, 784784, 853381.
+  hvide 139329, 420674, 490772. The six later pieces were added on 2026-12-13: 157965, 157966,
+  651644, 853381 in their Hede rows; 104375 and 784784 in `seed_unsorted` (784784: KMM dates it 1546 but numbers it
+  Hede 21C, the undated variety; its reverse photo did not load).
 - **Known gap:** the builder takes no ruler from a web-only page, so a KMM span equal to the reign is not recognised as
   one; 91364 therefore carries a `year_demote`.
 - **Not covered:** Christian I pieces dated by unusual years; «hulpenning» (84 532 hits, cannot be paged).
-- **Cache pointer** in the superproject is not bumped; the pages are committed inside `scripts/cache`.
 
 ## 2026-12-09 — museum-digital harvester (branch `claude/awesome-snyder-3343a1`, unpushed)
 
