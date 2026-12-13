@@ -2664,8 +2664,9 @@ eller Zellerfeld», «Serridslev/Roskilde», «Hamar/Oslo», «København ell. A
   (Galster 7), «1,92 g», where the heaviest other piece is 1.38 g.
 - **Cause.** The page disagrees with the museum's old coin ticket, photographed
   with the coin (the image whose `filnavn` ends in `_c.tif` or `_d.tif`). The
-  ticket of 264809 says «1,29» (hypothesis: digits swapped in data entry). Also 264816 (Gros, Galster 16): page «1,58 g»,
-  ticket «1,05»; 264811 (the gold off-strike of the Lund sterling, not in our
+  ticket of 264809 says «1,29» (hypothesis: digits swapped in data entry). The pages of two Gurre grosses
+  have each other's weight: 264816 page «1,58 g», ticket «1,05»; 175324 page
+  «1,05 g», ticket «1,58»; 264811 (the gold off-strike of the Lund sterling, not in our
   tables): page «9,85 g», ticket «9,55», as Jensen 1975 and Denar til daler 2018
   s. 378 print. The other 12 photographed pieces checked the same day agree with
   their tickets within 0.02 g.
