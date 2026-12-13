@@ -44,7 +44,7 @@ from lib.paths import KMK_CACHE  # noqa: E402
 
 WEB_CACHE = KMK_CACHE / "web"
 OBJECT_URL = "https://samlinger.natmus.dk/KMM/object/{id}"
-USER_AGENT = "Mozilla/5.0 (research; muentzfuesse project; serhii)"
+USER_AGENT = "Mozilla/5.0 (research; numismatic register)"
 SLEEP_SECS = 0.4
 
 _DESC_RE = re.compile(r'<div id="description">(.*?)</div>', re.S)

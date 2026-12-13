@@ -47,7 +47,7 @@ from lib.mint_registry import classify_nation_to_entity  # noqa: E402
 
 MANIFEST = CACHE_DIR / "_manifest.json"
 API_URL = "https://api.natmus.dk/search/public/raw"
-USER_AGENT = "Mozilla/5.0 (research; muentzfuesse project; serhii)"
+USER_AGENT = "Mozilla/5.0 (research; numismatic register)"
 PAGE_SIZE = 500
 SLEEP_SECS = 0.4
 # Base scope: the KMM coin/medal objects (excludes `still` image-asset records).
