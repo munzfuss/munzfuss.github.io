@@ -1962,11 +1962,14 @@ per-constraint and per-S-range notes written the same day.
     cross dividing the legend, 1,34 g, one piece); which one Ribe copied is not settled. So the Ribe model was current
     1377–1379.
   - *Valuation of the model:* Bahrfeldt Sp. 452 on Nr. 5 «o. J. (vor 1381)», after «Valvationstabelle Nr. 2» (publ. Num.-sphrag.
-    Anzeiger 1882 Nr. 1, not held): «*De wegende mark disses geldes holt inne XIII lod fins sulvers*» (13 Lot = 812,5 ‰). On the
+    Anzeiger 1882 Nr. 1, corpus `nsa-1881-1886`): «*De wegende mark disses geldes holt inne XIII lod fins sulvers*» (13 Lot = 812,5 ‰). On the
     scale of the Lüneburg roll Jesse cites (Witten 1379, norm 13 9/19 → 12½, S 14,84; Dreiling 1392, norm 12 → 11⅓, S 15,11)
     13 Lot found corresponds to a norm 13 × 16 / S ≈ 13,77–14,02 [C] — above Lübeck's 13 of 1375–1376. ⚠ That Jesse's
     «Lüneburger Valvationstabelle» and Bahrfeldt's «Valvationstabelle Nr. 2» are one roll is likely (Jesse S. 93 cites its 11⅓)
-    but not verified. Ribe (800 ‰) is 1,5 % below its model's 812,5 ‰.
+    but not verified. Ribe (800 ‰) is 1,5 % below its model's 812,5 ‰. **Corrected 2026-12-14:** the table was read in its
+    publication (NSA 1882 S. 2): it gives XIII Lot to the Lübeck and Hamburg star Witten too, where Jesse prints 12½, so on the
+    table's own scale the model equals the recess coin (norm ≈ 13 9/19), not 13,77–14,02. Table and ⚠:
+    `fine_silver_definition_c1000_1857.md` §9.6a.
   - *Lübeck 1376–1378:* the Münzbuch ends in 1376 (Jesse S. 168), so 1377–1378 is a gap in the record, not a known absence of
     change. Hanserecesse I 2 S. 124, Stade 29 Mar 1376 §6: «*umme de munte, dar vele claghe over komen is … dat se ghebetert
     werde*». Hypothesis: a rise above 13 Lot after 1376, which the 1379 recess (13 9/19) fixed; no record of a step.

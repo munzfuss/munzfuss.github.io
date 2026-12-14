@@ -324,12 +324,12 @@ S = found / norm × 16, must be ≤ 16. Jesse 1928, page images S. 80, 88, 92, 2
 | Witten 1366–1374, 15 → 14¼ L | Hamburg, oldest type, 858 ‰ (S. 80) | 14,64 / 14,89 / 15,15 / 15,41 at 15 / 14¾ / 14½ / 14¼ | 12⅓ → 13,85 at 14¼ | as a range; norm of the piece unknown |
 | Witten 1375–76, 13 L | none (the 858 ‰ piece would need 16,90, excluded) | — | 12⅓ → 15,18 | old assay only, not tied to the year |
 | Viertelwitten 1375, 1379, 9 L | none | — | — | no |
-| Witten 1379 / 81, 13 9⁄19 L | Hamburg 798 ‰ (S. 88) | **15,16** | 12½ → 14,84; 12⅓ → 14,65 | **yes** |
+| Witten 1379 / 81, 13 9⁄19 L | Hamburg 798 ‰ (S. 88) | **15,16** | table c. 1440: 13 → 15,44 (Jesse: 12½ → 14,84, see ⚠); book 1445: 12⅓ → 14,65 | **yes** |
 | Witten 1387, same Lot | none of its own type | — | — | no |
-| Dreiling 1388, 1392, 12 L | none; Sechsling of the same recess, Lüneburg, 728 ‰ (S. 92) | 15,53 | Dreiling 11⅓ → 15,11; 11 → 14,67 | weak, see ⚠ |
+| Dreiling 1388, 1392, 12 L | none (the Lüneburg Sechsling, 728 ‰, is no substitute — curator 2026-12-14, see ⚠) | — | Dreiling of four towns: table 11⅓ → **15,11**; book 11 → 14,67 | old assay |
 | Witten 1398, 13 L | none | — | — | no |
-| Witten 1403, 12½ L | none; the recess states both counts | 15,36 (text, not a find) | 11⅓ → 14,51 at 12½, 15,11 at 12 (1406, same type) | from the text |
-| Witten 1410 / 11, 12 L | none | — | 10⅔ → 14,22 | old assay only |
+| Witten 1403, 12½ L | none; the recess states both counts | 15,36 (text, not a find; words checked on the page image of UB 5 S. 65: «drutteindehalf», «negen penninge» — no fraction signs to lose) | 11⅓ → 14,51 at 12½, 15,11 at 12 (1406, same type) | from the text |
+| Witten 1410 / 11, 12 L | none | — | table 11⅓ → 15,11; book 10⅔ → 14,22 | old assay only |
 | Hohlpfennig 1398–1406, 9 L; 1422, 8 L | Hamburg Jesse 175, 0,3 g, 500 ‰ (S. 232), «1. Hälfte 15. Jahrh.» | 14,22 at 9; 16,00 at 8 | — | no, the norm is not known |
 | Hohlpfennig 1424, 7¼ L | Hamburg Jesse 176, 0,26 g, 436 ‰, Peverstorf hoard (S. 232) | 15,40; 15,95 at 7 (1432) | — | no, 1424 and 1432 not separable |
 | Scherf 1398, 1403, 8 L | Hamburg Jesse 177, 0,154 g, 360 ‰ (S. 232) | 11,52 | — | no, a later, lower norm |
@@ -340,6 +340,57 @@ S = found / norm × 16, must be ≤ 16. Jesse 1928, page images S. 80, 88, 92, 2
 > for 1392 rests on a piece that may not belong to that recess; it was used without this reservation in
 > `luebischer_muenzfuss.md` («Silver implied by assays») and `flensborg_dreiling_427_standards_grid.md` §4.2.
 > ⚠ Jesse S. 80 equates 858 ‰ with 13½ Lot; 858 ‰ = 13,73 Lot.
+
+##### The Lüneburg valuation table («Valuationstabelle Nr. 2»), read in full (2026-12-14)
+
+Source: K. Ubbelohde / C. Heintzel, «Die Lüneburger Valuationstabelle Nr. 2», *Numismatisch-sphragistischer Anzeiger* 13 (1882)
+Nr. 1, S. 1–5 (HathiTrust hvd.hnrpl8, seq 125–129; corpus `nsa-1881-1886`). A parchment with 23 coins sewn to it and the fineness
+written beside each; the youngest of three tables in the Lüneburg archive. Date: Ubbelohde from 1410 (no. 7), Jesse S. 158
+«*Die Rolle um 1440*». So it values old coins in circulation, not fresh strikes.
+
+| No. | Coin | Type | Fineness written | Norm | S [C] |
+|---|---|---|---|---|---|
+| 2 | Witten Lüneburg | lion / footed cross with a lion in each angle (the Ribe model, Bahrfeldt 5 = Jesse 305) | XIII | not attested | — |
+| 3 | Witten Wismar | bull's head / floral cross | XIII | not attested | — |
+| 4 | Witten Lübeck | star | XIII | 13 9⁄19 (1379) | 15,44 |
+| 5 | Witten Hamburg | star | XIII | 13 9⁄19 (1379) | 15,44 |
+| 6, 8, 9 | Witten Lüneburg, Lübeck, Hamburg | arms on both sides (1403 / 1406) | XI ⅓ | 12½ / 12 | 14,51 / 15,11 |
+| 7 | Witten Hamburg | long cross (1410) | XI ⅓ | 12 | 15,11 |
+| 10–13 | Dreiling Wismar, Lübeck, Lüneburg, Hamburg | — | XI ⅓ | 12 (1392) | 15,11 |
+| 1 | Sechsling Lübeck | shield | XIIII | 12 (1392) | 18,67 — impossible |
+| 14 | Sechsling Wismar | shield | X ⅔ («II del») | — | — |
+| 15–17 | Blaffert Lübeck, Hohlpfennig Lübeck, Hohlpfennig Hamburg | hollow | IX ⅓ | 9 (1392–1406) | 16,59 — impossible |
+
+- **Ribe.** The table gives the Lüneburg four-lion Witten the SAME fineness as the star Witten of Lübeck and Hamburg. On one scale,
+  equal fineness found → equal norm: the Ribe model can be taken as struck at the fineness of the 1379 recess (13 9⁄19) before
+  Lüneburg joined on 6 April 1381. This replaces the estimate 13,77–14,02 in `luebischer_muenzfuss.md`, which compared Bahrfeldt's
+  13 with Jesse's 12½ as if on one scale. It supports the adopted Ribe reading (13½, S 15,17).
+- **Membership.** Nos 4–13 are coins of recess towns, struck by the norms of the recesses Lüneburg belonged to from 1381 (no. 4–5:
+  Lübeck and Hamburg, members from 1379); no. 2 was struck before Lüneburg was a member. So 4–13 bear on the Lübeck norms, 2 on Ribe.
+- ⚠ **Jesse's figures from this table differ from the print.** S. 88: star Witten «12½» (print XIII); S. 92: Wismar Sechsling «10½»
+  (print «X lot unde II del», ⅔). Whether he read the original otherwise (a halved last stroke, XII½) or erred is not known; a
+  photograph of the parchment in the Lüneburg town archive would settle it.
+- ⚠ **Precision.** Two values are above what the norm can give (no. 1, nos 15–17); 13 and 11⅓ recur for whole groups. The table is a
+  rough valuation by kind, good to about half a Lot, not a set of single assays.
+
+##### Why the Hohlpfennige and the Scherf do not attach to a norm [C]
+
+Hamburg assays, Jesse S. 232. Weight against the norm / S that the norm would need:
+
+| Piece | 1392: 558 / 9 | 1398–1406: 576 / 9 | 1422: 684 / 8 (not carried out) | 1424: 696 / 7¼ | 1432: 744 / 7 | 1433: 768 / 6½ |
+|---|---|---|---|---|---|---|
+| J 174, 0,37 g, 636 ‰, 2nd half 14th c. | −12 % / 18,09 | −9 % / 18,09 | — | — | — | — |
+| J 175, 0,30 g, 500 ‰, 1st half 15th c. | −28 % / 14,22 | −26 % / 14,22 | −12 % / 16,00 | −11 % / 17,66 | −5 % / 18,29 | −1 % / 19,69 |
+| J 176, 0,26 g, 436 ‰, 1st half 15th c. | −38 % / 12,40 | −36 % / 12,40 | −24 % / 13,95 | −23 % / **15,40** | −17 % / **15,95** | −15 % / 17,17 |
+| Lüneburg table nos 16–17, 9⅓ Lot | 16,59 | 16,59 | 18,67 | — | — | — |
+| Scherf J 177, 0,154 g, 360 ‰ | — | −24 % / 11,52 (1152 / 8) | no Scherf norm | no Scherf norm | — | — |
+
+- J 174: richer than any norm allows → older than 1392; a 10¾-Lot norm (at S 15,16) is not recorded.
+- J 175: between the norms; S fits none of 14,6–15,5; its 8 Lot fits only 1422, and then only with pure silver (S 16).
+- J 176: S fits 1424 (and barely 1432), weight does not decide between them — one worn piece of 0,26 g, dated by type only.
+- Scherf: at S 15,16 its norm would be 6,1 Lot; no recess after 1411 names one. A norm below 8 Lot is thus unrecorded.
+- Cause common to all: the type (gate with nettle leaf) was struck unchanged, the dating is «half-century», one piece per type.
+  Would settle it: assays of several pennies from a hoard closed before 1410, or of the Clötze / Wistedt pieces by type.
 
 A web search (2026-12-14) found no XRF or other modern series for Lübeck, Hamburg, Wismar or Lüneburg Witten, Dreilinge or
 Hohlpfennige. Not held: Kunzel / Morlang 2024 (chapter «Feingehaltsproben», sundish coins) and Uecker 2023 (metal analyses of Werle
