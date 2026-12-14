@@ -2014,15 +2014,25 @@ per-constraint and per-S-range notes written the same day.
         copper ADDED to the mark, as in 1379; then 3 Lot = 13 9/19 in 1375 too, at the same 176 pieces, and the norm ran unchanged 1375–1381
         (1366: 15,06–14,84; 6 quentin 14,63; 7 quentin 14,42 [C]). Against: 1353 speaks of the «*weghene mark, de was ghespyset mit V
         lod koppers*», the rough mark. The wording of the 1375 entry itself is not printed in what we hold; it would settle the point.
-        - **Does Jesse S. 166 prove copper ADDED in 1375? No (checked 2026-12-14, S. 80, 166, 168 on page images).** He gives for the ¼ Witten of 1375
-          «*300 mr. puri oder 431 Prägemark = 215 000 Stück*». 300 × 23 / 16 = 431,25, i.e. 16 + 7 Lot; 9 Lot within the mark would make 533 [C].
-          Against taking it as the alloy: (1) *money* — at 500 pieces a mark of silver would yield 718,75 ₰ under 16 + 7, but cost 4-2-0 = 792 ₰ (Jesse
-          Tab. 6, 1375): a loss of 73 ₰, where the mint book shows a gain of 5 ß 4 ₰ = 64 ₰ (S. 168). Within the mark the yield is 888,9 ₰, 97 ₰ above
-          the price: the gain of 64 and 33 ₰ of cost. (2) Grautoff's figures for 1375, 500 pieces of 9-Lot silver and 4-10-1 for the fine mark, agree
-          with each other only within the mark. (3) The recess of 1379 writes the same coin as «*9 lot sulvers 7 lot kopperes*». The 431 may be Jesse's own conversion
-          (hypothesis: his «9 %» is 64 / 719, not 64 / 792 or 64 / 889). So ¼ Witten 500 / 9 stays.
-        - *For the Witten of 1375 this decides nothing:* at 176 pieces 13 Lot yields 866 ₰ (74 above the price), 13 9/19 Lot 836 ₰ (44 above); both leave a gain.
-          In 1379 itself the Witten is written as copper added and the small penny as copper within the mark, so one coin's formula does not show the other's.
+        - **The money test of the mint book's recipes (2026-12-14; redone the same day after the curator's question whether price and gain are counted
+          rightly; Jesse S. 74, 80, 166, 168, 212–213 and Grautoff S. 125–130 on page images) [C].**
+          - *Units.* The book counts both per lodighe mark of silver bought: 1346 «*kostede de mark 3 Mr. — dar wunnen wy ane an der lodighen mark XLIIII
+            penninghe*»; 1367 «*De lodighe mark kostede IIII mrc unde XVIII denar — dar wunnen wi ane an der mark III solid. unde V denar*» (n. 116, 119).
+            Whether the gain is before or after the costs of striking is not said; in Jesse's Tab. 6 it is after costs where both stand (1392: 5-2-8 − 4-10-0 =
+            8 ß 8 = 2 ß 3 cost + 6 ß 5 gain). So yield ≥ price + gain.
+          - *Viertelwitten 1375:* price 4-2-0 = 792, gain 5 ß 4 = 64, so the yield is at least 856 ₰. 500 pieces of 9 Lot within the mark: 888,9 ✓ (33 left for
+            costs, only if the gain is net). 500 pieces at 16 + 7: 718,75 ✗. Jesse's «*300 mr. puri oder 431 Prägemark = 215 000 Stück*» (S. 166) is 16 + 7, i.e.
+            717 ₰ a mark, below the price. ⚠ So 300 / 431 cannot stand together with price, gain and 500; which of them is wrong is not known. 9 Lot, 500,
+            792 and 64 agree with one another, and the recess of 1379 writes the coin 9 + 7: the norm 500 / 9 stays.
+          - *Hohlpfennig 1367, the opposite result:* price 786 + gain 41 = 827 ₰. Jesse's «8lötig» (S. 74), read as 8 Lot WITHIN the mark, yields 827–864 ₰
+            only at 414–432 pieces, 0,54–0,57 g; at the usual 576 (0,406 g; hoard means 0,39–0,42 g, S. 75) it would yield 1152, a gain of 366. Read as 8 Lot copper
+            ADDED, 16 + 8 = 10⅔ Lot, 576 pieces yield 864: 41 gain, 37 costs ✓. Support from a coin: Hamburg J 174, 0,37 g, 636 ‰ = 10,18 Lot → S 15,26 against
+            10⅔. 16 + 7 (828) fits the sum as well; 8 within 16 does not, also at Jesse's lower price of 1367 (3-9-0). So here «n-lötig» in Jesse can be his
+            subtraction 16 − Zusatz. ⚠ 576 is not stated for 1367; Jesse's 704 160 pieces are 1222½ × 576.
+          - *Witten 1375, «3 Lot Zusatz, d. h. 13lötig»:* the price does not decide (176 pieces: 13 Lot 866 ₰, +74; 13 9/19 836 ₰, +44). But the same book, the
+            same word and the Hohlpfennig of 1367 make copper ADDED, 13 9/19 Lot, the likelier reading; then the recess of 1379 only confirmed
+            Lübeck's norm of 1375 and there was no change in 1377–1379. **Hypothesis, likelier than 13, not proved.** The same would turn 1366–1374 into
+            15,06–14,84 / 14,63 / 14,42 Lot; the old Hamburg Witten (858 ‰) then has S 15,23 at 14,42. Settles it: Jesse, Berl. Mbl. 1927 S. 4–9.
       - ⚠ Jesse is not consistent: S. 93 the 13 Lot of 1398 keeps the «*alten Feingehalt*», n. 328 it is a «*Herabsetzung*».
     - *If it existed,* the likeliest is the recess norm itself, 13 9/19 (≈ 13½) / 176, struck by Lübeck before it was agreed. Finer (14 / 174–176) has
       no support in these years. Would settle it: a mint account of 1377–1378, or an assay of a Lübeck or Hamburg Witten datable to them.

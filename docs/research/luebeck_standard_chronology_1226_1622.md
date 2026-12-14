@@ -244,6 +244,9 @@ Silver prices (mint book via Gr): 1365–1369 3 ℳ 8 ß – 3 ℳ 10 ß 10 ₰ 
 
 Contradictory: the hoard weight at 8 lot implies c. 65 % margin (implausible); the price route gives a weight not
 known for hollow pennies. Possibly the Wistedt pennies are older and finer. No reliable forecast for 1367.
+**Likely solution (2026-12-14, hypothesis):** «8lötig» is 8 Lot copper added to the mark of silver, 16 + 8 = 10⅔ Lot. Then 576 pieces (0,406 g, the hoard
+weight) yield 4-8-0 = 864 ₰ per mark of silver, against the book's own price 4-1-6 and gain 3 ß 5 (Gr S. 127 n. 119) = 827 ₰; and the
+Hamburg penny J 174 (636 ‰) gets S 15,26. Computation: `luebischer_muenzfuss.md` §3.13, «The money test».
 
 *Forecast — flat Viertelwitten 9 lot, 1373–1376:*
 
