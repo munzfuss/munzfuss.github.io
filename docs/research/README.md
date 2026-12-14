@@ -45,7 +45,7 @@ Every new dossier gets a row here in the same commit (`tests/test_research_index
 
 | File | Covers |
 |---|---|
-| [`luebeck_standard_chronology_1226_1622.md`](luebeck_standard_chronology_1226_1622.md) | Lübeck / Wendish coin formulas 1226–1622, denomination × act table, levels per fine mark |
+| [`luebeck_standard_chronology_1226_1622.md`](luebeck_standard_chronology_1226_1622.md) | Lübeck / Wendish coin formulas 1226–1622, denomination × act table, levels per fine mark; §2e: Hohlpfennig / Scherf norms 1255–1512 with begin and end, tested on the assayed pennies, and the year windows where a lost norm could stand |
 | [`luebeck_coins_1225_1572.md`](luebeck_coins_1225_1572.md) | (in Ukrainian) one table per Lübeck / Wendish denomination, 1225–1572: pieces per mark, fineness, rough / fine weight, fine silver per ₰, fine mark, town, source; silver prices; summary and where a gap means «unchanged» or «unknown» |
 | [`luebeck_gold_rates_1343_1553.md`](luebeck_gold_rates_1343_1553.md) | (in Ukrainian) Rhenish and Lübeck Gulden, Nobel and lesser Gulden in Lübeck ß, 1343–1553 (Jesse Tab. VII), their silver and the gold : silver ratio recomputed on the standards in force |
 | [`luebeck_coins_1346_1403.md`](luebeck_coins_1346_1403.md) | (in Ukrainian) superseded earlier version (1340–1424) of `luebeck_coins_1225_1572.md`, kept for the trail |
