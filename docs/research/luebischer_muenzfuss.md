@@ -1976,7 +1976,7 @@ per-constraint and per-S-range notes written the same day.
       komen is, dat malk dar up denke, dat men dar enen ghuden wech uth vinde, dat se ghebetert werde, unde dat jo to donde an deme
       neghesten daghe*» — the towns want the coin bettered, and at the next meeting; (2) the next norm known, 9 Feb 1379, is
       better: 16 + 3 = 13 9/19 Lot at the same 176; (3) the old Lüneburg Witten (J 305; dated 1377–1379 by Mader / Leschhorn, second-hand)
-      has 13 Lot in the Lüneburg table, the same as the star Witten: S 16,00 under a 13-Lot norm (impossible), 15,44 under 13 9/19;
+      has 13 Lot in the Lüneburg table, the same as the star Witten: on one scale, the same norm, whatever it was (no S from it, see ⚠ below);
       (4) Ribe .800: S 15,75 under 13, 15,20 under 13 9/19; (5) there was room: silver 4-2-0 (1375, 1376), the fine mark
       gives 4-8-2 at 13 Lot and 4-5-8 at 13 9/19 [C].
     - *Against:* (1) no act or account names such a norm; the recesses of 1376 and 1377 set none (24 Jun 1377 § 5 only lists whose pennies
@@ -1985,7 +1985,7 @@ per-constraint and per-S-range notes written the same day.
       union alone; (3) coins do not decide: Lüneburg's 13 Lot also fits 14¼ (S 14,60) or 14 (14,86), i.e. the years before
       1375, and Ribe may belong to 1379–1381; Flensborg .779 fits 13 (15,34) as well as 13 9/19 (14,80); (4) ⚠ HR's editor doubts the
       16 («*Lies: 13?*», S. 187 n. b): with 13 + 3 the norm of 1379 would be 13 Lot and no rise happened at all; the star Witten of
-      Hamburg (.798) allows it at the edge (S 15,71), the table's 13 Lot does not (S 16,00).
+      Hamburg (.798) allows it at the edge (S 15,71); the Lüneburg table does not exclude it (⚠ below).
     - **What the 16 of 1379 means, why «Lies: 13?», whence 13 9/19 (curator 2026-12-14; HR I 2 S. 187, 341 and Gr S. 128–131 on page images).**
       - *Text:* «*dat men spisen schal uppe 16 lot sulvers Lubesches tekens, alse ze des malk een schal hebben van Lubeschen sulvere, dree
         lot kopperes*» — 16 Lot = one whole mark of bar silver with the Lübeck mark, to which 3 Lot copper are ADDED: 19 Lot of metal.
@@ -1996,9 +1996,19 @@ per-constraint and per-S-range notes written the same day.
         the same § 1 (9 + 7), the Dreiling of 1392 (12 + 4), the Witten of 1403 (12½ + 3½); 13 + 3 would too. A slip XIII → XVI is
         possible; Grautoff prints XVI, the original is lost. 13 is also the norm Jesse gives for 1375–1376.
       - *For 16:* the only printed text; the same editor reckons with 16 + 3 at the assay of 1384 (S. 341) and does not use his 13; «Lubesches tekens»
-        names bar silver, which is handled by the mark; the Lüneburg table (13 Lot found) gives S 15,44 under 16 + 3, 16,00 under
-        13 + 3. *Not decisive:* .798 (15,16 / 15,71), the Valvationsbuch's 12⅓ (14,65 / 15,18), the assay of 1384 (its fit in HR rests on
+        names bar silver, which is handled by the mark; the table favours 16 + 3 weakly (next point). *Not decisive:* .798 (15,16 / 15,71), the Valvationsbuch's 12⅓ (14,65 / 15,18), the assay of 1384 (its fit in HR rests on
         152 Witten per mark, which Jesse rejects). **Reading: 16 is the better text, 13 stays possible.**
+      - ⚠ **What kind of number is the table's 13 Lot? (curator 2026-12-14; corrects an argument written here the same day: «S 16,00 under 13 + 3,
+        impossible»).** The table says «*de wegende mark disses geldes holt inne XIII lod fins sulvers*» — fine silver in the weighed mark; neither
+        method nor the purity of that «fine» is stated.
+        - *Not the norm copied out:* 11⅓ stands where the recesses have 12½ or 12, 9⅓ for 9, 14 for 12. Jesse (S. 164–165) treats it as a result of testing.
+        - *Not a modern fineness either:* at best a 15th-c. fire assay, counted in the silver that the assay left. S = found × 16 / norm needs the found
+          value in chemically pure silver, so **no S can be computed from this table**; 15,44 and 16,00 are withdrawn. In its own silver, 13 found
+          under a 13-Lot norm is simply a coin on the norm.
+        - *What stays:* comparison inside the table. Its 12-Lot coins (Dreiling 1392, Witten 1410) have 11⅓ = 0,944 of the norm; on that ratio 13 + 3 would
+          be written 12,3, 16 + 3 12,7; written is 13 (ratio 1,000 or 0,965). Nearer 16 + 3, but within the table's half-Lot error, and 14 and 9⅓ stand ABOVE
+          their norms. Weak support, no proof.
+        - If the Hamburg piece of .798 is typical, the table's fine silver is 12,77 / 13 × 16 = 15,7 Lot [C, one piece against a rounded value].
       - ⚠ *Third possibility — no change because 1375 already was the same recipe.* Jesse turns the mint book's «3 Lot Zusatz» of 1375–1376 into 13 Lot,
         i.e. copper WITHIN the mark. The wording Grautoff prints for 1365–1374, «*de marca was ghespiset mit VII quentinen*» (n. 122), allows
         copper ADDED to the mark, as in 1379; then 3 Lot = 13 9/19 in 1375 too, at the same 176 pieces, and the norm ran unchanged 1375–1381

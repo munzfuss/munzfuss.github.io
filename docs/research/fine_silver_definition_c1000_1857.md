@@ -361,6 +361,10 @@ written beside each; the youngest of three tables in the Lüneburg archive. Date
 | 14 | Sechsling Wismar | shield | X ⅔ («II del») | — | — |
 | 15–17 | Blaffert Lübeck, Hohlpfennig Lübeck, Hohlpfennig Hamburg | hollow | IX ⅓ | 9 (1392–1406) | 16,59 — impossible |
 
+- ⚠ **The S column is not a real S (curator 2026-12-14).** S needs the fineness found in chemically pure silver; the table's «*lod fins sulvers*» is the
+  period's own count, purity not stated. The column (and every S from an old assay in §9.6a) is only found / norm × 16: it compares coins within
+  one table, and «impossible» means «above the norm», not a physical limit. It proves nothing on 13 against 13 9⁄19 for 1379. Only the modern
+  assays (798, 858 ‰ …) give S.
 - **Ribe.** The table gives the Lüneburg four-lion Witten the SAME fineness as the star Witten of Lübeck and Hamburg. On one scale,
   equal fineness found → equal norm: the Ribe model can be taken as struck at the fineness of the 1379 recess (13 9⁄19) before
   Lüneburg joined on 6 April 1381. This replaces the estimate 13,77–14,02 in `luebischer_muenzfuss.md`, which compared Bahrfeldt's
