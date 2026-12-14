@@ -2042,7 +2042,8 @@ per-constraint and per-S-range notes written the same day.
         1365—77 auf der Lüb. Registratur*», against Jesse's «1365–76». Same book or another is not known. The archive lists today a «Silberbuch der
         Münzherren» 1365–1375 (ASA Interna 22879) and a «Münzbuch» 1363–1372 (22877) [2], none to 1377.
       - *Where the mint book is printed:* Jesse, «Zur Geschichte des wendischen Münzvereins» IV, «Das lübeckische Münzbuch 1365–1376», Berliner Münzblätter NF 9
-        (1927), S. 4–9 [2, from a bibliography; not online]. **This one article would settle the wording of 1375 (13 + 3 or 16 + 3).**
+        (1927), S. 4–9 [2, from a bibliography; not online]. Jesse's own book cites it as «*Berl. Mbl. 1927 S. 4ff.*» in n. 291 (S. 193, to the passage on the
+        3 Lot of 1375–1376, S. 80), n. 616, 625, 638 (S. 207–208) and in the addenda to S. 28, without its title [O]. **This one article would settle the wording of 1375 (13 + 3 or 16 + 3).**
       - *Nothing on the norm in:* Lüb. UB IV [O], HR I 2 (Mar 1376 – Feb 1379), Hans. UB IV [2, O], Hamburg Kämmereirechnungen 1 for 1376–1379 [2, O].
       - *Hamburg accounts* (Koppmann 1869, not held, [2, O]): mint income 1378 = 380 ℔, «*80 ℔ in denariis. 100 ℔ in quadrantibus. 200 ℔ in quadrantibus*»
         (S. 257–259). ⚠ Jesse S. 167 [I] prints 200 for 1378: keep both until the page is seen. «quadrantes» are Witten for Koppmann, ¼ pennies
