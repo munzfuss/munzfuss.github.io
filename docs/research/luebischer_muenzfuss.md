@@ -2017,6 +2017,23 @@ per-constraint and per-S-range notes written the same day.
       - ⚠ Jesse is not consistent: S. 93 the 13 Lot of 1398 keeps the «*alten Feingehalt*», n. 328 it is a «*Herabsetzung*».
     - *If it existed,* the likeliest is the recess norm itself, 13 9/19 (≈ 13½) / 176, struck by Lübeck before it was agreed. Finer (14 / 174–176) has
       no support in these years. Would settle it: a mint account of 1377–1378, or an assay of a Lübeck or Hamburg Witten datable to them.
+    - **Source search for 1377–1378 (parallel session, 2026-12-14): no norm, no account with a fineness, no modern assay of a cross-type Witten.**
+      Marks: [I] page image, [O] OCR only, [2] seen by that session's agent, not re-read here.
+      - ⚠ *A Lübeck Witten account may run to 1377:* Dittmer 1860, S. 29 n. 20 (our copy, [I], re-read here): «*Abrechnungsbuch über die Wettenmünze von
+        1365—77 auf der Lüb. Registratur*», against Jesse's «1365–76». Same book or another is not known. The archive lists today a «Silberbuch der
+        Münzherren» 1365–1375 (ASA Interna 22879) and a «Münzbuch» 1363–1372 (22877) [2], none to 1377.
+      - *Where the mint book is printed:* Jesse, «Zur Geschichte des wendischen Münzvereins» IV, «Das lübeckische Münzbuch 1365–1376», Berliner Münzblätter NF 9
+        (1927), S. 4–9 [2, from a bibliography; not online]. **This one article would settle the wording of 1375 (13 + 3 or 16 + 3).**
+      - *Nothing on the norm in:* Lüb. UB IV [O], HR I 2 (Mar 1376 – Feb 1379), Hans. UB IV [2, O], Hamburg Kämmereirechnungen 1 for 1376–1379 [2, O].
+      - *Hamburg accounts* (Koppmann 1869, not held, [2, O]): mint income 1378 = 380 ℔, «*80 ℔ in denariis. 100 ℔ in quadrantibus. 200 ℔ in quadrantibus*»
+        (S. 257–259). ⚠ Jesse S. 167 [I] prints 200 for 1378: keep both until the page is seen. «quadrantes» are Witten for Koppmann, ¼ pennies
+        for Techen 1903 S. 106, so the entry does not prove Witten struck in 1378. Mintmaster Simon 1373–78, «*quondam monetarius*» in the account of 1379
+        (S. 280): the mintmaster changed about the time of the recess; no cause given.
+      - *Grote, the source of 176 and 13 9/19 for 1379:* Münzstudien III (1863) S. 217 «Lüb. 1379 | 176 | 13 9/19», weights corrected S. V to 1,328 / 1,118 g;
+        IV (1865) S. 249 n. 10: the manuscript first had Grautoff's count [I, by that session; not held]. No derivation printed; 16 × 16 / 19 [C]. He has no
+        Witten row for 1375.
+      - *«Lies: 13?»:* repeated without discussion in Mekl. UB XIX Nr. 11175 [2, O]; no one found discusses it.
+      - *Lüneburg J 305 «from c. 1377»:* also Morlang's Asendorf list [2], with Stefke (HBN 33/35) in its bibliography; the argument itself not seen.
   - *Star:* the star marks the 1379 recess parties; Ribe was not one, and its Lüneburg model was struck without the star until
     1381, so a starless Ribe coin is expected for any year before 1381; Ernst's «no star → before 1379» holds only if Ribe had
     copied Lübeck or Hamburg (Flensborg, also no party, did adopt the star type after 1379, J 371, from another model).
