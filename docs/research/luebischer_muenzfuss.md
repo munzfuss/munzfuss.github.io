@@ -2594,6 +2594,8 @@ The heavy group (32 ex. without points over the shield, mean 1,01 g) then holds 
 own 1392 Dreilinge were assayed at 11–12 Lot by different old assays; if Lindahl's range is of that nature, one norm
 suffices. Without the count condition the grid slightly prefers the reverse order (light group = a 13-Lot predecessor
 of ≈ 248 per mark, 72 : 28). Would settle it: an assay by variant; Siggaard's protocol.
+**Checked again 2026-12-14 without the S of the old assays (grid §5.6):** two norms, one above and one below 12 Lot, and the counts hold; the pair
+13 / 11½ loses its lead — 12½ / 11 Lot (S 15,54 / 15,71; ≈ 230 and ≈ 235 pieces) is about as likely unless Flensborg's silver was ≈ 15 Lot.
 
 **Dittmer 1860 on the silver of 1365 (S. 24, 29, 42, 49 on page images, 2026-12-03).** He used the mint's own books in the Lübeck registry,
 among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20), the book behind Jesse's figures.
@@ -2679,6 +2681,9 @@ among them the «*Abrechnungsbuch über die Wettenmünze von 1365—77*» (n. 20
     | | Valvationstabelle 11⅓ | 15,11 |
     | | Valvationsbuch 1445, 11 | 14,67 |
 
+    ⚠ **Corrected 2026-12-14:** the old assays (14,84 · 14,65 · 16,00 · 15,11 · 14,67) state fineness in silver of unknown purity, so their S is no real
+    S and the mean 15,14 falls (`fine_silver_definition_c1000_1857.md` §9.6a); the same holds wherever these values or the range 14,65–15,53 are used in this
+    file. What stays: 15,16, the doubtful 15,53, and the 15,36 of the 1403 text. The next lines are the earlier reading.
     Mean 15,14; the two modern assays 15,16 and 15,53. Best fit c. 15-15½ Lot: the 15 Lot of 1441 and the 15,36 of 1403 both fit, and cannot be told apart.
     14¼ (Grautoff) lies under every value. Limits: two modern assays only; mint tolerance, surface enrichment and losses in old fire assays shift single values; the trial c. 1403 may count its silver in the norm's way.
     The oldest Witten (858 ‰; 12⅓ Lot) cannot be tied to one norm between 1365 and 1376 (Jesse S. 80) and are left out.

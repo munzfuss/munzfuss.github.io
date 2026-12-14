@@ -33,6 +33,22 @@ S_DOSSIER = [(13.0, 14.0, .02), (14.0, 14.4, .05), (14.4, 14.8, .15), (14.8, 15.
              (15.8, 16.0001, .01)]
 SGRID = [13 + i * 0.01 for i in range(301)]
 
+
+def _mixture(*parts):
+    """Scale from (weight, S, sd) points, as 0.01-Lot bands; nothing above pure silver (16)."""
+    return [(x - .005, x + .005, sum(w * math.exp(-.5 * ((x - m) / d) ** 2) / d for w, m, d in parts))
+            for x in (13 + i * 0.01 for i in range(301))]
+
+
+# --- §5.6 scales without any old assay (an old assay counts in silver of unknown purity, so it gives no S) ---
+S_NO_OLD = {
+    "15,16 + 15,36": _mixture((1, 15.16, .4), (1, 15.36, .2)),
+    "15,16 only": _mixture((1, 15.16, .4)),
+    "15,16 + 15,36 + 15,53": _mixture((1, 15.16, .4), (1, 15.36, .2), (1, 15.53, .4)),
+    "flat 14-16": [(14.0, 16.0001, 1.0)],
+    "flat 15-16": [(15.0, 16.0001, 1.0)],
+}
+
 # --- §4.5 nominal fineness candidates, "roundness" prior ---------------------------
 LS = {11: 1, 11.25: .25, 11 + 1 / 3: .25, 11.5: .6, 11.75: .25, 12: 1, 12.25: .25,
       12.5: .6, 12.75: .25, 13: 1, 13.25: .25, 13.5: .6, 14: 1}
@@ -201,6 +217,45 @@ def main():
         print(f"  {tag}: S = {f * 256 / lot:.2f}; weight {M / n:.5f} g; true fine {M / n * f:.5f} g")
     for s in (15.0, 15.05):
         print(f"  230/12 at S {s}: {12 * s / 256:.4f}; true fine {M / 230 * 12 * s / 256:.5f} g")
+    without_old_assays()
+
+
+def without_old_assays():
+    """§5.6: the result with every old assay taken out of the S evidence."""
+    section("§5.6 S scales without old assays")
+    for name, bands in S_NO_OLD.items():
+        for sd in (.006, .012):
+            joint = {}
+            for s in SGRID:
+                ps = step(s, bands)
+                for lp in LS:
+                    for lq in LS:
+                        if lq < 12 < lp:
+                            joint[(s, lp, lq)] = (ps * LS[lp] * LS[lq] * gauss(TOP, lp * s / 256, sd)
+                                                  * gauss(BOT, lq * s / 256, sd))
+            z = sum(joint.values())
+            pair = {}
+            for (_, lp, lq), q in joint.items():
+                pair[(lp, lq)] = pair.get((lp, lq), 0) + q / z
+            print(f"{name}, sd {sd}:", "  ".join(f"{a:.2f}/{b:.2f}: {100 * q:.0f}%"
+                  for (a, b), q in sorted(pair.items(), key=lambda kv: -kv[1])[:5]))
+            pl = {lp: sum(q for (a, _), q in pair.items() if a == lp) for lp in LS if lp > 12}
+            ql = {lq: sum(q for (_, b), q in pair.items() if b == lq) for lq in LS if lq < 12}
+            best = max(pair, key=pair.get)
+            zb = sum(q for (_, a, b), q in joint.items() if (a, b) == best)
+            mean = sum(s * q for (s, a, b), q in joint.items() if (a, b) == best) / zb
+            print("   upper:", pct(pl, .04), "| lower:", pct(ql, .04), f"| S of best pair {mean:.2f}")
+        zs = sum(step(s, bands) for s in SGRID)
+        one = sum(step(s, bands) * gauss(TOP, 12 * s / 256, .015) * gauss(BOT, 12 * s / 256, .015) for s in SGRID) / zs
+        two = max(sum(step(s, bands) * gauss(TOP, lp * s / 256, .015) * gauss(BOT, lq * s / 256, .015)
+                      for s in SGRID) / zs for lp in (12.5, 13) for lq in (11, 11.25, 11.5))
+        ns, ev = range(195, 275), {}
+        for k, (v, f, m) in {"PH": (v_pred, TOP, HEAVY), "PL": (v_pred, TOP, LIGHT),
+                             "QH": (v_succ, BOT, HEAVY), "QL": (v_succ, BOT, LIGHT)}.items():
+            la = {lot: lik_assay(lot, f, bands, .006) for lot in LS}
+            ev[k] = sum(LS[lot] * v(fine(n, lot)) * p_weight(n, m) * la[lot] for n in ns for lot in LS)
+        a, b = ev["PL"] * ev["QH"], ev["PH"] * ev["QL"]
+        print(f"   one 12-Lot norm, sd 0.015: 1 : {two / one:.3g}; order A : B = {100 * a / (a + b):.0f} : {100 * b / (a + b):.0f}")
 
 
 if __name__ == "__main__":

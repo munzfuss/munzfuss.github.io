@@ -102,6 +102,9 @@ counted then»; implied S = found / norm × 16 [C]:
 - For Flensborg the lower peak has its own ground: the curator's principle of 2026-12-09 that a town outside the union
   had silver no better than the model towns' (Hamburg 15,16). The evidence above is all from union towns.
 - Both scales are carried through §5; the result does not depend on the choice.
+- ⚠ **The old assays give no S (curator 2026-12-14).** A 15th-century assay states its «lod fins» in silver of unknown purity, S needs chemically pure
+  silver (`fine_silver_definition_c1000_1857.md` §9.6a). The rows 15,11 · 14,67 · 16,00 · 14,84 · 14,65 therefore drop out. The Sechsling 15,53 is
+  doubtful too (1,11 g, hardly a coin of 1392, ibid.). Left: 15,16 (modern, one piece) and 15,36 (text of 1403). §5.6 repeats the grid on them.
 
 ### 4.3 Value — nominal fine silver per Dreiling against the neighbours (this dossier)
 
@@ -191,12 +194,36 @@ Lot N 223–229. Successor at 11½ Lot: N 236–247 68 %, centre ≈ 240; at 12 
 | known | **12** (recess 1392) | ≈ 15,0 (taken over, no assay of its own) | 703–706 ‰ | **230** | 1,01677 | 0,7626 ≈ 3 Viertelwitten 1379 | 0,715–0,717 | 1392–1398 almost certain; from 1388 possible |
 | successor | **11½** (≈ 45 %; 11 ≈ 20 %) | 15,03 | 675 ‰ (assay) | **≈ 240** (236–247: 68 %) | 0,9744 | 0,7003, between 3 Hohlpfennig 1398 (0,6851) and ¾ Witten 1398 (0,7384) | 0,6577 | 1398–1402 likely; 1393–1397 possible; after 1402 almost impossible |
 
+- ⚠ The shares 50 / 25 % and 45 / 20 % are those of the older S evidence; without the old assays 12½ / 11 Lot stands beside 13 / 11½ (§5.6).
 - The heavy group then holds the predecessor and the known norm together (both 230); the light group is the successor.
 - **Years — grounds (judgement, not from the grid).** Lübeck has 12 Lot in Huck's contract of 1388, so a 13-Lot
   predecessor after 1388 is less likely. The 1392 recess runs six years; the Münzsatzung of 1398 lowers Witten and
   Hohlpfennig, and the successor's 0,700 g lies inside the 1398 corridor but just under 3 Hohlpfennig of 1392 (0,7072).
   The hoard closes c. 1400–1402.
 - ≈ 240 is the centre of a range, not an attested count (240 Dreilinge = 720 ₰ = 3 ℳ 12 ß).
+
+### 5.6 Without the old assays (2026-12-14)
+
+S scale from points with a normal scatter (0,4 Lot for one assayed piece, 0,2 for the text of 1403), nothing above 16. Best two pairs, scatter of
+the assay 0,006 / 0,012; «A : B» as in §5.4 (0,006):
+
+| S evidence | 13 / 11½ (S ≈ 15,0) | 12½ / 11 (S ≈ 15,5–15,7) | A : B |
+|---|---|---|---|
+| curator's scale (his own, §4.2) | 53 / 29 % | 6 / 6 % | — |
+| 15,16 only | 38 / 22 % | 18 / 13 % | 73 : 27 |
+| 15,16 and 15,36 | 28 / 17 % | 24 / 17 % | 72 : 28 |
+| the same and 15,53 | 25 / 16 % | 28 / 20 % | 72 : 28 |
+| S unknown, even over 14–16 | 30 / 18 % | 24 / 18 % | 63 : 37 |
+| S unknown, even over 15–16 | 19 / 12 % | 34 / 25 % | 70 : 30 |
+
+- **Holds on every scale:** more than one norm (one 12-Lot norm 1 : 2 000 – 2 600 at a scatter of 0,015; limit of §5.3 unchanged); one norm above 12 Lot and one
+  below; the order of the groups as undecided as before. The counts rest on the weights and the value corridors, not on S: they move only with the Lot.
+- **No longer holds:** the clear lead of 13 / 11½. On the remaining evidence 12½ / 11 is about as likely. 13 / 11½ leads only if Flensborg's
+  silver was about 15 Lot, i.e. under the curator's scale and his principle of 2026-12-09 (a town outside the union had no better silver than
+  Hamburg's 15,16) — a working assumption, not a source.
+- **The alternative set, same condition as §5.5:** predecessor 230 / 12½ (223–229 nearly as likely), S 15,54, nominal fine 0,7943 g; known 230 / 12,
+  at S ≈ 15,6 true 0,731 and 0,7435 g; successor ≈ 235 / 11 (228–239), S 15,71, nominal fine 0,6842 g ≈ 3 Hohlpfennig of 1398 (0,6851).
+  The true fineness of the two assayed coins stays 759 and 675 ‰ in either set.
 
 ## §6. Provenance
 
