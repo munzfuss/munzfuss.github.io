@@ -2067,7 +2067,8 @@ per-constraint and per-S-range notes written the same day.
       - *Print only, likely to treat the Witten of 1370–1379:* «Die Vorgeschichte des „wendischen Münzvereins“, ca. 1350–1370 – 1379/81», Commentationes Numismaticae 1988,
         S. 261–271; «Der „wendische Münzverein“ als spätmittelalterliche Währungsunion …», Numismatische Studien 15 (2002), S. 145–195; «Lüneburger Währung und
         lübisch-hamburgische Währung im 13. und 14. Jh.», Lüneburger Blätter 27/28 (1987), S. 77–93; 1982 b (HBN 27/29).
-      - *Open, not yet read:* H. Witthöft, «Über den lübischen und andere norddeutsche Münzfüsse …», ZVLGA 69 (1989) S. 75–120, with Emendanda in ZVLGA 70.
+      - *H. Witthöft, ZVLGA 69 (1989) S. 75–120 (corpus `zvlga-69-1989`; Emendanda `zvlga-70-1990` S. 237):* does not treat the Witten; it is on the weight of
+        the mark, see the ⚠ in `cologne_mark_weight_16c.md` §1b.
       - *Jesse's edition is of 1927:* a Numista record dates it 1929, but Jesse's own book of 1928 already cites «*Berl. Mbl. 1927 S. 4ff.*».
       - *J. Steen Jensen, NNÅ 1981 S. 202 (summary):* Witten at Lübeck from 1365, Stralsund «*perhaps already in the late 1360's*», Rostock 1371, «*at Lüneburg, probably only some
         time before 1379*», Lübeck Viertelwitten 1375, Lübeck Dreiling 1381/82 «*and nowhere else before 1392*». The Lüneburg date supports the 1377–1379 of J 305, the Ribe
@@ -2165,6 +2166,29 @@ Jensen p. 168 fig. 13 (= Aarhus hoard no. 2 = Jesse 339, «*c. 1367 (before 1379
 the Viertelwitten no older than the Witten. Lindahl's «ca. 1350» not used. Period 0 and the Fuß keep **~1350**: Flensborg
 coin is documented from 1359 (Kilder II 446; Galster 1936 «*smaa, nu ukendte Hulpenninge*», Galster 1972 «*slå mønt efter
 lybsk forbillede*»), with no specimen data for the table — a separate block 1350–1365 will carry it.
+
+**⚠ Stefke 1982 a (through Jensen's summary) against the adopted datings (2026-12-14; our years NOT changed, curator's decision).**
+Jensen, NNÅ 1981 S. 202 (corpus `jensen-1981-nnaa-summary`, page image): «*Most wittens from Slesvig and Holsten, and those from Ribe, too, are dated to
+c. 1380, while the first Kiel wittens, in the opinion of Stefke, are somewhat older, from the early 1370's. The bulk of the Slesvig and Holsten
+viertelwitten imitations, as well as of those from the Werle mints, was probably coined in the later 1380's*»; and «*dreiling at Lübeck 1381/82 (and
+nowhere else before 1392)*». Limits: a summary of another author's paper (NNÅ 1981 S. 58–89, not held); «most», «the bulk», no types; Flensborg is not named.
+
+| Coin | Ours | Our bounds rest on | Stefke via Jensen | Result |
+|---|---|---|---|---|
+| Witten Jesse 339 | ~1365–1379/81 | start: no Witten before 1365 (Jensen 1973 p. 165; the type itself «*c. 1367 (before 1379)*», p. 168 fig. 13); end: cross without star, Jesse S. 80, Lindahl | c. 1380 («most») | at our end; ⚠ an early start is not supported. Lindahl's hoards hold 84 of 339 against 4 of 371, so «most» can hardly mean the nettle-leaf type alone [C] |
+| Viertelwitten Jesse 340 | ~1365–1379/81 | start: only «not older than the Witten» (ours); end: cross as on 339 | later 1380s («the bulk») | ⚠ AFTER our end |
+| Witten Jesse 371 | 1379/81–1387 | star of 1379; Nöbbe | c. 1380 | fits |
+| Dreiling Jesse 427 | 1382–1400 | start: only Lindahl n. 4 «*muligvis en halv snes år ældre*», from the mentions of 1374 and 1382; end: Kalby hoard, Nöbbe | not before 1392 | ⚠ our start falls |
+| Ribe Galster 1 | 1373/77–1381 | Ernst; Märcher | c. 1380 | fits |
+
+- *340, start.* The model gives a firmer floor than 1365: the mint book has the Lübeck ¼ Witten in 1373 and 1375 (Jesse S. 80), Stefke puts its
+  introduction in 1375; the 1353 record is doubted by Jesse. So 340 can be regarded as not older than 1373/75 [C].
+- *340, end.* For 1379/81: the old cross without the star. For the later 1380s: Stefke (argument not seen), and the order of Hauberg 1886 and Galster
+  1936, who put the leopards after the nettle leaf (after 1386) — rejected above for 339, on the cross. An imitation may keep an old type, so the cross
+  alone does not exclude a later striking. No hoard in our sources is shown to have closed before 1381 with a 340 in it; such a hoard, or Stefke's text, would settle it.
+- *427, start.* ⚠ «1374» is Jesse's date of Hamburg's complaint (Lüb. UB IV Nr. 723, undated there, «1374–1379»); Stefke has the Lübeck Dreiling only from
+  1381/82. Hamburg's «ternarii» from 1382 may be Lübeck coin received (hypothesis). Against a start in 1392: the assay of 759 ‰ is too high for the
+  12 Lot of 1392 (it would need S 16,2), so a group struck above that norm exists, most easily before 1392 (`flensborg_dreiling_427_standards_grid.md`).
 
 **Galster 1936's «after 1375» examined (2026-12-11, curator question «збери за і проти обох датувань віттена для
 флензборг 1365 vs 1375»).** Galster 1936 (danskmoent, *Danmarks Mønter*): «*efter 1375 lader Byen slaa "holstensk Mønt",

@@ -43,6 +43,8 @@ Chains: HR and Gr often print the SAME recess (HR reprints Gr where the Hamburg 
 1406, 1411, 1422, 1432, 1439, 1441, 1450); Gd paraphrases HR / Gr / Langermann and adds Lübeck manuscripts for
 1497–1546; B follows Gr and J. Agreement between HR and Gr for such a recess is one text, not two witnesses.
 
+> ⚠ The weight of the medieval Lübeck mark is not proved (Stefke 1983, Witthöft 1989): `cologne_mark_weight_16c.md` §1b.
+
 Units: Cologne mark 233,856 g = 16 lot = 64 quentin = 288 grän (18 grän per lot). Fine weights and «fine mark
 in ℳ» are recomputed here [C]; the sources' own figures are quoted beside them. «Mark Lübeck-sign silver» (lødig)
 = 14¼-lot (Gr S. 129: «Silber lübischen Zeichens … 14¼löthig»; «de marca was ghespiset mit VII quentinen»).

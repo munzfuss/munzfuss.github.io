@@ -200,6 +200,8 @@ Lot N 223–229. Successor at 11½ Lot: N 236–247 68 %, centre ≈ 240; at 12 
   predecessor after 1388 is less likely. The 1392 recess runs six years; the Münzsatzung of 1398 lowers Witten and
   Hohlpfennig, and the successor's 0,700 g lies inside the 1398 corridor but just under 3 Hohlpfennig of 1392 (0,7072).
   The hoard closes c. 1400–1402.
+- ⚠ Stefke (in Jensen, NNÅ 1981 S. 202) has no Dreiling outside Lübeck before 1392. Then both groups fall after 1392 and the «predecessor» reading has no room;
+  the start of 1382 rests only on Lindahl's «muligvis» (`luebischer_muenzfuss.md` §3.13a).
 - ≈ 240 is the centre of a range, not an attested count (240 Dreilinge = 720 ₰ = 3 ℳ 12 ß).
 
 ### 5.6 Without the old assays (2026-12-14)

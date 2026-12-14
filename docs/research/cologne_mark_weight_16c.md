@@ -54,6 +54,17 @@ after Witthöft (1991) p. 95 and Grote (1863) p. 30 ff. — secondary, not read 
 230 g; they run 233,28–235,32 g, the 1524 imperial basis 233,81 g. This supports keeping 233.856 as a
 good approximation (differences ≤ 0,6 %) and does not support 230 g — still the curator's decision.
 
+## §1b. ⚠ The medieval Lübeck mark: 233,8 g is an assumption (Stefke 1983, Witthöft 1989; added 2026-12-14)
+
+- Stefke, ZVLGA 63 (1983) S. 70 n. 160: the 233,85 g is, for northern Germany, «*nichts weiter als eine „herrschende Meinung“*» (as quoted by Witthöft S. 76).
+- Witthöft, ZVLGA 69 (1989) S. 76 (page image): «*Stefke hat recht. Es fehlt bisher an stichhaltigen Beweisen für eine norddeutsche Kölner Mark von
+  233 g im Mittelalter.*» His n. 4 also rejects Stefke's own 231,7–233,3 g, taken from Lübeck council entries of 1366 (Stefke S. 68 f.).
+- Witthöft S. 81 (text layer): Jesse looks for the Lübeck mark at 229–233 g, yet computes every penny weight from 233,8 g (S. 209).
+- Witthöft's own values for the penny of 1350 (576 / 13¼), S. 93: a weight mark of 232,343 g, or «plausibel» 230,052 g [his reconstruction].
+
+**Consequence for our cards.** Weights printed as 233,856 / N are computed, not attested, and their last decimals carry no historical precision. A mark of 231,7–233,3 g
+would lower them by 0,2–0,9 %, one of 230 g by 1,6 % [C]; counts per mark, Lot and money yields do not change. No source proves another value, so 233,856 g stays as the convention.
+
 ## §2. What Galster's 230 g actually rests on
 
 Specimen weights, not a metrological record: Flensborg 1547 daler average 28.74 g ×
