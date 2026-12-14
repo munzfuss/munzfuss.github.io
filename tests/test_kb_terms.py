@@ -76,6 +76,25 @@ class Terms(unittest.TestCase):
         self.assertIsNotNone(T.find(self.data, T.norm("møntmesteren")))
         self.assertEqual(len(kb.search(self.con, "møntmester", xl=self.data)[0]), 2)
 
+    def test_feedback_names_the_form_that_brought_the_hit(self):
+        self.add("seigniorage", {"da": ["slagskat"], "de": ["Schlagschatz"]})
+        rows, terms = kb.search(self.con, "Schlagschatz", xl=self.data)
+        groups, _ = T.expand(self.data, terms)
+        via, lines = T.feedback(self.con, groups, [r[0] for r in rows],
+                                lambda ws: kb._term_group(self.con, ws[0], True, False))
+        self.assertEqual(via, {1: [], 2: ["slagskat"]})
+        self.assertIn("slagskat (da) 1/2", lines[0])
+        self.assertTrue(any("no form in nds, la" in ln for ln in lines))
+
+    def test_feedback_flags_a_broad_form_and_a_concept_without_hits(self):
+        self.add("mark", {"de": ["Mark"], "da": ["danske"]})
+        self.add("mintmaster", {"da": ["møntmester"]})
+        groups, _ = T.expand(self.data, kb.query_terms("danske møntmester"))
+        _, lines = T.feedback(self.con, groups, [1, 4], lambda ws: f'"{ws[0]}"*')
+        text = "\n".join(lines)
+        self.assertIn("«Mark» is broad", text)
+        self.assertIn("no hit holds this concept", text)
+
     def test_save_and_load_round_trip(self):
         self.add("seigniorage", {"da": ["slagskat"]})
         with tempfile.TemporaryDirectory() as d:

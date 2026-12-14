@@ -710,12 +710,22 @@ def cmd_search(args) -> int:
     if not rows:
         print("no hits")
         return 1
+    via, report = {}, []
+    if xl:
+        via, report = terms_mod.feedback(
+            con, groups, [r[0] for r in rows],
+            lambda ws: " AND ".join(_term_group(con, w, not args.exact, not args.no_split) for w in ws))
     for rank, (pid, w, vol, path, pdf, printed, loc, l0, text, score) in enumerate(rows, 1):
         off, snip = _best_snippet(text, shown)
         volp = (f" Bd {vol}" if str(vol).isdigit() else f" {vol}") if vol else ""
         print(f"\n{rank:2d}. {w}{volp} · {loc} · bm25 {score:.2f}")
         print(f"    {passage_path(path)}:{l0 + off}")
         print(f"    «{snip}»")
+        if via.get(pid):
+            print(f"    via: {', '.join(via[pid])}")
+    if report:
+        print("\nterms in these hits (fix with `kb.py term add | reject`):")
+        print("\n".join(report))
     return 0
 
 

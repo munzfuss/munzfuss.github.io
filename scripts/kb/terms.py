@@ -116,6 +116,60 @@ def expand(data: dict, terms: list[str], longest: int = 4) -> tuple[list[tuple[l
     return groups, unknown
 
 
+BROAD = 0.03  # a form in more than this share of all passages says little
+
+
+def feedback(con, groups, hit_ids: list[int], own) -> tuple[dict[int, list[str]], list[str]]:
+    """What each recorded form did in this search.
+
+    Returns, per hit, the equivalents it holds INSTEAD of the query's own word
+    (empty = a plain search would have matched it too), and per concept a line
+    «form n/N» with what to look at: a broad form that carried hits, a concept
+    no hit holds, a corpus language without a form. `own(words)` gives the FTS
+    expression of the query's own words.
+    """
+    total = con.execute("SELECT count(*) FROM passage").fetchone()[0] or 1
+    marks = ",".join(str(int(i)) for i in hit_ids) or "0"
+
+    def holding(expr: str) -> set[int]:
+        return {r[0] for r in con.execute(
+            f"SELECT rowid FROM fts WHERE fts MATCH ? AND rowid IN ({marks})", (expr,))}
+
+    via: dict[int, list[str]] = {i: [] for i in hit_ids}
+    lines = []
+    for words, c in groups:
+        if not c:
+            continue
+        mine = holding(own(words))
+        used, idle, flags, seen = [f"own word {len(mine)}/{len(hit_ids)}"], 0, [], set(mine)
+        done = {tuple(words)}
+        for lang, fs in c["forms"].items():
+            for f in fs:
+                if norm(f) in done:
+                    continue
+                done.add(norm(f))
+                got = holding(fts_phrase(f))
+                if not got:
+                    idle += 1
+                    continue
+                seen |= got
+                used.append(f"{f} ({lang}) {len(got)}/{len(hit_ids)}")
+                for i in got - mine:
+                    via[i].append(f)
+                n = count(con, f)
+                if got - mine and n > BROAD * total:
+                    flags.append(f"«{f}» is broad ({n} passages) and carried {len(got - mine)} hit(s): "
+                                 f"check them, perhaps `term reject {c['id']} \"{f}\" --reason …`")
+        if not seen:
+            flags.append("no hit holds this concept: more forms needed, or drop the word")
+        missing = [lg for lg in ("da", "de", "nds", "la") if not c["forms"].get(lg)]
+        if missing:
+            flags.append(f"no form in {', '.join(missing)}")
+        lines.append(f"  {c['id']}: {' · '.join(used)}" + (f" · {idle} form(s) in no hit" if idle else ""))
+        lines += [f"    ⚠ {x}" for x in flags]
+    return via, lines
+
+
 # --- commands --------------------------------------------------------------
 
 

@@ -230,6 +230,15 @@ stderr, and whoever searches (Claude) supplies the equivalents once:
     kb.py term reject <id> <form> --reason "…"
     kb.py term check                  # after the corpus grew: absent forms now found
 
+**Feedback on every search.** A hit found through an equivalent says which
+(`via: slagskat`); a hit without that line would match the query's own words
+too. After the hits, each concept lists how many of them hold each form, and
+`⚠` marks what to look at: a broad form (over 3 % of all passages) that carried
+hits, a concept no hit holds, a corpus language with no form. Act on it at once:
+read the hits a form brought; if they are off the subject, `term reject` it with
+the reason; if a hit shows a spelling or synonym the entry lacks, `term add` it.
+The report judges frequency, not relevance: relevance is the reader's call.
+
 Rules for an entry:
 
 - one entry per CONCEPT, not per query; one form belongs to one concept;
@@ -250,6 +259,8 @@ passage is in another language, written before `--xl`; the equivalents were
 produced by an agent that saw only the query words. The ambiguous forms were
 then moved to `related`, and the «all concepts but one» ranking step between AND
 and OR was added after the first run on C, so on C that step is fitted.
+These figures belong to the term list of 2026-12-14 (`ebefbd1`): once entries are
+repaired from what searches show, C no longer tests `--xl` blind.
 (One case was dropped: Grautoff 1836 has an unreadable OCR layer.)
 
 | | whole corpus: top 10 / top 50 | same kind: top 10 | `--work`: rank 1 / top 10 |
