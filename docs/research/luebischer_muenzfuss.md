@@ -2020,6 +2020,9 @@ per-constraint and per-S-range notes written the same day.
             penninghe*»; 1367 «*De lodighe mark kostede IIII mrc unde XVIII denar — dar wunnen wi ane an der mark III solid. unde V denar*» (n. 116, 119).
             Whether the gain is before or after the costs of striking is not said; in Jesse's Tab. 6 it is after costs where both stand (1392: 5-2-8 − 4-10-0 =
             8 ß 8 = 2 ß 3 cost + 6 ß 5 gain). So yield ≥ price + gain.
+          - ⚠ *Which mark of money.* In 1365 the silver price was booked in «Goldmark» (Gulden at 10 ß), the last certain cases in autumn 1365 (Stefke 1983 S. 34,
+            49); so prices of 1365 are not to be set against silver coin without care. For 1367 and 1375 no such use is shown. The same author: the first decade
+            of the Witten «*ist durchaus nicht durch Konstanz des Feingewichts der Stücke gekennzeichnet*» (S. 64).
           - *Viertelwitten 1375:* price 4-2-0 = 792, gain 5 ß 4 = 64, so the yield is at least 856 ₰. 500 pieces of 9 Lot within the mark: 888,9 ✓ (33 left for
             costs, only if the gain is net). 500 pieces at 16 + 7: 718,75 ✗. Jesse's «*300 mr. puri oder 431 Prägemark = 215 000 Stück*» (S. 166) is 16 + 7, i.e.
             717 ₰ a mark, below the price. ⚠ So 300 / 431 cannot stand together with price, gain and 500; which of them is wrong is not known. 9 Lot, 500,
@@ -2039,7 +2042,10 @@ per-constraint and per-S-range notes written the same day.
     - **Source search for 1377–1378 (parallel session, 2026-12-14): no norm, no account with a fineness, no modern assay of a cross-type Witten.**
       Marks: [I] page image, [O] OCR only, [2] seen by that session's agent, not re-read here.
       - ⚠ *A Lübeck Witten account may run to 1377:* Dittmer 1860, S. 29 n. 20 (our copy, [I], re-read here): «*Abrechnungsbuch über die Wettenmünze von
-        1365—77 auf der Lüb. Registratur*», against Jesse's «1365–76». Same book or another is not known. The archive lists today a «Silberbuch der
+        1365—77 auf der Lüb. Registratur*», against Jesse's «1365–76». **Confirmed 2026-12-14 by a second reader of the archive:** Stefke 1983 S. 34
+        (ZVLGA 63, corpus `zvlga-63-1983`, [I]) speaks of «*den von 1365 bis 1377 reichenden Rechnungsbüchern der Silbermünz-Herren*» — plural, and n. 31: «*Diese
+        Rechnungsbücher beabsichtige ich in nicht allzu ferner Zukunft zu edieren*». So entries for 1377 exist; what they say on the norm is not known, and
+        whether the edition appeared is open. The archive lists today a «Silberbuch der
         Münzherren» 1365–1375 (ASA Interna 22879) and a «Münzbuch» 1363–1372 (22877) [2], none to 1377.
       - *Where the mint book is printed:* Jesse, «Zur Geschichte des wendischen Münzvereins» IV, «Das lübeckische Münzbuch 1365–1376», Berliner Münzblätter NF 9
         (1927), S. 4–9 [2, from a bibliography; not online]. Jesse's own book cites it as «*Berl. Mbl. 1927 S. 4ff.*» in n. 291 (S. 193, to the passage on the

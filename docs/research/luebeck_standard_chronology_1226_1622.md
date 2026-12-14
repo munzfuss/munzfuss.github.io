@@ -244,6 +244,13 @@ Silver prices (mint book via Gr): 1365–1369 3 ℳ 8 ß – 3 ℳ 10 ß 10 ₰ 
 
 Contradictory: the hoard weight at 8 lot implies c. 65 % margin (implausible); the price route gives a weight not
 known for hollow pennies. Possibly the Wistedt pennies are older and finer. No reliable forecast for 1367.
+> ⚠ **The norm «1350, 576 / 13¼» is rejected by Stefke 1983 S. 60–61 n. 132** (ZVLGA 63, corpus `zvlga-63-1983`, page images): the reader is «*nachdrücklich davor
+> gewarnt, der scheinbar einzig sicher und vollständig überlieferten Silber-Münzfuß-Nachricht dieser Zeit zu trauen*»; the figures come from the
+> 16th-century «*Münzchronistik*», whose «*unzulängliche Versuche, ältere Daten zu rekonstruieren*» misled the literature; «*Tatsächlich dürfte das „lübische“
+> Silbergeld um 1350 noch erheblich „besser“ gewesen sein*». He calls Jesse's other data of the time (S. 209 f.) «*nicht verläßlich*» too, with reference to Stefke 1982 b,
+> S. 121 (Stierkopf-Hohlpfennige, HBN 27/29; not held). Jesse S. 74 had called the notice a better «*Anhaltspunkt*» than that of 1346, undated. Both
+> are kept; a better coin around 1350 is Stefke's judgement («dürfte»), he gives no figures here.
+
 **Likely solution (2026-12-14, hypothesis):** «8lötig» is 8 Lot copper added to the mark of silver, 16 + 8 = 10⅔ Lot. Then 576 pieces (0,406 g, the hoard
 weight) yield 4-8-0 = 864 ₰ per mark of silver, against the book's own price 4-1-6 and gain 3 ß 5 (Gr S. 127 n. 119) = 827 ₰; and the
 Hamburg penny J 174 (636 ‰) gets S 15,26. Computation: `luebischer_muenzfuss.md` §3.13, «The money test».
