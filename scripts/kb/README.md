@@ -8,7 +8,7 @@ quoted verbatim per CLAUDE.md §5a. No RAG, no LLM synthesis (that would
 collide with §0 / §0b and the verbatim-quote discipline).
 
 ```bash
-.venv/bin/python scripts/kb/kb.py build                    # ~35 s, 30k passages (cache + docs/research dossiers)
+.venv/bin/python scripts/kb/kb.py build                    # ~2 min, 175k passages (cache + docs/research dossiers)
 .venv/bin/python scripts/kb/kb.py works                    # what is indexed: ids, kinds, page anchoring
 .venv/bin/python scripts/kb/kb.py search "kobbermønt hvider blaffeter"
 .venv/bin/python scripts/kb/kb.py search "vardein smeltning" --work schou-1795
@@ -16,6 +16,8 @@ collide with §0 / §0b and the verbatim-quote discipline).
 .venv/bin/python scripts/kb/kb.py search "rosenobel ungersk dukat" --kind source   # act texts only
 .venv/bin/python scripts/kb/kb.py search "Timpff 13-lødige 8 ß" --kind dossier   # what a dossier already established
 .venv/bin/python scripts/kb/kb.py search 'NEAR(kroner skiling*, 8)' --fts --work secher-ccd
+.venv/bin/python scripts/kb/kb.py search "slagskat møntmester" --xl                # + the same concepts in the other languages
+.venv/bin/python scripts/kb/kb.py term show seigniorage    # recorded equivalents; `term add` records new ones
 .venv/bin/python scripts/kb/kb.py offsets wilcke-1950      # re-derive PDF→printed offsets
 .venv/bin/python scripts/kb/kb.py refkeys                  # manifest vs refs_pool.yml drift
 .venv/bin/python scripts/kb/kb.py extract-htm              # danskmoent + Hede .htm → text
@@ -29,7 +31,7 @@ The working recipe — used by the `research-dossier`, `fuss-description`,
 `fuss-cite-audit` and `cite-source` skills, which point here. Checked
 2026-10-19 on the Kronemønt 1618.
 
-1. **Index.** `kb.py build` once per session (~9 s). `search` warns when the
+1. **Index.** `kb.py build` once per session (~2 min). `search` warns when the
    index is stale (normaliser, `variants.yml` or `_corpus.yml` changed, or a
    partial `build --work`) — rebuild then.
 2. **What is searchable.** `kb.py works` lists every work: id (for `--work`),
@@ -103,14 +105,15 @@ Add a work here when its host offers a search and no full view; say in
 | `scripts/cache/_derived/danskmoent/`, `_derived/hede/` | Plain text of every cached danskmoent `.htm` (1029 files) and Hede page (857), one `.txt` per page, same relative path. Derived, never hand-edited; the `.htm` stays untouched. |
 | `kb.py` | Normaliser, page splitter, FTS5 builder, `search`, `offsets`, `refkeys`, `extract-htm`; `DOSSIER_WORKS` — the three project-side works over `docs/research` (layout `markdown`, split at headings). Stdlib `sqlite3` (FTS5 is compiled in, SQLite 3.53) + PyYAML; no other dependency. |
 | `variants.yml` | Editable spelling-variant rules (Mynt/Mønt, Schilling/Skilling, Thaler/Daler, Reichs-/Richs-/Rigs-, ck→k, th→t, dt→t, …). |
-| `eval_set.yml`, `eval_set_b.yml`, `measure.py` | The go/no-go measurement (set A, held-out set B). |
+| `terms.yml`, `terms.py` | Cross-language equivalents for `search --xl`, grown as searches need them (below). |
+| `eval_set.yml`, `eval_set_b.yml`, `eval_set_c.yml`, `measure.py` | The measurement (set A, held-out set B, cross-language set C). |
 | `audit_pages.py` | Read-only audit: does each `refs_pool` key's quote sit on the page the key gives? |
 | `_index/kb.sqlite` | The index — **gitignored**. |
 
 **Why the index is gitignored, not in the submodule.** It is a pure function
-of the manifest, the text layers and `variants.yml`, rebuilt in ~8 s; it is a
-48 MB binary that changes wholesale on every rebuild (a new variant rule
-re-normalises every row), so committing it would add tens of MB of
+of the manifest, the text layers and `variants.yml`, rebuilt in ~2 min; it is an
+812 MB binary (2026-12-14) that changes wholesale on every rebuild (a new variant rule
+re-normalises every row), so committing it would add hundreds of MB of
 undiffable history to the private submodule each time a rule is tuned. The
 manifest and the derived danskmoent text, by contrast, are small, diffable
 and expensive-to-rediscover, so they live in the submodule.
@@ -206,9 +209,61 @@ Schilling/Skilling, Kaaber/Kobber (16th–17th-c. Danish for copper: Secher has
 kaaber 40×, kaabber 12×, kobber 36×; rule added 2026-10-19, A/B unchanged).
 Each rule is checked against the corpus and the measurement before it stays.
 Words of DIFFERENT languages are not variants and get no rule: Kobber / Kupfer /
-koppar / cuprum, Gylden / Gulden / florenus, Hvid / Witten — write them into
+koppar / cuprum, Gylden / Gulden / florenus, Hvid / Witten — record them in `terms.yml` and search with `--xl` (next section), or write them into
 the query together (`kobber kupfer koppar`; without `--fts` the words are tried
 with AND, then OR). `tests/test_kb_search.py` pins the folds that matter.
+
+## Cross-language search — `--xl` and `terms.yml` (2026-12-14)
+
+The corpus is Danish, German, Middle Low German, Latin and Swedish, and a query
+in one of them does not find the others. `search --xl` adds to each query word
+its recorded equivalents; the output lists every expansion it made.
+
+The list is lazy. kb.py generates nothing: a word without an entry is named on
+stderr, and whoever searches (Claude) supplies the equivalents once:
+
+    kb.py search "slagskat" --xl      # «no equivalents recorded for: slagskat»
+    kb.py term add seigniorage --meaning "mint lord's charge on coining" \
+          --form da:slagskat --form de:Schlagschatz --related Münzgewinn
+    kb.py search "slagskat" --xl      # from now on always expanded
+    kb.py term name Flemming          # a proper name, not asked about again
+    kb.py term reject <id> <form> --reason "…"
+    kb.py term check                  # after the corpus grew: absent forms now found
+
+Rules for an entry:
+
+- one entry per CONCEPT, not per query; one form belongs to one concept;
+- `--form` only for an exact equivalent. A close word, or one with another
+  common meaning («Korn», «Fuß», «tal»), is `--related`: recorded, not searched;
+- a form with no hit in the corpus is stored as `absent` and not searched;
+- no Ukrainian: no source in the corpus is in it;
+- the forms come from general knowledge and are checked only for occurring in
+  the corpus. The file is a search aid, never evidence that two terms are equal.
+
+**When to use it.** Not the default. Search plainly first when the work or its
+language is known; add `--xl` when the subject may stand in a work of another
+language, or a plain search comes back thin. Expansion costs precision inside a
+known work (set A, below).
+
+**Measured** with the corpus at 174 599 passages. Set C: 18 queries whose
+passage is in another language, written before `--xl`; the equivalents were
+produced by an agent that saw only the query words. The ambiguous forms were
+then moved to `related`, and the «all concepts but one» ranking step between AND
+and OR was added after the first run on C, so on C that step is fitted.
+(One case was dropped: Grautoff 1836 has an unreadable OCR layer.)
+
+| | whole corpus: top 10 / top 50 | same kind: top 10 | `--work`: rank 1 / top 10 |
+|---|---|---|---|
+| C (18), plain | 0 / 0 | 0 | 1 / 3 |
+| C, `--xl` | 7 / 9 | 9 | 9 / 14 |
+| A (22), plain | 16 / 17 | 17 | 16 / 22 |
+| A, `--xl` | 16 / 17 | 17 | 13 / 20 |
+| B (15), plain | 9 / 12 | 15 | 12 / 15 |
+| B, `--xl` | 12 / 13 | 13 | 11 / 15 |
+
+Half of C is still outside the top 50 across the whole corpus. Narrowing by
+`--work` or `--kind` matters more than before: the corpus grew about six times
+since round 5, and 83 % of its passages are editions of acts.
 
 ## Measurement — the go/no-go gate
 
@@ -306,7 +361,7 @@ Not indexed, with the reason: the rigsarkivet folio TK 160 (219 scans) is
 read it, only handwriting recognition could; the 1928 Bruun catalogue has an
 OCR layer whose columns come out interleaved.
 
-**Embeddings: not justified.** Within the work every case of A and B is in
+**Embeddings: not justified** (2026-10-19, 30k passages, same-language queries; not retested since — set C is the set to test them on). Within the work every case of A and B is in
 the top 10 (A 22/22, B 15/15). The remaining misses are ranking across works
 on the same subject, which semantic similarity would make worse, not better.
 

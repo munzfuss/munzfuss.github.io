@@ -1,0 +1,732 @@
+# Cross-language equivalents for `kb.py search --xl` (scripts/kb/terms.py).
+# Written by `kb.py term add|reject|name` — comments below this header are lost.
+#   forms     exact equivalents that occur in the corpus; these expand a query.
+#             «monetari*» = a stem; a form of 5+ letters matches as a prefix anyway.
+#   absent    equivalents with no hit in the corpus when added; `term check` recounts.
+#   related   close or ambiguous words; shown, never searched.
+#   rejected  forms found wrong, with the reason; `term add` refuses them.
+#   names     words that are not translated (people, places with one form).
+# A search aid, not a source: never cite it as proof that two terms are equal.
+
+names: [Flemming]
+concepts:
+- id: alloy-addition
+  meaning: base metal (copper) added to the silver
+  forms:
+    da: [tilsætning, tilsats]
+    de: [Zusatz, Zusaz, Beschickung, Alligation]
+    nds: [tosate, tosat]
+    la: [allig*, mixtura*, allegatio*]
+    sv: [beskickning]
+  added: '2026-12-14'
+  absent: [tilsætz, additio cupri, tillsats]
+  related: [Kupfer, beschicken, Korn, Gehalt, Schrot und Korn, legering, Legierung]
+- id: assay
+  meaning: to test metal or coin for fineness
+  forms:
+    da: [prøve, probere, prøfve, prøvet, proberet]
+    de: [probieren, prüfen, probiren]
+    nds: [proven, proberen]
+    la: [examin*, assai*, temptare*]
+  added: '2026-12-14'
+  absent: [proven laten, pröva, probera, proberat, prövat]
+  related: [Probe, Wardein, stikprøve, Nadelprobe, Strichprobe, Kapelle, essayere, wiegen, versuchen,
+    aufziehen, vorsoken, prob*]
+- id: book-entry
+  meaning: entry in an account or town book
+  forms:
+    da: [indførsel, indførelse, indtegning]
+    de: [Eintragung, Eintrag, Einschreibung, Buchung]
+    la: [registratio]
+    sv: [införsel]
+  added: '2026-12-14'
+  absent: [indskrift i bogen, inscrift, toschrift, bokscrift, inskrivning]
+  related: [Einfuhr, indførsel (import), notitia, Protokoll, liber, inscriptio, annotatio*, anteckning]
+- id: carat
+  meaning: carat, 1/24 of gold fineness
+  forms:
+    da: [karat, carat]
+    nds: [karaet]
+  added: '2026-12-14'
+  absent: [karater, caratus*, ceratium*]
+  related: [Gran, grén, Feingehalt, siliqua, Grad]
+- id: changed
+  meaning: changed, altered (of coinage)
+  forms:
+    da: [forandret, ændret, forandrede, omskiftet]
+    de: [verändert, geändert, abgeändert]
+    nds: [vorandert, vorwandelt]
+    la: [mutat*, immutat*, alterat*]
+    sv: [ändrad]
+  added: '2026-12-14'
+  absent: [gheandert, förändrad, förvandlad, omändrad]
+  related: [renovatio monetae, Münzverrufung, fornyet, forringet, mutatio, variat*]
+- id: coin
+  meaning: coin, coinage, mint
+  forms:
+    da: [mønt]
+    de: [Münze, Muntz]
+    nds: [munte, munt]
+    la: [monet*, numm*, numisma*, numus*]
+    sv: [mynte]
+  added: '2026-12-14'
+  absent: [muntye]
+  related: [Münzstätte, Geld, pecunia, penning, møntsted, valuta, officina monetaria, penge, Geldstück]
+- id: coinage-ordinance
+  meaning: coinage act
+  forms:
+    da: [møntordning, møntforordning, møntordinans, møntanordning, møntordinants]
+    de: [Münzordnung, Münzedikt, Münzordonnanz, Münzverordnung]
+    la: [ordinatio monet]
+    sv: [myntförordning]
+  added: '2026-12-14'
+  absent: [muntordeninge, munteordeninge, ordinantie der munte, constitutio monetaria, statutum monet,
+    edictum monetarium, myntordinantia, myntstadga]
+  related: [Münzrezess, Münzvertrag, Forordning, Plakat, Bestallung, møntreces]
+- id: coinage-standard
+  meaning: monetary standard
+  forms:
+    da: [møntfod, myntefod]
+    de: [Münzfuß]
+    sv: [myntfot]
+  added: '2026-12-14'
+  absent: [møntens fod, pes monetarius, pes monetae, myntefot, myntets fot]
+  related: [valor, Gehalt, Korn, Währung, lødighed, Zahlfuß, schrot, fod, Fuß, Schrot und Korn, fot]
+- id: coining-out
+  meaning: the act or output of coining
+  forms:
+    da: [udmøntning, møntning, møntslagning]
+    de: [Ausmünzung, Vermünzung, Münzprägung]
+    la: [monetatio*, cussio*, cudere monet]
+    sv: [utmyntning, prägling]
+  added: '2026-12-14'
+  absent: [muntinge, muntynge, cusio*, fabricatio monetae]
+  related: [slå mønt, Münzen schlagen, percutere, Münzbetrieb, cudere, prægning, Prägung]
+- id: cologne-mark
+  meaning: the Cologne mark weight
+  forms:
+    da: [kølnsk mark, kølnske mark, køllnisk mark]
+    de: [Kölnische Mark, Kölner Mark, kölnisch Gewicht]
+    nds: [kolsche mark]
+    la: [pondus coloniense]
+  added: '2026-12-14'
+  absent: [kolnesche mark, colnsche mark, marca coloniensis, marca colon, marce coloniensis ponderis,
+    kölnska marken]
+  related: [rauhe Mark, feine Mark, Troymark, marca ponderis, Vereinsmark]
+- id: copper
+  meaning: the metal copper
+  forms:
+    da: [kobber]
+    de: [Kupfer, Kupffer, Kopfer]
+    nds: [kopper, copper, koper]
+    la: [cupr*, cupreus*]
+    sv: [koppar, kåpar]
+  added: '2026-12-14'
+  absent: [kobbir]
+  related: [aes, Zusatz, Legierung, tilsætning, Messing]
+- id: copper-money
+  meaning: money struck in copper
+  forms:
+    da: [kobberpenge, kobbermønt, kobberpenninge]
+    de: [Kupfergeld, Kupfermünze, Kupferpfennig]
+    nds: [kopperghelt]
+    la: [moneta cuprea]
+    sv: [kopparmynt]
+  added: '2026-12-14'
+  absent: [Kupffergeld, kopperen penninge, monet cupre, moneta aenea, nummi cuprei, kopparpenningar, kopparmynte]
+  related: [Scheidemünze, skillemønt, sorte penge, schwarze Münze, moneta nigra, plåtmynt]
+- id: count
+  meaning: number, count (as against weight)
+  forms:
+    da: [antal, tallet, stykketal]
+    de: [Zahl, Anzahl, Stückzahl, gezählt]
+    nds: [getal]
+    la: [numer*, numerus*, in numero]
+    sv: [talet]
+  added: '2026-12-14'
+  related: [Aufzahl, al marco, marca numerata, regning, computus, tal, tale, computat*]
+- id: count-title
+  meaning: count (nobleman)
+  forms:
+    da: [greve, grefve, grever, greffue]
+    de: [Graf, Grafe, Graff, Graven, Grave]
+    nds: [greven, greue]
+    la: [comes*, comit*, comitis*, comites*]
+    sv: [grevar]
+  added: '2026-12-14'
+  related: [Grafschaft, grevskab, comitatus, Herzog, Landgraf]
+- id: counterfeit
+  meaning: counterfeit, false
+  forms:
+    da: [falsk, falske, falsche, forfalsket, eftergjort]
+    de: [falsch, gefälscht, nachgemacht, verfälscht]
+    nds: [valsch, valsche, vals]
+    la: [fals*, adulterin*, falsificat, adulterat*]
+    sv: [falska, eftergjord]
+  added: '2026-12-14'
+  absent: [förfalskad]
+  related: [Falschmünzer, falskmøntner, falsarius, Beischlag, reprobus, untüchtig]
+- id: danish
+  meaning: Danish
+  forms:
+    da: [dansk, danske, dansche, danisk]
+    de: [dänisch, dänische, dennisch]
+    nds: [densch, densche, denesch, deensch]
+    la: [danic*, danorum*, dacie*, dacic*]
+    sv: [danska]
+  added: '2026-12-14'
+  related: [Danmark, Dänemark, Dania, Dacia, Denmarken]
+- id: designation
+  meaning: name given to a coin or unit
+  forms:
+    da: [benævnelse, betegnelse, benævning]
+    de: [Benennung, Bezeichnung, Namen]
+    nds: [benominge]
+    la: [denominatio, appellatio]
+    sv: [beteckning]
+  added: '2026-12-14'
+  absent: [benämning]
+  related: [Nennwert, udtryk, pålydende, nominal, titulus, navn, Name, nomen*, nominat*, vocat*, namn]
+- id: easter
+  meaning: Easter as a date
+  forms:
+    da: [påske, paasche, påskedag]
+    de: [Ostern, Osterfest, Ostertag]
+    nds: [paschen, pasken, paesschen, paschedage]
+    la: [pasch*, pascha*, festum pasche]
+    sv: [påsk, påska, paska]
+  added: '2026-12-14'
+  absent: [påskdag]
+  related: [quasimodogeniti, dominica resurrectionis, Osterwoche, Palmsonntag]
+- id: elector
+  meaning: prince-elector
+  forms:
+    da: [kurfyrste, kurfyrst, churfyrste, kurfyrster]
+    de: [Kurfürst, Churfürst, Kurfürsten, Churfürsten]
+    nds: [korvorste, korforste]
+    la: [elector*, princeps elector, principes electores]
+    sv: [kurfurste, churfurste]
+  added: '2026-12-14'
+  absent: [kurvorste, kurfurstar]
+  related: [Kurfürstentum, Reichsfürst, fyrste, septemvir, Kurrheinisch]
+- id: enhancement-of-value
+  meaning: raising of a coin's nominal value
+  forms:
+    da: [forhøjelse, forhøielse, opsættelse, forhøyelse, opskrivning]
+    de: [Erhöhung, Aufsetzung]
+    nds: [vorhoginge, upsettinge, vorhoghinge]
+    la: [augmentum*, augmentatio, exaltatio*]
+  added: '2026-12-14'
+  absent: [Münzsteigerung, Heraufsetzung, förhöjning, upphöjelse, uppsättning, stegring]
+  related: [Agio, Aufwechsel, opgæld, Valvation, Kipper, opgang, Steigerung]
+- id: execution
+  meaning: carrying into effect, completion
+  forms:
+    da: [fuldbyrdelse, iværksættelse, eksekution]
+    de: [Vollziehung, Vollstreckung, Vollzug, Exekution]
+    nds: [vullenbringinge]
+    la: [executio*, consummatio]
+    sv: [verkställighet, verkställande]
+  added: '2026-12-14'
+  absent: [fuldbyrdning, vultheinge, fullbordan, fullgörande]
+  related: [Erfüllung, opfyldelse, effectus, Bestätigung, udførelse, Ausführung, perfectio*]
+- id: expression
+  meaning: expression, term used
+  forms:
+    da: [udtryk, udtrykket, talemåde]
+    de: [Ausdruck, Redensart]
+    la: [vocabulum*]
+    sv: [uttryck]
+  added: '2026-12-14'
+  absent: [locutio*, ordalag]
+  related: [benævnelse, terminus, Bezeichnung, ord, Wendung, wort, verbum*]
+- id: fine-silver
+  meaning: pure silver
+  forms:
+    da: [fint sølv, finsølv, fiint sølv, purt sølv]
+    de: [feines Silber, Feinsilber, fein Silber]
+    la: [argentum purum, argentum examinatum]
+    sv: [rent silver]
+  added: '2026-12-14'
+  absent: [fyn Silber, lauteres Silber, fyn sulver, fin sulver, louter sulver, argentum fin, fint silver,
+    finsilver]
+  related: [Brandsilber, argentum usuale, feine Mark, Feingehalt, argentum combustum, lødigt sølv, lodich
+      sulver, lödigt silver]
+- id: flensburg
+  meaning: the town Flensburg
+  forms:
+    da: [Flensborg, Flensborgh, Flensburg]
+    de: [Flenspurg, Flensburgk]
+    nds: [Flensborch, Vlensborch, Vlenseborch]
+    la: [Flensborgens, Flensburgensis]
+  added: '2026-12-14'
+  absent: [Flensburgum]
+  related: [Schleswig, Slesvig, Sønderjylland]
+- id: foreign
+  meaning: foreign (of coins)
+  forms:
+    da: [fremmed, fremmede, udenlandsk, udlændisk, fremmet]
+    de: [fremd, frembd, ausländisch, auswärtig, fremde]
+    nds: [vromet, vremede, fromede, utlandesch, utheimesch]
+    la: [extrane*, alien*, peregrin*, forens*]
+    sv: [främmande, utländsk, utrikes]
+  added: '2026-12-14'
+  related: [unbekannt, gæst, Gast, hospes, verboten, exter*]
+- id: four
+  meaning: the number 4
+  forms:
+    da: [fire, fyre, fiire]
+    de: [vier, vyer, viere]
+    nds: [veer]
+    la: [quatuor*, quattuor*, quaternio*]
+    sv: [fyra, fiura]
+  added: '2026-12-14'
+  related: [fierding, Viertel, quartus, fjerde, iiii, iv]
+  rejected:
+  - {form: vere, reason: 'Latin «vere» and Middle Low German «were»: 42 586 passages, almost none the
+      number'}
+  - {form: ver, reason: 'a prefix and abbreviation, rarely the number'}
+- id: goldgulden
+  meaning: gold gulden
+  forms:
+    da: [guldgylden]
+    de: [Goldgulden, Gulden in Gold, Ggl.]
+    nds: [goltgulden, gulden in golde, golden gulden]
+    la: [floreni aurei, florenus aureus]
+    sv: [guldgyllen]
+  added: '2026-12-14'
+  absent: [guldgyldne, gyldengylden, floren auri, aureus renensis, gyllen i guld]
+  related: [Dukat, ungarischer Gulden, nobel, aureus, Gulden, rhinsk gylden, Rheinischer Gulden, rinsche
+      gulden, florenus renensis, rhensk gyllen]
+- id: governor
+  meaning: statholder, royal governor
+  forms:
+    da: [statholder, stadholder, statholdere]
+    de: [Statthalter, Stathalter]
+    nds: [stathelder, stedeholder]
+    la: [locumtenens, gubernator]
+  added: '2026-12-14'
+  absent: [ståthållare, stathållare]
+  related: [Landrost, lensmand, Amtmann, capitaneus, prorex, vicekonge, vicarius*]
+- id: gulden
+  meaning: gulden / florin
+  forms:
+    da: [gylden, gyldne, gyldene, gyllen]
+    de: [Guldin, fl.]
+    nds: [ghulden]
+    la: [floren*, flor.]
+    sv: [gyllene]
+  added: '2026-12-14'
+  related: [rhinsk gylden, Rheinischer Gulden, Goldgulden, Guldentaler, Dukat, golden, aureus*]
+- id: half
+  meaning: half
+  forms:
+    da: [halv, halve, halff, halvt, half]
+    de: [halb, halbe, halber, hälfte, ½]
+    la: [dimidi*, dimidia pars]
+    sv: [halva, halft, hälft]
+  added: '2026-12-14'
+  related: [obolus, Hälbling, Scherf, halvdel, semis*, semi*, medi*]
+- id: hollow-penny
+  meaning: one-sided hollow penny, bracteate
+  forms:
+    da: [hulpenning, hulpenninge, brakteat]
+    de: [Hohlpfennig, Hohlpfennige, Blechmünze, Hohlmünze]
+    nds: [hole penninge, hole penning]
+    la: [bracteat*, denarii concavi]
+  added: '2026-12-14'
+  absent: [hulpending, blikpenning, holpenning, holpenninghe, nummi bracteati, denarius cavus, nummi cavi,
+    hålpenning, hålpenningar, ihåliga penningar]
+  related: [Pfennig, Blaffert, einseitig, Strahlenrand, Stecknitzpfennig]
+- id: holstein
+  meaning: Holstein
+  forms:
+    da: [Holsten, Holstein, Holsteen, holstensk]
+    de: [Hollstein, Holstain, holsteinisch]
+    nds: [Holtzsten, Holsaten]
+    la: [Holsatia*, Holsacie*, Holtsatia*, Holsati*, Holzatie*]
+  added: '2026-12-14'
+  related: [Stormarn, Schauenburg, Nordalbingien, Schleswig, Wagrien, Holste]
+- id: hvid
+  meaning: the coin hvid / Witten, 4 pennies
+  forms:
+    da: [hvid, hvide, hvidt, hwid]
+    de: [Witten, Wittenpfennig]
+    nds: [witte, wittenpenning, witten penninge]
+    la: [denarii albi]
+    sv: [hvitten]
+  added: '2026-12-14'
+  related: [weiß, hvid (colour), Albus (Rhenish coin), Vierling, Sechsling, blanc, Weißpfennig, albus*,
+    albi*, vit]
+- id: import-ban
+  meaning: prohibition of bringing in goods or coins
+  forms:
+    da: [indførselsforbud, forbud mod indførsel]
+    de: [Einfuhrverbot, Verbot der Einfuhr]
+  added: '2026-12-14'
+  absent: [importforbud, Einführungsverbot, Einbringungsverbot, inhibitio importationis, prohibitio importationis,
+    införselförbud, importförbud, förbud mot införsel]
+  related: [Ausfuhrverbot, udførselsforbud, Münzverbot, invehere, einführen verboten]
+- id: krone-standard
+  meaning: the standard of the krone coinage
+  forms:
+    da: [kronefod, kronemøntfod]
+    de: [Kronenfuß]
+  added: '2026-12-14'
+  absent: [kronemøntens fod, Kronenmünzfuß, Kronfuß, kronfot, kronmyntfot]
+  related: [kronemønt, kurantfod, Krone, slet mønt, kronevaluta]
+- id: legend
+  meaning: inscription around a coin
+  forms:
+    da: [omskrift, randskrift]
+    de: [Umschrift, Umbschrift, Aufschrift]
+    nds: [ummescrift]
+    la: [superscriptio, epigraphe*]
+  added: '2026-12-14'
+  absent: [omskrifft, ummeschrift, circumscriptio]
+  related: [Gepräge, præg, Randschrift, påskrift, titulus, Bild, indskrift, Inschrift, Legende, legenda*,
+    inskrift, inskription]
+- id: lion-daler
+  meaning: Dutch lion daalder
+  forms:
+    da: [løvedaler, løvedalere]
+    de: [Löwentaler]
+  added: '2026-12-14'
+  absent: [løffuedaler, løwendaler, Leuwenthaler, lauwendaler, louwendaler, thalerus leoninus, leoninus*,
+    lejondaler]
+  related: [Leeuwendaalder, Albertustaler, Kreuztaler, burgundischer Taler, Löwe]
+- id: loedig
+  meaning: of (stated) fine silver content, full-weight fine
+  forms:
+    da: [lødig, lødigt, lødigh]
+    de: [lötig, lötiges]
+    nds: [lodich, lodighes, lodeghes]
+    la: [puri argenti, examinat*]
+    sv: [lödog, lödugh]
+  added: '2026-12-14'
+  absent: [lodech]
+  related: [lødighed, Lot, feinhaltig, probatum, fin, pur]
+- id: loetige-mark
+  meaning: mark of fine silver
+  forms:
+    da: [lødig mark, lødige mark, mark lødig, mark lødigt sølv]
+    de: [lötige Mark, feine Mark, Mark fein]
+    nds: [lodige mark, lodeghe mark, mark lodich, mark lodighes sulvers]
+    la: [marca pura, marca puri, marca argenti puri, marce puri argenti, marca examinata]
+  added: '2026-12-14'
+  absent: [Mark lötigs Silbers, mark lödigt silver]
+  related: [marca argenti, usualis argenti, Mark Brandsilber, gewogene Mark]
+- id: lubeck-adj
+  meaning: of Lübeck, in Lübeck money
+  forms:
+    da: [lybsk, lybske, lybsche, lübsk]
+    de: [lübisch, lübsch, lübeckisch, lübische]
+    nds: [lubesch, lubisch, lubsch, lubesche]
+    la: [lubicens*, lubecens*, lubic*, monete lubicensis]
+    sv: [lybska, lybeska]
+  added: '2026-12-14'
+  related: [Lübeck, Lybæk, Lubeke, wendisch, lub.]
+- id: mark
+  meaning: the mark, unit of weight and account
+  forms:
+    da: [mark, mk., marker, mrk.]
+    de: [Marc, Margk, Marken]
+    nds: [marke, mrc.]
+    la: [marca*, marcha*, mr.]
+  added: '2026-12-14'
+  related: [Markstück, lødig mark, Mark (border territory), talemerke, øre, Pfund, Kurantmark]
+- id: merchant
+  meaning: merchant, trader
+  forms:
+    da: [købmand, kiøbmand, køpman, købmænd]
+    de: [Kaufmann, Kauffmann, Kaufleute, Handelsmann]
+    nds: [kopman, coplude, kopmann]
+    la: [mercator*, negotiator]
+    sv: [köpmän, handelsman]
+  added: '2026-12-14'
+  related: [Krämer, kræmmer, institor, borger, Wechsler]
+- id: mint-warden
+  meaning: warden of the mint, assayer
+  forms:
+    de: [Wardein]
+    da: [guardein]
+    nds: [wardin]
+    la: [guardian*]
+  added: '2026-12-14'
+  related: [Münzmeister]
+- id: mintmaster
+  meaning: master of the mint
+  forms:
+    da: [møntmester, myntemester]
+    de: [Münzmeister, Münzmaister]
+    nds: [muntemester, muntmester, muntmeister]
+    la: [monetari*, magister monet, magister monetarius, magister monete]
+    sv: [myntmästare, myntemästare]
+  added: '2026-12-14'
+  absent: [monetarum magister]
+  related: [Münzer, møntsvend, Wardein, guardein, møntskriver, Münzpächter, cusor, mønter, muntere]
+- id: one-and-a-half
+  meaning: one and a half
+  forms:
+    da: [halvanden, halvandet, halfanden, 1½, halffanden]
+    de: [anderthalb, anderthalben, anderhalb, eineinhalb]
+    nds: [anderhalf, anderhalve, anderthalf]
+    la: [sesqui*, unum et dimidium]
+  added: '2026-12-14'
+  absent: [andirhalf, unam et dimidiam, sesquialter, halvannan, halfannan, en och en halv, halvtannat]
+  related: [halvtredje, dritthalb, dimidius, semis]
+- id: ordinance
+  meaning: royal or princely ordinance
+  forms:
+    da: [forordning, forordninger, anordning, påbud, ordinans]
+    de: [Verordnung, Edikt, Erlass, Ordonnanz]
+    nds: [ordeninge, ordinantie, vorordeninge]
+    la: [ordinatio*, edict*, constitutio, statut*]
+    sv: [förordning, stadga, ordinantia]
+  added: '2026-12-14'
+  related: [plakat, Patent, åbent brev, lov, reces, resolution, Ordnung, settinge, mandat*]
+- id: ortug
+  meaning: ørtug, one third of an øre; also a coin
+  forms:
+    da: [ørtug, ørtugh, ertog, ørtig, ørtuger]
+    de: [Ortug]
+    nds: [artich, artige, ortich]
+    la: [ortuga*]
+    sv: [örtugar]
+  added: '2026-12-14'
+  absent: [Örtiger, ortoch, oratora*, artigo*]
+  related: [øre, ora, Schilling, Ort, Artiger, trient, Örtchen]
+- id: penny
+  meaning: the penning / Pfennig, smallest silver coin and unit of account
+  forms:
+    da: [penning, pending, pendinge, penninge]
+    de: [Pfennig, Phenning, Pfennige]
+    nds: [pennink, pennyng, penninghe]
+    la: [denari*]
+    sv: [penningar, pænning]
+  added: '2026-12-14'
+  related: [nummus, penge, Geld, Heller, obolus, Hohlpfennig, Pfenniggewicht, den.]
+- id: pieces
+  meaning: pieces, number of coins struck from the mark
+  forms:
+    da: [stykker, stykke, stycker]
+    de: [Stück, Stücke, Stücken]
+    la: [pecia*, petia*, pecie*]
+  added: '2026-12-14'
+  related: [nummi, Stückzahl, Exemplar, denarii, aufs Stück, stk, frusta*, st]
+- id: profit
+  meaning: gain, profit
+  forms:
+    da: [gevinst, vinding, fortjeneste, profit]
+    de: [Gewinn, Gewinst]
+    nds: [winninge, gewin, profyt]
+    la: [lucr*, quaestus*, emolumentum]
+    sv: [vinst, vinning]
+  added: '2026-12-14'
+  absent: [förtjänst]
+  related: [Schlagschatz, Überschuss, overskud, Eigennutz, fordel, Nutzen, Vorteil, bate, commodum*, fördel]
+- id: reduction-of-value
+  meaning: lowering of a coin's nominal value
+  forms:
+    da: [nedsættelse, afsættelse, reduktion, devaluering]
+    de: [Herabsetzung, Absetzung, Abwürdigung, Devalvation]
+    nds: [afsettinge]
+    la: [diminutio*, reductio*, imminutio*, devalvatio]
+    sv: [avsättning, devalvering]
+  added: '2026-12-14'
+  absent: [nedsættning, nedersettinge, vorringeringe, nedsättande]
+  related: [Verrufung, afslag, Valvation, Abschlag, forringelse, depressio]
+- id: refuse
+  meaning: to refuse a coin in payment
+  forms:
+    da: [vægre, afvise, vrage]
+    de: [verweigern, weigern, zurückweisen]
+    nds: [weigeren, vorsmaden, wedderspreken]
+    la: [recus*, refut*, renu*, respu*]
+    sv: [vägra, neka]
+  added: '2026-12-14'
+  absent: [vorweigeren, förvägra, avvisa, vraka]
+  related: [verbieten, verrufen, annehmen, antage, verschlagen, forbyde, nægte, forsmå, ausschlagen, abschlagen,
+    vorleggen, reprob*]
+- id: reichstaler
+  meaning: the rigsdaler / Reichstaler
+  forms:
+    da: [rigsdaler, rdl., rdr.]
+    de: [Rthlr., Rthl]
+    nds: [rikesdaler]
+    la: [thalerus imperialis]
+  added: '2026-12-14'
+  absent: [daler imperial, thaleri imperiales]
+  related: [speciedaler, Speciestaler, Joachimstaler, daler, uncialis, Kuranttaler, imperialis]
+- id: rigsbankdaler
+  meaning: Danish rigsbankdaler, 1813 onward
+  forms:
+    da: [rigsbankdaler, rigsbankdalere, rbdl., rbd., rbdlr.]
+    de: [Reichsbanktaler, Rbthlr.]
+  added: '2026-12-14'
+  related: [rigsdaler, Rigsbank, rigsbankskilling, speciedaler, Reichsbankgeld, sølvværdi]
+- id: roman-empire
+  meaning: the (Holy) Roman Empire
+  forms:
+    da: [romerske rige, det romerske rige, hellige romerske rige, tysk-romerske rige]
+    de: [Römisches Reich, Heiliges Römisches Reich, Römischen Reichs, Heilig Reich]
+    nds: [Romische rike, Romesche ryke]
+    la: [romanum imperium, imperium romanum, sacrum imperium, romani imperii, sacri romani imperii]
+  added: '2026-12-14'
+  absent: [Römisch Reich, hillige Romesche rike, romerska riket, heliga romerska riket, tysk-romerska
+      riket]
+  related: [Reich, Kaiser, Kreis, das Reich, imperator]
+- id: scania
+  meaning: the province of Skåne
+  forms:
+    da: [Skåne, Skaaneland]
+    de: [Schonen, Schoenen]
+    nds: [Schone]
+    la: [Scania*, Scanie*, Schania*]
+    sv: [Skane]
+  added: '2026-12-14'
+  related: [Lund, Malmø, skånsk, schonisch]
+- id: seigniorage
+  meaning: mint lord's charge on coining
+  forms:
+    da: [slagskat, slagschat, slagskatt, møntskat]
+    de: [Schlagschatz, Schlagschaz, Schlagsatz, Schlegschatz, Schlägeschatz]
+    nds: [slegeschat]
+    la: [monetagium]
+    sv: [myntskatt]
+  added: '2026-12-14'
+  absent: [sleischat, slegescat, lucrum monete, lucrum camere, seignoragium, slagschatt]
+  related: [Münzgewinn, Regal, Prägekosten, Remedium, redditus monetae, Münzpacht, Präggeld]
+- id: shilling
+  meaning: skilling / Schilling, 12 pennies
+  forms:
+    da: [skilling, skillinge, sk., ß]
+    de: [Schillinger]
+    nds: [schillink, scillinge, schillinghe]
+    la: [solid*, sol.]
+    sv: [skillingar]
+  added: '2026-12-14'
+  related: [Groschen, grossus, øre, Doppelschilling, Solidus (gold coin)]
+- id: silver
+  meaning: the metal silver
+  forms:
+    da: [sølv, sølff, sølf, sylv]
+    de: [Silber, Sylber, Silbers]
+    nds: [sulver, sülver, silver, zulver]
+    la: [argent*]
+    sv: [silff, silfver]
+  added: '2026-12-14'
+  related: [lødigt sølv, Brandsilber, Werksilber, Pagament, bullion]
+- id: silver-crown
+  meaning: silver crown coin
+  forms:
+    da: [sølvkrone, krone i sølv]
+    de: [Silberkrone, silberne Krone]
+  added: '2026-12-14'
+  absent: [corona argentea, coronatus argenteus, silverkrona, silverkronor]
+  related: [Krontaler, sletdaler, kronemønt, Goldkrone, coronatus, Kronenstück, krone, kroner, Kronen,
+    krona]
+- id: small
+  meaning: small, little (of coins)
+  forms:
+    da: [lille, liden, små]
+    de: [klein, kleine]
+    nds: [lutke, luttik, lutteke, klene, cleyne]
+    la: [parv*, minut*]
+    sv: [liten, lilla]
+  added: '2026-12-14'
+  related: [småpenge, Kleingeld, kurz, ringere, ringe, gering, minor*]
+- id: small-change
+  meaning: token divisional coin
+  forms:
+    da: [skillemønt, småmønt]
+    de: [Scheidemünze, kleine Münze, Landmünze, Handmünze]
+    la: [moneta minuta, moneta minor]
+    sv: [skiljemynt]
+  added: '2026-12-14'
+  absent: [skiellemynt, schedemunte, klene munte, minuta moneta, moneta divisionalis, växelmynt]
+  related: [Kupfermünze, Billon, Kleingeld, Wechselgeld, kobberpenge, Kurantmünze]
+- id: square
+  meaning: four-cornered (klippe shape)
+  forms:
+    da: [firkantet, firkantede, firkant, fiirkantet]
+    de: [viereckig, vierecket, viereckicht, vierkantig, viereckigt]
+    nds: [veerkant]
+    la: [quadrus*]
+  added: '2026-12-14'
+  absent: [verkantich, veereggich, quadrangular, quadrangul, fyrkantig, fyrkantiga, fyrkant]
+  related: [Klippe, klipping, nødmønt, Notmünze, rund, quadrat*]
+- id: st-johns-day
+  meaning: St John's Day, 24 June
+  forms:
+    da: [sankt hans dag, st hansdag, midsommer, S. Hans dag]
+    de: [Johannistag, Johannis Baptistae, Johannis des Täufers]
+    nds: [sunte johannis dage, sunte johans dach, johannis to middensomere, middensomer]
+    la: [nativitas johannis baptiste, festum johannis baptiste, nativitatis johannis]
+    sv: [midsommar, midsommarsdag]
+  added: '2026-12-14'
+  absent: [sankthansdag, johannes döparens dag]
+  related: [Johannis Evangelistae, Johanni-Termin, omslag, Mittsommer, Sonnenwende]
+  rejected:
+  - {form: Johanni, reason: a personal name in most passages}
+  - {form: Johannis, reason: a personal name in most passages}
+- id: synonymous
+  meaning: meaning the same, equivalent
+  forms:
+    da: [ensbetydende, enstydig]
+    de: [gleichbedeutend, synonym]
+  added: '2026-12-14'
+  absent: [gleichbedeutig, ebensoviel als, idem significa, liktydig, likbetydande, detsamma som]
+  related: [gleichwertig, ligegyldig, aequivalens, samme betydning, det samme som, idem quod, id est]
+- id: town
+  meaning: town, city
+  forms:
+    da: [stad, købstad, kiøbstad, stæder]
+    de: [Stadt, Statt, Städte]
+    la: [civitas*, civitat*, oppid*]
+    sv: [köpstad, stadh]
+  added: '2026-12-14'
+  related: [Rat, borgere, consules, Hansestadt, byen, by, urbs*, villa*]
+  rejected:
+  - {form: stede, reason: 'also «place, stead»; folds with Danish «sted»'}
+  - {form: steden, reason: also «places»; Danish «i steden for»}
+- id: weigh
+  meaning: to weigh
+  forms:
+    da: [veje, vejer, vægtes, vejet, veie]
+    de: [wiegen, gewogen, abwiegen]
+    nds: [weghen, gewegen]
+    la: [ponder*, pensare*, appendere*, trutinare*]
+    sv: [väga, väger, vägas, vägde]
+  added: '2026-12-14'
+  absent: [librare*]
+  related: [Waage, vægt, aufziehen, seigern, saigern, justieren, libra, wägen, wagen]
+- id: weighed-mark
+  meaning: mark by weight (as against counted mark)
+  forms:
+    da: [vejet mark, vegen mark, mark vejet, mark vægt]
+    de: [gewogene Mark, Gewichtsmark, Mark Gewicht, Mark gewegen]
+    nds: [wegene mark, gewegene mark, mark ghewegen]
+    la: [marca ponderis, marca in pondere]
+    sv: [mark vägen]
+  added: '2026-12-14'
+  absent: [mark wichte, marca ponderata, mark vägna]
+  related: [marca pura, marca puri, lödige Mark, brutto, marca numerata, rauhe Mark]
+- id: weight
+  meaning: weight
+  forms:
+    da: [vægt, vigt, vægten, lod og vægt]
+    de: [Gewicht, Gewichte, Gewigt]
+    nds: [wicht, wichte, ghewicht]
+    la: [pond*, pondus*]
+    sv: [vikt, tyngd]
+  added: '2026-12-14'
+  related: [Waage, Korn, Lot, justeret, libra, pundare, Schwere, Schrot, pensum*]
+- id: zinna
+  meaning: of Zinna (the 1667 standard)
+  forms:
+    da: [zinnask]
+    de: [zinnaisch, zinnaischer Fuß, Zinnaer, zinnisch, Zinnischer Fuß]
+  added: '2026-12-14'
+  absent: [zinnaisk, zinnaiske, zinnaiska]
+  related: [Kloster Zinna, Leipziger Fuß, 10½-Taler-Fuß, Rezess 1667]

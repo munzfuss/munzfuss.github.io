@@ -1,0 +1,44 @@
+# CROSS-LANGUAGE set for the kb measurement (scripts/kb/measure.py --set c).
+#
+# Written 2026-12-14 BEFORE terms.yml and `search --xl` existed. Each query is
+# in one language of the corpus, the gold passage in another (`from` → `to`).
+# The equivalents in terms.yml for these queries were produced from the query
+# words alone, without sight of the gold passages or of this file's `quote`,
+# `probe` and `work` fields; otherwise the set would measure nothing.
+# Never change a query after a run. Same format as eval_set.yml.
+
+cases:
+- {key: hanserecesse-1-2-1378-copperghelt, from: da, to: nds, query: kobberpenge Skåne købmand, grep: kobberpenge, work: hanserecesse-1-2, printed: ['172'], probe: copperghelt}
+- {key: hanserecesse-1-2-1379-lutteke-penningh, from: da, to: nds, query: lille penning sølv kobber vejet mark, grep: lille penning, work: hanserecesse-1-2, printed: ['187'], probe: lutteke}
+- {key: jesse-1928-witten-1375-13-lot, from: da, to: de, query: hvid tilsætning lødigt sølv indførsel, grep: tilsætning, work: jesse-1928, printed: ['80'], probe: zusatz}
+- {key: hirsch-1759-5-s309-hamburg-1691-zinnischen-oder-daehnischen-cronen-fuss, from: da, to: de, query: dansk kronefod zinnaisk fod udmøntning, grep: kronefod, work: hirsch-1759-5, printed: ['309'], probe: zinnischen}
+- {key: hirsch-1759-5-s310-hamburg-1691-reichsthaler-erhoehet-12-schil-luebisch, from: da, to: de, query: rigsdaler forhøjelse påske skilling lybsk mariengroschen, grep: forhøjelse, work: hirsch-1759-5, printed: ['310'], probe: ostern}
+- {key: hirsch-1756-1-s249-speyer-1526-nicht-in-gebrauch, from: da, to: de, query: møntordning romerske rige statholder fuldbyrdelse, grep: møntordning, work: hirsch-1756-1, printed: ['249'], probe: statthalter}
+- {key: hirsch-1756-1-s176-freyburg-1498-sollen-alle-guldin-neunzehent-halb, from: da, to: de, query: gylden karat fint kølnsk mark fire kurfyrster, grep: kurfyrster, work: hirsch-1756-1, printed: ['176'], probe: anderthalb}
+- {key: gesetz-ministerialblatt-1854-s21-patent-holstein-par-1-reichsmuenzfuss, from: da, to: de, query: møntfod forordning 1813 rigsbankdaler forandret benævnelse, grep: møntfod, work: gesetz-ministerialblatt-holstein-lauenburg-1854, printed: ['21'], probe: benennung}
+- {key: galster-1934-junge-guldregnskab, from: da, to: nds, query: guldgylden vejet mark karat stykker i tal, grep: vejet mark, work: galster-1934-junge, printed: ['108'], probe: kraet}
+- {key: hauberg-1886-flensborg-staden-selv, from: de, to: da, query: Flensburg Stadt Ausmünzung Umschrift, grep: Umschrift, work: hauberg-1886, printed: ['152'], probe: omskrift}
+- {key: wilcke-1919-flemming-1607-slagskat, from: de, to: da, query: Schlagschatz Gewinn Münzmeister Löwentaler, grep: Schlagschatz, work: wilcke-1919, printed: ['79'], probe: slagskat}
+- {key: secher-ccd-4-138-1625-afsaettelse, from: de, to: da, query: Herabsetzung der Münze Johannistag, grep: Herabsetzung, work: secher-ccd, printed: ['194'], probe: afsettelse}
+- {key: schou-1795-bd1-s80-forbud-1671-smaamoent, from: de, to: da, query: Einfuhrverbot fremde Scheidemünze, grep: Scheidemünze, work: schou-1795, printed: ['80'], probe: forbud}
+- {key: secher-ccd-3-487-1618-soelvkrone, from: de, to: da, query: Silberkrone anderthalb Reichstaler wiegen lötige Mark, grep: anderthalb, work: secher-ccd, printed: ['529'], probe: halfanden}
+- {key: secher-ccd-1-174-1563-firkantede-moent, from: de, to: da, query: viereckige Münze verweigern, grep: viereckige, work: secher-ccd, printed: ['232'], probe: firkantede}
+- {key: wilcke-1950-arboga-1480-halvoertug-penning, from: de, to: sv, query: halber Örtug gewogene Mark Hohlpfennig, grep: Örtug, work: wilcke-1950, printed: ['118'], probe: ortug}
+- key: urkundensammlung-shl-1-1293-pacht
+  from: de
+  to: la
+  query: Münzmeister Grafen Holstein Pfennige Gewicht feines Silber probieren
+  grep: Münzmeister
+  work: urkundensammlung-shl-1
+  printed: ['137']
+  probe: albedinem
+  quote: ita ut duo talenta nummorum in pondere habeant perfecte et complete pondus quo pondere marcam argenti nobiscum est consuetudinis et solitum ponderari
+- key: luebeck-ub-1-falsum-argentum
+  from: da
+  to: la
+  query: falsk sølv møntmester prøve mønten
+  grep: falsk sølv
+  work: luebeck-ub-1
+  printed: ['42', '43']
+  probe: muntmal
+  quote: Si quispiam argentum non dativum produxerit, et monetarius falsum illud pronunciaverit, et ille scilicet producens in venalitatibus suis illud se accepisse asseruerit

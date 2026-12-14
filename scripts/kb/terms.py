@@ -1,0 +1,236 @@
+"""Cross-language terms for `kb.py search --xl` — a lazily grown list of
+equivalents (`terms.yml`).
+
+The unit is a CONCEPT, not a query: «slagskat 1607» and «slagskat Flemming»
+share one entry. kb.py generates nothing: a term it does not know is named on
+stderr, the researcher (or Claude) gives the equivalents with `kb.py term add`,
+and every later search reuses them. Only the query is expanded, so a new term
+needs no index rebuild.
+
+Guards: a form is counted in the corpus when it is added, and one with no hit
+goes to `absent`, never into a search; near-synonyms and ambiguous words go to
+`related`; a form found wrong goes to `rejected` with its reason instead of
+being deleted, so it is not added again. The file is a search aid, not a
+source: it proves no equivalence and is never cited.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import os
+import sys
+from pathlib import Path
+
+import yaml
+
+TERMS = Path(__file__).resolve().parent / "terms.yml"
+LANGS = ("da", "de", "nds", "la", "sv", "no", "nl", "fr", "en")
+HEADER = """\
+# Cross-language equivalents for `kb.py search --xl` (scripts/kb/terms.py).
+# Written by `kb.py term add|reject|name` — comments below this header are lost.
+#   forms     exact equivalents that occur in the corpus; these expand a query.
+#             «monetari*» = a stem; a form of 5+ letters matches as a prefix anyway.
+#   absent    equivalents with no hit in the corpus when added; `term check` recounts.
+#   related   close or ambiguous words; shown, never searched.
+#   rejected  forms found wrong, with the reason; `term add` refuses them.
+#   names     words that are not translated (people, places with one form).
+# A search aid, not a source: never cite it as proof that two terms are equal.
+
+"""
+
+
+def load(path: Path | None = None) -> dict:
+    p = path or TERMS
+    d = (yaml.safe_load(p.read_text(encoding="utf-8")) or {}) if p.exists() else {}
+    return {"names": list(d.get("names") or []), "concepts": list(d.get("concepts") or [])}
+
+
+def save(data: dict, path: Path | None = None) -> None:
+    p = path or TERMS
+    data = {"names": sorted(set(data["names"]), key=str.lower),
+            "concepts": sorted(data["concepts"], key=lambda c: c["id"])}
+    tmp = p.with_suffix(".tmp")
+    tmp.write_text(HEADER + yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=100,
+                                           default_flow_style=None), encoding="utf-8")
+    os.replace(tmp, p)
+
+
+def norm(form: str) -> tuple[str, ...]:
+    import kb
+    return tuple(kb.query_terms(form))
+
+
+def fts_phrase(form: str) -> str:
+    """FTS5 phrase for one form; '' when nothing searchable is left."""
+    toks = norm(form)
+    if not toks:
+        return ""
+    prefix = form.rstrip().endswith("*") or len(toks[-1]) >= 5
+    return f'"{" ".join(toks)}"' + ("*" if prefix else "")
+
+
+def count(con, form: str) -> int:
+    expr = fts_phrase(form)
+    return con.execute("SELECT count(*) FROM fts WHERE fts MATCH ?", (expr,)).fetchone()[0] if expr else 0
+
+
+def all_forms(c: dict) -> list[str]:
+    return [f for fs in (c.get("forms") or {}).values() for f in fs]
+
+
+def _same_word(q: tuple[str, ...], f: tuple[str, ...]) -> bool:
+    """Equal, or the last word differs only by an ending of up to 3 letters
+    («Pfennige» / «Pfennig», «Grafen» / «Graf»)."""
+    if len(q) != len(f) or q[:-1] != f[:-1]:
+        return False
+    a, b = sorted((q[-1], f[-1]), key=len)
+    return a == b or (len(a) >= 4 and b.startswith(a) and len(b) - len(a) <= 3)
+
+
+def find(data: dict, toks: tuple[str, ...]) -> dict | None:
+    """The concept a word or phrase belongs to; an exact form wins over an inflected one."""
+    for test in (lambda f: f == toks, lambda f: _same_word(toks, f)):
+        for c in data["concepts"]:
+            if any(test(norm(f)) for f in all_forms(c) + list(c.get("absent") or [])):
+                return c
+    return None
+
+
+def expand(data: dict, terms: list[str], longest: int = 4) -> tuple[list[tuple[list[str], dict | None]], list[str]]:
+    """Cut a normalised query into groups, longest known phrase first.
+
+    Returns [(query words, concept or None)] and the words nothing is known
+    about (numbers, 1–2 letter words and `names` are not reported).
+    """
+    names = {norm(n) for n in data["names"]}
+    groups, unknown, i = [], [], 0
+    while i < len(terms):
+        for n in range(min(longest, len(terms) - i), 0, -1):
+            toks = tuple(terms[i:i + n])
+            c = find(data, toks)
+            if c or n == 1:
+                groups.append((list(toks), c))
+                if not c and toks not in names and len(toks[0]) > 2 and not toks[0].isdigit():
+                    unknown.append(toks[0])
+                i += n
+                break
+    return groups, unknown
+
+
+# --- commands --------------------------------------------------------------
+
+
+def add(con, data: dict, cid: str, meaning: str | None, forms: dict[str, list[str]],
+        related: list[str] = (), today: str | None = None) -> list[str]:
+    """Add or extend one concept; returns report lines. Raises ValueError on a
+    rejected form or one that already belongs to another concept."""
+    c = next((x for x in data["concepts"] if x["id"] == cid), None)
+    new = c is None
+    if new:
+        if not meaning:
+            raise ValueError(f"{cid}: a new concept needs --meaning")
+        c = {"id": cid, "meaning": meaning, "forms": {}, "added": today or dt.date.today().isoformat()}
+    rejected = {norm(r["form"]): r["reason"] for r in c.get("rejected") or []}
+    out, placed = [], []
+    for lang, fs in forms.items():
+        if lang not in LANGS:
+            raise ValueError(f"unknown language {lang!r} (known: {', '.join(LANGS)})")
+        for f in fs:
+            key = norm(f)
+            if not key:
+                raise ValueError(f"{cid}: form {f!r} has no searchable word")
+            if key in rejected:
+                raise ValueError(f"{cid}: {f!r} was rejected: {rejected[key]}")
+            other = next((x["id"] for x in data["concepts"] if x["id"] != cid
+                          and any(norm(g) == key for g in all_forms(x))), None)
+            if other:
+                raise ValueError(f"{cid}: {f!r} already belongs to {other!r}; use a longer phrase or --related")
+            n = count(con, f)
+            placed.append((lang, f, key, n))
+    for lang, f, key, n in placed:
+        if n == 0:
+            if key not in {norm(a) for a in c.get("absent") or []}:
+                c.setdefault("absent", []).append(f)
+            out.append(f"  {lang}: {f} — 0 hits → absent")
+            continue
+        c["absent"] = [a for a in c.get("absent") or [] if norm(a) != key]
+        if key not in {norm(g) for g in all_forms(c)}:
+            c["forms"].setdefault(lang, []).append(f)
+            out.append(f"  {lang}: {f} — {n} passages")
+        else:
+            out.append(f"  {lang}: {f} — {n} passages (same as an existing form once normalised)")
+    for r in related:
+        if norm(r) not in {norm(x) for x in (c.get("related") or []) + all_forms(c)}:
+            c.setdefault("related", []).append(r)
+    if not c.get("absent"):
+        c.pop("absent", None)
+    if new:
+        data["concepts"].append(c)
+    return out
+
+
+def reject(data: dict, cid: str, form: str, reason: str) -> None:
+    c = next((x for x in data["concepts"] if x["id"] == cid), None)
+    if c is None:
+        raise ValueError(f"no concept {cid!r}")
+    key = norm(form)
+    if key not in {norm(f) for f in all_forms(c) + list(c.get("absent") or [])}:
+        raise ValueError(f"{cid} has no form {form!r}")
+    c["forms"] = {l: kept for l, fs in c["forms"].items() if (kept := [f for f in fs if norm(f) != key])}
+    c["absent"] = [a for a in c.get("absent") or [] if norm(a) != key]
+    if not c["absent"]:
+        c.pop("absent")
+    c.setdefault("rejected", []).append({"form": form, "reason": reason})
+
+
+def cmd_term(args) -> int:
+    import sqlite3
+    data = load()
+    if args.action == "show":
+        for c in data["concepts"]:
+            if args.words and not any(w.lower() in str(c).lower() for w in args.words):
+                continue
+            print(f"{c['id']} — {c['meaning']}")
+            for k, v in (c.get("forms") or {}).items():
+                print(f"  {k}: {', '.join(v)}")
+            for k in ("related", "absent"):
+                if c.get(k):
+                    print(f"  {k}: {', '.join(c[k])}")
+            for r in c.get("rejected") or []:
+                print(f"  rejected: {r['form']} — {r['reason']}")
+        return 0
+    if args.action == "name":
+        data["names"] += args.words
+        save(data)
+        return 0
+    con = sqlite3.connect(args.db)
+    try:
+        if args.action == "check":
+            for c in data["concepts"]:
+                gone = [f for f in all_forms(c) if count(con, f) == 0]
+                back = [f for f in c.get("absent") or [] if count(con, f) > 0]
+                if gone or back:
+                    print(f"{c['id']}: no longer found: {gone or '—'}; now found (re-add): {back or '—'}")
+            return 0
+        if args.action == "reject":
+            if len(args.words) != 2 or not args.reason:
+                raise ValueError("usage: term reject <id> <form> --reason «…»")
+            reject(data, args.words[0], args.words[1], args.reason)
+        else:
+            if args.file:
+                items = yaml.safe_load(Path(args.file).read_text(encoding="utf-8"))
+            else:
+                if len(args.words) != 1 or not args.form:
+                    raise ValueError("usage: term add <id> --meaning «…» --form da:slagskat --form de:Schlagschatz")
+                forms: dict[str, list[str]] = {}
+                for f in args.form:
+                    lang, _, w = f.partition(":")
+                    forms.setdefault(lang, []).append(w)
+                items = [{"id": args.words[0], "meaning": args.meaning, "forms": forms, "related": args.related}]
+            for it in items:
+                print(it["id"])
+                print("\n".join(add(con, data, it["id"], it.get("meaning"), it["forms"], it.get("related") or [])))
+        save(data)
+    except ValueError as e:
+        print(f"✗ {e} — nothing written", file=sys.stderr)
+        return 2
+    return 0

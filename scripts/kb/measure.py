@@ -95,13 +95,15 @@ def grep_found(hits, gold) -> bool:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=str(kb.DB_DEFAULT))
-    ap.add_argument("--set", default="a", choices=["a", "b"],
-                    help="a = eval_set.yml, b = held-out eval_set_b.yml")
+    ap.add_argument("--set", default="a", choices=["a", "b", "c"],
+                    help="a = eval_set.yml, b = held-out eval_set_b.yml, c = cross-language eval_set_c.yml")
+    ap.add_argument("--xl", action="store_true", help="search with the cross-language terms (terms.yml)")
     ap.add_argument("--depth", type=int, default=50, help="kb ranks looked at")
     args = ap.parse_args()
     con = sqlite3.connect(args.db)
+    xl = kb.terms_mod.load() if args.xl else None
     pool = yaml.safe_load(kb.REFS_POOL.read_text(encoding="utf-8"))
-    evalf = EVAL if args.set == "a" else EVAL.with_name("eval_set_b.yml")
+    evalf = EVAL if args.set == "a" else EVAL.with_name(f"eval_set_{args.set}.yml")
     cases = yaml.safe_load(evalf.read_text(encoding="utf-8"))["cases"]
     kinds = {w["id"]: w.get("kind") for w in kb.load_manifest()["works"]}
     print("| # | refs_pool key | query | grep | grep: gold hit | grep: lines / files | kb rank | kb rank (same kind) | kb rank (in work) |")
@@ -120,11 +122,11 @@ def main() -> int:
         hits = grep_hits(c["grep"])
         g = grep_found(hits, gold)
         nfiles = len({h[0] for h in hits})
-        rows, _ = kb.search(con, c["query"], limit=args.depth)
+        rows, _ = kb.search(con, c["query"], limit=args.depth, xl=xl)
         rank = next((n for n, r in enumerate(rows, 1) if r[0] in gids), None)
-        rows_k, _ = kb.search(con, c["query"], kind=[kinds[c["work"]]], limit=args.depth)
+        rows_k, _ = kb.search(con, c["query"], kind=[kinds[c["work"]]], limit=args.depth, xl=xl)
         rank_k = next((n for n, r in enumerate(rows_k, 1) if r[0] in gids), None)
-        rows_w, _ = kb.search(con, c["query"], work=[c["work"]], limit=args.depth)
+        rows_w, _ = kb.search(con, c["query"], work=[c["work"]], limit=args.depth, xl=xl)
         rank_w = next((n for n, r in enumerate(rows_w, 1) if r[0] in gids), None)
         stats["grep"] += g
         stats["kb1"] += rank == 1

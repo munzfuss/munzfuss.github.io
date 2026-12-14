@@ -28,6 +28,7 @@ Layout
   scripts/cache/_corpus.yml          corpus manifest (in the harvest submodule)
   scripts/cache/_derived/{danskmoent,hede}/ text extracted from the cached .htm
   docs/research/{,instruments/,sources/}*.md  the dossiers — kind «dossier», built in (DOSSIER_WORKS)
+  scripts/kb/terms.yml               cross-language equivalents for `search --xl` (terms.py)
   scripts/kb/variants.yml            editable spelling-variant rules
   scripts/kb/_index/kb.sqlite        the index (gitignored, rebuildable)
 
@@ -52,7 +53,9 @@ import yaml
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lib.paths import HARVEST_ROOT  # noqa: E402
+import terms as terms_mod  # noqa: E402
 CACHE = HARVEST_ROOT
 MANIFEST = CACHE / "_corpus.yml"
 DERIVED = CACHE / "_derived"
@@ -514,8 +517,22 @@ def _term_group(con, t: str, prefix: bool, split: bool) -> str:
     return alts[0] if len(alts) == 1 else "(" + " OR ".join(alts) + ")"
 
 
-def _fts_expr(terms: list[str], op: str, prefix: bool, con=None, split: bool = True) -> str:
-    return f" {op} ".join(_term_group(con, t, prefix, split) for t in terms)
+def _fts_expr(terms: list[str], op: str, prefix: bool, con=None, split: bool = True,
+              groups: list | None = None) -> str:
+    """One group per query word, or (with --xl) per concept: the query's own
+    words OR the concept's equivalents in the other languages."""
+    if groups is None:
+        return f" {op} ".join(_term_group(con, t, prefix, split) for t in terms)
+    out = []
+    for words, concept in groups:
+        if len(words) == 1:
+            own = _term_group(con, words[0], prefix, split)
+        else:
+            own = "(" + " AND ".join(_term_group(con, w, prefix, split) for w in words) + ")"
+        alts = [own] + [terms_mod.fts_phrase(f) for f in (terms_mod.all_forms(concept) if concept else [])]
+        alts = list(dict.fromkeys(a for a in alts if a))
+        out.append(alts[0] if len(alts) == 1 else "(" + " OR ".join(alts) + ")")
+    return f" {op} ".join(out)
 
 
 def _best_snippet(text: str, terms: list[str], width: int = 1) -> tuple[int, str]:
@@ -536,13 +553,14 @@ def _best_snippet(text: str, terms: list[str], width: int = 1) -> tuple[int, str
 def search(con: sqlite3.Connection, q: str, *, work: list[str] | None = None,
            lang: str | None = None, limit: int = 10, prefix: bool = True,
            fts_raw: bool = False, split: bool = True, per_work: int = 0,
-           kind: list[str] | None = None):
+           kind: list[str] | None = None, xl: dict | None = None):
     """Ranked passages for `q`.
 
     per_work caps how many passages of one work enter the list (0 = no cap),
     so one book that discusses the topic on every page does not push every
     other work out of the top; ignored when the search is restricted to a
     single work.
+    xl: the loaded terms.yml — expand each known word with its equivalents.
     """
     terms = query_terms(q)
     # single digits are mostly the halves of split fractions («14¼» → 14 1 4)
@@ -572,7 +590,14 @@ def search(con: sqlite3.Connection, q: str, *, work: list[str] | None = None,
     # normalised like the index, then the operators restored to upper case
     raw = re.sub(r"\b(near|and|or|not)\b", lambda m: m.group(1).upper(),
                  normalize(q, join_lines=False))
-    exprs = [raw] if fts_raw else [_fts_expr(terms, "AND", prefix, con, split), _fts_expr(terms, "OR", prefix, con, split)]
+    groups = terms_mod.expand(xl, terms)[0] if xl else None
+    exprs = [raw] if fts_raw else [
+        _fts_expr(terms, op, prefix, con, split, groups) for op in ("AND", "OR")]
+    if groups and len(groups) > 2 and not fts_raw:
+        # between «every concept» and «any concept»: all but one
+        exprs.insert(1, " OR ".join(
+            "(" + _fts_expr(terms, "AND", prefix, con, split, groups[:i] + groups[i + 1:]) + ")"
+            for i in range(len(groups))))
     for expr in exprs:
         for r in con.execute(sql, [expr, *params, pool]):
             if r[0] in seen:
@@ -663,11 +688,22 @@ def cmd_search(args) -> int:
     if why:
         print(f"WARNING: index is stale ({why}) — run `kb.py build`; results may miss or misplace passages",
               file=sys.stderr)
+    xl = terms_mod.load() if args.xl and not args.fts else None
     rows, terms = search(con, args.query, work=args.work, lang=args.lang, limit=args.limit,
                          prefix=not args.exact, fts_raw=args.fts,
                          split=not args.no_split, per_work=args.per_work,
-                         kind=args.kind)
+                         kind=args.kind, xl=xl)
     print(f"query terms (normalised): {' '.join(terms)}")
+    shown = list(terms)
+    if xl:
+        groups, unknown = terms_mod.expand(xl, terms)
+        for words, c in groups:
+            if c:
+                print(f"  {' '.join(words)} → {c['id']}: {', '.join(terms_mod.all_forms(c))}")
+                shown += [t for f in terms_mod.all_forms(c) for t in terms_mod.norm(f)]
+        if unknown:
+            print(f"no equivalents recorded for: {', '.join(unknown)} — `kb.py term add <id> --meaning … "
+                  "--form <lang>:<word>`, or `kb.py term name <word>` for a proper name", file=sys.stderr)
     if exts and not args.work:
         print("not searched (online-only, see `kb.py works --kind external`): "
               + ", ".join(e["id"] for e in exts), file=sys.stderr)
@@ -675,7 +711,7 @@ def cmd_search(args) -> int:
         print("no hits")
         return 1
     for rank, (pid, w, vol, path, pdf, printed, loc, l0, text, score) in enumerate(rows, 1):
-        off, snip = _best_snippet(text, terms)
+        off, snip = _best_snippet(text, shown)
         volp = (f" Bd {vol}" if str(vol).isdigit() else f" {vol}") if vol else ""
         print(f"\n{rank:2d}. {w}{volp} · {loc} · bm25 {score:.2f}")
         print(f"    {passage_path(path)}:{l0 + off}")
@@ -932,11 +968,22 @@ def main(argv=None) -> int:
     s.add_argument("--no-split", action="store_true", help="no compound splitting of query words")
     s.add_argument("--per-work", type=int, default=0,
                    help="at most N passages of one work in the list (0 = no cap; ignored with one --work)")
+    s.add_argument("--xl", action="store_true",
+                   help="also search each word's equivalents in the other languages (terms.yml)")
     s.add_argument("--fts", action="store_true", help="pass QUERY to FTS5 as-is (NEAR, quotes)")
     s.set_defaults(fn=cmd_search)
     s = sub.add_parser("works")
     s.add_argument("--kind", action="append", help="only works of this kind")
     s.set_defaults(fn=cmd_works)
+    s = sub.add_parser("term", help="cross-language equivalents used by search --xl (terms.yml)")
+    s.add_argument("action", choices=["add", "show", "reject", "name", "check"])
+    s.add_argument("words", nargs="*", help="add: concept id · reject: id form · name / show: words")
+    s.add_argument("--meaning")
+    s.add_argument("--form", action="append", help="<lang>:<word or phrase>, repeatable; «monetari*» = stem")
+    s.add_argument("--related", action="append", help="close or ambiguous word, recorded but never searched")
+    s.add_argument("--reason")
+    s.add_argument("--file", help="add: a YAML list of {id, meaning, forms: {lang: [..]}, related}")
+    s.set_defaults(fn=terms_mod.cmd_term)
     s = sub.add_parser("offsets")
     s.add_argument("work")
     s.set_defaults(fn=cmd_offsets)

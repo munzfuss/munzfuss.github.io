@@ -1,0 +1,97 @@
+"""Cross-language terms of the kb search (scripts/kb/terms.py, `search --xl`).
+
+What must not break silently: a form with no hit in the corpus never enters a
+search, a rejected form is not added again, one word never means two concepts,
+and a query is cut into the longest known phrase («lötige Mark», not «Mark»).
+"""
+from __future__ import annotations
+
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / "scripts" / "kb"))
+
+import kb  # noqa: E402
+import terms as T  # noqa: E402
+
+TEXTS = ["Der Schlagschatz von der lötigen Mark", "Slagskatten af en lødig mark sølv",
+         "monetarius noster dabit", "En mark danske", "Møntmesteren og Flemming"]
+
+
+def _con() -> sqlite3.Connection:
+    con = sqlite3.connect(":memory:")
+    con.executescript(kb.SCHEMA)
+    con.execute("INSERT INTO work VALUES ('w', 't', '', '', 'source')")
+    for i, t in enumerate(TEXTS, 1):
+        con.execute("INSERT INTO passage(id, work, lang, text, line_start) VALUES (?, 'w', 'da', ?, 1)", (i, t))
+        con.execute("INSERT INTO fts(rowid, body) VALUES (?, ?)", (i, kb.normalize(t)))
+    return con
+
+
+class Terms(unittest.TestCase):
+    def setUp(self):
+        self.con, self.data = _con(), {"names": [], "concepts": []}
+
+    def add(self, cid, forms, **kw):
+        return T.add(self.con, self.data, cid, "m", forms, **kw)
+
+    def test_xl_finds_the_other_language(self):
+        self.add("seigniorage", {"da": ["slagskat"], "de": ["Schlagschatz"]})
+        plain = {r[0] for r in kb.search(self.con, "Schlagschatz")[0]}
+        both = {r[0] for r in kb.search(self.con, "Schlagschatz", xl=self.data)[0]}
+        self.assertEqual((plain, both), ({1}, {1, 2}))
+
+    def test_form_without_hits_goes_to_absent(self):
+        self.add("seigniorage", {"da": ["slagskat"], "la": ["monetagium"]})
+        c = self.data["concepts"][0]
+        self.assertEqual((c["forms"], c["absent"]), ({"da": ["slagskat"]}, ["monetagium"]))
+
+    def test_rejected_form_is_not_added_again(self):
+        self.add("seigniorage", {"da": ["slagskat"], "de": ["Mark"]})
+        T.reject(self.data, "seigniorage", "Mark", "another word")
+        with self.assertRaises(ValueError):
+            self.add("seigniorage", {"de": ["Marck"]})
+
+    def test_one_form_one_concept_and_failed_add_changes_nothing(self):
+        self.add("mark", {"de": ["Mark"]})
+        with self.assertRaises(ValueError):
+            self.add("other", {"da": ["slagskat", "marck"]})
+        self.assertEqual([c["id"] for c in self.data["concepts"]], ["mark"])
+
+    def test_longest_phrase_and_unknown_words(self):
+        self.add("mark", {"de": ["Mark"]})
+        self.add("fine-mark", {"da": ["lødig mark"]})
+        self.data["names"] = ["Flemming"]
+        groups, unknown = T.expand(self.data, kb.query_terms("lødig mark Flemming 1607 korn"))
+        self.assertEqual([c and c["id"] for _, c in groups], ["fine-mark", None, None, None])
+        self.assertEqual(unknown, ["korn"])
+
+    def test_inflected_query_word_is_known(self):
+        self.add("mintmaster", {"da": ["møntmester"], "la": ["monetari*"]})
+        self.assertIsNotNone(T.find(self.data, T.norm("møntmesteren")))
+        self.assertEqual(len(kb.search(self.con, "møntmester", xl=self.data)[0]), 2)
+
+    def test_save_and_load_round_trip(self):
+        self.add("seigniorage", {"da": ["slagskat"]})
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "terms.yml"
+            T.save(self.data, p)
+            self.assertEqual(T.load(p), self.data)
+
+
+class TermsFile(unittest.TestCase):
+    def test_no_form_belongs_to_two_concepts(self):
+        seen: dict = {}
+        for c in T.load()["concepts"]:
+            for k in {T.norm(f) for f in T.all_forms(c)}:
+                self.assertNotIn(k, seen, f"{k} in {c['id']} and {seen.get(k)}")
+                seen[k] = c["id"]
+
+
+if __name__ == "__main__":
+    unittest.main()
