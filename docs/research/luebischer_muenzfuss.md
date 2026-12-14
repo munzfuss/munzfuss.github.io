@@ -2177,7 +2177,8 @@ the Viertelwitten no older than the Witten. Lindahl's «ca. 1350» not used. Per
 coin is documented from 1359 (Kilder II 446; Galster 1936 «*smaa, nu ukendte Hulpenninge*», Galster 1972 «*slå mønt efter
 lybsk forbillede*»), with no specimen data for the table — a separate block 1350–1365 will carry it.
 
-**⚠ Stefke 1982 a (through Jensen's summary) against the adopted datings (2026-12-14; our years NOT changed, curator's decision).**
+**⚠ Stefke 1982 a (through Jensen's summary) against the adopted datings (2026-12-14; our years NOT changed).**
+Stefke's dating is named in the year tooltips of all five coins (curator 2026-12-14: «так, якщо є посилання на джерело»); the years stay.
 Jensen, NNÅ 1981 S. 202 (corpus `jensen-1981-nnaa-summary`, page image): «*Most wittens from Slesvig and Holsten, and those from Ribe, too, are dated to
 c. 1380, while the first Kiel wittens, in the opinion of Stefke, are somewhat older, from the early 1370's. The bulk of the Slesvig and Holsten
 viertelwitten imitations, as well as of those from the Werle mints, was probably coined in the later 1380's*»; and «*dreiling at Lübeck 1381/82 (and
