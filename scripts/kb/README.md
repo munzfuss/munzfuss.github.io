@@ -194,6 +194,7 @@ offset steps −17 → −21 → −25.
 Applied identically to text and query: NFC; join line-break hyphenation
 («fir-⏎kantede» → «firkantede») and soft hyphens; re-join letter-spaced OCR
 («D e n a r»); lower-case; æ→ae ø→oe å→aa ä→ae ö→oe ü→ue ß→ss ſ→s œ→oe;
+a small e above a vowel = umlaut («Koͤllniſch» = «Köllnisch»; ~120 000 letters, mostly Hirsch, since 2026-12-15);
 vulgar fractions split («14¼» → «14 1/4»); diacritics stripped; then the
 `variants.yml` rules (the last one folds «ae» → «e», so modern «afsættelse»
 meets old «afsettelse»). Query words of ≥3 letters match as prefixes

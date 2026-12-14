@@ -121,7 +121,7 @@ def _md_sections(lines: list[str]):
     if any(x.strip() for x in buf):
         yield heading, first, buf
 
-NORMALIZER_VERSION = 5  # bump when normalize() changes; recorded in the db
+NORMALIZER_VERSION = 6  # bump when normalize() changes; recorded in the db
 
 # ---------------------------------------------------------------------------
 # Normalisation
@@ -132,6 +132,8 @@ _FOLD = str.maketrans({
     "ß": "ss", "ſ": "s", "œ": "oe", "ĳ": "ij", "ꝛ": "r",
     "­": "",  # soft hyphen
 })
+# small e above a vowel, the umlaut of German prints to c. 1800: «Koͤllniſch» = «Köllnisch»
+_SMALL_E = re.compile("([aouAOU])\u0364")
 _HYPHEN_BREAK = re.compile(r"([^\W\d_])[-­¬]\s*\n\s*([^\W\d_])")
 # «D e n a r  t i l» — 4+ single letters separated by single spaces
 _LETTERSPACED = re.compile(r"(?<!\S)((?:[^\W\d_] ){3,}[^\W\d_])(?!\S)")
@@ -155,7 +157,7 @@ def normalize(text: str, *, join_lines: bool = True) -> str:
     global _RULES
     if _RULES is None:
         _RULES = _load_rules()
-    t = unicodedata.normalize("NFC", text)
+    t = _SMALL_E.sub(r"\1e", unicodedata.normalize("NFC", text))
     if join_lines:
         t = _HYPHEN_BREAK.sub(r"\1\2", t)
     t = _LETTERSPACED.sub(lambda m: m.group(1).replace(" ", ""), t)

@@ -74,6 +74,12 @@ class Normalisation(unittest.TestCase):
         self.assertNotIn("141", tokens)
         self.assertEqual(tokens[:2], ["14", "1/4"])
 
+    def test_small_e_above_a_vowel_is_an_umlaut(self):
+        """«oͤ» lost its e, so Hirsch's «Koͤllniſch» never met «Köllnisch» (2026-12-15)."""
+        for old, new in (("Koͤllniſch", "Köllnisch"), ("Fuͤrſten", "Fürsten"), ("Raͤthe", "Räthe"),
+                         ("üͤber", "über")):
+            self.assertEqual(kb.normalize(old), kb.normalize(new))
+
     def test_line_break_hyphenation_is_joined(self):
         self.assertEqual(kb.normalize("fir-\nkantede"), "firkantede")
 
