@@ -2169,7 +2169,7 @@ documents and the hoards; Jesse's 1347 rests on reading «denarii argentei» as 
 from the Lübeck Witten named from 1347») and reading 3 above («Witten explicitly: 1360») hold only under Jesse.
 Card consequences proposed to the curator 2026-12-11 (not applied).
 
-**Curator decision 2026-12-11.** Coins Jesse 339 (Lange 6a) and 340 / 340a / 340b (Lange 6c / 6d) dated **~1365–1379/81**
+**Curator decision 2026-12-11 (340: start changed to ~1373 on 2026-12-14, weighing below).** Coins Jesse 339 (Lange 6a) and 340 / 340a / 340b (Lange 6c / 6d) dated **~1365–1379/81**
 (attribution `approx_first` and `last_or`, rendered «~» and «1379/81»; commits `e43f972`, `73bb1e3`; the Witten Jesse 371
 shown **1379/81–1387**, Jensen p. 170 «*Coins with this device date from after 1380*» added to its tooltip): start after Jensen p. 165 (no Witten in writing before 1365),
 Jensen p. 168 fig. 13 (= Aarhus hoard no. 2 = Jesse 339, «*c. 1367 (before 1379)*»), Galster 1972, Märcher s. 345;
@@ -2177,7 +2177,7 @@ the Viertelwitten no older than the Witten. Lindahl's «ca. 1350» not used. Per
 coin is documented from 1359 (Kilder II 446; Galster 1936 «*smaa, nu ukendte Hulpenninge*», Galster 1972 «*slå mønt efter
 lybsk forbillede*»), with no specimen data for the table — a separate block 1350–1365 will carry it.
 
-**⚠ Stefke 1982 a (through Jensen's summary) against the adopted datings (2026-12-14; our years NOT changed).**
+**⚠ Stefke 1982 a (through Jensen's summary) against the adopted datings (2026-12-14).**
 Stefke's dating is named in the year tooltips of all five coins (curator 2026-12-14: «так, якщо є посилання на джерело»); the years stay.
 Jensen, NNÅ 1981 S. 202 (corpus `jensen-1981-nnaa-summary`, page image): «*Most wittens from Slesvig and Holsten, and those from Ribe, too, are dated to
 c. 1380, while the first Kiel wittens, in the opinion of Stefke, are somewhat older, from the early 1370's. The bulk of the Slesvig and Holsten
@@ -2187,7 +2187,7 @@ nowhere else before 1392)*». Limits: a summary of another author's paper (NNÅ 
 | Coin | Ours | Our bounds rest on | Stefke via Jensen | Result |
 |---|---|---|---|---|
 | Witten Jesse 339 | ~1365–1379/81 | start: no Witten before 1365 (Jensen 1973 p. 165; the type itself «*c. 1367 (before 1379)*», p. 168 fig. 13); end: cross without star, Jesse S. 80, Lindahl | c. 1380 («most») | at our end; ⚠ an early start is not supported. Lindahl's hoards hold 84 of 339 against 4 of 371, so «most» can hardly mean the nettle-leaf type alone [C] |
-| Viertelwitten Jesse 340 | ~1365–1379/81 | start: only «not older than the Witten» (ours); end: cross as on 339 | later 1380s («the bulk») | ⚠ AFTER our end |
+| Viertelwitten Jesse 340 | ~1373–1379/81 (until 2026-12-14: ~1365) | start: Lübeck's first ¼ Witten, 1373 (weighing below); end: cross as on 339 | later 1380s («the bulk») | ⚠ AFTER our end |
 | Witten Jesse 371 | 1379/81–1387 | star of 1379; Nöbbe | c. 1380 | fits |
 | Dreiling Jesse 427 | 1382–1400 | start: only Lindahl n. 4 «*muligvis en halv snes år ældre*», from the mentions of 1374 and 1382; end: Kalby hoard, Nöbbe | not before 1392 | ⚠ our start falls |
 | Ribe Galster 1 | 1373/77–1381 | Ernst; Märcher | c. 1380 | fits |
@@ -2198,7 +2198,7 @@ nowhere else before 1392)*». Limits: a summary of another author's paper (NNÅ 
 - *427, start.* ⚠ «1374» does not hold (below); the Lübeck Dreiling is from 1381/82. Against a start in 1392: the assay of 759 ‰ is too high for the
   12 Lot of 1392 (it would need S 16,2), so a group struck above that norm exists, most easily before 1392 (`flensborg_dreiling_427_standards_grid.md`).
 
-**Full weighing: start and end of the Viertelwitten 340, and the first Lübeck Dreiling (2026-12-14, curator question; years NOT changed).**
+**Full weighing: start and end of the Viertelwitten 340, and the first Lübeck Dreiling (2026-12-14). Curator decision the same day: 340 dated ~1373–1379/81; 427 stays 1382–1400.**
 
 *A. Viertelwitten 340, start: ~1365 or 1373/75?* No author dates the start of 340 by itself: Lindahl gives it the years of the Witten («ca. 1350», on the
 note of 1359), Jesse and Nöbbe only «before 1379», Jensen 1973 p. 170 only «*a quarter-witten (viertelwitten) was also coined*».
