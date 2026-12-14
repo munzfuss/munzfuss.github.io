@@ -2061,6 +2061,17 @@ per-constraint and per-S-range notes written the same day.
         Witten row for 1375.
       - *«Lies: 13?»:* repeated without discussion in Mekl. UB XIX Nr. 11175 [2, O]; no one found discusses it.
       - *Lüneburg J 305 «from c. 1377»:* also Morlang's Asendorf list [2], with Stefke (HBN 33/35) in its bibliography; the argument itself not seen.
+    - **Stefke and the accounts of 1365–1377, second search (parallel session, 2026-12-14; all [2], page texts, not re-read here).**
+      - *No edition found:* his list of works to 2010 (R. Cunz, NNB 8/2010 S. 296 f., reproduced at coingallery.de/schriftenverzeichnisse/stefke.htm) names none; he died in 2014. The
+        archive entries end at 1372 and 1375 ⚠ against his and Dittmer's «1365–77». So the accounts themselves (AHL, ASA Interna 22877, 22879) or Jesse 1927 remain.
+      - *Print only, likely to treat the Witten of 1370–1379:* «Die Vorgeschichte des „wendischen Münzvereins“, ca. 1350–1370 – 1379/81», Commentationes Numismaticae 1988,
+        S. 261–271; «Der „wendische Münzverein“ als spätmittelalterliche Währungsunion …», Numismatische Studien 15 (2002), S. 145–195; «Lüneburger Währung und
+        lübisch-hamburgische Währung im 13. und 14. Jh.», Lüneburger Blätter 27/28 (1987), S. 77–93; 1982 b (HBN 27/29).
+      - *Open, not yet read:* H. Witthöft, «Über den lübischen und andere norddeutsche Münzfüsse …», ZVLGA 69 (1989) S. 75–120, with Emendanda in ZVLGA 70.
+      - *Jesse's edition is of 1927:* a Numista record dates it 1929, but Jesse's own book of 1928 already cites «*Berl. Mbl. 1927 S. 4ff.*».
+      - *J. Steen Jensen, NNÅ 1981 S. 202 (summary):* Witten at Lübeck from 1365, Stralsund «*perhaps already in the late 1360's*», Rostock 1371, «*at Lüneburg, probably only some
+        time before 1379*», Lübeck Viertelwitten 1375, Lübeck Dreiling 1381/82 «*and nowhere else before 1392*». The Lüneburg date supports the 1377–1379 of J 305, the Ribe
+        model; ⚠ the Viertelwitten «1375» is against the mint book's 1373 (J S. 80).
   - *Star:* the star marks the 1379 recess parties; Ribe was not one, and its Lüneburg model was struck without the star until
     1381, so a starless Ribe coin is expected for any year before 1381; Ernst's «no star → before 1379» holds only if Ribe had
     copied Lübeck or Hamburg (Flensborg, also no party, did adopt the star type after 1379, J 371, from another model).
