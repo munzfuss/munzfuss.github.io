@@ -2064,6 +2064,12 @@ per-constraint and per-S-range notes written the same day.
     - **Stefke and the accounts of 1365–1377, second search (parallel session, 2026-12-14; all [2], page texts, not re-read here).**
       - *No edition found:* his list of works to 2010 (R. Cunz, NNB 8/2010 S. 296 f., reproduced at coingallery.de/schriftenverzeichnisse/stefke.htm) names none; he died in 2014. The
         archive entries end at 1372 and 1375 ⚠ against his and Dittmer's «1365–77». So the accounts themselves (AHL, ASA Interna 22877, 22879) or Jesse 1927 remain.
+      - *Shelfmark:* Stefke 2008 (HGbll 126, S. 54 n. 249, page image, corpus `hansische-geschichtsblaetter-126-2008`): «*in der von 1365 bis 1377 reichenden Rechnung der Silbermünzherren
+        (AHL Altes Senatsarchiv Interna Münzwesen 30/7)*», one Münzherr at a time keeping the book «*eigenhändig*». Still cited from the manuscript in 2008, which agrees with «no edition». This is
+        the item to order; how 30/7 relates to the numbers 22877 / 22879 (other year spans) is open.
+      - *Leads, not checked (outside search, passed on by the parallel session):* reviews of Stefke 1977 (ZVLGA 58 S. 243; HGbll 98 S. 180) said to describe the Hamburg Vierling as a quarter PENNY
+        flowing back into the town chest 1378/79–1387/88 — it would settle the «quadrantes» above for Techen; R. Lehmann, Archäometallurgie von mittelalterlichen deutschen Silberbarren
+        und Münzen (Diss. Hannover 2011), said to have analyses of North German bars and of Witten — modern assays of this kind are what an S value needs.
       - *Print only, likely to treat the Witten of 1370–1379:* «Die Vorgeschichte des „wendischen Münzvereins“, ca. 1350–1370 – 1379/81», Commentationes Numismaticae 1988,
         S. 261–271; «Der „wendische Münzverein“ als spätmittelalterliche Währungsunion …», Numismatische Studien 15 (2002), S. 145–195; «Lüneburger Währung und
         lübisch-hamburgische Währung im 13. und 14. Jh.», Lüneburger Blätter 27/28 (1987), S. 77–93; 1982 b (HBN 27/29).
