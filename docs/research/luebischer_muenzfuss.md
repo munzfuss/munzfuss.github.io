@@ -2192,14 +2192,58 @@ nowhere else before 1392)*». Limits: a summary of another author's paper (NNÅ 
 | Dreiling Jesse 427 | 1382–1400 | start: only Lindahl n. 4 «*muligvis en halv snes år ældre*», from the mentions of 1374 and 1382; end: Kalby hoard, Nöbbe | not before 1392 | ⚠ our start falls |
 | Ribe Galster 1 | 1373/77–1381 | Ernst; Märcher | c. 1380 | fits |
 
-- *340, start.* The model gives a firmer floor than 1365: the mint book has the Lübeck ¼ Witten in 1373 and 1375 (Jesse S. 80), Stefke puts its
-  introduction in 1375; the 1353 record is doubted by Jesse. So 340 can be regarded as not older than 1373/75 [C].
+- *340, start.* See the full weighing below: ~1373 is a better floor than ~1365, as an inference [C].
 - *340, end.* For 1379/81: the old cross without the star. For the later 1380s: Stefke (argument not seen), and the order of Hauberg 1886 and Galster
-  1936, who put the leopards after the nettle leaf (after 1386) — rejected above for 339, on the cross. An imitation may keep an old type, so the cross
-  alone does not exclude a later striking. No hoard in our sources is shown to have closed before 1381 with a 340 in it; such a hoard, or Stefke's text, would settle it.
-- *427, start.* ⚠ «1374» is Jesse's date of Hamburg's complaint (Lüb. UB IV Nr. 723, undated there, «1374–1379»); Stefke has the Lübeck Dreiling only from
-  1381/82. Hamburg's «ternarii» from 1382 may be Lübeck coin received (hypothesis). Against a start in 1392: the assay of 759 ‰ is too high for the
+  1936, who put the leopards after the nettle leaf (after 1386) — rejected above for 339, on the cross. Full weighing below.
+- *427, start.* ⚠ «1374» does not hold (below); the Lübeck Dreiling is from 1381/82. Against a start in 1392: the assay of 759 ‰ is too high for the
   12 Lot of 1392 (it would need S 16,2), so a group struck above that norm exists, most easily before 1392 (`flensborg_dreiling_427_standards_grid.md`).
+
+**Full weighing: start and end of the Viertelwitten 340, and the first Lübeck Dreiling (2026-12-14, curator question; years NOT changed).**
+
+*A. Viertelwitten 340, start: ~1365 or 1373/75?* No author dates the start of 340 by itself: Lindahl gives it the years of the Witten («ca. 1350», on the
+note of 1359), Jesse and Nöbbe only «before 1379», Jensen 1973 p. 170 only «*a quarter-witten (viertelwitten) was also coined*».
+
+| Evidence | Points to | Weight |
+|---|---|---|
+| Lübeck mint book, totals by coin (Jesse S. 166): 1367 Witten and Hohlpfennige; 1368, 1369, 1370–72 Witten only; 1373 «*Witten und ¼ Witten zusammen*»; 1375 ¼ Witten, 215 000 | Lübeck ¼ Witten from 1373 | strong for Lübeck; no totals are given for 1365–1366 |
+| Stefke via Jensen 1981: Lübeck Viertelwitten **1375** | 1375 | same accounts; ⚠ against the entry of 1373, reason not seen |
+| Hamburg: cash lists by coin exist from 1378; «*in gravibus denariis*» (= ¼ Witten for Jesse S. 74) 1378–1381 (Koppmann S. 261, 280, 297, 313; text layer) | Hamburg ¼ Witten by 1378 | upper bound only |
+| Hamburg to Lübeck, Lüb. UB IV Nr. 723 (page image): neither town may strike «*nenerleye nye gheld … ane vulbord des anderen*» | Hamburg hardly earlier than Lübeck | supports 1373 [C] |
+| Receipt of 1353: «*Lutiken platen penninghe*» 486 / 11 (Grautoff S. 125–126 n. 117) | ¼ Witten before the Witten | against; not confirmed in the records (Jesse n. 267a), and the assay of 340 (9 Lot) is that of 1373–1379, not 11 |
+
+- ⚠ *The model is not Lübeck's coin.* Lübeck's Viertelwitten (Jesse 312) has the double eagle on BOTH sides; 340 has arms / cross, like Hamburg's 313 and
+  Lüneburg's 314 and like the Witten. So Lübeck dates the denomination, not the type.
+- *Result [C].* Once the Witten's start is taken from Lübeck's Witten (~1365), the same rule gives the Viertelwitten Lübeck's ¼ Witten, i.e. **~1373**
+  (not «1373/75», which would read as two attested years for Flensborg). It is a floor, not an attestation for Flensborg.
+
+*B. Viertelwitten 340, end: 1379/81 or the later 1380s?*
+
+| Evidence | Points to | Weight |
+|---|---|---|
+| Recess of 1379 § 1 asks for the star on both coins, Witten and «lutteke penningh»: «*desse penninghe schullen hebben sternen an beyden syden … mydden in deme crutze*» (HR I 2 S. 187) | 340 (no star in the cross) before 1379/81 | binds only the three parties; but Flensborg itself took the star on its Witten (371) |
+| Same lions, same cross as the Witten 339 (Galster 1942 nr 3 «*Som Witten*») | one group with 339 | fair |
+| Stefke via Jensen: «*the bulk*» of the Slesvig and Holstein Viertelwitten «*probably … in the later 1380's*» | after 1385 | reason not seen; «the bulk» does not exclude earlier pieces; no type or town named |
+| Recess of 1389 § 6 (HR I 8 S. 609): «*alle lutteke pennighe, behalven de in dessen dren Steden slaghen syn, schal me mit al nicht nemen*» | foreign ¼ Witten common by 1389 | agrees with Stefke; names no Holstein or Flensborg coin |
+| Hoards with 340 (Lindahl s. 75, 87–88): Gedesby after 1387, Kallerup after 1389, Kalby, Viborg, Aarhus after 1392, Mårum 1406–10 | nothing: 339 too is known only from hoards this late | neutral |
+| Uecker 2023 S. 91–92 rejects Stefke's late start for the Werle Witten («*Stefke führte keinerlei Begründung … an*») and puts them before 1377/78 | Stefke's late dates are contested | concerns Witten, not Viertelwitten |
+
+- A star opens the legend on some dies of 340 (Lindahl nos. 13–17), but also on one of 339 (no. 1): not a mark of the recess.
+- ⚠ Ruhwinkel, 40 pieces: Lindahl s. 75 lists them under 340, Hauberg 1886 s. 154 under the Witten (and on s. 149 names only 3 Trepenninge from Flensborg);
+  Thomsen 1839 would settle it.
+- *Result.* The end 1379/81 stays; it is a type argument, not proved. Stefke's article itself (NNÅ 1981 S. 58–89), or a hoard closed before 1381 with a 340, would settle it.
+
+*C. The first Lübeck Dreiling: 1374 or 1381/82?*
+- ⚠ *«1374» has no ground of its own.* The letter (Lüb. UB IV Nr. 723, page image) is undated. The editor takes 1374 only because a meeting at Linow is booked that
+  year (Koppmann S. 195). But Koppmann's accounts book Hamburg councillors meeting Lübeck's at Linow in 1370, 1372 (twice), 1373 (four entries), 1374, 1375, 1377, 1378, 1379,
+  1381, 1383, 1384 (S. 112, 154–155, 174–176, 195, 214, 249, 266, 283, 318, 358, 381; text layer). Techen 1903 S. 108, Jesse S. 91 and Jensen 1973 repeat 1374; Jensen 1981 gives Stefke's 1381/82.
+- *For 1381/82.* Hamburg's cash lists name the coins one by one from 1378: no three-penny piece in 1378, 1379, 1380, 1381; in 1382 «*in ternariis dictis drelinghe*»
+  (S. 330, page image), a name still explained, and again S. 346, then 1383 and 1385. Jesse reports none in the mint book, whose accounts run to 1376/77. Uecker 2023 S. 93: Lübeck Dreiling J 412
+  «*schon ab 1381*».
+- *Against.* The editor puts the letter before 10 Feb 1379, since it speaks of Lübeck and Hamburg alone; it does not name the recess of 1379 or 1381, which forbade other
+  coins without consent. Both dates fit if Lübeck announced the coin before 1379 and struck it later, but the letter says it was being struck. Open.
+- In 1382 the ternarii stand among the loss on bad money («*Dampnum in dative pecunie*», S. 346), so they can be coin received in Hamburg and not struck there [hypothesis]; that fits Stefke's
+  «*nowhere else before 1392*» against Jesse's «*in Lübeck sowohl wie in Hamburg*» (S. 91).
+- *Result.* 1374 is not usable as a date; first secure mention 1382, start 1381/82. Our start of 427 (1382) gains: no Flensborg Dreiling before Lübeck's.
 
 **Galster 1936's «after 1375» examined (2026-12-11, curator question «збери за і проти обох датувань віттена для
 флензборг 1365 vs 1375»).** Galster 1936 (danskmoent, *Danmarks Mønter*): «*efter 1375 lader Byen slaa "holstensk Mønt",
