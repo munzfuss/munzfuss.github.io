@@ -312,8 +312,38 @@ for the 1403 / 1410 Witten 11⅓ (J S. 88, 164–165).
 > Jesse S. 107: «*daß besonders der Feingehalt von 10 Lot eingehalten und vielfach sogar überschritten ist*». Possible
 > causes, none verified: (i) the mints' bar silver was better than the 15-lot minimum («*nicht myn*»), (ii) Hoecke's
 > method over-reads (blanched surfaces of billon are silver-enriched; a whole-coin cupellation would not), (iii) most hoard
-> pieces are of the 1432/33 issues struck before the 1441 wording. Two 14th-c. pieces and eight 15th-c. pieces are all
-> the modern assays in our corpus.
+> pieces are of the 1432/33 issues struck before the 1441 wording. These two 14th-c. pieces and eight 15th-c.
+> Schillinge are not all the modern assays of union coins in the corpus: see §9.6a.
+
+#### 9.6a Assayed coins against each Lübeck norm of 1365–1424 — which S can be computed (2026-12-14) [C]
+
+S = found / norm × 16, must be ≤ 16. Jesse 1928, page images S. 80, 88, 92, 232, 246. Method not stated by Jesse.
+
+| Norm | Modern assay | S | Old assay (Lüneburg) → S | Usable? |
+|---|---|---|---|---|
+| Witten 1366–1374, 15 → 14¼ L | Hamburg, oldest type, 858 ‰ (S. 80) | 14,64 / 14,89 / 15,15 / 15,41 at 15 / 14¾ / 14½ / 14¼ | 12⅓ → 13,85 at 14¼ | as a range; norm of the piece unknown |
+| Witten 1375–76, 13 L | none (the 858 ‰ piece would need 16,90, excluded) | — | 12⅓ → 15,18 | old assay only, not tied to the year |
+| Viertelwitten 1375, 1379, 9 L | none | — | — | no |
+| Witten 1379 / 81, 13 9⁄19 L | Hamburg 798 ‰ (S. 88) | **15,16** | 12½ → 14,84; 12⅓ → 14,65 | **yes** |
+| Witten 1387, same Lot | none of its own type | — | — | no |
+| Dreiling 1388, 1392, 12 L | none; Sechsling of the same recess, Lüneburg, 728 ‰ (S. 92) | 15,53 | Dreiling 11⅓ → 15,11; 11 → 14,67 | weak, see ⚠ |
+| Witten 1398, 13 L | none | — | — | no |
+| Witten 1403, 12½ L | none; the recess states both counts | 15,36 (text, not a find) | 11⅓ → 14,51 at 12½, 15,11 at 12 (1406, same type) | from the text |
+| Witten 1410 / 11, 12 L | none | — | 10⅔ → 14,22 | old assay only |
+| Hohlpfennig 1398–1406, 9 L; 1422, 8 L | Hamburg Jesse 175, 0,3 g, 500 ‰ (S. 232), «1. Hälfte 15. Jahrh.» | 14,22 at 9; 16,00 at 8 | — | no, the norm is not known |
+| Hohlpfennig 1424, 7¼ L | Hamburg Jesse 176, 0,26 g, 436 ‰, Peverstorf hoard (S. 232) | 15,40; 15,95 at 7 (1432) | — | no, 1424 and 1432 not separable |
+| Scherf 1398, 1403, 8 L | Hamburg Jesse 177, 0,154 g, 360 ‰ (S. 232) | 11,52 | — | no, a later, lower norm |
+
+> ⚠ **The 728 ‰ Sechsling is light for 1392.** Jesse S. 92 calls it «*auch im Typ der ersten Zeit*», but S. 246 (no. 425 a)
+> gives its weight: 1,11 g, against 2,05 g of the 1392 norm (114 from the mark), and S. 92 puts the Lüneburg Sechslinge
+> «*sämtlich ins 15. Jahrhundert*». Its fineness fits a 12-Lot norm only (at 11¼ Lot of 1424 S would be 16,57). So 15,53
+> for 1392 rests on a piece that may not belong to that recess; it was used without this reservation in
+> `luebischer_muenzfuss.md` («Silver implied by assays») and `flensborg_dreiling_427_standards_grid.md` §4.2.
+> ⚠ Jesse S. 80 equates 858 ‰ with 13½ Lot; 858 ‰ = 13,73 Lot.
+
+A web search (2026-12-14) found no XRF or other modern series for Lübeck, Hamburg, Wismar or Lüneburg Witten, Dreilinge or
+Hohlpfennige. Not held: Kunzel / Morlang 2024 (chapter «Feingehaltsproben», sundish coins) and Uecker 2023 (metal analyses of Werle
+and Stargard Witten); neither is about the Lübeck norm.
 
 ### 9.7 Answer [C, «можна вважати»]
 
