@@ -16,6 +16,11 @@
 > `docs/TODO.md` (with full context).
 
 
+## 2026-12-14 — requests to institutions in one register (local, unpushed)
+
+- **`docs/requests/README.md`**: 40 items at archives and museums and 19 paper works, gathered from the dossiers; letters drafted for AHL Lübeck
+  (Huk 1386–88, mint books, 1370 agreement), Nationalmuseet and ULB Halle. **Waits on the curator:** sending them; then set the status there.
+
 ## 2026-12-13 — weighed KMM pieces, Erik VII – Christian I (merged into main `82fc4bc`, unpushed)
 
 - **Done.** The KMM search was enumerated for coins with a weight and a type number; 1874 object pages read. Added:

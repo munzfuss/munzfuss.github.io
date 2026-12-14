@@ -35,6 +35,9 @@ The register's rows point at **[`instruments/`](instruments/README.md)** — one
 dossier per act (`<yyyy>_<slug>.md`, fixed nine-section template in that
 folder's README). `moentordning_1541.md` predates the folder and stays here.
 
+**What only an institution can give** (archive files, manuscripts, museum weights and assays, paper works with no online copy) is collected in
+[`../requests/README.md`](../requests/README.md), with the letters; a dossier whose open question ends there adds its row in the same commit.
+
 ## Index — every dossier in this folder
 
 **Start here for the silver standard before 1622:** the two chronologies give the formula series year by year and
