@@ -2067,9 +2067,13 @@ per-constraint and per-S-range notes written the same day.
       - *Shelfmark:* Stefke 2008 (HGbll 126, S. 54 n. 249, page image, corpus `hansische-geschichtsblaetter-126-2008`): «*in der von 1365 bis 1377 reichenden Rechnung der Silbermünzherren
         (AHL Altes Senatsarchiv Interna Münzwesen 30/7)*», one Münzherr at a time keeping the book «*eigenhändig*». Still cited from the manuscript in 2008, which agrees with «no edition». This is
         the item to order; how 30/7 relates to the numbers 22877 / 22879 (other year spans) is open.
-      - *Leads, not checked (outside search, passed on by the parallel session):* reviews of Stefke 1977 (ZVLGA 58 S. 243; HGbll 98 S. 180) said to describe the Hamburg Vierling as a quarter PENNY
-        flowing back into the town chest 1378/79–1387/88 — it would settle the «quadrantes» above for Techen; R. Lehmann, Archäometallurgie von mittelalterlichen deutschen Silberbarren
-        und Münzen (Diss. Hannover 2011), said to have analyses of North German bars and of Witten — modern assays of this kind are what an S value needs.
+      - *«Quadrantes» settled for Techen:* Stefke 1977 («Die Hamburger Vierlinge des 14. Jahrhunderts», HBN 24/26), after two reviews: ZVLGA 58 (1978) S. 136–137 (S. 136 page image): the
+        Vierling is «*ein Viertelpfennig … als kupferne Scheidemünze beim Publikum wenig beliebt*», struck since 1336, 278400 pieces delivered in 1370, stopped in the mid-1380s; at Lübeck «*Verlinghe*»
+        1364 in a will and 1366 «*denarii cum quadrante Lub.*»; HGbll 98 (1980) S. 165 (text layer): the quarter pennies in the chest 1378/79–1387/88 are returned issues. So the
+        «quadrantes» of 1378 are no evidence for Witten, and the gap of 1377–1378 stays.
+      - *Lehmann 2011* (diss. Hannover, corpus `lehmann-2011-archaeometallurgie`, text layer): no assay of a Witten (a Hamburg Witten is only pictured, S. 30). On Lower Saxon BARS: S. 27 «*lodiges
+        sulver brunswikescher (wichte und) witte*»; S. 28 the bar union of 1382 set 12¾ Lot (c. 79,7 %). So «lödig» silver there was a town's norm, not pure silver. It is not Lübeck's
+        and gives no S for Lübeck; it confirms that «lödig» needs the town named. The measured bars of Peine (hoard closed 1375–1379) are not yet extracted.
       - *Print only, likely to treat the Witten of 1370–1379:* «Die Vorgeschichte des „wendischen Münzvereins“, ca. 1350–1370 – 1379/81», Commentationes Numismaticae 1988,
         S. 261–271; «Der „wendische Münzverein“ als spätmittelalterliche Währungsunion …», Numismatische Studien 15 (2002), S. 145–195; «Lüneburger Währung und
         lübisch-hamburgische Währung im 13. und 14. Jh.», Lüneburger Blätter 27/28 (1987), S. 77–93; 1982 b (HBN 27/29).

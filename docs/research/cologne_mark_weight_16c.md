@@ -61,6 +61,8 @@ good approximation (differences ≤ 0,6 %) and does not support 230 g — still 
   233 g im Mittelalter.*» His n. 4 also rejects Stefke's own 231,7–233,3 g, taken from Lübeck council entries of 1366 (Stefke S. 68 f.).
 - Witthöft S. 81 (text layer): Jesse looks for the Lübeck mark at 229–233 g, yet computes every penny weight from 233,8 g (S. 209).
 - Witthöft's own values for the penny of 1350 (576 / 13¼), S. 93: a weight mark of 232,343 g, or «plausibel» 230,052 g [his reconstruction].
+- For the other side: the stamped Lower Saxon bars of the 13th–14th c. weigh «*im Mittel um 233 g*» (Lehmann 2011 S. 69, text layer; whole bars, mostly Brunswick's area). Not Lübeck, but a
+  physical find near 233 g in northern Germany.
 
 **Consequence for our cards.** Weights printed as 233,856 / N are computed, not attested, and their last decimals carry no historical precision. A mark of 231,7–233,3 g
 would lower them by 0,2–0,9 %, one of 230 g by 1,6 % [C]; counts per mark, Lot and money yields do not change. No source proves another value, so 233,856 g stays as the convention.
