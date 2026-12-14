@@ -1986,6 +1986,25 @@ per-constraint and per-S-range notes written the same day.
       1375, and Ribe may belong to 1379–1381; Flensborg .779 fits 13 (15,34) as well as 13 9/19 (14,80); (4) ⚠ HR's editor doubts the
       16 («*Lies: 13?*», S. 187 n. b): with 13 + 3 the norm of 1379 would be 13 Lot and no rise happened at all; the star Witten of
       Hamburg (.798) allows it at the edge (S 15,71), the table's 13 Lot does not (S 16,00).
+    - **What the 16 of 1379 means, why «Lies: 13?», whence 13 9/19 (curator 2026-12-14; HR I 2 S. 187, 341 and Gr S. 128–131 on page images).**
+      - *Text:* «*dat men spisen schal uppe 16 lot sulvers Lubesches tekens, alse ze des malk een schal hebben van Lubeschen sulvere, dree
+        lot kopperes*» — 16 Lot = one whole mark of bar silver with the Lübeck mark, to which 3 Lot copper are ADDED: 19 Lot of metal.
+        It is a recipe, not a fineness. 16 × 16 / 19 = 13 9/19 = .84211, if that silver counts as fine (Grote III S. 217, not read, via
+        J n. 328; Jesse follows, «*nicht ganz 13½ Lot*»). Grautoff (S. 131) takes it as 14¼-Lot silver: 14¼ × 16 / 19 = 12 Lot. At 15 Lot it
+        would be 12,63, at 15,36 (Dittmer) 12,93 true Lot [C]; the Hamburg star Witten has .798 = 12,77.
+      - *«Lies: 13?»:* the editor gives no reason. Likely one [hypothesis]: elsewhere the two figures make up one mark of 16 Lot — the ¼ Witten in
+        the same § 1 (9 + 7), the Dreiling of 1392 (12 + 4), the Witten of 1403 (12½ + 3½); 13 + 3 would too. A slip XIII → XVI is
+        possible; Grautoff prints XVI, the original is lost. 13 is also the norm Jesse gives for 1375–1376.
+      - *For 16:* the only printed text; the same editor reckons with 16 + 3 at the assay of 1384 (S. 341) and does not use his 13; «Lubesches tekens»
+        names bar silver, which is handled by the mark; the Lüneburg table (13 Lot found) gives S 15,44 under 16 + 3, 16,00 under
+        13 + 3. *Not decisive:* .798 (15,16 / 15,71), the Valvationsbuch's 12⅓ (14,65 / 15,18), the assay of 1384 (its fit in HR rests on
+        152 Witten per mark, which Jesse rejects). **Reading: 16 is the better text, 13 stays possible.**
+      - ⚠ *Third possibility — no change because 1375 already was the same recipe.* Jesse turns the mint book's «3 Lot Zusatz» of 1375–1376 into 13 Lot,
+        i.e. copper WITHIN the mark. The wording Grautoff prints for 1365–1374, «*de marca was ghespiset mit VII quentinen*» (n. 122), allows
+        copper ADDED to the mark, as in 1379; then 3 Lot = 13 9/19 in 1375 too, at the same 176 pieces, and the norm ran unchanged 1375–1381
+        (1366: 15,06–14,84; 6 quentin 14,63; 7 quentin 14,42 [C]). Against: 1353 speaks of the «*weghene mark, de was ghespyset mit V
+        lod koppers*», the rough mark. The wording of the 1375 entry itself is not printed in what we hold; it would settle the point.
+      - ⚠ Jesse is not consistent: S. 93 the 13 Lot of 1398 keeps the «*alten Feingehalt*», n. 328 it is a «*Herabsetzung*».
     - *If it existed,* the likeliest is the recess norm itself, 13 9/19 (≈ 13½) / 176, struck by Lübeck before it was agreed. Finer (14 / 174–176) has
       no support in these years. Would settle it: a mint account of 1377–1378, or an assay of a Lübeck or Hamburg Witten datable to them.
   - *Star:* the star marks the 1379 recess parties; Ribe was not one, and its Lüneburg model was struck without the star until
