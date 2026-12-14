@@ -434,7 +434,7 @@ c. 1350 13¼ · 1367 8 · c. 1373 13 · **1373–1392 no fineness recorded** · 
   rule on later pennies: 1422 7 Lot / 1368 (S 13,17 — no); **1424 6¼ / 1392 = 0,168 g (S 14,75, piece −8 %)**; **1432 6 / 1488 = 0,157 g
   (S 15,36, piece −2 %)**; 1433 5½ / 1536 (S 16,76 — no). The Scherfs of hoard Lübeck II (1420s) weigh 0,16–0,17 g, as 1424 would give.
   No act of 1424–1432 names the Scherf; in 1438 Lübeck asks that none be struck «*yd en beschee mit endracht unser aller*» (HR II 2
-  nr 255), so some were being struck without a common norm. Hence either a lost norm derived from the penny, or a town's own issue.
+  nr 255), which suggests (not proves) that some were being struck without a common norm. Hence either a lost norm derived from the penny, or a town's own issue.
 - **(f) Debasement or touchstone.** 5 Lot against the 6 of 1492 gives S 13,33; the Hamburg pennies Gaedechens puts at the end of the 15th
   c. also touch 5 and 6–7 Lot (nos 1404–1407), Lüneburg's of c. 1492 5–6 (Bahrfeldt 1885 no. 21). Nothing names a 5½-Lot norm.
 - **1367, 8 Lot.** No assayed 14th-c. penny is that poor; J 175 has the fineness but the weight and type of the 15th c.
