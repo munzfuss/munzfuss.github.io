@@ -2014,6 +2014,15 @@ per-constraint and per-S-range notes written the same day.
         copper ADDED to the mark, as in 1379; then 3 Lot = 13 9/19 in 1375 too, at the same 176 pieces, and the norm ran unchanged 1375–1381
         (1366: 15,06–14,84; 6 quentin 14,63; 7 quentin 14,42 [C]). Against: 1353 speaks of the «*weghene mark, de was ghespyset mit V
         lod koppers*», the rough mark. The wording of the 1375 entry itself is not printed in what we hold; it would settle the point.
+        - **Does Jesse S. 166 prove copper ADDED in 1375? No (checked 2026-12-14, S. 80, 166, 168 on page images).** He gives for the ¼ Witten of 1375
+          «*300 mr. puri oder 431 Prägemark = 215 000 Stück*». 300 × 23 / 16 = 431,25, i.e. 16 + 7 Lot; 9 Lot within the mark would make 533 [C].
+          Against taking it as the alloy: (1) *money* — at 500 pieces a mark of silver would yield 718,75 ₰ under 16 + 7, but cost 4-2-0 = 792 ₰ (Jesse
+          Tab. 6, 1375): a loss of 73 ₰, where the mint book shows a gain of 5 ß 4 ₰ = 64 ₰ (S. 168). Within the mark the yield is 888,9 ₰, 97 ₰ above
+          the price: the gain of 64 and 33 ₰ of cost. (2) Grautoff's figures for 1375, 500 pieces of 9-Lot silver and 4-10-1 for the fine mark, agree
+          with each other only within the mark. (3) The recess of 1379 writes the same coin as «*9 lot sulvers 7 lot kopperes*». The 431 may be Jesse's own conversion
+          (hypothesis: his «9 %» is 64 / 719, not 64 / 792 or 64 / 889). So ¼ Witten 500 / 9 stays.
+        - *For the Witten of 1375 this decides nothing:* at 176 pieces 13 Lot yields 866 ₰ (74 above the price), 13 9/19 Lot 836 ₰ (44 above); both leave a gain.
+          In 1379 itself the Witten is written as copper added and the small penny as copper within the mark, so one coin's formula does not show the other's.
       - ⚠ Jesse is not consistent: S. 93 the 13 Lot of 1398 keeps the «*alten Feingehalt*», n. 328 it is a «*Herabsetzung*».
     - *If it existed,* the likeliest is the recess norm itself, 13 9/19 (≈ 13½) / 176, struck by Lübeck before it was agreed. Finer (14 / 174–176) has
       no support in these years. Would settle it: a mint account of 1377–1378, or an assay of a Lübeck or Hamburg Witten datable to them.
@@ -2027,7 +2036,8 @@ per-constraint and per-S-range notes written the same day.
       - *Nothing on the norm in:* Lüb. UB IV [O], HR I 2 (Mar 1376 – Feb 1379), Hans. UB IV [2, O], Hamburg Kämmereirechnungen 1 for 1376–1379 [2, O].
       - *Hamburg accounts* (Koppmann 1869, not held, [2, O]): mint income 1378 = 380 ℔, «*80 ℔ in denariis. 100 ℔ in quadrantibus. 200 ℔ in quadrantibus*»
         (S. 257–259). ⚠ Jesse S. 167 [I] prints 200 for 1378: keep both until the page is seen. «quadrantes» are Witten for Koppmann, ¼ pennies
-        for Techen 1903 S. 106, so the entry does not prove Witten struck in 1378. Mintmaster Simon 1373–78, «*quondam monetarius*» in the account of 1379
+        for Techen 1903 S. 106, so the entry does not prove Witten struck in 1378. The same accounts list «*albis
+        denariis*» (Witten) and «*quadrantibus*» side by side in their cash balances (text layer only), which speaks for Techen. Mintmaster Simon 1373–78, «*quondam monetarius*» in the account of 1379
         (S. 280): the mintmaster changed about the time of the recess; no cause given.
       - *Grote, the source of 176 and 13 9/19 for 1379:* Münzstudien III (1863) S. 217 «Lüb. 1379 | 176 | 13 9/19», weights corrected S. V to 1,328 / 1,118 g;
         IV (1865) S. 249 n. 10: the manuscript first had Grautoff's count [I, by that session; not held]. No derivation printed; 16 × 16 / 19 [C]. He has no
