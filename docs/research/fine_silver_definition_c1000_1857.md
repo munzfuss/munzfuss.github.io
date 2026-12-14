@@ -386,61 +386,75 @@ Hamburg assays, Jesse S. 232. Weight against the norm / S that the norm would ne
 | Scherf J 177, 0,154 g, 360 ‰ | — | −24 % / 11,52 (1152 / 8) | no Scherf norm | no Scherf norm | — | — |
 
 - J 174: richer than any norm allows → older than 1392; a 10¾-Lot norm (at S 15,16) is not recorded.
-- J 175: between the norms; S fits none of 14,6–15,5; its 8 Lot fits only 1422, with S 16, or 15,52 at the upper remedy (8¼) — see (d) below.
+- J 175: between the norms; S fits none of 14,6–15,5; 8 Lot (1422) needs S 16, or 15,52 at the upper remedy (8¼) — see the next subsection.
 - J 176: S fits 1424 (and barely 1432), weight does not decide between them — one worn piece of 0,26 g, dated by type only.
 - Scherf: at S 15,16 its norm would be 6,1 Lot; no recess after 1411 names one. A norm below 8 Lot is thus unrecorded.
 - Cause common to all: the type (gate with nettle leaf) was struck unchanged, the dating is «half-century», one piece per type.
   Would settle it: assays of several pennies from a hoard closed before 1410, or of the Clötze / Wistedt pieces by type.
 
-##### Implied norm of every assayed Hohlpfennig and Scherf, and the gap it could fill [C, hypotheses]
+##### Norm variants of every assayed Hohlpfennig and Scherf, each with its S, and the gaps they could fill [C, hypotheses]
 
-Curator's question (2026-12-14): for which norm fineness does each assay give an acceptable S, and does a fineness no act names point
-to a lost norm? Implied norm = found ‰ × 0,256 / S; S 14,6 … 15,5 gives the range, 15,16 the centre. Figures Jesse S. 232 and S. 110
-(page images). Attested hollow-penny norms (dossier `luebeck_coins_1225_1572.md` table 1): 1293 15½ · 1304–1325 14 · 1346 14½ ·
-c. 1350 13¼ · 1367 8 · c. 1373 13 · **1373–1392 no fineness recorded** · 1392–1406 9 · 1422 8 · 1424 7¼ · 1432 7 · 1433 6½ · 1492 6.
+Curator's questions (2026-12-14): which norm does each assay allow, does a fineness no act names point to a lost norm, and where in the
+falling scheme would it stand? S = found Lot × 16 / norm Lot. **Accepted: S 14,5–15,8; down to 14,2 only for 1365–1374**, when the
+Lübeck-sign silver was 14¼ Lot (§3, q9). Everything else is shown but rejected, and another norm is sought, in steps of ¼ Lot. A norm
+that gives S inside the range only for one end of a coin's assay range is rejected too. Assays: Jesse S. 232, 110 (page images).
 
-| Piece | Found, Lot | Implied norm, Lot (15,5 … 14,6) | At 15,16 | Nearest attested norm (S) | Verdict |
+| Piece (found, Lot) | Attested norms that fit (S) | Attested norms rejected (S) | Unattested variants that fit (S) |
+|---|---|---|---|
+| J 167, 2nd half 13th c. (14,70) | 15½ of 1255 / 1293 (15,18) | — | 15¾ (14,94), 15¼ (15,43), 15 (15,68) |
+| J 169, same (14,54) | 15½ (15,01) | — | 15¾ (14,77), 15¼ (15,26), 15 (15,51), 14¾ (15,78) |
+| J 170, same (14,30) | 15½ (14,77) | — | 15¼ (15,01), 15 (15,26), 14¾ (15,52), 14½ (15,78) |
+| J 171–172, 1st half 14th c. (13,73–13,98) | 14½ of 1346 (15,15–15,43) | 14 of 1304–1325 (15,69–15,98); 15½ (14,17–14,43) | 14¼ (15,41–15,70), 14¾ (14,89–15,17), 15 (14,64–14,92) |
+| J 173, mid-14th c. (12,29) | 13¼ of c. 1350 (14,84); 13 of c. 1373 (15,12) | 14½ (13,56), 14 (14,04) | 13½ (14,56), 12¾ (15,42), 12½ (15,73) |
+| Clötze, Lübeck (12,51) | 13¼ (15,11); 13 (15,40) | 14½ (13,81) | 13½ (14,83), 13¾ (14,56), 12¾ (15,70) |
+| Clötze, Lüneburg, upper end (13,73) | 14½ (15,15) | 13¼ (16,58), 14 (15,69, see J 171) | 14¼ (15,41), 14¾ (14,89), 15 (14,64) |
+| Clötze, Lüneburg, lower end (11,50) | none | 13 (14,16, just under the limit), 13¼ (13,89), 9 (20,45) | 12¾ (14,44, only 1365–74), **12½ (14,73), 12¼ (15,03), 12 (15,34)**, 11¾ (15,67) |
+| J 174, 2nd half 14th c. (10,18) | none | 13 (12,52), 9 (18,09) | **11 (14,80), 10¾ (15,15), 10½ (15,51)** |
+| Lüneburg table c. 1440, Lübeck / Hamburg pennies (9,33) | none | 9 (16,59) | 10¼ (14,57), 10 (14,93), 9¾ (15,32), 9½ (15,72) |
+| J 175, 1st half 15th c. (8,00) | none | 8 of 1422 (16,00); 9 of 1392–1406 (14,22); 7¼ (17,66) | **8¾ (14,63), 8½ (15,06), 8¼ (15,52)** |
+| J 176, same (6,98) | 7¼ of 1424 (15,40) | 7 of 1432 (15,95), 8 (13,95), 6½ (17,17) | 7½ (14,88) |
+| Scherf J 177, same (5,76) | none | 8 of 1398–1411 (11,52) | **6¼ (14,75), 6 (15,36)** |
+| Lübeck, Travemünde hoard, closed 1515 (5,00) | none | 6 of 1492 (13,33) | **5½ (14,55), 5¼ (15,24)** |
+
+**Mean weights of the same types** [C], from Gaedechens II, 1 Loth = 14,616 g: nos 1279–1306 (J 171–172) 83 pieces 0,444 g; 1346–1352
+(J 173) 13 pieces 0,398 g; 1380–1383 (J 174) 10 pieces 0,322 g; 1390–1393 (J 175) 10 pieces 0,322 g; 1394–1401 (J 176) 9 pieces 0,258 g;
+1412–1416 (Scherf J 177) 19 pieces 0,156 g. More telling than Jesse's one weight per type.
+
+**Where the unattested variants fit** (₰ from the fine mark should rise from norm to norm and exceed the silver price):
+
+| Gap | Variant | Weight, norm → found | From the fine mark | Neighbours | Strength |
 |---|---|---|---|---|---|
-| Hamburg J 167 / 169 / 170, 2nd half 13th c., 919 / 909 / 894 ‰ | 14,70 / 14,54 / 14,30 | 14,8–16,1 | 15,5 / 15,4 / 15,1 | 15½ (15,18 / 15,01 / 14,77) | attested |
-| Hamburg J 171–172, 1st half 14th c., 858–874 ‰, 0,45 g | 13,73–13,98 | 14,2–15,3 | 14,5–14,8 | 14 (15,69–15,98) | above 14, see (a) |
-| Hamburg J 173, mid-14th c., 768 ‰, 0,40 g | 12,29 | 12,7–13,5 | 13,0 | 13¼ (14,84), 13 (15,12) | attested |
-| Lübeck, Clötze hoard, 782 ‰, 0,4 g | 12,51 | 12,9–13,7 | 13,2 | 13¼ (15,11), 13 (15,40) | attested |
-| Lüneburg, Clötze hoard, 719–858 ‰, 0,4 g | 11,50–13,73 | 11,9–15,0 | 12,1–14,5 | upper end 14 / 14½; lower end none | lower end 12–12½, see (b) |
-| **Hamburg J 174, 2nd half 14th c., 636 ‰, 0,37 g** | 10,18 | **10,5–11,2** | **10,7** | 13 (12,53), 9 (18,09) | **no norm, in the gap 1373–1392**, see (c) |
-| Lüneburg table c. 1440, Lübeck and Hamburg pennies, 9⅓ Lot | 9,33 | 9,6–10,2 | 9,9 | 9 (16,59) | above 9, but the table is good to ½ Lot |
-| Hamburg J 175, 1st half 15th c., 500 ‰, 0,30 g | 8,00 | 8,3–8,8 | 8,4 | 8 (16,00); 8¼, the upper remedy of 1422 (15,52) | attested at the limit, see (d) |
-| Hamburg J 176, 1st half 15th c., 436 ‰, 0,26 g | 6,98 | 7,2–7,6 | 7,4 | 7¼ (15,40) | attested (1424) |
-| **Hamburg Scherf J 177, 1st half 15th c., 360 ‰, 0,154 g** | 5,76 | **5,9–6,3** | **6,1** | 8 of 1398–1411 (11,52) | **no norm, after 1411**, see (e) |
-| Lübeck, Travemünde hoard, early 16th c., 5 Lot, 0,27 g | 5,00 | 5,2–5,5 | 5,3 | 6 of 1492 (13,33) | below the norm, see (f) |
+| **c. 1329–1345** | 532 / 14½ (S 15,15–15,43) or 14¾ | 0,440 → 0,444 | 3-0-11 (14¾: 3-0-1) | 1325 498 / 14 = 2-15-5; 1346 562–576 / 14½ = 3-3-8 … 3-4-0 | good: the mint-book entry [1329 / 1339?] gives 532 pieces and NO fineness; the 14 is Jesse's, in brackets |
+| **c. 1367–1373** | 576 / 12½–12 (S 14,73–15,34) | 0,406 → 0,4 | 3-13-5 … 4-0-0 | c. 1350 576 / 13¼ = 3-9-11; c. 1373 636 / 13 = 4-1-3; silver 3-9 … 3-14 | weak: only the low end of a printed range |
+| **c. 1375–1391** | 576–636 / 11–10½ (S 14,80–15,51) | 0,406–0,368 → 0,37 (J), 0,322 (Gd) | 4-5-10 … 5-0-9 | flat penny 1375 4-10-1, 1379 4-12-5; 1392 558 / 9 = 5-2-8; silver 4-2 … 4-10 | good: no fineness of the hollow penny is recorded for these years |
+| same, later part | 576 / 10–9¾ (S 14,93–15,32) | 0,406 → ? | 4-12-10 … 4-14-9 | same | very weak: the table is good to ½ Lot; at 8,9 Lot found the norm 9 would fit |
+| **1412–1422** | 640–684 / 8½ (S 15,06), 8¼ (15,52) | 0,365–0,342 → 0,30 (J), 0,322 (Gd) | 6-4-5 … 6-14-7 | 1406 576 / 9 = 5-5-4; 1422 684 / 8 = 7-2-0; silver 5-0 (1411), 6-8 (1422) | medium, see below |
+| **1424–1438, Scherf** | 1392 / 6¼ (S 14,75) or 1488 / 6 (S 15,36) | 0,168 / 0,157 → 0,154 (J), 0,156 (Gd) | 9-4-6 / 10-5-4 | half of the penny 1424 (696 / 7¼), 1432 (744 / 7), one Lot lower, as in 1398 (1152 / 8 beside 576 / 9) | good; no act names the Scherf after 1411 |
+| **c. 1500–1515** | 864 / 5½ (S 14,55) or 5¼ (S 15,24) | 0,271 → 0,27 | 13-1-5 / 13-11-5 | 1492 864 / 6 = 12-0-0; mark coins 1506–1515 13-0 … 13-4; silver 12-8 … 12-14 | good: the 1512 recess sets a quota for pennies without a norm |
 
-- **(a) 14½–15 Lot, before c. 1346 — weak.** Two Hamburg types are finer than 14 Lot allows below S 15,69. The weight (0,45 g, ≤ 520
-  pieces) is that of 498–512 pieces, not of the 576 reckoned for 1346. Either the silver of that time was finer than 15,5, or a step of
-  14½–15 Lot at c. 500 pieces stood between 15½ (1293) and 14 (1304), or after 1325. 14 Lot with S 15,7–16 needs no lost norm.
-- **(b) 12–12½ Lot — not provable.** Jesse prints only the range; whether the low end is one worn or one late penny is unknown.
-  ⚠ He equates 719–858 and 782 ‰ with «*11¾—12¾ Lot*»; 719–858 ‰ = 11,50–13,73 Lot.
-- **(c) c. 10½–11 Lot, 1373–1379 — the strongest candidate.** No text gives the fineness of the hollow penny between the chronicle's 13
-  Lot (c. 1373) and the 9 Lot of 1392: the 9 Lot for 1373–1379 is Jesse's «*wahrscheinlich ebenfalls 9 lötig*» (S. 87), and the
-  9-Lot small penny of 1379 is the flat one («*de lutteke penningh schal ok plat wesen*», HR I 2 S. 187). After 1381 hollow pennies were
-  not struck (Jesse S. 90), so the place is 1373–1379.
-  Count: at 10¾ Lot, par with the flat penny of 1375 (500 / 9 = 4 ℳ 10 ß 1 ₰ from the fine mark, Grautoff S. 129) needs c. 597 pieces, 0,392 g; J 174 is 6 %
-  lighter. 576 pieces give 4-7-5 (piece −9 %), 636 give 4-14-11 (full weight). All three lie between the star Witten (4-5-8) and the 1392
-  penny (5-2-8), i.e. in falling order. Nine Lot at 576 (5-5-4) would stand BELOW the 1392 penny and break that order.
-  So c. 576–636 pieces / 10½–11 Lot can be taken as a possible lost norm; it rests on one assayed type.
-- **(d) J 175 is the penny of 1422.** Recess 5 Aug 1422 § 2: «*8 lod fines sulvers, eyn qwintin untovaren, under edder boven*» (HR I 7
-  S. 334), 684 pieces (0,342 g; piece −12 %). Jesse S. 99 calls the recess not carried out, arguing from the Witten, Sechsling and
-  Dreiling; the penny itself pays at 6½ ℳ (7-2-0). The Hamburg ordinance that repeats the recess ([1422/23]) excepts from melting
-  «*den holen penning, den se nu slan*» (Grautoff 3 S. 207, page image): the hollow penny was being struck. No lost norm is needed.
-- **(e) c. 6 Lot Scherf, 1424–1438.** In 1398 / 1403 the Scherf is one Lot below the penny at twice the count (9 → 8, 576 → 1152). The same
-  rule on later pennies: 1422 7 Lot / 1368 (S 13,17 — no); **1424 6¼ / 1392 = 0,168 g (S 14,75, piece −8 %)**; **1432 6 / 1488 = 0,157 g
-  (S 15,36, piece −2 %)**; 1433 5½ / 1536 (S 16,76 — no). The Scherfs of hoard Lübeck II (1420s) weigh 0,16–0,17 g, as 1424 would give.
-  No act of 1424–1432 names the Scherf; in 1438 Lübeck asks that none be struck «*yd en beschee mit endracht unser aller*» (HR II 2
-  nr 255), which suggests (not proves) that some were being struck without a common norm. Hence either a lost norm derived from the penny, or a town's own issue.
-- **(f) Debasement or touchstone.** 5 Lot against the 6 of 1492 gives S 13,33; the Hamburg pennies Gaedechens puts at the end of the 15th
-  c. also touch 5 and 6–7 Lot (nos 1404–1407), Lüneburg's of c. 1492 5–6 (Bahrfeldt 1885 no. 21). Nothing names a 5½-Lot norm.
-- **1367, 8 Lot.** No assayed 14th-c. penny is that poor; J 175 has the fineness but the weight and type of the 15th c.
-- ⚠ **Touchstone values do not replace assays.** Gaedechens' strokes run high: 14–15 Lot where Jesse's assay of the same numbers gives
-  12,3 (1346–52), 7–8 where it gives 7,0 (1394–1402).
-- Would settle (c) and (e): assays of the type Gaedechens 1380–83 and of several Scherfs (Gaedechens 1412–17), with weights.
+- **1329–1345.** This replaces the reading «14 Lot with S 15,7–16». The order of the Lot itself is not falling (14 → 14½), but 14½ in
+  1346 is attested anyway; what falls is the fine silver per penny (0,411 → 0,398 → 0,368–0,377 g). At 512 pieces 14½ would pay
+  2-15-1, the bare silver price of 1323–25 (2-15-0), so the lighter 532 is needed.
+- **1375–1391.** The 9 Lot for the penny after 1373 is Jesse's «*wahrscheinlich ebenfalls 9 lötig*» (S. 87); the 9-Lot small penny of 1379
+  is the flat one («*de lutteke penningh schal ok plat wesen*», HR I 2 S. 187). Jesse S. 90 has no hollow pennies struck 1381–1391, which
+  leaves 1375–1380. Nine Lot at 576 (5-5-4) would stand below the penny of 1392 (5-2-8) and break the order.
+- **1412–1422.** Under the strict limit the 8 Lot of 1422 does not fit J 175. Two ways out: an unrecorded norm of 8¼–8½ Lot before the
+  recess, or the recess's own remedy («*8 lod fines sulvers, eyn qwintin untovaren, under edder boven*», HR I 7 S. 334), whose upper limit
+  is 8¼ (S 15,52). At the silver price of 1422 (6-8-0) 8¾ Lot leaves nothing (6-8-3). ⚠ Jesse S. 99 calls the recess not carried out; the
+  Hamburg ordinance [1422/23] excepts from melting «*den holen penning, den se nu slan*» (Grautoff 3 S. 207, page image), so a hollow
+  penny was being struck then. 9 Lot would need S 14,22: only the book of 1445 gives that (Witten 1410, 10⅔), the recess of 1403
+  itself gives 15,36, and the type is 21 % under the weight of 576.
+- **Scherf 1424–1438.** The same rule at 1422 (7 Lot, S 13,17) and 1433 (5½, S 16,76) is rejected. Scherfs of hoard Lübeck II (1420s)
+  weigh 0,16–0,17 g, as 1392 / 6¼ would give. In 1438 Lübeck asks that none be struck «*yd en beschee mit endracht unser aller*» (HR II 2
+  nr 255), which suggests (not proves) striking without a common norm: a lost norm or a town's own issue.
+- **c. 1500–1515.** 5¼ Lot is attested next door: Mecklenburg Blafferte 1492, 468 from 5¼ Lot (Jesse S. 123, page image). Hamburg pennies of
+  the end of the 15th c. touch 5 and 6–7 Lot (Gaedechens 1404–1407), Lüneburg's of c. 1492 5–6 (Bahrfeldt 1885 no. 21). Debasement below
+  the 1492 norm gives the same figure and cannot be told apart.
+- **1367, 8 Lot** (mint book): no assayed 14th-c. penny is that poor.
+- ⚠ Jesse S. 110 equates 719–858 and 782 ‰ with «*11¾—12¾ Lot*»; 719–858 ‰ = 11,50–13,73 Lot.
+- ⚠ Touchstone values do not replace assays: Gaedechens' strokes read 14–15 Lot where Jesse's assay of the same numbers gives 12,3
+  (1346–52), 7–8 where it gives 7,0 (1394–1402). One assay per type; every variant above stays a hypothesis.
+- Would settle them: assays with weights of several pennies of Gaedechens 1279–1306, 1380–83, 1390–93 and of Scherfs 1412–17.
 
 A web search (2026-12-14) found no XRF or other modern series for Lübeck, Hamburg, Wismar or Lüneburg Witten, Dreilinge or
 Hohlpfennige. Not held: Kunzel / Morlang 2024 (chapter «Feingehaltsproben», sundish coins) and Uecker 2023 (metal analyses of Werle
