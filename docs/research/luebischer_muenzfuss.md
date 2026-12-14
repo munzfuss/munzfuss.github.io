@@ -2066,7 +2066,11 @@ per-constraint and per-S-range notes written the same day.
         archive entries end at 1372 and 1375 ⚠ against his and Dittmer's «1365–77». So the accounts themselves (AHL, ASA Interna 22877, 22879) or Jesse 1927 remain.
       - *Shelfmark:* Stefke 2008 (HGbll 126, S. 54 n. 249, page image, corpus `hansische-geschichtsblaetter-126-2008`): «*in der von 1365 bis 1377 reichenden Rechnung der Silbermünzherren
         (AHL Altes Senatsarchiv Interna Münzwesen 30/7)*», one Münzherr at a time keeping the book «*eigenhändig*». Still cited from the manuscript in 2008, which agrees with «no edition». This is
-        the item to order; how 30/7 relates to the numbers 22877 / 22879 (other year spans) is open.
+        the item to order. **30/7 = Nr. 22879** (finding-aid record read 2026-12-14: «*Silberbuch der Münzherren*», 1365–1375, old shelfmark Münzwesen 30/7, Neg. 5065);
+        22877 («*Münzbuch der Münzherren*», 1363–1372) is 30/5. The end 1375 of the finding aid against Stefke's 1377 stays a ⚠.
+      - *Other 14th-century items of the section (same finding aid):* 22712 (15/1), **1370**, «*Bruchstück einer Vereinbarung des Rates von Lübeck mit dem Rat einer anderen
+        Stadt über die Prägung von Witten [Weißpfennige] und anderen Münzen*» — would bear on the gap 1370–1374 and on the Lübeck–Hamburg agreement named in UB IV 723; 22833 (26/4), c. 1370,
+        «*Rechenschaft des Münzmeister Roleve*», Neg. 5198; 22880 (31/1), 16th-c. notes on minting costs and the value of coin 1325–1468; 22881 (31/2), three loose account slips, mid-14th c.
       - *«Quadrantes» settled for Techen:* Stefke 1977 («Die Hamburger Vierlinge des 14. Jahrhunderts», HBN 24/26), after two reviews: ZVLGA 58 (1978) S. 136–137 (S. 136 page image): the
         Vierling is «*ein Viertelpfennig … als kupferne Scheidemünze beim Publikum wenig beliebt*», struck since 1336, 278400 pieces delivered in 1370, stopped in the mid-1380s; at Lübeck «*Verlinghe*»
         1364 in a will and 1366 «*denarii cum quadrante Lub.*»; HGbll 98 (1980) S. 165 (text layer): the quarter pennies in the chest 1378/79–1387/88 are returned issues. So the
@@ -2668,6 +2672,15 @@ S. 811, undated there, «1374-1379»).
 - Techen, Hans. Geschbl. 1903 S. 107-108 (archive.org, text read) has the Dreilinge of 1374 and 1382, not the contract.
 - ~~Not read: Dittmer 1860 (ZVLGA 1)~~ **Read 2026-12-03** (corpus `zvlga-1-1860`): a history of the Lübeck GOLD coinage 1341-1371. It has
   neither Huck's contract nor any Dreiling or Sechsling. The question of 22 Jul 1388 stays open; only the Lübeck archive would settle it.
+- **The archive item (2026-12-14, online finding aid stadtarchiv-luebeck.findbuch.net, record read).** AHL, 01.1-01 (5) ASA Interna M–P, **Nr. 22834**,
+  «*Abrechnungen mit dem Münzmeister Peter Huk*», **1386–1388**, 1 cm, old shelfmark ASA Interna, Münzwesen **26/5**, reproduction Neg. 5198; not digitised.
+  Its years are those of Buchenau's two facts (account of 1 Sep 1386, terms of 22 Jul 1388), so he (or his informant) most likely drew on it [hypothesis: the
+  content is not described]. Then 22 July is a second document beside the printed contract of 29 March, which the UB takes from another place, the «*Litterae
+  memoriales auf der Registratur*», and not a wrong date. No other item on Huk and no mint contract of 1388 among Nr. 22698–22736, 22826–22892 of the section
+  or in the hits for «Münzmeister».
+- *Not independent of Buchenau:* Jesse S. 91 gives 14 and 12 lot with n. 340 = Buchenau 1925 S. 287 and UB IV 497. The Berlin cabinet (object 18219855) says
+  Sechslinge were struck «*nach der von Stefke bestätigten Vermutung Jesses ab 1388*»: Stefke confirms the year; on what ground, and in which paper, is not
+  stated — none of his texts in our corpus has it (word search).
 
 **Dreiling before 1392 — count per mark (curator question 2026-12-09).** No source found gives a count before the recess of
 10 Mar 1392. What exists: the 1374 complaint (Lüb. UB IV Nr. 723: «*penninghe van III penninghen*», no figure), the Hamburg

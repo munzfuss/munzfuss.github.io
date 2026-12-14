@@ -246,7 +246,7 @@ the assay 0,006 / 0,012; «A : B» as in §5.4 (0,006):
    Settles §5.3 and the tie of 759 / 675 ‰ to the weight groups, i.e. A against B.
 2. **Assay by variant** (with / without points over the shield) on surviving pieces — XRF would do for the ordering.
    Settles A against B directly.
-3. **Huck's contract of 22 Jul 1388** (Lübeck archive): a Dreiling count before 1392 — tests the predecessor's N.
+3. **Huck's contract of 22 Jul 1388** (Lübeck archive, probably AHL ASA Interna 22834, old Münzwesen 26/5): a Dreiling count before 1392 — tests the predecessor's N.
 4. **A hoard closed before 1392 containing 427** — would prove a predecessor; Kalby and Aarhus (c. 1400) are too late.
 5. **The print of NNÅ 1942** (Galster's S. 114 on the datings, the full hoard list) — whether he says more on nr 5.
 6. **S of Flensborg against the union towns** — only the principle of 2026-12-09; an assay of a Flensborg coin of known
