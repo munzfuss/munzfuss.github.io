@@ -1970,9 +1970,24 @@ per-constraint and per-S-range notes written the same day.
     publication (NSA 1882 S. 2): it gives XIII Lot to the Lübeck and Hamburg star Witten too, where Jesse prints 12½, so on the
     table's own scale the model equals the recess coin (norm ≈ 13 9/19), not 13,77–14,02. Table and ⚠:
     `fine_silver_definition_c1000_1857.md` §9.6a.
-  - *Lübeck 1376–1378:* the Münzbuch ends in 1376 (Jesse S. 168), so 1377–1378 is a gap in the record, not a known absence of
-    change. Hanserecesse I 2 S. 124, Stade 29 Mar 1376 §6: «*umme de munte, dar vele claghe over komen is … dat se ghebetert
-    werde*». Hypothesis: a rise above 13 Lot after 1376, which the 1379 recess (13 9/19) fixed; no record of a step.
+  - *Lübeck 1376–1378:* the Münzbuch ends in 1376 (Jesse S. 166, 168), so 1377–1378 is a gap in the record, not a known absence of
+    change. **Was there a norm above 13 Lot before the recess? (curator 2026-12-14) — hypothesis, possible, not proved [C].**
+    - *For:* (1) the recess of Stralsund, 23 Mar 1376 § 6 (HR I 2 Nr. 115, S. 124, page image): «*umme de munte, dar vele claghe over
+      komen is, dat malk dar up denke, dat men dar enen ghuden wech uth vinde, dat se ghebetert werde, unde dat jo to donde an deme
+      neghesten daghe*» — the towns want the coin bettered, and at the next meeting; (2) the next norm known, 9 Feb 1379, is
+      better: 16 + 3 = 13 9/19 Lot at the same 176; (3) the old Lüneburg Witten (J 305; dated 1377–1379 by Mader / Leschhorn, second-hand)
+      has 13 Lot in the Lüneburg table, the same as the star Witten: S 16,00 under a 13-Lot norm (impossible), 15,44 under 13 9/19;
+      (4) Ribe .800: S 15,75 under 13, 15,20 under 13 9/19; (5) there was room: silver 4-2-0 (1375, 1376), the fine mark
+      gives 4-8-2 at 13 Lot and 4-5-8 at 13 9/19 [C].
+    - *Against:* (1) no act or account names such a norm; the recesses of 1376 and 1377 set none (24 Jun 1377 § 5 only lists whose pennies
+      pass in Scania; J S. 87); (2) the recess of 1379 presents its coin as new: § 8 «*na dessen daghe schal men anders nyne penninghe …
+      maken edder munten, men alse hir vore screven is*», § 6 no other coin passes from 1 May — though this may rest on the star and the closed
+      union alone; (3) coins do not decide: Lüneburg's 13 Lot also fits 14¼ (S 14,60) or 14 (14,86), i.e. the years before
+      1375, and Ribe may belong to 1379–1381; Flensborg .779 fits 13 (15,34) as well as 13 9/19 (14,80); (4) ⚠ HR's editor doubts the
+      16 («*Lies: 13?*», S. 187 n. b): with 13 + 3 the norm of 1379 would be 13 Lot and no rise happened at all; the star Witten of
+      Hamburg (.798) allows it at the edge (S 15,71), the table's 13 Lot does not (S 16,00).
+    - *If it existed,* the likeliest is the recess norm itself, 13 9/19 (≈ 13½) / 176, struck by Lübeck before it was agreed. Finer (14 / 174–176) has
+      no support in these years. Would settle it: a mint account of 1377–1378, or an assay of a Lübeck or Hamburg Witten datable to them.
   - *Star:* the star marks the 1379 recess parties; Ribe was not one, and its Lüneburg model was struck without the star until
     1381, so a starless Ribe coin is expected for any year before 1381; Ernst's «no star → before 1379» holds only if Ribe had
     copied Lübeck or Hamburg (Flensborg, also no party, did adopt the star type after 1379, J 371, from another model).
