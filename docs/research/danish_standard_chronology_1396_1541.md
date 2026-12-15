@@ -659,6 +659,17 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > (diameter, die comparison with G 2 / G 3). The eight heavy Sterling-size pieces (0,96–1,06 g, +21–34 % over the 296 norm) are NOT
 > explained by this; Heljeback tab. 5 has a 0,98-g piece at 11 lot, so they are not a finer issue. Open: al-marco scatter or an
 > unrecorded heavier early count (the latter would put the 14-lot sterling ≥ 35 % over three Lübeck pennies).
+> Figure: [`figures/erik7_sterling_vs_hvid_shm_diameters.jpg`](figures/erik7_sterling_vs_hvid_shm_diameters.jpg) — two Hvid G 2, the two
+> Hvid-size «Sterling» records, two Sterling G 4 (1,06 / 0,75 g), same scale (SHM photos, A. Wallin, CC BY 4.0). Galster 1966 (danskmoent
+> galster/nestved.htm): the sterling «*Den er lidt mindre, men ellers af ganske samme præg og omskrifter som den sidst nævnte hvid*».
+> Both records marked (*) on the seed (curator 2026-12-15, `991e42e`).
+> **Heavy sterlings closed (2026-12-15) — al-marco scatter, one population.** 572 whole SHM Sterling G 4 (without the two Hvid-size
+> records): mean 0,716 g, sd 0,105 (CV 14,7 %), median 0,72, 5–95 % 0,55–0,88, max 1,06 (+3,3 sd). Tail against a normal fit:
+> ≥ 0,85 g 57 / 57,4 expected, ≥ 0,90 g 24 / 22,6, ≥ 0,95 g 8 / 7,3 — no second, heavier group. Heljeback tab. 5: the 13-lot pieces
+> weigh 0,70–0,74 g, a 0,98-g piece has 11 lot — the fine early issue was not also heavier. Consequence: for a large al-marco sample
+> the heaviest piece is the tail, not the norm; the «heaviest whole specimen» yardstick holds for small samples only (Hvid n = 5,
+> bottom Penning n = 2); here the mean is the measure: 0,716 g is −9,4 % to 296 (single losses from Bösarp churchyard, worn /
+> corroded), the Flensborg hoard (c. 8100 pieces) 0,78 g −1,3 %. Lund G 9: 25 whole pieces, CV 24,7 %, max 0,90 g (+1,7 sd).
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
