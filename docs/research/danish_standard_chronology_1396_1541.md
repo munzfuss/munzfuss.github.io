@@ -555,6 +555,23 @@ Jesse 1928 S. 100–102 with n. 394–404, Märcher 2018 s. 381–393, Stefke 19
   proclaimed rate, so none of this dates the proclamation.
 - Which coin is meant: the silver sterling (Jesse n. 403, against Daenell, who took it for the copper pennies; Hauberg
   s. 165; Galster 1936 and *Næstved Mønt*; Luxdorph s. 706 only «*Danske Firepenninge*»).
+- **Who proclaimed the 4, and in which penny (searched 2026-12-16, curator question).** No primary text names the
+  proclaimer: recess § 3 is impersonal; Kilder III 1419–1424 (nr. 653–669) has no proclamation; HR I 7 nothing. The recess's own
+  preamble uses the verb for promulgation by the realms' government — the new coin is current «*in den ryken, alse verne alse de
+  dar vorkundyghet wert*» (HR I 7 S. 498) — so «vorkundighet» in § 3 points to a proclamation in the realm, not by the towns.
+  Literature: Galster, *Næstved Mønt* (danskmoent), after «*Kongen kom efterhånden i stor pengenød*»: «*Sterlingen blev forringet i
+  sølvindhold til kun 9 lod … og endda forhøjet i værdi til at skulle gå for fire penninge, og 1422 greb kongen til … kobber*» —
+  passive, no source, placed after 1416 and before the copper of 1422; Jesse S. 102 «*die zu 4 Pfennige Nennwert ausgegebenen
+  Stücke*», n. 403 «*die älteren, die immer zu zwei lübischen Pfennigen gewertet waren*». The forced rate the literature names
+  for the KING is 3 Pf, for the copper sterling (Jesse S. 101 «*Zwangskurs von 3 Pfennigen*»; Th. Møller, «Filippas søsling»,
+  danskmoent: «*Erik satte en tvangskurs på 3 penninge*», after Bendixen 1976 / Galster 1972 / Hørby 1980).
+  **Which penny — Danish (inference, not stated).** (i) § 6 writes «*to ver Lubeschen*» for the town Witten, § 3 only «*to ver
+  penninghen*»; (ii) § 3 names the new unit separately («*der holen penninghe twe*»); (iii) § 4 rates the Danish crown hollow
+  penny at ½ new («*twe vor enen*»), so 4 Danish pennies = 2 new — exactly § 3's figure; Gaedechens 1854 Bd 2 S. 174: «*der
+  Dänische Pfennig derzeit einem halben Lübschen gleich geachtet*». Hypothesis that follows (unverified): § 3 restates the
+  proclaimed 4 Danish pennies as 2 Lübeck-type pennies — the towns' rating since 1406 — rather than lowering the coin in Danish
+  reckoning; Jesse («*herabgesetzt*») and Hauberg («*nedsat … foreløbig*») read it as a reduction. Draft (curator 2026-12-16):
+  «4 Penning» in the period text, the 1424 row and the event row; Galster's raise to 4 Penning cited with his 9-lot dating.
 
 *Q2. Was the crown hollow penny rated ½ Pf in 1410?* Not on any text read: the 1410 recess and the Hamburg report rate
 only «*Densch gheld*», the sterling. The ½ is in the 1424 recess § 4 (twice «*twe vor enen*»), measured in the NEW hollow
