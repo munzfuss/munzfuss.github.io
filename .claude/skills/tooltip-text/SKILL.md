@@ -50,7 +50,14 @@ tooltip OUTSIDE the tables (timeline bars, filter chips, card rows) is a CSS
    «Кінець 1379/81 р.:») is bold on its own line, an empty line separates
    one bound's group from the next, and the works under a heading are NOT
    bold (only their quotes stay italic) — the headings are the only bold
-   text there.
+   text there. **The «(?)» tooltip of the same range** (attribution `note`)
+   follows suit (curator 2026-12-15): each work stands under its own bold
+   line naming the dating THAT work states («Імовірно, 1388–1395 рр.»,
+   «Після бл. 1405 р., до 1424 р.», a document's date «1 жовтня 1402 р.
+   (грамота)», or «Без року: …» when it gives none), the work itself not
+   bold; a commentary line keeps no heading; an empty line before the
+   closing «Зведено …» / «Звідси …» summary. The heading renders the
+   source's own dating and hedge («Імовірно» for «Formentlig»), never ours.
 2. **Bold = the designation a reader can look up:** surname or publisher, year,
    and the locator (page, number) when there is one. Same form as the
    pipeline's own tooltips (`scripts/lib/render.py::uncertainty_mark`).
