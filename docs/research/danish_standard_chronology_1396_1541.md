@@ -776,7 +776,7 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > - **Lund: 296 not attested; weight difference undecided.** Stefke n. 110: «*Ob es auch bei den Rauhgewichten signifikante
 >   Unterschiede gibt oder nicht, muß noch geklärt werden; die wenigen vorliegenden Daten befriedigen nicht*». SHM single finds: Lund
 >   25 pieces 0,637 g vs Næstved (non-Bösarp) 34 pieces 0,703 g (−9 %); same sites Alvastra 0,653 / 0,675, Dalby 0,692 / 0,750.
->   Heljeback: Lund 13 pieces 0,683 g vs Næstved 0,672 g — no difference. Flensborg hoard, Lund the majority (4905 of c. 7815
+>   Heljeback: Lund 13 pieces 0,683 g vs Næstved 0,672 g — no difference. Flensborg hoard, Lund the majority (4905 of 7818
 >   Danish), bulk 0,78 g — against a much lighter Lund coin. 1410 Hamburg («*de mark 11 schillinge*») gives ≈ 284 (silver price 5 ℳ,
 >   1411) to ≈ 315–328 (Lübeck Witten 200 / 12 or 208 / 12) — depends on the reading, not decisive. 1418 rating 2 Pf: 9 lot / 296
 >   +5 %, 9 lot / 312 ±0 — not decisive. Kept: 296 for Lund, with the open question stated.
