@@ -747,6 +747,13 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > sign; Nr 5 and Nr 13 too worn / cracked at that spot to tell. So the 81 % Lund reading is not explained by a misattribution (if
 > the rose is Lund's alone); Nr 13 remains open. Only route left: a request to Ekonomiska museet – Kungliga myntkabinettet for
 > full-resolution images of Heljeback 2016:1 Nr 2, 5, 13 (and inventory numbers).
+> **Correction — Nr 13 read by the curator (2026-12-15):** the reverse has the star and the mint name ends «-ND», not «-ED»: a
+> **Lund** coin with a **star**. Heljeback's appendix attribution (Lund) stands; the hypothesis «a Næstved coin filed as Lund» above is
+> withdrawn. What it shows instead: the star is not Næstved's alone — Heljeback's own rule («*Næstved … stjärna*», «*Lund … ros,
+> treklöver eller kors*») does not hold for every piece, so the mark alone does not decide the mint; the legend does. Hypothesis,
+> unverified: a star-marked Lund issue continues Næstved's mark at the start of Lund (same Comhaer mint masters), which would fit its
+> 11 lot (67,11 %). Consequence for the draft: the «misattribution» explanation of the high Lund readings loses its only concrete case;
+> what remains is the text/appendix slip on 80,96 / 81,02 %, which leaves one Lund piece at ≈ 81 % either way.
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
