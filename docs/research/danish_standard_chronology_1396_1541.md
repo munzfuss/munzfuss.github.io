@@ -755,6 +755,12 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > continues Næstved's mark~~ — dropped the same day: it rests on the star being Næstved's, which it is not. Draft: the third explanation
 > («misattribution / grouped together») removed, nothing about the star written (curator 2026-12-15); what remains of the topic is
 > the text/appendix slip on 80,96 / 81,02 %, which leaves one Lund piece at ≈ 81 % either way.
+> ⚠ **Heljeback text vs appendix, 80,96 / 81,02 % — checked on the page images (2026-12-15, curator agreed).** Text s. 8 (pdf 8):
+> «*Två ex. från Lund har höga värden (80,96% resp. 74,75%)*». Appendix table (pdf 14): Nr 2 Lund G 9 «Ros» 0,74 g 13 lod **81,02**;
+> Nr 3 Næstved G 4 «Stjärna» 0,70 g 13 lod **80,96**; Nr 5 Lund «Ros» 0,51 g 74,75 (agrees). The appendix rows match the photos —
+> Nr 2 obverse shows the rosette as on the Lund Nr 20, Nr 3 a star-like sign — so the rows are not swapped; the slip is most likely in
+> the text, which took the neighbouring 13-lod value (inference, not read: Heljeback does not correct it). Our data follow the
+> appendix (Lund .8102, Næstved .8096); difference 0,06 percentage points, no effect on any step.
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
