@@ -166,3 +166,18 @@ OCR damage that differs from word to word.
   Swedish w→v (only inside `^w`, rejected). Still open from spelling_pairs:
   wågen/vågen, wærdie/værdi, Sylber, silfver (fv: now ACCEPT), Dähnischen,
   ciuitas, Dennemarck, Ordenung, Vollnziehung, gielde/gælde.
+- 2026-12-15 — step 5 done (takes effect at the step-7 rebuild; NORMALIZER_VERSION 7).
+  Signs counted in the passage texts: «ℳ» 705 and «₰» 509, nearly all in our own
+  dossiers (sources print them rarely or the OCR loses them); «£» 12 357 is OCR
+  noise (Fogtman, Koppmann's Kämmereirechnungen — there it seems to stand for ß,
+  a hypothesis, not folded); «ʒ», «℔», «℥» under 60 each, left. Done:
+  - normaliser: «ℳ» → mark, «₰» → pfennig, a «ß» standing alone → schilling
+    (a ß inside a word stays a letter: Fuß, Großer);
+  - variants.yml, abbreviations with one reading in the corpus: Rdlr / Rdl / Rdr /
+    Rthlr / Rtl / Rixd / Dlr → rigsdaler; Rbd / Rbdlr / Rbthlr → rigsbankdaler;
+    Mk / Mrk → mark; Sk / Skl → skilling; Pf / Pfg → pfennig; ßl → skilling lybsk.
+    Left out: «Rd» (also «Raad»), «Pfd» (Pfund);
+  - a gap found on the way: «Reichsbankthaler» never met «Rigsbankdaler»
+    (the taler→daler rule needs an «s» before it): rule `banktaler` → `bankdaler`.
+  `kb.py variants pairs` now compares search tokens (was split strings, so «Mk.»
+  ≠ «mark» for its full stop): 47 pairs fold, 56 open.

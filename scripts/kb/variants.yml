@@ -20,6 +20,17 @@ rules:
   - {pattern: 'ck',  replace: 'k',  note: 'Marck/Mark, Lybeck/Lybek, Stück/Stük'}
   - {pattern: '\bv(?=[bcdfghjklmnpqrstvwxz])', replace: 'u', note: 'vdi/udi, vnder/under (u/v before a consonant)'}
 
+  # --- abbreviations of units (2026-12-15, plan step 5) ----------------------
+  # Written out where the abbreviation has one reading in the corpus. Runs after
+  # th→t, so «Rthlr» arrives as «rtlr». Not «Rd» alone (also «Raad») and not
+  # «Pfd» (Pfund).
+  - {pattern: '\b(?:rdlr|rdl|rdr|rtlr|rtl|rixdlr|rixd|rigsdlr|dlr)\b', replace: 'rigsdaler', note: 'Rdlr., Rthlr., Rixd. = Rigsdaler / Reichsthaler; Dlr. = Daler (folded with it)'}
+  - {pattern: '\b(?:rbd|rbdlr|rbtlr|rbt)\b', replace: 'rigsbankdaler', note: 'Rbd., Rbdlr., Rbthlr. = Rigsbankdaler / Reichsbankthaler'}
+  - {pattern: '\b(?:mk|mrk)\b', replace: 'mark', note: 'Mk., Mrk. = Mark'}
+  - {pattern: '\b(?:sk|skl)\b', replace: 'skilling', note: 'Sk., Skl. = Skilling'}
+  - {pattern: '\b(?:pf|pfg)\b', replace: 'pfennig', note: 'Pf., Pfg. = Pfennig'}
+  - {pattern: '\bssl\b', replace: 'skilling lybsk', note: 'ßl. = Schilling lübisch (ß has become ss); 305 passages'}
+
   # --- coin and money vocabulary --------------------------------------------
   - {pattern: 'myn(?=t)',         replace: 'moen',    note: 'Mynt/Mønt, also in compounds (Rigsmynt, Myntordning)'}
   - {pattern: 'mun(?=tz)',        replace: 'muen',    note: 'Muntz/Müntz'}
@@ -32,6 +43,7 @@ rules:
   - {pattern: '\bkober',           replace: 'kobber',  note: 'Kober/Kobber'}
   - {pattern: '(?<![a-z])taler',  replace: 'daler',   note: 'Taler/Thaler as a word start (not «betaler»)'}
   - {pattern: '(?<=s)taler',      replace: 'daler',   note: 'Rigstaler, Speciestaler, Reichstaler in compounds'}
+  - {pattern: 'banktaler',        replace: 'bankdaler', note: 'Reichsbankthaler / Rigsbankdaler (2026-12-15)'}
   - {pattern: 'g(ue|u|y)(l+|i)den', replace: 'gylden', note: 'Gulden/Gülden/Gylden/Gyllden, also inside compounds (Goldgulden); «guiden» = OCR l→i, systematic in Galster 1934 (182× vs 30× «gulden») and Wilcke («Poul Guiden» = Poul Gulden)'}
   - {pattern: '(?<!s)pf?en+ing',  replace: 'pening',  note: 'Penning/Pfennig/Pening, also Hvidpenning'}
   - {pattern: 'st(oe|ue|y|u)k',   replace: 'styk',    note: 'Stykke/Støcke/Stück/Stucken, also in compounds'}

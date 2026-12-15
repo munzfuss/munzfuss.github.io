@@ -312,7 +312,7 @@ def cmd_variants(args) -> int:
         return cmd_probe(args, con)
     rows, tally = [], {}
     for p in pairs:
-        a, b = kb.normalize(str(p["a"])).split(), kb.normalize(str(p["b"])).split()
+        a, b = kb.query_terms(str(p["a"])), kb.query_terms(str(p["b"]))
         state = "folded" if a == b else "OPEN"
         if state == "OPEN" and "".join(a) == "".join(b):
             state = "OPEN (compound)"

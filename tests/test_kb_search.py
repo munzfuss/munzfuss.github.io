@@ -80,6 +80,17 @@ class Normalisation(unittest.TestCase):
                          ("üͤber", "über")):
             self.assertEqual(kb.normalize(old), kb.normalize(new))
 
+    def test_money_signs_and_unit_abbreviations(self):
+        """«ℳ» became the letter M under NFKD; a lone «ß» is the Schilling sign
+        and «Rthlr.» the Reichsthaler (plan kb_spelling_normalisation, step 5)."""
+        n = lambda s: kb.query_terms(s)  # noqa: E731
+        self.assertEqual(n("16 ℳ 3 ß 2 ₰"), n("16 Mark 3 Schilling 2 Pfennig"))
+        self.assertEqual(n("12 Rthlr. 14 ßl."), n("12 Reichsthaler 14 Skilling lybsk"))
+        self.assertEqual(n("Rbd."), n("Rigsbankdaler"))
+        self.assertEqual(n("Reichsbankthaler"), n("Rigsbankdaler"))
+        self.assertEqual(n("Fuß"), ["fuss"])  # the letter stays a letter
+        self.assertNotEqual(n("Rd."), n("Rigsdaler"))  # «Rd.» is also «Raad»
+
     def test_line_break_hyphenation_is_joined(self):
         self.assertEqual(kb.normalize("fir-\nkantede"), "firkantede")
 
