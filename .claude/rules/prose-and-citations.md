@@ -139,16 +139,7 @@ keep their tier-1 form regardless of the field's language.
 Danish forms preserved intact: Kurantmøntfod, Plakat, Forordning,
 Danske Kancelli, Rigsdaler, Rigsort.
 
-**Why this shape** (curator direction 2026-09-02, after measuring the
-tree). The corpus was already living by tier 1 without the rule being
-written down: of 13 `Münz-` occurrences sitting inside quotation marks
-in curated prose, ZERO had been re-spelled to `Müntz-`, across every
-session that ever touched them. Meanwhile our own prose ran `Müntz-`
-102 : `Münz-` 38, and EN/UK prose carried the period-form standard
-names 134 times. The earlier «mandatory, DE-only» framing declared all
-three of those states violations, which is why `audit_prose.py`
-reported hundreds of §2 errors against text that was in fact correct.
-The three tiers describe the practice instead of fighting it.
+(Case: `docs/rule_cases.md` §2.)
 
 ### 2a. Academic register (mandatory in all four languages: DE, EN, UK, DA)
 
@@ -240,7 +231,7 @@ This rule applies equally to:
 - Verifying a fact you already wrote, then keeping it (e.g. «67 Dukaten aus der rauen, nicht feinen, Cölln. Marck» — verified against Wikipedia DE «Dukat»).
 - Confirming a term IS or IS NOT period-attested (e.g. «Zollpfundfuß» dropped because Meyers Konversationslexikon 1888 + Bobzin + Wikipedia DE «Wiener Münzvertrag» do not attest it).
 
-**Why the urgency.** Web-sourced facts citation must happen *while the source is still in your context*. Don't just cite sources at the end of a chat reply — those evaporate; the bibliography file + inline `<sup>` is what actually ships with the artefact and travels with the data. If you defer the citation step to «later», you almost certainly will not have the URL, the exact quote, or the exact wording in scope by the time you commit, and the next session reading the YAML without the chat transcript sees a fact with no source — a silent §0 regression. The compound effect over many sessions is data drift toward unverifiable assertions.
+(Case: `docs/rule_cases.md` §5.)
 
 **Skipping either step silently regresses §0 (no invention)** — a fact without a recorded source, OR a recorded source that nothing in the prose links to, becomes invention the next time someone reads the YAML without the chat history.
 
@@ -307,7 +298,7 @@ Forms accepted (use whichever fits the underlying work's pagination scheme):
 - When you split a bundle, update the inline citation in the prose to a stack of the new atomic refs at the same position: a single `<sup>[35]</sup>` becomes e.g. `<sup>[35][39][40]</sup>`.
 - When you trim analysis out of a ref body, the analysis usually already exists in the prose that cites the ref (the ref body was a duplicate). If it doesn't, move the analysis into the citing prose; never leave it in the ref slot.
 
-**Why this matters.** A reader scanning the references list expects «author + title + URL» — the same thing every academic encyclopaedia and Wikipedia article does. A 600-word analysis paragraph buried in slot 35 between slots 34 and 36 is invisible to that scan and indistinguishable from prose; it should *be* prose, with the citation hanging off it. Bundled refs make footnote stacks ambiguous (which of the five sources backs *this* sentence?). Atomic refs let the reader follow the exact source that backs each claim.
+(Case: `docs/rule_cases.md` §5a.)
 
 ### 5b. Inline-refs system (preferred for new cites, 2026-05-25+)
 
@@ -340,7 +331,7 @@ The build's post-render pass (`scripts/lib/refs_pool.py::process_html`):
 - Pulling display number from key (e.g. `ref:42` is forbidden) — confusing; use semantic key.
 - Inlining the SAME passage under multiple keys — **one passage = one key** (curator direction 2026-10-07). Different passages of one work (different pages of a book; different quoted sentences of an unpaginated web article) each get their OWN key with their own locator — the academic analogue is a work listed once in the bibliography and cited many times at different pages (Chicago short notes, Wikipedia `{{sfn}}`). For an unpaginated online source the verbatim quote IS the locator, so two quotes from one page are two passages, not a duplicate. Never bundle a work's passages into one entry (the former 12-quote Galster entry): the reader following «[2]» must land on the passage that backs THIS sentence. A quoted Danish (or other non-reader-language) passage is followed, in de/en/uk, by a translation in the entry's own language, marked as a translation; the da entry carries the original only.
 
-**Migration status (as of 2026-05-25):** 18 cites migrated (entire `fuesse.yml::courantdukatenfuss` block + `data/v2/locations/denmark.yml::fuss_periods.courantdukatenfuss.hintergrund`). Remaining ~164 cites in fuesse.yml + N location-yml cites stay on legacy `<sup>[N]</sup>` system until incrementally migrated. Both systems coexist on the rendered page (legacy refs numbered 1..max, pool refs numbered max+1..max+M).
+Both systems coexist on the rendered page: legacy refs numbered 1..max, pool refs numbered max+1..max+M (Case: `docs/rule_cases.md` §5b.)
 
 ### 7a. Münzfuß description scope — SYSTEM, not specimens
 

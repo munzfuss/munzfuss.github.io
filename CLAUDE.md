@@ -60,7 +60,7 @@ This rule **subsumes and reinforces** §4 (unconfirmed-data marker), §5 (source
 
 **The failure mode this rule guards against.** A surprising data point appears (two sources disagree, a number looks off, a value seems to defy the standard). The mind reaches for a satisfying explanation — «must be a typo», «probably an OCR error», «by analogy with X this is surely Y», «the parser likely truncated this». That explanation gets written into the rendered prose as if it were established. It feels like analysis. It is, in fact, a guess that bypassed verification.
 
-Concrete real example from this project (caught 2026-05-10): a 2-Speciedaler 1663 row carried two competing KM numbers — Bruun's auction catalogue printed «KM-240», Numista showed «KM-241» for the same physical type. The note prose was written explaining this as «Bruun-parser typo / OCR artefact». When the underlying `scripts/cache/bruun/lots/part4.json` was opened afterwards, the `body_excerpt` plainly read «Dav-3547; KM-240; Hede-62A; Sieg-80.1; ...»: Stack's Bowers' own auction catalogue had printed «KM-240». The parser captured this faithfully. The «typo» explanation was a hypothesis dressed as a conclusion — the actual story (Bruun cataloguer cited the 1-Speciedaler's KM number on the 2-Speciedaler lot, likely an «adjacent KM» mistake on Bruun's side, or an older Krause edition) only emerged after checking the body_excerpt + cross-referencing four other sources.
+Case behind this rule: a KM-240 / KM-241 conflict explained as a «Bruun-parser typo» before the cache was opened — it was Bruun's own print (Case: `docs/rule_cases.md` §0b.)
 
 **Required moves:**
 
@@ -101,7 +101,7 @@ A value in the data is often not what the source printed, because a curator alre
 
 Reading the source and the cache and finding a mismatch therefore proves NOTHING on its own — those two are exactly the layers a curator override sits between. `why` prints all of them in one place (builder tables and the removals ledger since 2026-10-06).
 
-**The failure this exists to stop** (2026-08-08, twice in two days, same coin). `dk-hede-c5h39` was declared defective for carrying «Schou 4, a value appearing nowhere on the page», then escalated the next day to «swapped Hede numbers — nominal and weight right, catalogue numbers wrong». Both verdicts were reached by diffing the seed against danskmoent and against `scripts/cache/hede/c5h39.json`. Both were wrong. Bruun's lot 13186 prints «Fr-161; KM-A433; Hede-39; Sieg-106; Schou-4» on the physical specimen; the curator called it for Bruun over danskmoent on 2026-07-16; the call is implemented as two `_source_errata` in that very seed entry — ten lines below the catalog block that was being read — plus the parser typo map. Two attempted «repairs» of that working construction followed, one inert and one actively harmful, before anyone read either record.
+**The failure this exists to stop:** a value «fixed» against danskmoent and the parser cache while a curator call implementing it sat ten lines below in the same seed entry (`dk-hede-c5h39`, 2026-08-08) (Case: `docs/rule_cases.md` §0b-1.)
 
 **The rule:**
 
@@ -128,9 +128,7 @@ This is §0b applied to the one layer that is systematically invisible: the mism
 
 - «Beleg für die drei numerischen Synonyme im `name`-Feld unserer Vereinsmünzfuß-Karte» — explains a project-decision (why we put three numbers in the name field) inside a citation that the end-reader sees as a bibliography entry. The end-reader has no concept of a `name` field or an «our card», and the citation doesn't establish anything historical — it justifies *us*.
 - «Beleg, daß ‹Zollpfundfuß› kein period-attestierter Terminus ist (pgl. CLAUDE.md §0 ‹no invention›)» — same shape: explains why we *didn't* coin a particular term. CLAUDE.md is an AI-internal document; cross-referencing it from a reader-facing bibliography entry breaks the role boundary.
-- «Period-offizielle Bezeichnung 1871–1914: ‹Mark deutscher Reichswährung› — Grundlage für die Karte Reichsgoldmünzfuß.» — the «Grundlage für die Karte» half is project-internal scaffolding; the historical fact (the period name) is fine on its own without naming the card it backs.
-- «`Konventionscouranttaler` — die Bezeichnung der MÜNZE (24-Groschen-Variante zum Konventionstaler bei 32 Groschen), nicht ein eigener Müntzfuß-Name» — explains the project's *classification* of the term (whether it's a Fuß or a coin name). Useful to us; invisible noise to the reader, who just wants to know what «Konventionscouranttaler» is.
-- «Drei Datierungs-Anker — bewusst getrennt halten: 1667 / ~1700 / 1738. Die einzelne Standard-Karte zeigt ‹1566 → ca. 1700› als Faustanker; die Timeline-Visualisierung auf den Locations-Seiten gibt jeden Anker einer eigenen Schichtart (mint=1667, circulation=1700, status=1738), um die historische Asymmetrie sichtbar zu machen.» — pure project-decision narration. The reader cares that the three dates are documented; how *we* visualise them is not their concern.
+- Three more real examples (Case: `docs/rule_cases.md` §0z.)
 
 **Operational test before any line of text leaves your fingers, two questions:**
 
@@ -294,10 +292,7 @@ re-invokes you with a `<task-notification>` when it exits. So:
 > for the full duration of its pre-commit hook (`build --validate-only`, ~2-3 min),
 > so the very next git op fails with «`fatal: Unable to create … index.lock: File
 > exists`». Write the plain command with NO trailing `&` and let `run_in_background:
-> true` do the detaching. (Real failure 2026-07-14: a `git commit … &` inside a
-> backgrounded bash orphaned the commit; it eventually landed as `4afaafd`, but a
-> second commit launched meanwhile died on the lock and the orphan had to be waited
-> out.) The one legitimate use of `&` is a genuine parallel-fan-out you then `wait`
+> true` do the detaching. The one legitimate use of `&` is a genuine parallel-fan-out you then `wait`
 > on within the SAME script — never for a git op, and never as the last token.
 
 Foreground (synchronous) Bash is fine only for genuinely fast commands
