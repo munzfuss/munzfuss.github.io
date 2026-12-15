@@ -123,3 +123,18 @@ OCR damage that differs from word to word.
   English «can» / Danish «kan», the name Campen / «Kampen»). So a rule is
   judged on its listed merges against its collisions, and a narrower form
   (longer words only, or a stem list) may be needed.
+- 2026-12-15 — step 3 done: `scripts/kb/eval_set_d.yml`, 23 cases (da 7, de 5,
+  nds 4, la 4, sv 3), each a `refs_pool` passage queried in the same language
+  but another spelling; written before any new rule (the Lund 1406 letter was
+  dropped: its text is not in the index). Baseline, plain search: whole corpus
+  rank 1 3, top 10 13, top 50 17; same kind top 10 14; within the work rank 1
+  16, top 10 22 (only case 5, «sølvmønt … fjorten lod», outside the top 50 in
+  its work). With `--xl` the same set does WORSE: within the work top 10 22 → 20,
+  whole corpus top 10 13 → 10 — the expansion of every common word (mark, lod,
+  halv, mønt) dilutes a same-language query. So `--xl` stays for cross-language
+  searches only; spelling is the normaliser's job.
+  Fixed on the way: `terms._same_word` took Swedish «guld» (gold) for an
+  ending-less «Guldin» (now 5+ letters); `--xl` took 11 s on a 17-word query
+  (form normalisation recomputed per n-gram: cached; the «all but one» step is
+  limited to 3–8 concepts; the corpus manifest is read with the C YAML loader,
+  which takes 3 s off every search).

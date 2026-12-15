@@ -16,6 +16,7 @@ source: it proves no equivalence and is never cited.
 from __future__ import annotations
 
 import datetime as dt
+import functools
 import os
 import sys
 from pathlib import Path
@@ -54,6 +55,7 @@ def save(data: dict, path: Path | None = None) -> None:
     os.replace(tmp, p)
 
 
+@functools.lru_cache(maxsize=None)
 def norm(form: str) -> tuple[str, ...]:
     import kb
     return tuple(kb.query_terms(form))
@@ -79,11 +81,12 @@ def all_forms(c: dict) -> list[str]:
 
 def _same_word(q: tuple[str, ...], f: tuple[str, ...]) -> bool:
     """Equal, or the last word differs only by an ending of up to 3 letters
-    («Pfennige» / «Pfennig», «Grafen» / «Graf»)."""
+    («Pfennige» / «Pfennig», «Grafen» / «Graf»). The shorter word needs 5+
+    letters: «guld» (gold) is not an ending-less «Guldin» (2026-12-15)."""
     if len(q) != len(f) or q[:-1] != f[:-1]:
         return False
     a, b = sorted((q[-1], f[-1]), key=len)
-    return a == b or (len(a) >= 4 and b.startswith(a) and len(b) - len(a) <= 3)
+    return a == b or (len(a) >= 5 and b.startswith(a) and len(b) - len(a) <= 3)
 
 
 def find(data: dict, toks: tuple[str, ...]) -> dict | None:

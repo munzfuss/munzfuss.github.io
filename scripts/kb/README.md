@@ -259,7 +259,7 @@ Rules for an entry:
 **When to use it.** Not the default. Search plainly first when the work or its
 language is known; add `--xl` when the subject may stand in a work of another
 language, or a plain search comes back thin. Expansion costs precision inside a
-known work (set A, below).
+known work (set A below; set D, same language in another spelling: within the work top 10 22 → 20).
 
 **Measured** with the corpus at 174 599 passages. Set C: 18 queries whose
 passage is in another language, written before `--xl`; the equivalents were

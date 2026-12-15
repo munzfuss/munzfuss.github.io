@@ -71,6 +71,10 @@ class Terms(unittest.TestCase):
         self.assertEqual([c and c["id"] for _, c in groups], ["fine-mark", None, None, None])
         self.assertEqual(unknown, ["korn"])
 
+    def test_short_word_is_not_an_inflection(self):
+        self.add("gulden", {"de": ["Guldin"]})
+        self.assertIsNone(T.find(self.data, T.norm("guld")))
+
     def test_inflected_query_word_is_known(self):
         self.add("mintmaster", {"da": ["møntmester"], "la": ["monetari*"]})
         self.assertIsNotNone(T.find(self.data, T.norm("møntmesteren")))

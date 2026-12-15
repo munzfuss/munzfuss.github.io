@@ -1,0 +1,80 @@
+# SPELLING set for the kb measurement (scripts/kb/measure.py --set d).
+#
+# Written 2026-12-15 BEFORE any rule of plan docs/plans/kb_spelling_normalisation.md
+# (step 3). Each query is in the SAME language as its passage, but in another
+# spelling of it — today's spelling for an old print, or a normalised period form
+# (Middle Low German as in Lübben's dictionary). Not one of these queries was run
+# before the baseline was recorded, and none is changed after it. A case without
+# `printed` lets the quote pick its gold passage anywhere in the work. Dropped before the
+# baseline: the Lund 1406 dowry letter (diplomatarium-danicum-tekstnet holds no text of it).
+
+cases:
+# --- Danish -----------------------------------------------------------------------
+- {key: secher-ccd-1-609-1572-omsaettelse, grep: markstykke, lang: da, work: secher-ccd, probe: markst,
+   query: markstykke regnes holdes otte skilling halv mark danske søsling}
+- {key: secher-ccd-4-107-1624-12-8-skilling, grep: tolvskilling, lang: da, work: secher-ccd, probe: tolfskilling,
+   query: tolvskillingstykker veje lødig mark holde lod fint sølv}
+- {key: secher-ccd-3-318-1610-daler-74-sk, grep: halvfjerdsindstyve, lang: da, work: secher-ccd, probe: halffierdesindstifve,
+   query: rigsdaler gælde halvfjerdsindstyve fire skilling danske provinser}
+- {key: secher-ccd-4-331-1629-syslinger-hvider, grep: søslinger, lang: da, work: secher-ccd, probe: syslinger,
+   query: søslinger hvider veje lødig mark holde fint fire lod rigsdaler}
+- {key: wilcke-1950-rigsraad-1524-soelvmynt, grep: sølvmønt, lang: da, work: wilcke-1950, probe: skraade,
+   query: sølvmønt vejet mark holde fint korn fjorten lod skrot stykker}
+- {key: secher-ccd-6-45-1651-stuck-von-achten, grep: stykker af otte, lang: da, work: secher-ccd, probe: valeur,
+   query: stykker af otte falske ringere værdi skrot lod indføres}
+- {key: wilcke-1950-reces-1537-afsaettelse-halvdelen, grep: afsættes, lang: da, work: wilcke-1950, probe: halff,
+   query: al den mønt vi har ladet mønte til denne dag skal afsættes gælde halvdelen}
+# --- German -----------------------------------------------------------------------
+- {key: hirsch-1756-1-s176-freyburg-1498-sollen-alle-guldin-neunzehent-halb, grep: neunzehnthalb, lang: de, work: hirsch-1756-1, probe: anderthalb,
+   query: Gulden neunzehnthalb Grad fein hundertsieben anderthalb kölnische Mark}
+- {key: hirsch-1759-5-s309-hamburg-1691-zinnischen-oder-daehnischen-cronen-fuss, grep: Kronenfuß, lang: de, work: hirsch-1759-5, probe: zinnischen,
+   query: dänischen Kronenfuß zinnaischen Fuß ausgemünzt Kurs Valor}
+- {key: wilcke-1924-kap2a2-muentzordnung-1631-14-lod, grep: Münzordnung, lang: de, work: wilcke-1924, probe: grain,
+   query: alte Münzordnung Reichstaler 14 Lot zwei Grän fein Silber lötige Mark}
+- {key: hirsch-1756-1-s391-augspurg-1559-ducaten-67-stuckh-23-carat-8-gren, grep: Dukaten, lang: de, work: hirsch-1756-1, probe: ducaten,
+   query: Dukaten heiligen Reich geschlagen 67 Stück kölnische Mark wiegen lauter fein 23 Karat}
+- {key: wilcke-1919-flemming-1607-bestalling, grep: Münzwerk, lang: de, work: wilcke-1919, probe: anrichten,
+   query: Stadt Helsingør Münzwerk anrichten reichsgewöhnliche gangbare Münzsorten Schrot Korn Gewicht}
+# --- Middle Low German ------------------------------------------------------------
+- {key: hanserecesse-1-2-1379-witten, grep: lubesch, lang: nds, work: hanserecesse-1-2, printed: ['187'], probe: tekens,
+   query: spisen 16 lot sulvers lubesch teken dre lot koppers schrodinge gewegen mark}
+- {key: hanserecesse-1-2-1379-lutteke-penningh, grep: lutteke pennink, lang: nds, work: hanserecesse-1-2, printed: ['187'], probe: lutteke,
+   query: lutteke pennink plat spisen 9 lot sulvers 7 lot koppers schrodinge gewegen mark 43 schillinge}
+- {key: galster-1934-junge-guldregnskab, grep: goltgulden, lang: nds, work: galster-1934-junge, printed: ['108'], probe: kraet,
+   query: mark gewegen helt 18 karat 4 grein geschrodet 72 stucke goltgulden}
+- {key: hanserecesse-1-2-1378-copperghelt, grep: koppergelt, lang: nds, work: hanserecesse-1-2, printed: ['172'], probe: copperghelt,
+   query: nye koppergelt Schonen sleit kopman nemen}
+# --- Latin ------------------------------------------------------------------------
+- key: urkundensammlung-shl-1-1293-pacht
+  grep: Holsatiae
+  lang: la
+  work: urkundensammlung-shl-1
+  printed: ['137']
+  probe: albedinem
+  quote: ita ut duo talenta nummorum in pondere habeant perfecte et complete pondus quo pondere marcam argenti nobiscum est consuetudinis et solitum ponderari
+  query: monetarius Holsatiae denarios duo talenta nummorum pondere albedinem puritatem marcae argenti examinati
+- key: luebeck-ub-1-falsum-argentum
+  grep: pronuntiaverit
+  lang: la
+  work: luebeck-ub-1
+  printed: ['42', '43']
+  probe: muntmal
+  quote: Si quispiam argentum non dativum produxerit, et monetarius falsum illud pronunciaverit, et ille scilicet producens in venalitatibus suis illud se accepisse asseruerit
+  query: argentum non dativum monetarius falsum pronuntiaverit venalitatibus
+- key: kilder-1989-roskilde-monetarius
+  grep: indemnem
+  lang: la
+  work: kilder-moentvaesen-1989
+  printed: ['28']
+  probe: indempnem
+  quote: episcopus dictum S. monetarium. monuit pluries ut ecclesiam Roskildensem redderet indempnem que partem monete sue quasi totaliter hoc anno amiserat
+  query: monetarius episcopus ecclesiam Roskildensem indemnem partem monetae
+- {key: wilcke-1950-rigsraad-1524-moneta-nova, grep: Malmogiensis, lang: la, work: wilcke-1950, probe: mallmogensis,
+   query: Moneta nova Malmogiensis Fredericus dei gratia rex Daciae}
+# --- Swedish ----------------------------------------------------------------------
+- {key: wilcke-1950-arboga-1480-oertug, grep: örtug, lang: sv, work: wilcke-1950, probe: quintin,
+   query: örtug åtta penningar så gott att en mark vägen skall hålla åtta lod silver halvt kvintin}
+- {key: wilcke-1950-arboga-1480-produktion-cap, grep: örtugar, lang: sv, work: wilcke-1950, probe: thridie,
+   query: två delar mynta av örtugar åtta penningar tredje delen halva örtugar fyra penningar små penningar hundrade mark}
+- {key: wilcke-1950-stockholm-1497-slagskat, grep: Stockholms mark, lang: sv, work: wilcke-1950, probe: fornewnde,
+   query: giva oss årlig utav myntet var vägen kölnisk mark guld halv gylden vägen mark silver Stockholms mark}

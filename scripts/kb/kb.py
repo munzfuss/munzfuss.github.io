@@ -244,7 +244,8 @@ class Passage:
 
 
 def load_manifest(path: Path = MANIFEST) -> dict:
-    return yaml.safe_load(path.read_text(encoding="utf-8"))
+    # the C loader: the manifest is ~1 MB, the pure-Python one took 3 s a search
+    return yaml.load(path.read_text(encoding="utf-8"), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
 
 
 def _offset_for(pdf: int, segments: list[dict]) -> int | None:
@@ -595,7 +596,7 @@ def search(con: sqlite3.Connection, q: str, *, work: list[str] | None = None,
     groups = terms_mod.expand(xl, terms)[0] if xl else None
     exprs = [raw] if fts_raw else [
         _fts_expr(terms, op, prefix, con, split, groups) for op in ("AND", "OR")]
-    if groups and len(groups) > 2 and not fts_raw:
+    if groups and 2 < len(groups) <= 8 and not fts_raw:
         # between «every concept» and «any concept»: all but one
         exprs.insert(1, " OR ".join(
             "(" + _fts_expr(terms, "AND", prefix, con, split, groups[:i] + groups[i + 1:]) + ")"
