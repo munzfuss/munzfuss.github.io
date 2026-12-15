@@ -639,6 +639,12 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > The bottom step (3 lot / 576) is unchanged: its count rests on the heaviest whole piece, 0,41 g (+1 % to 576); its level between 3 and
 > 4 lot is open (Lindahl ≤ 212 ‰, Hauberg 222 ‰, Galster 1972 263 ‰ give 3½–4¼ lot at 15,5-lot silver). Unexplained: SHM billon pieces
 > of 0,44–0,48 g, 8–18 % over 576 — hypothesis: al-marco scatter.
+> **Top step narrowed to 696 / 720 (curator 2026-12-15).** Assumption, not a source: the Danish penny held no more silver than the
+> Lübeck penny of 1398–1406 (576 / 9 lot, 0,22838 g). At 11 lot that needs ≥ 704 per mark; 672 (+4,7 %) is dropped, 696 (+1,1 %, within
+> a usual remedy) and 720 (−2,2 %) stay. A higher Lot at a lower weight is the Danish pattern of these years: the 14-lot Sterling at 296
+> (0,79 g) holds 9 % less silver than the 12-lot Lübeck Dreiling of 1392 at 230 (1,02 g). Not an argument for an earlier date: Lübeck
+> pennies of 13–13¼ lot belong to c. 1350–1373, before Erik VII's coinage. No upper limit follows (744 or 768 would be possible for small
+> change struck lighter), so none is proposed without a weight.
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
