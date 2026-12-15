@@ -690,6 +690,39 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 >     unexplained (hypotheses, unverified: surface enrichment of uncleaned pieces — Heljeback's own Källkritik names «*urlakning*»; the
 >     XRF lows .520–.540 do match the chemical assays, so no uniform bias is shown; or star / rose attribution — his table 5 groups
 >     G 4 / G 9 together). Settle: a destructive or cleaned-section assay of Heljeback Nr 2 and 5; Stefke 1995 n. 110 (basis of 9–8½).
+> **Why Lund cannot have struck before c. 1410 — the arguments weighed (2026-12-15).** Stefke 1995 (danskmoent artikler_stefke):
+> (1) **Bösarp (Skåne), strong:** «*unter mehr als 500 dänischen Sterlingen keinen einzigen Lunder*»; with four parallel hoards
+>     «*abgeschlossen im engen Umkreis des Jahres 1410*» (earliest the last years of the 1400s, rather the first of the 1410s), dated by
+>     the youngest eastern Witten types; «*Nach dem Zeugnis des Fundes von Bösarp ist die Münzstätte Lund um 1410 noch nicht tätig
+>     gewesen*». Argument from absence, but in Lund's own region against a mass coinage (4905 Lund pieces in Flensborg 1897). Weak point:
+>     the closing date rests on Witten typology, not a dated coin.
+> (2) **Hoard sequence, supporting:** the younger the hoard, the larger the Lund share (Stefke; Märcher s. 380). Does not exclude a
+>     small early Lund output.
+> (3) **Written sources, weak:** Lund mint masters first «*Ende 1413*» («*meyster Gherit unde Ghossen, muntemeystere to Lunden*»);
+>     the Comhaer in Lund on 31 Jan 1412 only as co-sealers of a debt deed for Margrete — Stefke: one «*muß es aber keineswegs*»
+>     read as a mint; start «*nicht vor Ende 1412*» tied to Margrete's death (28 Oct 1412) is his inference («*wird man am ehesten
+>     daran denken wollen*»).
+> Consequence for the fineness: even a Lund start somewhat before 1410 (within Bösarp's dating margin) falls after the 1406 recess
+> (10 lot) — the early 13–14-lot level of Næstved is excluded for Lund; only a deliberate improvement at Lund's opening (variant b) remains.
+> ⚠ **Stefke n. 110 discards two classical assays:** «*Wenn man von zwei offensichtlich überhöhten Werten absieht*» (cause known to
+> Luxdorph 1764, Galster 1943b s. 65–68), all data give Næstved «*ungefähr zehnlötig*», Lund «*etwa achteinhalb- bis neunlötig*»;
+> also «*daß die Lunder Sterlinge schlechter als die Næstveder sind, daran ist kein Zweifel möglich*». Which two values is not
+> named — hypothesis: one is Lindahl's .857 (Næstved), on which our 14-lot Næstved step rests (against it: Heljeback's XRF 13-lot
+> pieces and his «*började … på 14 lod*»). Settle: Galster 1972 s. 48 (assays of 1959 for G 4 / G 9), Galster 1943b s. 65–68 — not held.
+> **The city ratings name no mint** (Kilder 1989 / Hauberg s. 163): 31.03.1406 «*dat densche geldt holt x Lod*»; 1410 (HR I 5 727 § 2)
+> «*umme dat Densche geld, dat hold 10 lod sulvers myn 1 quentyn … de penning gewerd 2 penninge*»; 13.12.1410 (HR I 5 729 § 14)
+> «*Densch gheld dat stucke to 2 penningen*»; 29.09.1411 (HR I 6 57 § 10) «*Densch gheld dat stukke to tween penninghen*»; 1418
+> (Grautoff III s. 209) «*de denschen vore II penninghen*». 1406 / 1410 are de facto Næstved only by Bösarp (inference, not text);
+> 1418 rates the Danish coin in circulation — Næstved pieces still circulated and by the early 1420s took an agio (Stefke), so the
+> flat rate most likely reflects the worse, common coin. Danish deeds distinguish by mint only from 1419: «sjællandske» (Kilder 1419,
+> 1421) and «skånske» Engelske (1421) (Stefke n. 111).
+> ⚠ **Correction (2026-12-15):** variant (b) above said the 1418 rating, «when Lund was the only mint», fits 9 lot — in chat it was
+> put as «the rating concerns Lund's coin». Overstated: the text names no mint; attributing the 1418 rate to Lund is an inference
+> from Märcher's sole-mint statement. The argument against (b) is correspondingly weaker.
+> **Open: «munte uppe Schone» 1411.** Marienburg 23.08.1411 (HR I 6 44 § 2) «*das dy munze uff Schone vorbessert moge werden*»;
+> Wismar 01.11.1411 (HR I 6 50 § 3) «*de munte uppe Schone unde anderswor*». Kilder heads them «Klage over Skane-mønten», Märcher reads
+> the complaints as about money on the Skåne market. If «munte» meant a mint in Skåne, Lund would be active in 1411 — hypothesis,
+> unverified; settle by reading the full recesses (HR I 6, cached) for the context of «munte».
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
