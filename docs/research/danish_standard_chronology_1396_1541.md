@@ -727,6 +727,18 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > (fine 0,48144 g); the comment weighs the high XRF readings — unlikely as a Lund standard and before 1406 (Bösarp, mint masters 1413),
 > improvement contradicted by the 1418 rating (+29–41 % over 2 Pf of account), three unverified explanations (surface, improvement,
 > joint grouping).
+> ⚠ **Heljeback's mint attributions checked against his appendix (2026-12-15).** The appendix (per-coin rows and photos,
+> `heljeback_2016_metallanalyser_1400_1448_appendix`) attributes each piece by mint and mark; table 5 only aggregates «Næstved/Lund,
+> Stjärna/Ros». Marks per his text: Næstved «*en stjärna mellan ”ERICVS” och ”DSN”*», Lund «*ros, treklöver eller kors*».
+> - Nr 2 Lund G 9 «Ros» 0,74 g 81,02 % (13 lod); Nr 3 Næstved G 4 «Stjärna» 0,70 g 80,96 % (13 lod); Nr 5 Lund «Ros» 0,51 g 74,75 %.
+>   **Text vs appendix:** the text (s. 8) says «*Två ex. från Lund har höga värden (80,96% resp. 74,75%)*» — in the appendix 80,96 % is
+>   the Næstved Nr 3, the Lund piece has 81,02 %. One of the two is a slip (value or row); either way one Lund piece at ≈ 81 %.
+> - Nr 13 «Lund» G 9 but mark «**Stjärna**» — Næstved's sign by Heljeback's own text; 0,59 g, 67,11 % (11 lod). The photo (337 px)
+>   is too small to read the mint name; a star-like sign seems visible at the top of the reverse legend (reading uncertain).
+>   Hypothesis: a Næstved coin filed as Lund. Nr 19 «Lund», mark «?», weight flagged «ks».
+> - Nr 2 obverse: a rosette-like sign before ERICVS is visible (low resolution); reverse legend not legible.
+> Consequence: the draft's third explanation «grouped together» is inaccurate (attribution is per coin, by mark); the two highest
+> Lund readings rest on the rose mark. Settle: KMK images at full resolution or the coins themselves (Nr 2, 5, 13).
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
