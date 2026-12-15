@@ -294,6 +294,8 @@ steps 4–7; normaliser version 7):
 | B, `--xl` | 11 / 14 | 13 | 11 / 15 |
 | D (23), plain | 13 / 17 | 15 | 16 / 22 |
 | D, `--xl` | 12 / 14 | 12 | 13 / 19 |
+| E (15, fresh check), plain | 12 / 13 | 12 | 11 / 14 |
+| E, `--xl` | 10 / 13 | 12 | 10 / 13 |
 
 Half of C is still outside the top 50 across the whole corpus. Narrowing by
 `--work` or `--kind` matters more than before: the corpus grew about six times

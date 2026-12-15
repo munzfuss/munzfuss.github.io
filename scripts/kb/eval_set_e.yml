@@ -1,0 +1,75 @@
+# FRESH-CHECK set for the kb measurement (scripts/kb/measure.py --set e).
+#
+# Chosen 2026-12-15 (curator's request) from source passages that are in none of
+# sets A–D: different languages and periods, old spelling, abbreviations, the signs
+# ß / ₰, compounds. The query is what a person would type in today's spelling.
+# Chosen AFTER the spelling rules of plan docs/plans/kb_spelling_normalisation.md
+# steps 4–5 were written but BEFORE they were measured on these passages; the
+# before/after table is in the plan (step 8). Fitted since: the -fn / krøn- rules
+# were added for e05 — that case no longer tests blind. Never change a query after
+# a measurement; add a case instead.
+#
+# `quote` is the verbatim source line (file:line in the comment); `path` pins the
+# file, `probe` is an old-spelling word of the gold passage.
+
+cases:
+- {key: e01-hanserecesse-1-7-p499-gheweghen, lang: nds, work: hanserecesse-1-7, grep: gewegen, probe: gheweghen,
+   path: koppmann_1893_hanserecesse_1_bd7.extract.txt,  # :23700
+   quote: "Dessen penning schal me scroden uppe de mark gheweghen verde halve mark",
+   query: penning schroden mark gewegen verdehalve mark lubesch}
+- {key: e02-luebeck-ub-1-p130-michi-tocius, lang: la, work: luebeck-ub-1, grep: totius, probe: tocius,
+   path: luebeck_ub_1843_teil1.extract.txt,  # :5172
+   quote: "tocius Cowsitatus Hollandie dominium conmiserit et potestatem , conductum et secu-",
+   query: rex Alemanie mihi totius comitatus Hollandie dominium commiserit}
+- {key: e03-dipl-flensb-1-p14-dei-gracia-dux-jucie, lang: la, work: diplomatarium-flensborgense-1, grep: gratia, probe: jucie,
+   path: sejdelin_1865_diplomatarium_flensborgense_bd1.extract.txt,  # :643
+   quote: "WALDEMARUS , dei gracia dux Jucie , omnibus presens",
+   query: Waldemarus dei gratia dux Jutie omnibus presens scriptum cernentibus}
+- {key: e04-dipl-flensb-1-p217-nichilominus, lang: la, work: diplomatarium-flensborgense-1, grep: nihilominus, probe: nichilominus,
+   path: sejdelin_1865_diplomatarium_flensborgense_bd1.extract.txt,  # :9536
+   quote: "rio jure ad nos spectat , nichilominus per subditos dicte domine",
+   query: ducatus Slesvicensis hereditario iure nihilominus subditos domine Elizabet}
+- {key: e05-secher-1-p55-kroenet-kiobenhafn, lang: da, work: secher-ccd, grep: København, probe: krønet,
+   path: secher/bd1/pages/0087.txt,  # :11
+   quote: "Larentii martiris dag, da blef konning Frederik dend anden krønet",
+   query: kong Frederik den anden kronet i København af Danmarks riges råd}
+- {key: e06-secher-6-p444-qvarteerne, lang: da, work: secher-ccd, grep: kvartererne, probe: qvarteerne,
+   path: secher/bd6/pages/0469.txt,  # :35
+   quote: "Hvor mange heste officererne i qvarteerne skal gotgiøris:",
+   query: hvor mange heste officererne i kvartererne skal godtgøres}
+- {key: e07-secher-4-p505-mrk-rdlr-myntmester, lang: da, work: secher-ccd, grep: møntmester, probe: myntmester,
+   path: secher/bd4/pages/0518.txt,  # :11-12
+   quote: "af 100 mrk. hvider 20 rdlr. For det tredie skal voris myntmester sin største",
+   query: af 100 mark hvider 20 rigsdaler vores møntmester sin største flid}
+- {key: e08-hirsch-5-p13-muenzschreiber-rthlr, lang: de, work: hirsch-1759-5, grep: Münzschreiber, probe: gleichmaͤßiges,
+   path: hirsch_1759_muenz_archiv_theil5.extract.txt,  # :5434
+   quote: "Der Münz- Schreiber ſoll ein gleichmaͤßiges Gehalt von 180. Rthlr.",
+   query: Münzschreiber gleichmäßiges Gehalt 180 Reichstaler Wardein}
+- {key: e09-hirsch-1-p65-gulden-sechs-kolsmarg, lang: de, work: hirsch-1756-1, grep: Münzmeister, probe: Kols,
+   path: hirsch_1756_muenz_archiv_theil1.extract.txt,  # :20440
+   quote: "Sylbers, vnd die Muͤnzmeiſtere ſollent der vorgeſchr. Gulden ſechs vmb eyn Kols⸗",
+   query: Münzmeister sollen der vorgeschriebenen Gulden sechs um eine Kölner Mark Silbers geben}
+- {key: e10-hirsch-1-p50-beheimische-ducaten, lang: de, work: hirsch-1756-1, grep: Dukaten, probe: Beheimiſche,
+   path: hirsch_1756_muenz_archiv_theil1.extract.txt,  # :18169
+   quote: "de; vnd Ungerſche, Beheimiſche Ducaten, vnd zanners guldene, iglichen vur",
+   query: ungarische böhmische Dukaten jeglichen für zwanzig weißer Pfennige}
+- {key: e11-piorr-2021-p252-12-ss-3-pf, lang: de, work: piorr-2021, grep: Rathauskeller, probe: emstøll,
+   path: piorr_2021_koenigin_christines_hof.extract.txt,  # :12668
+   quote: "erwerben: Item 12 ß 3 ₰ mynde fore win oc emstøll, myn frves nade haffde ladet hæntte vdi",
+   query: Rechnungsführer Königin Bier Wein Rathauskeller 12 Schilling 3 Pfennig}
+- {key: e12-piorr-2021-p395-rinske-g-ss-pf-lub, lang: da, work: piorr-2021, grep: '3098', probe: rinske,
+   path: piorr_2021_koenigin_christines_hof.extract.txt,  # :20615
+   quote: "nade hannem ther fore skyldug war, 3098 rinske g. 18 ß 3 ₰ lub., oc ther pa haffde ieg tha",
+   query: 3098 rinske gylden 18 skilling 3 penning lybsk}
+- {key: e13-norske-rr-1-p420-myntmester-did, lang: da, work: norske-rigsregistranter, grep: møntmester, probe: slaae,
+   path: norske_rigsregistranter/b01/pages/0430.txt,  # :4-5
+   quote: "Vi vare og ikke utilneget at sende en Myntmester did, som skulde slaae noget Mynt der i Rig.et",
+   query: sende en møntmester did som skulle slå noget mønt der i riget}
+- {key: e14-nsa-1881-1886-p68-schlegeschatz, lang: de, work: nsa-1881-1886, grep: Schlagschatz, probe: Schlegeschatz,
+   path: num_sphrag_anzeiger_1881_1886.extract.txt,  # :27843
+   quote: "desgleichen gebe er auch keinen Schlegeschatz , was aber Unkost",
+   query: Herren keine Besoldung Schlagschatz Probationstage}
+- {key: e15-rigslov-1397-1513-p84-guldsmed-mynth, lang: da, work: rigslovgivning-1397-1513, grep: guldsmed, probe: brende,
+   path: andersen_1989_rigslovgivning_1397_1513.extract.txt,  # :3712
+   quote: "Item ingh^n guldsmed skall brende nogh^r hande mynth, som her i",
+   query: ingen guldsmed skal brænde nogen hånde mønt som her i riget myntet er}

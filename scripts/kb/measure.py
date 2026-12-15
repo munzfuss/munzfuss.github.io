@@ -95,8 +95,8 @@ def grep_found(hits, gold) -> bool:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=str(kb.DB_DEFAULT))
-    ap.add_argument("--set", default="a", choices=["a", "b", "c", "d"],
-                    help="a = eval_set.yml, b = held-out eval_set_b.yml, c = cross-language eval_set_c.yml, d = spelling eval_set_d.yml")
+    ap.add_argument("--set", default="a", choices=["a", "b", "c", "d", "e"],
+                    help="a = eval_set.yml, b = held-out eval_set_b.yml, c = cross-language eval_set_c.yml, d = spelling eval_set_d.yml, e = fresh-check eval_set_e.yml")
     ap.add_argument("--xl", action="store_true", help="search with the cross-language terms (terms.yml)")
     ap.add_argument("--depth", type=int, default=50, help="kb ranks looked at")
     args = ap.parse_args()

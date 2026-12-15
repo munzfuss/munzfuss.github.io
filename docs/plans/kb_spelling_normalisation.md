@@ -266,3 +266,10 @@ OCR damage that differs from word to word.
   krøning; the bare stem would merge German krönen with Kronen). Rebuilt and
   re-measured: S5 not found → rank 1 (whole corpus and within the work, plain and
   `--xl`); sets A–D and the other 14 fresh passages unchanged in every column.
+- 2026-12-15 — the 15 fresh passages kept as set E (`scripts/kb/eval_set_e.yml`,
+  `measure.py --set e`): each case carries its verbatim source line as `quote`,
+  the file as `path`. Baseline (index with all rules so far, normaliser 7):
+  plain — whole corpus rank 1 7, top 10 12, top 50 13; same kind top 10 12;
+  within the work rank 1 11, top 10 14/15. `--xl` — 7 / 10 / 13; 12; 10 / 13.
+  e05 is fitted (the -fn / krøn- rules were made for it). Every new rule is
+  measured on A–E from now on.
