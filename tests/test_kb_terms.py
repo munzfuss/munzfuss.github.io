@@ -20,6 +20,7 @@ import kb  # noqa: E402
 import terms as T  # noqa: E402
 
 TEXTS = ["Der Schlagschatz von der lötigen Mark", "Slagskatten af en lødig mark sølv",
+         "Smaa-Myndt maa ikke indføres", "smaa sager", "smaa folk", "Myndten", "Myndt og Mynt", "Mynt",
          "monetarius noster dabit", "En mark danske", "Møntmesteren og Flemming"]
 
 
@@ -98,6 +99,11 @@ class Terms(unittest.TestCase):
         text = "\n".join(lines)
         self.assertIn("«Mark» is broad", text)
         self.assertIn("no hit holds this concept", text)
+
+    def test_compound_form_matches_its_split_spelling(self):
+        self.add("small-change", {"da": ["småmønt"], "de": ["Scheidemünze"]})
+        rows, _ = kb.search(self.con, "Scheidemünze", xl=self.data)
+        self.assertIn("Smaa-Myndt maa ikke indføres", [r[8] for r in rows])
 
     def test_save_and_load_round_trip(self):
         self.add("seigniorage", {"da": ["slagskat"]})

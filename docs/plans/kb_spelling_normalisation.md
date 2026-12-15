@@ -181,3 +181,11 @@ OCR damage that differs from word to word.
     (the taler→daler rule needs an «s» before it): rule `banktaler` → `bankdaler`.
   `kb.py variants pairs` now compares search tokens (was split strings, so «Mk.»
   ≠ «mark» for its full stop): 47 pairs fold, 56 open.
+- 2026-12-15 — step 6 done: `terms.form_expr` — with `--xl` a one-word form also
+  matches its split parts as a phrase («småmønt» → «smaa moent» = «Smaa-Myndt»),
+  a two-word form also the closed compound when the index holds it («golt
+  gulden» → «goldgylden»). The corpus count of `term add` / `term check` uses the
+  same expression, so a compound form is no longer filed as `absent` because
+  the corpus writes it in two words. Check: «Einfuhrverbot fremde Scheidemünze»
+  `--work schou-1795` now reaches the 1671 Forbud through «småmønt». Forms filed
+  `absent` before this get recounted by `term check` after the step-7 rebuild.

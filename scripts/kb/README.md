@@ -252,6 +252,8 @@ Rules for an entry:
 - `--form` only for an exact equivalent. A close word, or one with another
   common meaning («Korn», «Fuß», «tal»), is `--related`: recorded, not searched;
 - a form with no hit in the corpus is stored as `absent` and not searched;
+- a one-word form also matches its parts written apart («småmønt» = «Smaa-Myndt»),
+  a two-word form also the closed compound («golt gulden» = «Goldgulden»);
 - no Ukrainian: no source in the corpus is in it;
 - the forms come from general knowledge and are checked only for occurring in
   the corpus. The file is a search aid, never evidence that two terms are equal.

@@ -538,7 +538,7 @@ def _fts_expr(terms: list[str], op: str, prefix: bool, con=None, split: bool = T
             own = _term_group(con, words[0], prefix, split)
         else:
             own = "(" + " AND ".join(_term_group(con, w, prefix, split) for w in words) + ")"
-        alts = [own] + [terms_mod.fts_phrase(f) for f in (terms_mod.all_forms(concept) if concept else [])]
+        alts = [own] + [terms_mod.form_expr(con, f, split) for f in (terms_mod.all_forms(concept) if concept else [])]
         alts = list(dict.fromkeys(a for a in alts if a))
         out.append(alts[0] if len(alts) == 1 else "(" + " OR ".join(alts) + ")")
     return f" {op} ".join(out)

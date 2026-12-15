@@ -70,8 +70,29 @@ def fts_phrase(form: str) -> str:
     return f'"{" ".join(toks)}"' + ("*" if prefix else "")
 
 
+def form_expr(con, form: str, split: bool = True) -> str:
+    """FTS5 expression for one form, with its compound spellings.
+
+    A one-word form also matches its split parts as a phrase («småmønt» →
+    «smaa moent», which is «Smaa-Myndt»); a two-word form also matches the
+    closed compound when the index holds it («golt gulden» → «goldgylden»).
+    """
+    import kb
+    phrase = fts_phrase(form)
+    if not phrase or not split or con is None:
+        return phrase
+    toks = norm(form)
+    star = "*" if phrase.endswith("*") else ""
+    alts = [phrase]
+    if len(toks) == 1:
+        alts += [f'"{a} {b}"{star}' for a, b in kb.compound_splits(con, toks[0])]
+    elif len(toks) == 2 and kb._prefix_count(con, "".join(toks)):
+        alts.append(f'"{"".join(toks)}"{star}')
+    return alts[0] if len(alts) == 1 else "(" + " OR ".join(alts) + ")"
+
+
 def count(con, form: str) -> int:
-    expr = fts_phrase(form)
+    expr = form_expr(con, form)
     return con.execute("SELECT count(*) FROM fts WHERE fts MATCH ?", (expr,)).fetchone()[0] if expr else 0
 
 
@@ -151,7 +172,7 @@ def feedback(con, groups, hit_ids: list[int], own) -> tuple[dict[int, list[str]]
                 if norm(f) in done:
                     continue
                 done.add(norm(f))
-                got = holding(fts_phrase(f))
+                got = holding(form_expr(con, f))
                 if not got:
                     idle += 1
                     continue
