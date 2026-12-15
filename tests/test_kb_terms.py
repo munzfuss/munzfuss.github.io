@@ -103,6 +103,17 @@ class Terms(unittest.TestCase):
             self.assertEqual(T.load(p), self.data)
 
 
+class Probe(unittest.TestCase):
+    def test_probe_reports_merges_and_skips_rare_terms(self):
+        con = _con()
+        for i, t in enumerate(["Cronen Kronen", "Cronen", "Kronen", "copper"], 10):
+            con.execute("INSERT INTO fts(rowid, body) VALUES (?, ?)", (i, kb.normalize(t)))
+        changed, merges = T.probe(con, "^c(?=[aour])", "k", min_doc=1)
+        self.assertIn([("kronen", 2), ("cronen", 2)], [sorted(g, key=lambda x: (-x[1], x[0]))[:2] for g in merges] or [])
+        _, merges = T.probe(con, "^c(?=[aour])", "k", min_doc=2)
+        self.assertNotIn("copper", {t for g in merges for t, _ in g})
+
+
 class TermsFile(unittest.TestCase):
     def test_no_form_belongs_to_two_concepts(self):
         seen: dict = {}

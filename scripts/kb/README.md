@@ -204,6 +204,12 @@ table): «småmønt» → the phrase «smaa moent», which matches «Smaa-Myndt�
 `--no-split` turns this off. Ranking is BM25; AND first, then OR to fill
 the list. `--fts` passes FTS5 syntax through (quotes, `NEAR`, `OR`).
 
+**Before adding a rule, probe it.** `kb.py variants pairs --open` lists the
+spelling pairs (`spelling_pairs.yml`) not folded yet; `kb.py variants probe
+'<regex>' '<replace>' --context` shows what a rule would merge in the index
+vocabulary, without a rebuild. Read the merges of two different words before
+the rule goes into this file (plan: docs/plans/kb_spelling_normalisation.md).
+
 **What the rules can and cannot do.** A rule folds spelling variants of ONE
 word of ONE language that actually occur in the corpus — Mynt/Mønt,
 Schilling/Skilling, Kaaber/Kobber (16th–17th-c. Danish for copper: Secher has

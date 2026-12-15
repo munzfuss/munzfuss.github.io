@@ -114,3 +114,12 @@ OCR damage that differs from word to word.
   - **Found while counting — a normaliser bug**: «ℳ» becomes «M» by NFKD, so the
     mark sign is indexed as the letter m (44 319 passages hold the token «m»).
     «₰» is not in the corpus at all; «ß» alone already folds to «ss» (8 358).
+- 2026-12-15 — step 2 done: `kb.py variants probe '<regex>' '<replace>' [--context]
+  [--min-doc N] [--top K]` applies a candidate rule to the index vocabulary
+  (2.77 M terms, ~2 s, no rebuild) and lists the merge groups, frequent ones
+  first, marking the pairs of spelling_pairs.yml. First run, c→k before a/o/u/r
+  at a word start: 3 387 merges; wanted ones (Cancelliet, Copenhagen, copman,
+  Capitel) and collisions of different words (Latin «com-» / Danish «kom»,
+  English «can» / Danish «kan», the name Campen / «Kampen»). So a rule is
+  judged on its listed merges against its collisions, and a narrower form
+  (longer words only, or a stem list) may be needed.

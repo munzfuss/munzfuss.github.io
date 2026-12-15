@@ -302,6 +302,11 @@ def cmd_variants(args) -> int:
         expr = fts_phrase(form.rstrip("*"))
         return con.execute("SELECT count(*) FROM fts WHERE fts MATCH ?", (expr.rstrip("*"),)).fetchone()[0] if expr else 0
 
+    if args.action == "probe":
+        if not args.pattern or args.replace is None:
+            print("usage: kb.py variants probe <pattern> <replace>  (regex on normalised index terms)", file=sys.stderr)
+            return 2
+        return cmd_probe(args, con)
     rows, tally = [], {}
     for p in pairs:
         a, b = kb.normalize(str(p["a"])).split(), kb.normalize(str(p["b"])).split()
@@ -318,4 +323,61 @@ def cmd_variants(args) -> int:
             continue
         print(f"{lang:4s} {state:16s} {a:>14s} {na:6d}  {b:<14s} {nb:6d}  {frm:11s} {ka} | {kbb}")
     print(" · ".join(f"{k}: {v}" for k, v in tally.items()))
+    return 0
+
+
+def probe(con, pattern: str, replace: str, *, min_doc: int = 2) -> tuple[int, list[list[tuple[str, int]]]]:
+    """What a candidate N1 rule would merge, read off the index vocabulary.
+
+    The rule runs on the already normalised index terms (the real rule would
+    run inside `normalize`, before the final ae→e fold, so this is an
+    approximation). Returns the number of terms the rule changes and the merge
+    groups: index terms that would become one, as (term, passages) — sorted by
+    the second-largest member, so a group where both sides are frequent comes
+    first. Terms in fewer than `min_doc` passages are skipped (OCR noise).
+    """
+    import re
+    rx = re.compile(pattern)
+    groups: dict[str, list[tuple[str, int]]] = {}
+    changed = 0
+    for term, doc in con.execute("SELECT term, doc FROM vocab WHERE doc >= ?", (min_doc,)):
+        new = rx.sub(replace, term)
+        changed += new != term
+        groups.setdefault(new, []).append((term, doc))
+    merges = [sorted(g, key=lambda x: -x[1]) for g in groups.values() if len(g) > 1]
+    merges.sort(key=lambda g: -g[1][1])
+    return changed, merges
+
+
+def _context(con, term: str, width: int = 90) -> str:
+    """One line of original text holding the index term."""
+    import re
+    import kb
+    r = con.execute("SELECT p.text FROM fts JOIN passage p ON p.id = fts.rowid WHERE fts MATCH ? LIMIT 1",
+                    (f'"{term}"',)).fetchone()
+    if not r:
+        return ""
+    for line in r[0].split("\n"):
+        if term in kb._TOKEN.findall(kb.normalize(line, join_lines=False)):
+            line = re.sub(r"\s+", " ", line).strip()
+            return line[:width]
+    return ""
+
+
+def cmd_probe(args, con) -> int:
+    import kb
+    pairs = yaml.safe_load((Path(__file__).resolve().parent / "spelling_pairs.yml").read_text(encoding="utf-8"))["pairs"]
+    wanted = {frozenset((kb.normalize(str(p["a"])), kb.normalize(str(p["b"])))) for p in pairs}
+    changed, merges = probe(con, args.pattern, args.replace, min_doc=args.min_doc)
+    total = len(merges)
+    listed = [g for g in merges if any(frozenset((a[0], b[0])) in wanted for a in g for b in g if a != b)]
+    print(f"rule {args.pattern!r} → {args.replace!r}: changes {changed} index terms (≥{args.min_doc} passages), "
+          f"{total} merge groups, {len(listed)} of them pairs listed in spelling_pairs.yml")
+    print("✓ = a pair listed in spelling_pairs.yml; read the rest: a merge of two different words is a collision\n")
+    for g in merges[:args.top]:
+        mark = "✓" if any(frozenset((a[0], b[0])) in wanted for a in g for b in g if a != b) else " "
+        print(f"{mark} " + "  +  ".join(f"{t} ({d})" for t, d in g[:5]) + (" …" if len(g) > 5 else ""))
+        if args.context:
+            for t, _ in g[:3]:
+                print(f"      {t:>18s}: {_context(con, t)}")
     return 0
