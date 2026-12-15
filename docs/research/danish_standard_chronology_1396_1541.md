@@ -749,11 +749,12 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > full-resolution images of Heljeback 2016:1 Nr 2, 5, 13 (and inventory numbers).
 > **Correction — Nr 13 read by the curator (2026-12-15):** the reverse has the star and the mint name ends «-ND», not «-ED»: a
 > **Lund** coin with a **star**. Heljeback's appendix attribution (Lund) stands; the hypothesis «a Næstved coin filed as Lund» above is
-> withdrawn. What it shows instead: the star is not Næstved's alone — Heljeback's own rule («*Næstved … stjärna*», «*Lund … ros,
-> treklöver eller kors*») does not hold for every piece, so the mark alone does not decide the mint; the legend does. Hypothesis,
-> unverified: a star-marked Lund issue continues Næstved's mark at the start of Lund (same Comhaer mint masters), which would fit its
-> 11 lot (67,11 %). Consequence for the draft: the «misattribution» explanation of the high Lund readings loses its only concrete case;
-> what remains is the text/appendix slip on 80,96 / 81,02 %, which leaves one Lund piece at ≈ 81 % either way.
+> withdrawn. The star is not a Næstved-only mark (curator 2026-12-15): the rule goes back to Hauberg 1886 s. 166 («*Stjernen i
+> Omskriften viser, at denne er udmyntet i Næstved; Udmyntningerne fra Lund have en Rose, et Kløverblad eller et Kors*»), repeated by
+> Heljeback s. 3, and Nr 13 contradicts it — the mark does not decide the mint, the legend does. ~~Hypothesis: a star-marked Lund issue
+> continues Næstved's mark~~ — dropped the same day: it rests on the star being Næstved's, which it is not. Draft: the third explanation
+> («misattribution / grouped together») removed, nothing about the star written (curator 2026-12-15); what remains of the topic is
+> the text/appendix slip on 80,96 / 81,02 %, which leaves one Lund piece at ≈ 81 % either way.
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
