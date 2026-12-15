@@ -281,6 +281,20 @@ repaired from what searches show, C no longer tests `--xl` blind.
 | B (15), plain | 9 / 12 | 15 | 12 / 15 |
 | B, `--xl` | 12 / 13 | 13 | 11 / 15 |
 
+After the spelling rules of 2026-12-15 (plan `docs/plans/kb_spelling_normalisation.md`,
+steps 4–7; normaliser version 7):
+
+| | whole corpus: top 10 / top 50 | same kind: top 10 | `--work`: rank 1 / top 10 |
+|---|---|---|---|
+| C, plain | 0 / 0 | 0 | 2 / 4 |
+| C, `--xl` | 9 / 13 | 11 | 12 / 17 |
+| A, plain | 18 / 19 | 19 | 17 / 22 |
+| A, `--xl` | 18 / 19 | 18 | 15 / 22 |
+| B, plain | 9 / 14 | 15 | 11 / 15 |
+| B, `--xl` | 11 / 14 | 13 | 11 / 15 |
+| D (23), plain | 13 / 17 | 15 | 16 / 22 |
+| D, `--xl` | 12 / 14 | 12 | 13 / 19 |
+
 Half of C is still outside the top 50 across the whole corpus. Narrowing by
 `--work` or `--kind` matters more than before: the corpus grew about six times
 since round 5, and 83 % of its passages are editions of acts.

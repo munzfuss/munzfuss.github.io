@@ -80,6 +80,18 @@ class Normalisation(unittest.TestCase):
                          ("üͤber", "über")):
             self.assertEqual(kb.normalize(old), kb.normalize(new))
 
+    def test_spelling_rules_of_2026_12_15(self):
+        """Rules accepted in plan kb_spelling_normalisation step 4."""
+        n = lambda s: kb.query_terms(s)  # noqa: E731
+        for old, new in [("Cancelliet", "Kancelliet"), ("Ducaten", "Dukaten"), ("gheweghen", "gewegen"),
+                         ("seyn", "sein"), ("Kayser", "Kaiser"), ("qvittering", "kvittering"),
+                         ("auff", "auf"), ("hafve", "have"), ("Kiøbenhavn", "København"),
+                         ("gracia", "gratia"), ("michi", "mihi"), ("iij", "iii"), ("hwor", "hvor")]:
+            self.assertEqual(n(old), n(new), old)
+        # rejected: short c-words, German w, das/dass
+        for a, b in [("con", "kon"), ("war", "var"), ("das", "dass"), ("nicht", "niht")]:
+            self.assertNotEqual(n(a), n(b), a)
+
     def test_money_signs_and_unit_abbreviations(self):
         """«ℳ» became the letter M under NFKD; a lone «ß» is the Schilling sign
         and «Rthlr.» the Reichsthaler (plan kb_spelling_normalisation, step 5)."""

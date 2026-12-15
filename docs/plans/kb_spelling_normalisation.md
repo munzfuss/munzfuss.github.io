@@ -189,3 +189,73 @@ OCR damage that differs from word to word.
   the corpus writes it in two words. Check: «Einfuhrverbot fremde Scheidemünze»
   `--work schou-1795` now reaches the 1671 Forbud through «småmønt». Forms filed
   `absent` before this get recounted by `term check` after the step-7 rebuild.
+- 2026-12-15 — step 7 done: the 13 step-4 rules written into `variants.yml`,
+  one rebuild, all sets measured before (index and code at `2c07305`, rebuilt
+  into a scratch db) and after. Whole corpus rank 1 / top 10 / top 50 · same
+  kind top 10 · within the work rank 1 / top 10:
+
+  | Set | before | after |
+  |---|---|---|
+  | A plain | 4/16/17 · 17 · 16/22 | 4/18/19 · 19 · 17/22 |
+  | A `--xl` | 3/16/17 · 17 · 13/20 | 2/18/19 · 18 · 15/22 |
+  | B plain | 3/9/12 · 15 · 12/15 | 2/9/14 · 15 · 11/15 |
+  | B `--xl` | 4/12/13 · 13 · 11/15 | 4/11/14 · 13 · 11/15 |
+  | C plain | 0/0/0 · 0 · 1/3 | 0/0/0 · 0 · 2/4 |
+  | C `--xl` | 4/7/9 · 9 · 9/14 | 3/9/13 · 11 · 12/17 |
+  | D plain | 3/13/17 · 14 · 16/22 | 7/13/17 · 15 · 16/22 |
+  | D `--xl` | 7/11/13 · 12 · 12/20 | 7/12/14 · 12 · 13/19 |
+
+  Cases that went down were traced passage by passage (every passage now
+  ranked above the gold, and which of its words matches only under the new
+  rules): all of them are correct folds that bring MORE relevant passages in —
+  «Rdlr.», «Dlr.» now count as rigsdaler (B1 sølvkrone 11 → 25 whole corpus),
+  «Ducaten» as dukat (B6 `--xl` same kind 1 → 25), «Mk.» as mark (D10 2 → 6).
+  No wrong merge was found, so no rule was removed. Campen / Kampen: in the
+  corpus «Campen» is nearly always the town Kampen (Hanserecesse, Secher
+  «Campen, Svollen och Deventer»), so the merge is right; Geert van Campen in
+  Wilcke 1919 is the one name it touches.
+  `term check` after the rebuild: 12 forms filed `absent` are found now (karater,
+  gheandert, Kupffergeld, påskdag, Münzsteigerung, stegring, locutio*, fint
+  silver, finsilver, gyldengylden, ummeschrift, Römisch Reich) and were put back
+  by hand with their languages (the passages' language is the work's, not the
+  word's, so it cannot be read from the index).
+- 2026-12-15 — step 8, fresh check (curator's request): 15 source passages in
+  none of the sets (nds, la, da, de; ß/₰, Rthlr., mrk./rdlr., Ducaten, gracia,
+  michi, nichil, gheweghen, Kiøbenhafn, qvarteerne, Myntmester, eyn), each
+  queried as a person would type it in modern spelling; rank before (`2c07305`)
+  → after, whole corpus / within the work, plain:
+
+  | # | Source passage (work, page, file:line) | Query | plain | `--xl` |
+  |---|---|---|---|---|
+  | S1 | «mark gheweghen verde halve mark Lubesch» (Hanserecesse I 7, p. 499, koppmann_1893…bd7.extract.txt:23700) | penning schroden mark gewegen verdehalve mark lubesch | 5→2 / 1→1 | 29→3 / 3→2 |
+  | S2 | «michi tocius Cowsitatus Hollandie» (Lübeck UB 1, p. 130, luebeck_ub_1843_teil1.extract.txt:5172) | rex Alemanie mihi totius comitatus Hollandie dominium commiserit | 1→1 / 1→1 | 1→1 / 1→1 |
+  | S3 | «WALDEMARUS , dei gracia dux Jucie» (Dipl. Flensb. 1, p. 14, sejdelin_1865…bd1.extract.txt:643) | Waldemarus dei gratia dux Jutie omnibus presens scriptum cernentibus | 25→2 / 2→1 | 25→2 / 2→1 |
+  | S4 | «ad nos spectat , nichilominus» (Dipl. Flensb. 1, p. 217, …bd1.extract.txt:9536) | ducatus Slesvicensis hereditario iure nihilominus subditos domine Elizabet | 1→1 / 1→1 | 1→1 / 1→1 |
+  | S5 | «Frederik dend anden krønet udi Kiøbenhafn» (Secher 1, p. 55, secher/bd1/pages/0087.txt:11) | kong Frederik den anden kronet i København af Danmarks riges råd | — / 9→8 | — / 9→8 |
+  | S6 | «officererne i qvarteerne skal gotgiøris» (Secher 6, p. 444, secher/bd6/pages/0469.txt:35) | hvor mange heste officererne i kvartererne skal godtgøres | 37→38 / 2→2 | 37→38 / 2→2 |
+  | S7 | «100 mrk. hvider 20 rdlr. … voris myntmester sin største flid» (Secher 4, p. 505, secher/bd4/pages/0518.txt:11–12) | af 100 mark hvider 20 rigsdaler vores møntmester sin største flid | 3→2 / 1→1 | 4→9 / 1→1 |
+  | S8 | «Münz- Schreiber ſoll ein gleichmaͤßiges Gehalt von 180. Rthlr.» (Hirsch 5, p. 13, hirsch_1759…theil5.extract.txt:5434) | Münzschreiber gleichmäßiges Gehalt 180 Reichstaler Wardein | 1→1 / 1→1 | 1→1 / 1→1 |
+  | S9 | «Gulden ſechs vmb eyn Kolsmarg Silbers» (Hirsch 1, p. 65, hirsch_1756…theil1.extract.txt:20440) | Münzmeister sollen der vorgeschriebenen Gulden sechs um eine Kölner Mark Silbers geben | 7→7 / 4→4 | 6→15 / 1→2 |
+  | S10 | «Ungerſche, Beheimiſche Ducaten … wiſſer penninge» (Hirsch 1, p. 50, …theil1.extract.txt:18169) | ungarische böhmische Dukaten jeglichen für zwanzig weißer Pfennige | — / —→127 | —→186 / 33→19 |
+  | S11 | «Item 12 ß 3 ₰ mynde fore win» (Piorr 2021, p. 252, piorr_2021….extract.txt:12668) | Rechnungsführer Königin Bier Wein Rathauskeller 12 Schilling 3 Pfennig | 1→1 / 1→1 | 1→1 / 1→1 |
+  | S12 | «3098 rinske g. 18 ß 3 ₰ lub.» (Piorr 2021, p. 395, …extract.txt:20615) | 3098 rinske gylden 18 skilling 3 penning lybsk | 1→2 / 1→1 | 2→1 / 1→1 |
+  | S13 | «sende en Myntmester did, som skulde slaae noget Mynt» (Norske Rigsregistranter 1, p. 420, b01/pages/0430.txt:4) | sende en møntmester did som skulle slå noget mønt der i riget | 163→163 / 2→2 | — / 5→11 |
+  | S14 | «gebe er auch keinen Schlegeschatz» (NSA 1881–86, p. 68, …extract.txt:27843) | Herren keine Besoldung Schlagschatz Probationstage | 1→1 / 1→1 | 1→1 / 1→1 |
+  | S15 | «ingh^n guldsmed skall brende nogh^r hande mynth» (Rigslovgivning 1397–1513, p. 84, andersen_1989….extract.txt:3712) | ingen guldsmed skal brænde nogen hånde mønt som her i riget myntet er | 1→1 / 1→1 | 48→25 / 1→1 |
+
+  Better in 6 (S1, S3, S7 plain, S10, S12 `--xl`, S15 `--xl`), worse in 4 by a
+  few places (S6, S7 `--xl`, S9 `--xl`, S13 `--xl`), the rest unchanged — 8 of 15
+  are rank 1 already with a plain search. Every passage newly reaching a top 10
+  was checked for the word that brought it in: all were real equivalents
+  (gheweghen, michi, tocius, gracia, Jucie, nichilominus, Kjøbenhavn, Rdlr, Mk,
+  Rthlr, Ducaten, ß, righet); no false merge.
+  Still weak, and why (none is a rule the probe accepted):
+  - S5 «Kiøbenhafn» ≠ «København» (-fn / -vn) and «krønet» ≠ «kronet»;
+  - S6 «gotgiøris»: the kj/ki rule is k-only, «giø» (gjøre) is not folded;
+  - S10 Early New High German forms (Ungersche, Beheimische, iglichen,
+    zwentzig, wisser) — lexical, beyond spelling rules;
+  - S13 «slaae» / «Rig.et» (OCR full stop inside the word);
+  - «ℳ» occurs in no source passage of the corpus (only in our dossiers), so the
+    sign fix could not be tested on a source.
+  Candidates for a next round (each to be probed first): `(?<=g)[ij](?=oe)`,
+  `fn\b` → `vn`.

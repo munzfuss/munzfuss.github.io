@@ -56,5 +56,24 @@ rules:
   - {pattern: '\bcron',           replace: 'kron',    note: 'Crone/Krone, Croneguld/Kroneguld'}
   - {pattern: '\bfrdg\b',         replace: 'forordning', note: 'Frdg. (abbreviation in Wilcke)'}
 
+  # --- spelling rules probed on the index vocabulary (2026-12-15) ---------------
+  # Plan docs/plans/kb_spelling_normalisation.md step 4: each was run through
+  # `kb.py variants probe` and its top merges read; the table there gives the
+  # merges and the collisions seen. Rejected there: c→k for all words (com/kom,
+  # can/kan), w→v (German were/war), hw→v (hwor/vor), ss→s (das/dass).
+  - {pattern: '\bc(?=[aour]\w{4,})', replace: 'k', note: 'Cancelliet, Copenhagen, copman, Capitel, Conrad (5+ letters only: short words of other languages collide); one name pair: Campen / Kampen'}
+  - {pattern: '\bduc', replace: 'duk', note: 'Ducaten / Dukaten, ducat / dukat'}
+  - {pattern: 'gh', replace: 'g', note: 'MLG and old Danish: daghe, gheven, weghen, koningh, penninghe'}
+  - {pattern: 'ey', replace: 'ei', note: 'German: bey, seyn, eyn, drey, zwey, gemeynen'}
+  - {pattern: 'ay', replace: 'ai', note: 'Kayser, Mayntz, crayss, May'}
+  - {pattern: 'qv', replace: 'kv', note: 'Danish: qvittering, qveg, beqvem, qvinde'}
+  - {pattern: 'ff\b', replace: 'f', note: 'aff, breff, auff, hoff, straff, Gottorff'}
+  - {pattern: 'fv', replace: 'v', note: 'Danish: hafve, gifve, blifve, ofver, brefve'}
+  - {pattern: '(?<=k)[ij](?=oe)', replace: '', note: 'Danish: Kjøbenhavn, Kiøbenhavn, kjøbsted, kjøbmand'}
+  - {pattern: 'ci(?=[aeiou])', replace: 'ti', note: 'Latin: gracia, tercio, eciam, presencium, racione'}
+  - {pattern: '\b(mi|ni)ch(?=i)', replace: '\1h', note: 'Latin: michi, nichil, nichilominus (wider: German nicht / mich)'}
+  - {pattern: 'ij\b', replace: 'ii', note: 'Latin numerals iij, viij'}
+  - {pattern: '\bhw', replace: 'hv', note: 'Danish / Swedish: hwer, hwor, hwilken, hwad = hver, hvor, hvilken, hvad'}
+
   # --- last: vowel fold ------------------------------------------------------
   - {pattern: 'ae', replace: 'e', note: 'æ/e in old Danish (afsettelse/afsættelse, Wærdie/Werdie); runs after every rule that matches «ae»'}
