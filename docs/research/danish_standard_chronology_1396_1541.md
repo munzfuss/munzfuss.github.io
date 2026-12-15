@@ -645,6 +645,20 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > (0,79 g) holds 9 % less silver than the 12-lot Lübeck Dreiling of 1392 at 230 (1,02 g). Not an argument for an earlier date: Lübeck
 > pennies of 13–13¼ lot belong to c. 1350–1373, before Erik VII's coinage. No upper limit follows (744 or 768 would be possible for small
 > change struck lighter), so none is proposed without a weight.
+> **Sterling steps revised and heavy SHM sterlings measured (curator 2026-12-15).** Accepted «pure» silver S 14,5–15,8 lot: Lund
+> top step 13 lot needs S 15,95 (.810) — moved to **13¼ lot** (S 15,65, as the early Næstved 14-lot step at S 15,67; fine 0,65426 g);
+> further Lund assays .748 / .700 / .689 read as ≈ 11½–12½ lot (12 lot for .748 would need S 15,96). Lund .520 fits 9 lot at S 14,79 or
+> 8½ at 15,66. Næstved 14 lot kept: .857 also fits 14½ / 15 lot (S 15,13 / 14,63), but these give +4,5 / +8 % over three Lübeck pennies.
+> **Diameters.** SHM gives no diameter in any of 576 Galster-4 records; 574 have photos with a 1-mm ruler. Measured from 25 photos
+> (per-photo ruler calibration, 137,8–161 px/mm; coin extent by threshold; ±0,2 mm, computed, not a museum value): Sterling G 4,
+> 0,30–1,06 g — **15,1–16,4 mm** (20 pieces, incl. eight of 0,96–1,06 g from Bösarp); Hvid G 2 (Bösarp 1,12 / 1,13 / 1,16 g) — **19,0–19,4 mm**;
+> Lund G 9 0,85 g — 15,7 mm. Two «Sterling G 4» records have Hvid size: **SHM 3465854** (Skogaby, 1,08 g) 19,7–20,0 mm and **SHM 3415368**
+> (Bösarp, 1,43 g, already marked suspect) 19,1 mm. Same crown / ERICVS REX design as the Hvid (Galster 1966: the sterling has the
+> Hvid's «*ganske samme præg og omskrifter*»), so the diameter is the only visible distinction. Hypothesis: both are Hvide filed as
+> sterlings — 1,08 g lies in the Hvid range 0,97–1,16 g; 1,43 g is over it even as a Hvid. Settle: SHM re-check of the two objects
+> (diameter, die comparison with G 2 / G 3). The eight heavy Sterling-size pieces (0,96–1,06 g, +21–34 % over the 296 norm) are NOT
+> explained by this; Heljeback tab. 5 has a 0,98-g piece at 11 lot, so they are not a finer issue. Open: al-marco scatter or an
+> unrecorded heavier early count (the latter would put the 14-lot sterling ≥ 35 % over three Lübeck pennies).
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
