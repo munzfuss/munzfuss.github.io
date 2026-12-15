@@ -909,3 +909,15 @@ Primary language = DE (source research language). Fallback chain: `target → en
 - Not a CMS. Edits are code commits.
 - Not multi-user. Single researcher + Claude Code sessions.
 - No JavaScript-heavy interactions. Language switch is a link; sort/filter (if added) must degrade gracefully.
+
+## Project audit tooling
+
+> Moved verbatim from `CLAUDE.md` on 2026-12-15; CLAUDE.md keeps a one-paragraph summary under the same heading.
+
+Four scripts cover the project's mechanical-quality checks. Use them at session start (`audit_health.py`), at session end (`audit_prose.py` / `audit_i18n.py`), and continuously via the pre-commit hook.
+
+- **`scripts/audit_health.py`** — one-shot project-health dashboard with 9 sections (build / data completeness / per-location coin count / Hede seed state / cache freshness / prose lint / cross-lang i18n / TODOs / git). Run `.venv/bin/python scripts/audit_health.py --fast` for a ~5 s «morning briefing» before starting multi-step work; drop `--fast` for the full build-validation pass. `--json` for machine-readable; `--section A,B,C` to slice.
+- **`scripts/audit_prose.py`** — single-language linter for CLAUDE.md §0a / §0z / §2a / §2 / §0b violations across `data/**/*.yml` rendered-prose surfaces. `--rule '§N'` / `--language X` / `--location <NAME>` / `--staged` filters; `--json` output.
+- **`scripts/audit_i18n.py`** — cross-language consistency detector for DE/EN/UK triples. Catches missing translations, citation-count mismatches, catalog-ref divergences, length-ratio extremes, and the Müntzfuß-name-translation trap.
+- **`scripts/maintenance/trace_coin.py`** — seed-keyed coin locator + re-flow diff + curation-provenance. `trace <seed-id…>` for «where is this coin now»; `snapshot` / `diff` around a merge+absorb re-flow to separate real losses from id churn (see §9b — the ONLY sanctioned way to measure a re-flow); **`why <seed-id> [--field N]`** for «which curator decision made this value what it is» — mandatory before calling any value wrong, per §0b-1.
+- **`.githooks/pre-commit`** — seven checks, run only when the commit touches the relevant files: (1) `build.py --validate-only` HARD BLOCK; (2) `audit_prose.py --staged` HARD BLOCK on ERRORS, advisory on warnings (promoted 2026-09-03 once §W took the corpus to 0 errors — the error tier is §0z/§0a role-3 leaks and §2a fabricated non-words, none of which has a legitimate use; the WARNING tier will NOT be promoted, because all of §2 lives there and §2 tier 3 is house style, which by its own wording is never grounds to refuse a commit); (3) `audit_i18n.py` advisory; (4) `audit_v2.py --quick` (I1/I2/I3/I5/I8) HARD BLOCK on staged `data/v2/**`; (5) `validate_decisions.py` structural + `--check-members` (member-resolution) HARD BLOCK on staged `merge_decisions/**`; (6) `audit_lost_citations.py` HARD BLOCK on staged `final/**`; (7) `verify_reflow.py` HARD BLOCK on losses against HEAD on staged `final/**`. **Install once per clone via `./scripts/install_hooks.sh`** — sets `git config core.hooksPath .githooks`. Bypass per-commit with `git commit --no-verify`. See `.githooks/README.md` for what blocks and why.
