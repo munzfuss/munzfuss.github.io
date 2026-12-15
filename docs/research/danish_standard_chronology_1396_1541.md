@@ -678,7 +678,7 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 >     umiddelbart at være tegn på, at Lundemønten åbnede tidligere end omkring 1412-1413*»; oldest hoards only or mainly Næstved;
 >     Bösarp (Skåne) only Næstved (Norström 1906, via Heljeback); Gerrit Comhaer's gravestone in Lund as the realm's mint master
 >     (d. by 1419). For — only the XRF highs. Not supported.
-> (b) **Lund opened c. 1412/13 at 11–12 lot (an improved coin):** for — 8 of 13 Lund XRF ≥ .65 (≈ 10¾–13 lot at S 15,5); Märcher s. 380:
+> (b) **Lund opened c. 1412/13 at 11–12 lot (an improved coin):** for — 7 of 13 Lund XRF ≥ .65, .653–.810 (≈ 10¾–13 lot at S 15,5; «8 of 13» corrected 2026-12-15 — recount: .8102 .7475 .7002 .6885 .6711 .6701 .6534); Märcher s. 380:
 >     complaints «*aftog … markant*» at the same time, though «*Om mønterne fra Lund så var bedre, er ret tvivlsomt*»; Heljeback's
 >     «*mellanfas*». Against — the city ratings: 1410 mark of sterling = 11 ß (≈ 2,06 Pf / piece), 1411 and 1418 «2 penninghe». Lübeck
 >     struck no penny 1411–22 (Hohlgeld forbidden); the penny of account from the Witten 1411, 208 / 12 lot, is 0,2108 g fine, so
@@ -723,6 +723,10 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > Wismar 01.11.1411 (HR I 6 50 § 3) «*de munte uppe Schone unde anderswor*». Kilder heads them «Klage over Skane-mønten», Märcher reads
 > the complaints as about money on the Skåne market. If «munte» meant a mint in Skåne, Lund would be active in 1411 — hypothesis,
 > unverified; settle by reading the full recesses (HR I 6, cached) for the context of «munte».
+> **Adopted in the draft (curator 2026-12-15):** Lund's upper step 13¼ lot replaced by «на початку, за звітом 1410 р.» 9¾ lot / 296
+> (fine 0,48144 g); the comment weighs the high XRF readings — unlikely as a Lund standard and before 1406 (Bösarp, mint masters 1413),
+> improvement contradicted by the 1418 rating (+29–41 % over 2 Pf of account), three unverified explanations (surface, improvement,
+> joint grouping).
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
