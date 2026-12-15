@@ -86,10 +86,11 @@ class Normalisation(unittest.TestCase):
         for old, new in [("Cancelliet", "Kancelliet"), ("Ducaten", "Dukaten"), ("gheweghen", "gewegen"),
                          ("seyn", "sein"), ("Kayser", "Kaiser"), ("qvittering", "kvittering"),
                          ("auff", "auf"), ("hafve", "have"), ("Kiøbenhavn", "København"),
-                         ("gracia", "gratia"), ("michi", "mihi"), ("iij", "iii"), ("hwor", "hvor")]:
+                         ("gracia", "gratia"), ("michi", "mihi"), ("iij", "iii"), ("hwor", "hvor"),
+                         ("Kiøbenhafn", "København"), ("forskrefne", "forskrevne"), ("krønet", "kronet")]:
             self.assertEqual(n(old), n(new), old)
         # rejected: short c-words, German w, das/dass
-        for a, b in [("con", "kon"), ("war", "var"), ("das", "dass"), ("nicht", "niht")]:
+        for a, b in [("con", "kon"), ("war", "var"), ("das", "dass"), ("nicht", "niht"), ("Kronen", "krönen")]:
             self.assertNotEqual(n(a), n(b), a)
 
     def test_money_signs_and_unit_abbreviations(self):

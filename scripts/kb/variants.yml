@@ -74,6 +74,8 @@ rules:
   - {pattern: '\b(mi|ni)ch(?=i)', replace: '\1h', note: 'Latin: michi, nichil, nichilominus (wider: German nicht / mich)'}
   - {pattern: 'ij\b', replace: 'ii', note: 'Latin numerals iij, viij'}
   - {pattern: '\bhw', replace: 'hv', note: 'Danish / Swedish: hwer, hwor, hwilken, hwad = hver, hvor, hvilken, hvad'}
+  - {pattern: '(?<=[aeiouy])f+n(?=(?:s|e|et|ets|ene|er)?\b)', replace: 'vn', note: 'Danish -fn: Kiøbenhafn, Christianshafn, nafn, gifne, forskrefne = -vn (2026-12-15; one stray merge: German Hafner / Danish havner)'}
+  - {pattern: '\bkroen(?=(?:et|ede|ing|inge|ingen|s)\b)', replace: 'kron', note: 'Danish krønet / krøning = kronet / kroning; not the bare stem: German krönen / Kronen'}
 
   # --- last: vowel fold ------------------------------------------------------
   - {pattern: 'ae', replace: 'e', note: 'æ/e in old Danish (afsettelse/afsættelse, Wærdie/Werdie); runs after every rule that matches «ae»'}

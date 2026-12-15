@@ -259,3 +259,10 @@ OCR damage that differs from word to word.
     sign fix could not be tested on a source.
   Candidates for a next round (each to be probed first): `(?<=g)[ij](?=oe)`,
   `fn\b` → `vn`.
+- 2026-12-15 — two more rules after the fresh check (S5), probed first:
+  `(?<=[aeiouy])f+n(?=(?:s|e|et|ets|ene|er)?\b)` → `vn` (Kiøbenhafn, Christianshafn,
+  nafn, gifne, forskrefne, stefne, lefnet = -vn; one stray merge: German Hafner /
+  Danish havner) and `\bkroen(?=(?:et|ede|ing|inge|ingen|s)\b)` → `kron` (krønet,
+  krøning; the bare stem would merge German krönen with Kronen). Rebuilt and
+  re-measured: S5 not found → rank 1 (whole corpus and within the work, plain and
+  `--xl`); sets A–D and the other 14 fresh passages unchanged in every column.
