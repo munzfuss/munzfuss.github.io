@@ -670,6 +670,26 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > the heaviest piece is the tail, not the norm; the «heaviest whole specimen» yardstick holds for small samples only (Hvid n = 5,
 > bottom Penning n = 2); here the mean is the measure: 0,716 g is −9,4 % to 296 (single losses from Bösarp churchyard, worn /
 > corroded), the Flensborg hoard (c. 8100 pieces) 0,78 g −1,3 %. Lund G 9: 25 whole pieces, CV 24,7 %, max 0,90 g (+1,7 sd).
+> **Lund: start date and starting fineness (2026-12-15, open — curator to choose).** All held finenesses: Næstved — Hauberg .6059,
+> Galster (danskmoent epomg4 «*Finhed: 0,606-0,857*»), Lindahl .629 / .857, Heljeback XRF Nr 3–15 .659–.810 (8); Lund — Galster
+> (epomg9 «*0,50-0,560*»), Heljeback XRF Nr 2–22 .520–.810 (13), Lindahl .532, Hauberg .545. The draft had omitted Galster's two ranges.
+> Heljeback's highest Lund (.8102) equals his highest Næstved (.8096): a separate Lund 13¼-lot step is not visible in the data.
+> (a) **Earlier Lund start (before 1412):** against — Märcher 2018 s. 380: the Comhaer were mint masters in Lund 1413, «*der synes ikke
+>     umiddelbart at være tegn på, at Lundemønten åbnede tidligere end omkring 1412-1413*»; oldest hoards only or mainly Næstved;
+>     Bösarp (Skåne) only Næstved (Norström 1906, via Heljeback); Gerrit Comhaer's gravestone in Lund as the realm's mint master
+>     (d. by 1419). For — only the XRF highs. Not supported.
+> (b) **Lund opened c. 1412/13 at 11–12 lot (an improved coin):** for — 8 of 13 Lund XRF ≥ .65 (≈ 10¾–13 lot at S 15,5); Märcher s. 380:
+>     complaints «*aftog … markant*» at the same time, though «*Om mønterne fra Lund så var bedre, er ret tvivlsomt*»; Heljeback's
+>     «*mellanfas*». Against — the city ratings: 1410 mark of sterling = 11 ß (≈ 2,06 Pf / piece), 1411 and 1418 «2 penninghe». Lübeck
+>     struck no penny 1411–22 (Hohlgeld forbidden); the penny of account from the Witten 1411, 208 / 12 lot, is 0,2108 g fine, so
+>     2 Pf = 0,4216 g (computed). Sterling at 296: 9 lot 0,4444 g (+5,4 %), 9¾ 0,4814 (+14 %), 11 lot 0,5431 (+29 %), 12 lot 0,5925
+>     (+41 %). The 1418 rating, when Lund was the only mint (Märcher), fits 9 lot. Classical assays of Lund (Galster .500–.560,
+>     Lindahl .532, Hauberg .545) all 8–9 lot; Stefke 9–8½. Hypothesis only, weaker than (c).
+> (c) **Lund opened at the 1410 level, 9¾ lot, falling to 9 (1439 complaint) / 8½ (Stefke; Galster .500 at S 15,06):** fits the
+>     documents and the classical assays (Galster .560 → 9¾ at S 14,70; XRF .579 / .588 → S 15,20 / 15,43). Leaves the XRF highs
+>     unexplained (hypotheses, unverified: surface enrichment of uncleaned pieces — Heljeback's own Källkritik names «*urlakning*»; the
+>     XRF lows .520–.540 do match the chemical assays, so no uniform bias is shown; or star / rose attribution — his table 5 groups
+>     G 4 / G 9 together). Settle: a destructive or cleaned-section assay of Heljeback Nr 2 and 5; Stefke 1995 n. 110 (basis of 9–8½).
 
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
