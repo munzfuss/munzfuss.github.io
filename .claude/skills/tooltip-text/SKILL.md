@@ -44,6 +44,11 @@ tooltip OUTSIDE the tables (timeline bars, filter chips, card rows) is a CSS
 1. **Source bold, words italic, nothing else styled.** Our own connecting
    sentence («Карбовано в імʼя Erik VII; фактичною регенткою була
    Margrete I…») stays plain. Do not bold a value or a conclusion.
+   **One exception — the bound headings of a compiled range's «[ ]»
+   tooltip** (attribution `basis_note`, curator 2026-12-15: the years must
+   stand out, not only the works): each heading («Початок бл. 1365 р.:»,
+   «Кінець 1379/81 р.:») is bold on its own line, and an empty line
+   separates one bound's group from the next.
 2. **Bold = the designation a reader can look up:** surname or publisher, year,
    and the locator (page, number) when there is one. Same form as the
    pipeline's own tooltips (`scripts/lib/render.py::uncertainty_mark`).
