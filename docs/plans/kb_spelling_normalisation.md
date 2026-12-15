@@ -1,0 +1,95 @@
+# kb: spelling normalisation and synonymy — plan (2026-12-15)
+
+Goal: a query in today's spelling, or in another period's spelling, finds the
+passage whatever spelling the source used. This applies to Danish, German,
+Middle Low German, Latin and Swedish. Starting point: the set C misses that
+remain after `--xl` (`8870874`) are all lexical, not semantic: «copperghelt»,
+«Dähnischen Cronen-Fuß», «Smaa-Myndt», «ℳ gheweghen», «wågen mark». Embeddings
+were weighed and deferred, see README §«Cross-language search».
+
+## Four layers — each problem goes to exactly one
+
+| Layer | What it handles | Where | Applies |
+|---|---|---|---|
+| **N1 orthographic fold** | spellings of ONE word of one language: C/K, ck/k, ntz/nz, ß/ss, th/t, v/u, æ/e, double letters | `variants.yml` (regex, symmetric) | text + query; needs `kb.py build` |
+| **N2 symbols and abbreviations** | ℳ = mark, ß = Schilling, Rthlr / Rdlr / Rbthlr, ʒ, ⅌ | `kb.py` normaliser (symbols); `terms.yml` (abbreviations as forms) | symbols at index time, abbreviations at query time |
+| **N3 compounds** | «Smaa-Myndt» / «småmønt», «Cronen-Fuß» / «Kronenfuß», «golt gulden» / «Goldgulden» | `compound_splits`, extended from query words to every `terms.yml` form | query time |
+| **S synonymy** | different words or languages: Kupfergeld / kobberpenge / copperghelt | `terms.yml` + `--xl` | query time |
+
+Rule for the boundary: if the two spellings would be the SAME word to a reader
+of that language and period, it is N1; otherwise S. N1 rules are global: the
+normaliser does not know a passage's language, and the query never does. So
+every N1 rule is checked against collisions in ALL languages (Latin «cum»,
+Danish «sted» and German «Stadt» live in one vocabulary).
+
+Not foldable, and left alone: Fraktur OCR «ſ» read as «f» («fein» / «sein»,
+«fich» / «sich», both forms are real words, 3 046 / 8 626 passages), and
+OCR damage that differs from word to word.
+
+## Steps
+
+1. **Inventory of the lists we already have.** CLAUDE.md §2 tier-3 table
+   (Müntz/Münz, biß/bis, Marck/Mark, Cöllnische/Kölnische, Thaler/Taler,
+   Courant/Kurant, Groß/Gross), `variants.yml` (28 rules), the
+   `nominal_synonyms.py` and `mint_registry.py` folds, docs/GLOSSARY.md. One
+   table: variant pair → language → already covered (by which rule) or not.
+
+2. **A rule probe, `kb.py variants probe '<pattern>' '<replace>'`.** Read-only
+   on the index vocabulary (`fts5vocab`, no rebuild): how many vocabulary terms
+   the rule changes, how many pairs it MERGES (both forms present), the merged
+   pairs sorted by passage count, and for each a context line from either side.
+   A merge of two different words is a collision. The rule is accepted only
+   when the top collisions are read and found harmless. This replaces «add the
+   rule, rebuild, hope».
+
+3. **Set D: spelling.** About 20 cases, at least 3 per language (da, de, nds,
+   la, sv), each a passage already quoted in `refs_pool.yml`, queried in a
+   DIFFERENT spelling of the same language (modern for an old print, or the
+   reverse). Written before any new rule, like B and C. The current figures are
+   recorded as the baseline.
+
+4. **Candidate N1 rules, per language.** Each one goes through the probe
+   before a rebuild. Hypotheses, not decisions:
+
+   | Language | Candidates |
+   |---|---|
+   | de | c→k before a/o/u/r/l (Cron, Cöln, Courant: in part already); tz→z (Müntz, partly); ff→f («auff»); ey/ay→ei; y→i («seyn»); dt→t (done); gk/gck→k («Margk»); final -th |
+   | nds | c→k word-initial (copper, Crone); gh→g («gheweghen», «penninghe»); doubled vowels oe/ee/aa as length marks; y→i («pennyng»); w/u/v («wulle»); cz/tz |
+   | da | c→k (Christian/Kristian, Croneborg); q/qv→kv («qvarteer»); double consonants ff/dt («sølff», partly); w→v («wærdie»); ij→y; ou/ø |
+   | la | ae→e (done, global); ti/ci before a vowel (tercio/tertio); u/v and i/j; michi/mihi, nichil/nihil (ch/h); single/double consonants (litera/littera) |
+   | sv | w→v («wågen»), hw→v, fv/ff→v («silfver»), å/aa (done), ä/æ (done via ae→e) |
+
+   Order: the rules with most merges and fewest collisions first.
+
+5. **N2 symbols.** ℳ, ₰ (penning), ß as a word of its own (it already folds to
+   «ss», 8 358 passages: check that the Schilling symbol and the letter do not
+   collide), ʒ; then the abbreviation forms (Rthlr., Rdlr., Rbd., Mk., Sk., ß l.)
+   into `terms.yml` concepts. Symbols need a rebuild; abbreviations do not.
+
+6. **N3 compounds for `terms.yml` forms.** In `_fts_expr`, each single-word
+   form gets the same `compound_splits` alternatives as a query word
+   («smaamoent» → «smaa moent»); and a two-word form also matches its closed
+   compound when that is indexed («golt gulden» ↔ «goldgulden»). Query-time
+   only. Tested on the C misses.
+
+7. **One rebuild, then measure.** All accepted N1 + N2 rules at once, `kb.py
+   build`, then A / B / C / D, plain and `--xl`. Keep a rule only if no set
+   loses a case it had. A rule that loses one is undone, its probe output
+   recorded in `variants.yml` as a note, so it is not tried again.
+
+8. **Record.** `variants.yml` notes (pair, language, merges, the collision
+   checked), README §«Normalisation» and the measurement table, tests in
+   `tests/test_kb_search.py` for every new fold and for one collision that must
+   stay apart, and this plan's log below.
+
+## Risks
+
+- A global N1 rule merges words of other languages. The probe and set D are
+  the guard; a doubtful rule stays out.
+- Every N1 rule costs one rebuild (~2 min), so they are batched (step 7).
+- Set C stops being blind once the term list is repaired from its misses, so
+  report C before and after separately, and judge by D and B.
+
+## Log
+
+- 2026-12-15 — plan written.
