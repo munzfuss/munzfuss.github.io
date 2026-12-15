@@ -288,3 +288,34 @@ def cmd_term(args) -> int:
         print(f"✗ {e} — nothing written", file=sys.stderr)
         return 2
     return 0
+
+
+def cmd_variants(args) -> int:
+    """`kb.py variants pairs`: is each spelling pair already folded, and how
+    many passages hold each form (spelling_pairs.yml)."""
+    import sqlite3
+    import kb
+    con = sqlite3.connect(args.db)
+    pairs = yaml.safe_load((Path(__file__).resolve().parent / "spelling_pairs.yml").read_text(encoding="utf-8"))["pairs"]
+
+    def n(form: str) -> int:
+        expr = fts_phrase(form.rstrip("*"))
+        return con.execute("SELECT count(*) FROM fts WHERE fts MATCH ?", (expr.rstrip("*"),)).fetchone()[0] if expr else 0
+
+    rows, tally = [], {}
+    for p in pairs:
+        a, b = kb.normalize(str(p["a"])).split(), kb.normalize(str(p["b"])).split()
+        state = "folded" if a == b else "OPEN"
+        if state == "OPEN" and "".join(a) == "".join(b):
+            state = "OPEN (compound)"
+        if args.lang and p["lang"] != args.lang:
+            continue
+        rows.append((p["lang"], state, p["a"], n(str(p["a"])), p["b"], n(str(p["b"])), p["from"],
+                     " ".join(a), " ".join(b)))
+        tally[state] = tally.get(state, 0) + 1
+    for lang, state, a, na, b, nb, frm, ka, kbb in rows:
+        if args.open and state == "folded":
+            continue
+        print(f"{lang:4s} {state:16s} {a:>14s} {na:6d}  {b:<14s} {nb:6d}  {frm:11s} {ka} | {kbb}")
+    print(" · ".join(f"{k}: {v}" for k, v in tally.items()))
+    return 0

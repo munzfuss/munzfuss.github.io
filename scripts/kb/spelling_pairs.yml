@@ -1,0 +1,117 @@
+# Spelling pairs for the kb normaliser (plan: docs/plans/kb_spelling_normalisation.md).
+#
+# Each pair is two spellings of ONE word of one language and period, which a
+# search should treat as the same (layer N1 / N2 of the plan; different words
+# or languages belong in terms.yml instead). `kb.py variants pairs` reports, per
+# pair, whether the normaliser already folds it and how many passages hold each
+# form. `from` names where the pair was taken:
+#   claude-md-2   the tier-3 table of CLAUDE.md §2
+#   variants      a note of a rule in variants.yml
+#   nominal       scripts/lib/nominal_synonyms.py
+#   mint          scripts/lib/mint_registry.py aliases
+#   candidate     proposed for the plan's step 4 — a hypothesis until counted
+# A pair is a fact about spelling, not a decision to fold: whether a rule is
+# added is decided by its collision probe and the measurement (plan steps 2, 7).
+
+pairs:
+# --- German -------------------------------------------------------------------
+- {a: Müntz, b: Münz, lang: de, from: claude-md-2}
+- {a: Müntzfuß, b: Münzfuß, lang: de, from: claude-md-2}
+- {a: biß, b: bis, lang: de, from: claude-md-2}
+- {a: Marck, b: Mark, lang: de, from: claude-md-2}
+- {a: Cöllnische, b: Kölnische, lang: de, from: claude-md-2}
+- {a: Thaler, b: Taler, lang: de, from: claude-md-2}
+- {a: Courant, b: Kurant, lang: de, from: claude-md-2}
+- {a: Groß, b: Gross, lang: de, from: claude-md-2}
+- {a: Stadt, b: Stat, lang: de, from: variants}
+- {a: Stück, b: Stuck, lang: de, from: variants}
+- {a: Spezies, b: Species, lang: de, from: variants}
+- {a: Crone, b: Krone, lang: de, from: variants}
+- {a: Ducaten, b: Dukaten, lang: de, from: nominal}
+- {a: Glückstadt, b: Glückstatt, lang: de, from: mint}
+- {a: Cronen, b: Kronen, lang: de, from: candidate}
+- {a: Dähnischen, b: Dänischen, lang: de, from: candidate}
+- {a: Dennemarck, b: Dänemark, lang: de, from: candidate}
+- {a: auff, b: auf, lang: de, from: candidate}
+- {a: seyn, b: sein, lang: de, from: candidate}
+- {a: bey, b: bei, lang: de, from: candidate}
+- {a: Margk, b: Mark, lang: de, from: candidate}
+- {a: Silber, b: Sylber, lang: de, from: candidate}
+- {a: Loth, b: Lot, lang: de, from: candidate}
+- {a: Gehalt, b: Gehalth, lang: de, from: candidate}
+- {a: Probation, b: Probacion, lang: de, from: candidate}
+- {a: Müntzmeister, b: Münzmeister, lang: de, from: candidate}
+- {a: Muntzmaister, b: Münzmeister, lang: de, from: candidate}
+- {a: Reichsthaler, b: Reichstaler, lang: de, from: candidate}
+- {a: Wardein, b: Wardeyn, lang: de, from: candidate}
+- {a: Ordnung, b: Ordenung, lang: de, from: candidate}
+- {a: Vollziehung, b: Vollnziehung, lang: de, from: candidate}
+- {a: Schrot, b: Schrodt, lang: de, from: candidate}
+# --- Middle Low German -----------------------------------------------------------
+- {a: copper, b: kopper, lang: nds, from: candidate}
+- {a: copperghelt, b: kopperghelt, lang: nds, from: candidate}
+- {a: gheweghen, b: gewegen, lang: nds, from: candidate}
+- {a: penninghe, b: penninge, lang: nds, from: candidate}
+- {a: schillinghe, b: schillinge, lang: nds, from: candidate}
+- {a: ghelt, b: gelt, lang: nds, from: candidate}
+- {a: pennyng, b: penning, lang: nds, from: candidate}
+- {a: muntemester, b: muntmester, lang: nds, from: candidate}
+- {a: munte, b: munthe, lang: nds, from: candidate}
+- {a: sulvers, b: sulver, lang: nds, from: candidate}
+- {a: kraet, b: karat, lang: nds, from: variants}
+- {a: golt, b: gold, lang: nds, from: variants}
+- {a: lodich, b: lodigh, lang: nds, from: candidate}
+- {a: schal, b: scal, lang: nds, from: candidate}
+- {a: wichte, b: wicht, lang: nds, from: candidate}
+- {a: Lubesche, b: Lubeke, lang: nds, from: candidate}
+# --- Danish ----------------------------------------------------------------------
+- {a: Myndt, b: Mynt, lang: da, from: variants}
+- {a: Mynt, b: Mønt, lang: da, from: variants}
+- {a: Thold, b: Told, lang: da, from: variants}
+- {a: Lybeck, b: Lybek, lang: da, from: variants}
+- {a: vdi, b: udi, lang: da, from: variants}
+- {a: vnder, b: under, lang: da, from: variants}
+- {a: Daller, b: Daler, lang: da, from: variants}
+- {a: Kaaber, b: Kobber, lang: da, from: variants}
+- {a: afsettelse, b: afsættelse, lang: da, from: variants}
+- {a: Kiøbenhavn, b: København, lang: da, from: mint}
+- {a: Kjøbenhavn, b: København, lang: da, from: mint}
+- {a: Christian, b: Kristian, lang: da, from: candidate}
+- {a: qvarteer, b: kvarter, lang: da, from: candidate}
+- {a: Qvintin, b: Kvintin, lang: da, from: candidate}
+- {a: sølff, b: sølv, lang: da, from: candidate}
+- {a: wærdie, b: værdi, lang: da, from: candidate}
+- {a: Wærdi, b: Værdi, lang: da, from: candidate}
+- {a: Smaa-Myndt, b: småmønt, lang: da, from: candidate}
+- {a: Rigsdaller, b: Rigsdaler, lang: da, from: candidate}
+- {a: Rixdaler, b: Rigsdaler, lang: da, from: candidate}
+- {a: skilling, b: skiling, lang: da, from: variants}
+- {a: Croneborg, b: Kronborg, lang: da, from: candidate}
+- {a: Cronen, b: Kronen, lang: da, from: candidate}
+- {a: gielde, b: gælde, lang: da, from: candidate}
+- {a: Forordning, b: Forordningh, lang: da, from: candidate}
+- {a: Mark, b: Marck, lang: da, from: candidate}
+# --- Latin -----------------------------------------------------------------------
+- {a: monetae, b: monete, lang: la, from: candidate}
+- {a: tercio, b: tertio, lang: la, from: candidate}
+- {a: gracia, b: gratia, lang: la, from: candidate}
+- {a: michi, b: mihi, lang: la, from: candidate}
+- {a: nichil, b: nihil, lang: la, from: candidate}
+- {a: litera, b: littera, lang: la, from: candidate}
+- {a: denarii, b: denarij, lang: la, from: candidate}
+- {a: civitas, b: ciuitas, lang: la, from: candidate}
+- {a: Holsacie, b: Holsatiae, lang: la, from: candidate}
+- {a: marcha, b: marca, lang: la, from: candidate}
+- {a: solidi, b: solidj, lang: la, from: candidate}
+- {a: argentum, b: argentvm, lang: la, from: candidate}
+# --- Swedish ---------------------------------------------------------------------
+- {a: wågen, b: vågen, lang: sv, from: candidate}
+- {a: silff, b: silv, lang: sv, from: candidate}
+- {a: silfver, b: silver, lang: sv, from: candidate}
+- {a: hwit, b: vit, lang: sv, from: candidate}
+- {a: penniga, b: penningar, lang: sv, from: candidate}
+- {a: ortug, b: örtug, lang: sv, from: candidate}
+# --- symbols and abbreviations (N2) ----------------------------------------------
+- {a: ℳ, b: mark, lang: all, from: candidate}
+- {a: ₰, b: pfennig, lang: de, from: candidate}
+- {a: ß, b: schilling, lang: all, from: candidate}

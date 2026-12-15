@@ -93,3 +93,24 @@ OCR damage that differs from word to word.
 ## Log
 
 - 2026-12-15 — plan written.
+- 2026-12-15 — step 1 done: `scripts/kb/spelling_pairs.yml` (95 pairs: CLAUDE.md
+  §2 table, variants.yml notes, nominal / mint tables, and candidates per
+  language), checked by `kb.py variants pairs [--open] [--lang X]`. 35 already
+  fold. The open ones, grouped by the rule that would close them (each still a
+  hypothesis for the step 2 probe):
+  - **c→k**: Ducaten/Dukaten, copper/kopper, copperghelt (Cron- already folds);
+    Christian/Kristian is a name, both forms are kept apart unless the probe says otherwise.
+  - **gh→g** (nds): gheweghen, penninghe, schillinghe, ghelt.
+  - **y→i, ey→ei**: seyn, bey, Sylber, pennyng, Wardeyn.
+  - **w→v** (da, sv): wærdie, wågen, hwit. **qv→kv** (da): qvarteer, Qvintin.
+  - **ff→f / ff→v**: auff, sølff, silff; **fv→v** (sv): silfver.
+  - **iø, jø→ø** (da): Kiøbenhavn, Kjøbenhavn.
+  - **h after a vowel** (de): Dähnischen.
+  - **Latin**: ci/ti before a vowel (tercio, gracia), ch/h (michi, nichil),
+    i/j (denarij), u/v (ciuitas), single/double consonant (litera), Holsacie/Holsatiae.
+  - **not one rule**: biß/bis (ß folds to ss), Dennemarck/Dänemark, Margk,
+    Ordenung, Vollnziehung, Lubesche/Lubeke, gielde/gælde, Croneborg/Kronborg,
+    Smaa-Myndt/småmønt (a compound: step 6).
+  - **Found while counting — a normaliser bug**: «ℳ» becomes «M» by NFKD, so the
+    mark sign is indexed as the letter m (44 319 passages hold the token «m»).
+    «₰» is not in the corpus at all; «ß» alone already folds to «ss» (8 358).
