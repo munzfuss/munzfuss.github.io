@@ -116,11 +116,11 @@ class Terms(unittest.TestCase):
 class Probe(unittest.TestCase):
     def test_probe_reports_merges_and_skips_rare_terms(self):
         con = _con()
-        for i, t in enumerate(["copper kopper", "copper", "kopper", "cane"], 10):
+        for i, t in enumerate(["wer ver", "wer", "ver", "wol"], 10):
             con.execute("INSERT INTO fts(rowid, body) VALUES (?, ?)", (i, kb.normalize(t)))
-        _, merges = T.probe(con, "^c(?=[aour])", "k", min_doc=1)
-        self.assertEqual(merges, [[("copper", 2), ("kopper", 2)]])
-        changed, merges = T.probe(con, "^c(?=[aour])", "k", min_doc=3)
+        _, merges = T.probe(con, "^w", "v", min_doc=1)
+        self.assertEqual(merges, [[("ver", 2), ("wer", 2)]])
+        changed, merges = T.probe(con, "^w", "v", min_doc=3)
         self.assertEqual((changed, merges), (0, []))
 
 
