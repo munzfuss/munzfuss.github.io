@@ -138,3 +138,31 @@ OCR damage that differs from word to word.
   (form normalisation recomputed per n-gram: cached; the «all but one» step is
   limited to 3–8 concepts; the corpus manifest is read with the C YAML loader,
   which takes 3 s off every search).
+- 2026-12-15 — step 4 done: every candidate probed on the index vocabulary
+  (terms in ≥2 passages). Decisions — ACCEPT goes into the step-7 rebuild, the
+  regex runs on normalised text (æ→ae, ø→oe, å→aa already applied):
+
+  | Rule | Merges | Seen in the top merges | Decision |
+  |---|---|---|---|
+  | `^c(?=[aour])` → k | 3 387 | com/kom, can/kan, con/kon, cu/ku: short words of different languages | REJECT as is |
+  | `^c(?=[aour]\w{4,})` → k (5+ letters) | 2 511 | Cancelliet, Copenhagen, copman, Capitel, Conrad, Commissarier, Crafft, Costen; one name pair: Campen (Geert van) / Kampen | ACCEPT |
+  | `^duc` → duk | 23 | Ducaten, ducat, ducater; duce/duke (Latin/English, rare) | ACCEPT |
+  | `gh` → g | 9 994 | daghe, moghen, gheven, weghen, koningh, hertoghe, penninghe (MLG, old Danish); no collision in the top 20 | ACCEPT |
+  | `ey` → ei | 3 585 | bey, seyn, eyn, drey, zwey, gemeynen (German) | ACCEPT |
+  | `ay` → ai | 451 | Kayser, Mayntz, crayss; May/Mai | ACCEPT |
+  | `qv` → kv | 280 | qvittering, qveg, beqvem, qvinde, qvartal | ACCEPT |
+  | `ff\b` → f | 1 214 | aff, breff, auff, hoff, straff, Valkendorff, Gottorff; of/off (English, few) | ACCEPT |
+  | `fv` → v | 922 | hafve, gifve, blifve, ofver, brefve | ACCEPT |
+  | `(?<=k)[ij](?=oe)` → '' | 475 | Kjøbenhavn, Kiøbenhavn, kjøbsted, kjøbmand, skjøde | ACCEPT |
+  | `ci(?=[aeiou])` → ti | 2 546 | gracia, tercio, eciam, presencium, racione (Latin); Dacie/«datie» | ACCEPT |
+  | `^(mi\|ni)ch(?=i)` → \1h | 8 | michi, nichil, nichilominus (wider form hit German nicht/mich) | ACCEPT |
+  | `ij\b` → ii | 485 | iij, viij (Latin numerals); Dutch wij/bij against Danish forms | ACCEPT |
+  | `^hw` → hv | 115 | hwer, hwor, hwilken, hwad → Danish hver, hvor, hvilken, hvad | ACCEPT |
+  | `^hw` → v | 115 | hwor/vor, hwar/var: different Danish words | REJECT |
+  | `^w` → v | 3 175 | were/vere, war/var, wen/ven, wol/vol: German w is not v | REJECT |
+  | `ss\b` → s | 1 575 | das/dass, des/dess, miss/mis | REJECT (biß/bis stays open) |
+
+  Not touched: y→i (Danish y is a vowel of its own), ie→e (German die), a
+  Swedish w→v (only inside `^w`, rejected). Still open from spelling_pairs:
+  wågen/vågen, wærdie/værdi, Sylber, silfver (fv: now ACCEPT), Dähnischen,
+  ciuitas, Dennemarck, Ordenung, Vollnziehung, gielde/gælde.
