@@ -627,6 +627,19 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 | middle | 8 lot, 768 | 0,3045 / 0,15225 g | 484 ‰ is 8 lot at 15,49-lot silver; the fine content equals the new hollow penny of 1424 (8/768 = 7¼/696 = 1/96) and is +2,8 % to ⅓ of the 9-lot Lund Sterling (0,14814 g) | one assay; the count is carried over from the top step |
 | bottom assay, 182 ‰ | 3 lot, 576 | 0,406 / 0,07613 g | 3 lot at 15,53-lot silver; the two poorest pieces are whole, 0,41 and 0,36 g (Nr 33, 34), mean −5,2 % to 576; Hauberg s. 167 «*3 Lod 10 Gren*» (222 ‰) | Nr 33 itself is nearer 4 lot (15,22-lot silver) |
 
+> **Counts revised (curator 2026-12-15).** Heljeback made no weight analysis («*någon viktanalys inte har gjorts*», s. 14), and the
+> 11-, 10- and 8-lot pieces are fragments (tab. 6, «f»), so the top and middle counts carry no weight of their own. The draft now gives
+> each as a set of possible values, without rough or fine weight: **top 672 / 696 / 720** — from value: 696 (3 ℳ 10 ß) gives 0,23099 g fine
+> = ⅓ of the 14-lot Sterling (+0,2 %) and the Lübeck penny of 1398–1406 (+1,1 %); 672 gives ¼ of the cross Hvid (+0,6 %); 720 is −2,2 % to
+> the Lübeck penny; the 768 of the table above rested on Lindahl's mean of all alloys and is dropped for this step. **Middle 720 / 768** —
+> 768 is +2,8 % to ⅓ of the 9-lot Lund Sterling (1412–1420), and the whole 7-lot piece (Heljeback, 0,31 g) is +1,8 % to the 768 norm;
+> 720 is −1,3 % / +1,2 % to ⅓ of the Sterling of 1406 (10 lot) / 1410 (9¾ lot). The equality 8/768 = 7¼/696 with the penny of the 1424
+> recess is no longer used as support: the act is later than the billon penny (to 1420) and, by Heljeback s. 14, a «*återgång till mynt av
+> hög silverhalt*», a new start. The 1424 relation stays for the bottom step only, where the recess names these coins («*twe vor enen*»).
+> The bottom step (3 lot / 576) is unchanged: its count rests on the heaviest whole piece, 0,41 g (+1 % to 576); its level between 3 and
+> 4 lot is open (Lindahl ≤ 212 ‰, Hauberg 222 ‰, Galster 1972 263 ‰ give 3½–4¼ lot at 15,5-lot silver). Unexplained: SHM billon pieces
+> of 0,44–0,48 g, 8–18 % over 576 — hypothesis: al-marco scatter.
+
 The bottom step has an outside check: the recess of 8 Oct 1424 strikes the new hollow penny at 696 from 7¼ lot (0,15225 g fine) and lets the crown pennies go «*twe vor
 enen*» (§ 4). 7¼ / 696 = 1/96 and 3 / 576 = 1/192, so the 3-lot penny holds exactly half the new one. Agreement, not proof: no text gives the crown penny's norm, and the
 same recess rates the sterling (2 new Pf, 0,30450 g) well below its fine content (0,44441 g).
