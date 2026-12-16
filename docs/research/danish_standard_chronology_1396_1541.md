@@ -1326,6 +1326,26 @@ later hoards, the Nakskov hoard only to the type's existence by c. 1403. The SHM
 whose new type (town arms on both sides) gives exactly that t.p.q. (b) The three finds outside Nakskov — Galster 1972 s. 48.
 (c) Galster's note after 9A, from which danskmoent takes the Lund skærv. (d) Moesgaard 2005 tables 1, 3, 4.
 
+**(6) Did the Skærv and the crown penny start together? (2026-12-16, curator request) — not decidable; a slight lean to the Skærv first.**
+- *For together:* one design — Galster 1966 «*Foruden sterlingen slog man en penning og en halvpenning. Begge var af samme præg*» (a design
+  can be reused later); the Lübeck model — Märcher s. 379 «*efter udenlandsk (lybsk) system*», and the Münzsatzung 1398 set Hohlpfennig and
+  Scherf together (analogy); Moesgaard 2005 puts the penny with the Hvid in «*1400-tallets allerførste år*».
+- *For the Skærv first:* Nakskov (Märcher tab. 6.4 «*Ca. 1400-1405*», DMS 241; Jensen 1973 s. 167 «*deposited in 1403 or very little later*»)
+  — 12 Danish coins, all skærve, no penny, Hvid or sterling; the penny's first hoard is Meløse (c. 1405–1410: 125 sterlings, 35 pennies);
+  Lindahl 1955 «*efter ca. 1405*», Jensen 1990 «*omkring 1405 ff*», Heljeback «*ca 1405–1420*» (not independent of the same hoards;
+  Lindahl 1955 predates Nakskov).
+- *Why both are weak:* Nakskov is a small-change hoard — ~¾ halves (711 Wendish Scherfe, Galster 1971; Jensen «*about three-quarters*»),
+  Danish coins 1,3 %. The other ≈ 215 foreign coins are not known to us: Wendish Hohlpfennige among them would make the missing Danish penny
+  meaningful; Witten / Scherfe only would make it a selection that says nothing about the penny. The 2 : 1 silver (§2n.6 (10)) does not
+  discriminate dates: the Lübeck Hohlpfennig stayed 576 / 9 from 1398 to 1406, so a later penny at the same norm gives the same ratio — it
+  shows a common norm, not a common start. The card's six-year gap (Skærv 1397, Penning 1403) is a method artefact — floor (coin in Erik's
+  name after 1397) vs Næstved opening (Märcher «ca. 1403») — not evidence.
+- *Observation [C], hypothesis:* by finds the Skærv goes with the Hvid (early finds only, both gone c. 1405); by silver it goes with the
+  penny and sterling (half the Lübeck level), not with the Hvid at the full Witten norm. A Skærv struck as small change from the start
+  would explain it — no source says so.
+- *Would settle:* Lindahl 1960 — the full make-up of the 929 foreign coins (requests P-5); Bendixen 1966; Galster 1972 s. 48 (three finds
+  outside Nakskov); the find contexts of the KMM church finds (Sdr. Asmindrup 344657, Gundsømagle 354465).
+
 #### 2n.4 The Sterling of Næstved, Galster 4 (`c-c5d732b6`, attribution `galster: '4'`, «1403–1413», curator 2026-12-13)
 
 **(1) The coin.** Crown / cross, the type of the cross Hvid on a smaller flan; reverse legend names Næstved, a star opens
