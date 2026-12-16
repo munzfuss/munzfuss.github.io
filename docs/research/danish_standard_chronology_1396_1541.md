@@ -866,6 +866,22 @@ same recess rates the sterling (2 new Pf, 0,30450 g) well below its fine content
 *Skærv — 7 lot, c. 1536* (0,15225 g, 0,06661 g fine; curator 2026-12-13). 413 ‰ is 7 lot at 15,1-lot silver; the mean of the twelve Nakskov pieces, 0,145 g, is −4,8 % to 1536, as Lindahl's crown-penny mean
 to 768, and 1536 is twice 768. Weak: the second assay, 334 ‰, is only 5½ lot though from the same hoard; no text has a count. The Lübeck Scherf (8 lot, 1152) fits neither the assays nor the weight (−29 %).
 
+> **Revised 2026-12-16 (curator): Skærv — ½ Lübeck Scherf, fine weight only, ≈ 0,05075 g.** The 7 lot / 1536 standard above is withdrawn. Why:
+> (1) its count leaned on the crown penny's 768, which the card no longer carries (the Penning standard became fine weight only, early ½ Lübeck Pf
+> ≈ 0,105–0,114 g); (2) its 0,06661 g fine is 17–26 % above half of that early penny, against Galster 1966 «*Penningen kunne atter deles i to skærv*»;
+> (3) the 7 lot needed a fitted 15,1-lot «fine» silver, and the other assay gives 5½. The pieces themselves: 0,145 × .334 / .413 = 0,048 / 0,060 g
+> fine [C], mean 0,054 — Galster 1971 (danskmoent `galster/skaerv`): «*altså i finvægt 0.05g og 0.06g — kun det halve af, hvad den samtidige lybske
+> skærv holdt*». ½ × 0,10150 (Scherf 1398, 1152 / 8) = 0,05075; ¼ Lübeck Hohlpfennig 1398 = 0,05710; the measured mean lies between. Tied to the
+> Lübeck norm, not to the Danish penny row, because the penny row starts 1403 and the Skærv 1397; which of the two was struck first is not attested
+> (Nakskov, c. 1403, has only skærve; crown pennies from Meløse c. 1405–1410; Moesgaard puts the penny among the first coins) — dates unchanged.
+> Second line «Проба і вага змінні» states only the variation (assays .334 / .413; Bruun 0,12 via Lindahl 1955 FL 33a, KMM 418676 0,125; mean 0,145).
+> **That the Skærv, like the penny, was held by its silver while fineness and weight moved is by analogy only:** no weight of either assayed piece is
+> in what we hold, so the inverse weight–fineness relation shown for the penny cannot be tested — Lindahl 1960 (NNÅ 1960 s. 94) would settle it
+> (requests P-5).
+>
+> Observation [C, not on the card]: the Skærv's ≈ 0,054 g is 44 % of ⅛ crozier Hvid (0,9845 / 8 = 0,123): the Hvid at the full Lübeck Witten norm,
+> the Skærv at half the Lübeck Scherf — the same gap Galster 1971 names «*kun det halve*».
+
 *Copper coins — no standard.* Penny: two whole pieces, 0,28 and 0,31 g (−8 %, +2 % to 768). Sterling: 20 SHM pieces 0,44–1,38 g, Lindahl's mean 1,01 g; no count stands out.
 
 ### 2l. Erik VII and Christoffer III, c. 1396–1448 — Lindahl 1955, Galster «Næstved Mønt», the gold off-strike (2026-10-26)
