@@ -1312,10 +1312,14 @@ The Sterling does not:
 
 Weight scatters ±16 % about one value (SHM 572 Galster 4: CV 14,7 %), the al-marco pattern of a fixed count; count and Lot are
 attested (1406, 1410, 1439 / Galster). So Lot + count stays the description. Against the norms (fine g):
-- 14 Lot / 296 = 0,691 — no Næstved piece reaches it; max 0,570 (Nr 4, 0,72 × .7921) = 83 %. The early standard rests on Lindahl's .857
-  and Heljeback's «*på 14 lod*».
-- 10 Lot / 296 = 0,494 — Næstved mean 0,483, median 0,486 (−2 %).
-- 9¾ = 0,481 and 9 = 0,444 — Lund mean 0,431, median 0,396 (= 9 Lot at Lund's mean weight 0,70: 0,394). The silver does not separate 9¾
+- 14 Lot / 296 = 0,691 nominal, 0,670 real silver at S 15,5 — the best Næstved piece, Nr 4 (0,72 × .7921 = 0,570), is 15 % under the
+  real figure; it is 9 % under the 296 weight, so at full weight ≈ 0,625 = 93 %. Its fineness fits 14 standard Lot at S 14,5 (Nr 3 .8096
+  at 14,8). A weak confirmation, not a refutation: all surviving sterlings are light (Heljeback Næstved mean 0,6725 g = −15 %; SHM −9 %),
+  and eight undated church finds need not hold the pre-1406 issue. (First written 2026-12-16 as «no piece reaches it … 83 %»,
+  comparing a nominal norm with measured real silver; corrected the same day.)
+- 10 Lot / 296 = 0,494 nominal, 0,478 real at S 15,5 — Næstved mean 0,483 (+1 % on the real figure), median 0,486. (First written as
+  «−2 %» against the nominal; corrected.) Note: the pieces reach it with higher fineness (mean .712 ≈ 11,8 standard Lot) and lower weight.
+- 9¾ = 0,481 and 9 = 0,444 nominal (0,466 / 0,430 real at S 15,5) — Lund mean 0,431, median 0,396 (= 9 Lot at Lund's mean weight 0,70: 0,394). The silver does not separate 9¾
   from 9 within Lund.
 - The high-Ag Lund pieces are light: Nr 5, 8, 13, 14 (.67–.75 at 0,49–0,59 g) hold 0,34–0,40 g, no more than the 9-Lot pieces Nr 20–22
   (0,35–0,46). Exceptions Nr 2 (.810, 0,74 g → 0,600) and Nr 16 (.653, 0,89 g → 0,582). Read as one more point against «improvement at
