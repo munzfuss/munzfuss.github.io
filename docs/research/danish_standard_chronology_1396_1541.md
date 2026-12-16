@@ -487,15 +487,21 @@ counted as whole, mostly Lund — whose single pieces weigh 0,64–0,68 g. Haube
 ⚠ **SHM accession 10252 (Bösarp) also holds ≈ 695 Hvide of Christian I and Hans** (checked 2026-12-16: 539 Erik sterlings, 21 pennies,
 3 Hvide; 301 + 184 + 94 + 23 Hans Hvide, 93 Christian I) — a later find under the same number; the sterlings are taken as the c. 1410 hoard.
 
-*Who says what.* SH 296 (emendation, metrology); SH s. 120 assume 320 for 1410 («*gik 5 Mark … d. e. 320 … af Marken*», subagent, not
-re-read); Hauberg, Kilder, Galster 296 (derived); Jesse «*4½ Mark = 288 Sterlinge (0,81 g)*» (drops the 2 ß); Galster *Næstved mønt* alone
-suggests light pieces from the mint («*hvem ved, om man ikke også "vippede" mønterne*»). Nobody proposes 328 in what we hold. Not read:
+*Who says what* (counts per weighed mark; re-read 2026-12-16). Printed text (Grautoff, LUB 5, HR I 5): 10 ℳ 2 ß = **648**. SH s. 119:
+4½ ℳ 2 ß = 74 ß = **296** (emendation). SH s. 120 for 1410, count not given in the report: «*kan man ansee som givet, at der nu, som det
+senere forefindes, gik 5 Mark eller 80 Skilling, d. e. 320 saakaldte „Engelske“ … af Marken*» = **320** (assumption; page image). Hauberg
+1886 s. 163 n. 2 «*4½ Mk.*», Galster *Næstved mønt* (danskmoent) «*skrodet på den lødige mark 4 1/2 mark 2 skilling*», Kilder 1989
+nr. 582 «*4½*» — the emendation, no count stated (296 is our arithmetic); Jesse «*4½ Mark = 288 Sterlinge (0,81 g)*» (drops the 2 ß); Galster *Næstved mønt* alone
+suggests light pieces from the mint («*hvem ved, om man ikke også "vippede" mønterne*»). Stefke 1995 gives no count («*Ob es auch bei den Rauhgewichten signifikante Unterschiede gibt … muß noch geklärt werden*»). Nobody proposes 328 in what we hold. Not read:
 Galster 1972, Moesgaard, Wilcke on the count.
 
 **Verdict: undecided.** The sign moderately favours 4½ (296); the weights and the piece ratings of 1406 / 1411 moderately favour ≈ 320–335,
 328 the simplest fit. Kept in the card: 296 (the published emendation), with 328 named. Corrections to this dossier made the same day:
 §2k «296 documented» and «296 is the only count that any text carries» were wrong — 296 is SH's emendation. If 328 holds, recompute what
 rests on 296 (14 lot ≈ 3 Lübeck Pf, Lund lot, the Hvid at ⁴⁄₃).
+*Assayed silver against the two counts [C].* Heljeback's eight Næstved pieces hold 0,483 g silver on average (table 5); the 10-lot norm
+in real silver (S 15,5) is 0,478 g at 296 (+1 %) but 0,432 g at 328 (+12 %). This favours 296 — weakly: the eight include pieces up to
+.810, i.e. the earlier, finer issue, so the mean mixes both standards (hypothesis that it does; the pieces are not dated).
 Would settle: another exemplar of the 31 Mar 1406 recess (each town had one: Lübeck, Lüneburg, Wismar, Hannover) or a pre-1842 transcript
 of the Hamburg copy (Lappenberg / Laurent papers) — `docs/requests/README.md`.
 
