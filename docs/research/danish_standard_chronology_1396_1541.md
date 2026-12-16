@@ -1117,6 +1117,15 @@ gaaet over til at udmynte de andre Firepenninge af den yngre Typ*» (s. 227). Th
 1402*» is thus narrowed by its author to «ved Aar 1400». The Galster 3 year tooltip quotes both works (curator
 2026-12-12).
 
+**Full weight of the damaged specimen (2026-12-16).** Hauberg 1886 s. 159 n. 2 «*noget beskadiget i Randen og har oprindelig
+veiet c. 1,25 Gr.*» gives no basis for the 1,25; Hauberg 1899 s. 226 repeats only «*Dens Vægt er 1,15 Gram*». Reconstructed from
+the photo in Märcher 2018 (Denar til daler) s. 360 fig. 6.6 (page image 300 dpi): coin silhouette thresholded, a circle fitted to
+the intact outer edge (iterative least squares, points falling > 1 % inside the circle dropped as chips). Missing area: obverse
+4,4–4,6 %, reverse 4,5 % (thresholds 225 / 235 / 242 agree); with the 95th-percentile radius as bound, ≤ 5,9 %. Full weight at
+uniform thickness ≈ 1,20 g (1,15 × 1,045), at most ≈ 1,22 g — ≈ 1 % under the 193 norm (1,21169 g); Hauberg's 1,25 would need
+≈ 8 % missing, which the photo does not show. Computed, assumes a round flan of even thickness; a medieval flan is not exactly
+round, so the circle is an upper bound.
+
 #### 2n.2 The Hvid with cross, Galster 2 (`c-11a2b578`, attribution `galster: '2'`, «1403–1405», curator 2026-11-28)
 
 **(1) The coin.** Known to Hauberg 1886 not at all (he knew one Hvid only, the crozier type). First published by
@@ -1130,6 +1139,17 @@ Hoard context: Stege 1898 only, deposited «*omkring Aar 1420*» (Hauberg 1899 s
 and Svantibor II of Barth from 1415; no Queen Philippa coin of 1424). Not in the Flensborg 1897 hoard (deposited
 «*omtrent Aar 1415*», s. 214), which holds 2913 Næstved and 4905 Lund sterlings and no Hvid (s. 207–208, 227).
 The hoard bounds only the end of circulation (≤ c. 1420), not the issue.
+
+> ⚠ **SHM holds three Galster 2 from Bösarp (checked 2026-12-16).** Against the literature above (Hauberg 1899, Lindahl s. 78
+> «*Stege (1898) 4 ex.*», Galster 1966, Heljeback 2016 s. 7 «*bara känd från ett skattfynd (Stege) och ett litet antal lösfynd*»),
+> SHM records three «1 hvid», «Galster 2» with find place «*Bösarps kyrkogård*»: 3415923 (1,13 g), 3416036 (1,12 g), 3416325
+> (1,16 g). Measured from the SHM photos 19,0–19,4 mm (§2k, the Sterling is 15,1–16,4 mm), crown / cross — so Hvid G 2, not
+> sterlings. Their sub-numbers 373, 418, 518 lie INSIDE the Erik block of the accession (sterlings sub 1–542, 539 pieces; pennies
+> 543–563), not in the later Christian I / Hans block (1258–1952) filed under the same accession. Reading (hypothesis, not
+> verified against Norström 1906): they belong to the c. 1410 hoard (Stefke's closing date) and were counted among its sterlings
+> by Lindahl (521) / Stefke (538) — Lindahl lists Bösarp under other types but gives G 2 from Stege only. If so, G 2 was in the
+> ground by c. 1410, a tighter end of circulation than Stege's c. 1420; our «1403–1405» is not affected. Settle: Norström 1906
+> (the hoard publication) or the SHM accession list of 10252.
 
 **(2) The datings.**
 
