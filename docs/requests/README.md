@@ -18,16 +18,19 @@ Priority: **A** bears on the card in work (Lybsk Møntfod) · **B** settles a va
 
 | Institution | Items | Highest priority | Letter | Status |
 |---|---|---|---|---|
-| Archiv der Hansestadt Lübeck (AHL) | 6 | A | [`letters/ahl_luebeck.md`](letters/ahl_luebeck.md) (de) | ✍ 2026-12-14 |
+| Archiv der Hansestadt Lübeck (AHL) | 7 | A | [`letters/ahl_luebeck.md`](letters/ahl_luebeck.md) (de) | ✍ 2026-12-14 |
 | Nationalmuseet, København (KMM) | 5 | A | [`letters/nationalmuseet.md`](letters/nationalmuseet.md) (da) | ✍ 2026-12-14 |
 | ULB Sachsen-Anhalt, Halle | 1 | B | [`letters/ulb_halle.md`](letters/ulb_halle.md) (de) | ✍ 2026-12-01 |
-| Stadtarchiv Lüneburg | 1 | B | — | ☐ |
+| Stadtarchiv Lüneburg | 2 | A | — | ☐ |
 | Rigsarkivet, København | 18 | B | — | ☐ |
 | Riksarkivet, Oslo | 3 | B | — | ☐ |
 | Landesarchiv Schleswig-Holstein | 3 | B | — | ☐ |
 | Dresden or Berlin state archive | 1 | C | — | ☐ |
 | Ledreborg (private library) | 1 | C | — | ☐ |
 | KMK / Ekonomiska museet, Stockholm | 1 | B | — | ☐ |
+| Staatsarchiv Hamburg / SUB Hamburg | 1 | A | — | ☐ |
+| Stadtarchiv Wismar | 1 | A | — | ☐ |
+| Stadtarchiv Hannover | 1 | A | — | ☐ |
 | Libraries (paper works, §9) | 19 | A | — | ☐ |
 
 ## 1. Archiv der Hansestadt Lübeck
@@ -44,6 +47,7 @@ Reproductions are charged under the city's «Entgeltordnung»; the amounts were 
 | AHL-4 | **22877** (old 30/5), «*Münzbuch der Münzherren*», 1363–1372 | Neg. 5065 | what it holds on silver, beside AHL-2 | same | A | ✍ |
 | AHL-5 | **22833** (old 26/4), «*Rechenschaft des Münzmeister Roleve*», c. 1370 | Neg. 5198 | same gap 1370–1374; on the film of AHL-1 | same | B | ✍ |
 | AHL-6 | Münz-Recess of Lübeck, Hamburg and Lüneburg, 12 Oct 1497, on Blafferte and Pfennige — shelfmark unknown **[2]**; the section lists «*Möllner Rezess der Städte*» 1497 as 22722 (old 15/11), possibly another act | — | the 1497 standard of the small coin; text never printed, the Hamburg original burnt in 1842 | `luebeck_standard_chronology_1226_1622.md` row 1497 | B | ✍ |
+| AHL-7 | The town's exemplar of the Münzrecess of 31 Mar 1406 (Lübeck, Hamburg, Lüneburg, Wismar, Hannover; HR I 5 Nr. 310) — shelfmark unknown **[2]**: no exemplar besides the lost Hamburg copy is known to Koppmann 1880 | none known | the count of Danish sterlings per mark in 1406: the sign before «mark II s.» — struck V = 4½ (296 pieces) or plain V = 5 (328); the Hamburg copy, the only one printed, is lost since 1842 (HR I 5 S. 231) | `danish_standard_chronology_1396_1541.md` §2j (5a) | A | ☐ |
 
 ## 2. Nationalmuseet, København — Den Kongelige Mønt- og Medaillesamling
 
@@ -74,6 +78,7 @@ Contact: Wallstraße 4, 21335 Lüneburg; stadtarchiv@stadt.lueneburg.de — from
 | # | Item | What it would settle | Where used | Prio | Status |
 |---|---|---|---|---|---|
 | LG-1 | Photograph of the «Valuationstabelle Nr. 2», c. 1410–1440, parchment with 23 coins sewn on (shelfmark not in the 1882 print) | Jesse reads 12½ and 10½ Lot where the print has 13 and 10⅔ | `fine_silver_definition_c1000_1857.md` §9.6 | B | ☐ |
+| LG-2 | Lüneburg's exemplar or Briefbuch copy of the Münzrecess of 31 Mar 1406 **[2]** (Volger, *UB der Stadt Lüneburg* 3, 1877, not checked) | the count of Danish sterlings per mark in 1406: the sign before «mark II s.» — struck V = 4½ (296 pieces) or plain V = 5 (328); the Hamburg copy, the only one printed, is lost since 1842 (HR I 5 S. 231) | `danish_standard_chronology_1396_1541.md` §2j (5a) | A | ☐ |
 
 ## 5. Rigsarkivet, København
 
@@ -132,6 +137,9 @@ Signatures are those of the former Staatsarchiv, as Wilcke cites them.
 | DD-1 | Hauptstaatsarchiv Dresden or Geheimes Staatsarchiv Berlin **[2]**: the «*verglichener Rotul*» of the Zinna recess 1667 | the fineness, piece counts and remedy behind Zinna's 10½ → 10⅔ Thaler | `1667_1690_zinna_leipzig.md` Q1 | C | ☐ |
 | LB-1 | Ledreborg, the count's library **[2]** (as of 1765): «*Recessus Hansæ*», parchment, 1361–1405, fol. 365a (1403), 368 | an independent text of the recess of 1403 | `luxdorph_1765_mynteudregning.md` | C | ☐ |
 | ST-1 | Stockholm, KMK: photos of the 12 Malmø pieces of Eriksson 2017 | Galster 29 / 30 or 32 / 33 / 35 | `eriksson_2017_assays.md` | B | ☐ |
+| HH-1 | Staatsarchiv Hamburg or SUB Hamburg: a transcript of the Hamburg copy of the Münzrecess of 31 Mar 1406 made before its loss in 1842 (Lappenberg's or Laurent's papers) **[2]** — whether one exists is a hypothesis | the count of Danish sterlings per mark in 1406: the sign before «mark II s.» — struck V = 4½ (296 pieces) or plain V = 5 (328); the Hamburg copy, the only one printed, is lost since 1842 (HR I 5 S. 231) | `danish_standard_chronology_1396_1541.md` §2j (5a) | A | ☐ |
+| WI-1 | Stadtarchiv Wismar: Wismar's exemplar of the Münzrecess of 31 Mar 1406 **[2]** | same | `danish_standard_chronology_1396_1541.md` §2j (5a) | A | ☐ |
+| HA-1 | Stadtarchiv Hannover: Hannover's exemplar of the Münzrecess of 31 Mar 1406 **[2]** | same | `danish_standard_chronology_1396_1541.md` §2j (5a) | A | ☐ |
 
 ## 9. Paper works — library or interlibrary loan
 

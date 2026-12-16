@@ -444,6 +444,59 @@ the editor's 16,2 fine-mark figure built on «10 mark» falls with it (on 4½ �
 n. 7 / Hb s. 163 n. 2 «V̶ = 4½». Would settle: an image of the original recess (Lübeck archive) or of the
 Grautoff source text.
 
+**(5a) 296 or 328? The 1406 count re-examined (2026-12-16, curator request; subagent research checked on the page images; ANALYSIS).**
+Figure: [`figures/erik7_sterling_1406_count_sign.jpg`](figures/erik7_sterling_1406_count_sign.jpg) — the passage in Grautoff (S. 193–194,
+BSB copy, archive.org `bub_gb_pWsAAAAAcAAJ`), Lüb. UB 5 S. 140, HR I 5 S. 231, SH s. 119, Hauberg 1886 s. 163, Kilder 1989 nr. 582.
+
+*Transmission — one witness, lost.* HR I 5 Nr. 310 (S. 231, page image): «*Aus Stadtarchiv zu Hamburg; überschrieben: Copia litterarum
+concordatarum inter civitates super moneta; seit 1842 nicht mehr vorhanden. Gedruckt: daraus Grautoff, Hist. Schriften 3, S. 192, wiederholt
+Lüb. U. B. 5, Nr. 141 und hier.*» Grautoff 3 S. 194 «*scrodet X mark II s.*» («*Nach dem Original im hamburgischen Archive*»); Lüb. UB 5 S. 140
+«*X mark II schill.*», «*Nach einem dem Original im Hamburgischen Archiv entnommenen Abdruck in Grautoff*»; HR I 5 «*10 mark 2 schillinge*»,
+no variant note at the figure. Chain: lost Hamburg copy → Grautoff 1836 → {SH 1865, LUB 5 1877, HR I 5 1880} → Hauberg 1886 → {Jesse 1928,
+Kilder II 1960 / 1989, Galster 1966}. The [1410] Hamburg letter (HR I 5 Nr. 727) is the same case: «*Pergamentblatt, seit 1842 nicht mehr
+vorhanden*», from Grautoff 3 S. 196.
+
+*The sign.* Grautoff reads plain V correctly in the same document: Rostock «*upp de mark scrodet V mark*», Prussia «*IIII mark V s.*», Livonia
+«*III mark V s.*» (S. 193–194, page images). Koppmann, *Kämmereirechnungen der Stadt Hamburg* I (1869) Einl., n. (corpus extract, l. 582),
+quoting Laurent 1841 S. 82 n. 6: «*Herr Dr. Lappenberg hat mich belehrt, dass ein Querstrich durch ein Glied der Römischen Zahlen in den
+mittelalterlichen Handschriften den Bruch ½ bedeute*» — the struck numeral for ½ is attested for Hamburg manuscripts, and pre-1842 readers
+missed it. A struck v can be taken for x. So the emendation V̶ = 4½ (SH s. 119 n. 7; Hb s. 163 n. 2; Kilder note «*tegnet V̶ = 4½*») has a
+palaeographic ground; a plain «v» misread as «x» has less. ⚠ But SH's own wording «*den sidste Tverstreg paa Femtallet tør da enten være
+forsvunden af Dokumentet eller den er bleven overseet*» assumes the stroke; nobody describes the sign. No facsimile known.
+
+*Values recomputed [C]* (mark 233,856 g; Lübeck Pf 1406 = Witten 196 / 12 lot ÷ 4 = 0,22371 g fine, ß 2,6846 g; Danish mark = 64 sterlings):
+
+| | 296 (0,790 g) | 328 (0,713 g) |
+|---|---|---|
+| 1406 «*de Lubesche mark nicht beter den 12 schillinge*» | 11,77 ß (+2 %) | 10,62 ß (+13 %) |
+| 1406 «*de penningh 2 penninghe*» | 2,21 Pf (−9 %) | 1,99 Pf (±0) |
+| Rostock in the same recess (240 / 11¼ lot, Jesse S. 95) as control: piece 3,06 Pf vs «3» (−2 %), mark 12,25 ß vs «14» (+14 %) | pattern not met | same pattern |
+| 1411 rating 2 Pf (Witten 208 / 12), 10 / 9¾ lot | 2,34 / 2,28 Pf | 2,11 / 2,06 Pf |
+| [1410] «*de mark 11 schillinge … de penning gewerd 2 penninge*», on the letter's own silver price (§ 3: 94,5–96,2 ß per fine mark) | mark 12,45 ß, piece 2,33 Pf | 11,23 ß, 2,11 Pf (the letter implies ≈ 335–352) |
+
+If Rostock's V were also struck (216 pieces), its figures would follow the 296 pattern — the internal ratings cannot decide alone (subagent).
+
+*Weights.* All individual weighings sit at 328: Bösarp 539 Næstved sterlings 0,7177 g (sd 0,108; quartiles 0,65 / 0,72 / 0,78; symmetric,
+no cut at the top), SHM G 4 median 0,72, Lindahl «*gn. 0,70 g*». The Stralsund Witten in Bösarp (Stefke 1995 n. 73, 48 pieces, 0,988 g) are
++1,4 % to their 1406 count — no 9 % loss on coin of similar alloy. Only the Flensborg bulk weight (0,78 g) fits 296, and it is the weaker
+witness: part of the find lost («*sikkert bortkommet en Del*»), lumps dissolved and cleaned, the moment of weighing not stated, fragments
+counted as whole, mostly Lund — whose single pieces weigh 0,64–0,68 g. Hauberg 1886 s. 162 «*V. 0,75—1 Gr.*» and 1899 s. 213 «*normale Vægt
+… indtil 1 Gram*» lean heavy, without counts.
+⚠ **SHM accession 10252 (Bösarp) also holds ≈ 695 Hvide of Christian I and Hans** (checked 2026-12-16: 539 Erik sterlings, 21 pennies,
+3 Hvide; 301 + 184 + 94 + 23 Hans Hvide, 93 Christian I) — a later find under the same number; the sterlings are taken as the c. 1410 hoard.
+
+*Who says what.* SH 296 (emendation, metrology); SH s. 120 assume 320 for 1410 («*gik 5 Mark … d. e. 320 … af Marken*», subagent, not
+re-read); Hauberg, Kilder, Galster 296 (derived); Jesse «*4½ Mark = 288 Sterlinge (0,81 g)*» (drops the 2 ß); Galster *Næstved mønt* alone
+suggests light pieces from the mint («*hvem ved, om man ikke også "vippede" mønterne*»). Nobody proposes 328 in what we hold. Not read:
+Galster 1972, Moesgaard, Wilcke on the count.
+
+**Verdict: undecided.** The sign moderately favours 4½ (296); the weights and the piece ratings of 1406 / 1411 moderately favour ≈ 320–335,
+328 the simplest fit. Kept in the card: 296 (the published emendation), with 328 named. Corrections to this dossier made the same day:
+§2k «296 documented» and «296 is the only count that any text carries» were wrong — 296 is SH's emendation. If 328 holds, recompute what
+rests on 296 (14 lot ≈ 3 Lübeck Pf, Lund lot, the Hvid at ⁴⁄₃).
+Would settle: another exemplar of the 31 Mar 1406 recess (each town had one: Lübeck, Lüneburg, Wismar, Hannover) or a pre-1842 transcript
+of the Hamburg copy (Lappenberg / Laurent papers) — `docs/requests/README.md`.
+
 ### 2k. Period I of the Denmark card (1397–1424) — the events that set parameters, recomputed, against our coins (2026-12-10, curator request)
 
 Scope: every dated event between Margrete's levy (1396) and the Danish–Hanseatic union (8 Oct 1424, the
@@ -600,7 +653,7 @@ it. Read as fine, as in the Lübeck rows of the same years; if the silver was «
 **(8) Which standards the coins allow (plan step 10.3, 2026-12-13, ANALYSIS [C]; proposals, not facts).** Method as in period 0: the
 heaviest whole pieces or the mean against the counts known for the time; measured fineness against a norm in lots.
 
-*Sterling — the 1406 count of 296 (4½ ℳ 2 ß, SH's emendation, §2j (5)) is carried by the weights.*
+*Sterling — the 1406 count of 296 (4½ ℳ 2 ß, SH's emendation, §2j (5)) is carried by the weights.* ⚠ Superseded 2026-12-16 by §2j (5a): only the Flensborg bulk weight carries 296; every individual weighing fits 328.
 
 | Evidence | n | Weight | Against 296 (0,790 g) | Against 320 (0,731 g) |
 |---|---|---|---|---|
@@ -612,7 +665,7 @@ heaviest whole pieces or the mean against the counts known for the time; measure
 The hoard mean already includes clipped pieces (down to 0,60–0,65 g, s. 213) and fragments counted as whole coins (s. 206), so it is a lower
 bound for the struck mean. It supports SH's emendation independently of his own argument, and speaks against his assumed 320 for
 the Lund mint, which gives most of the hoard. ⚠ Limits: Hauberg does not say whether the 6294 g were weighed before or after cleaning (dirt
-would raise the mean), and the museum pieces are lighter. 296 is the only count that any text carries.
+would raise the mean), and the museum pieces are lighter. ~~296 is the only count that any text carries~~ — wrong (2026-12-16): no text carries 296; it is SH's emendation of Grautoff's «X», §2j (5a).
 Standards that follow: Næstved **296 / 10 lot** (1406; 0,79005 g, 0,49378 g fine) and, at the 1410 assay, 9¾ lot (0,48144 g); Lund
 **296 / 9 lot** (lot from the 1439 complaint; 0,79005 g, 0,44441 g fine). Lindahl's 532 ‰ answers 9 lot at 15,13-lot «fine» silver, Groth's
 545 ‰ at 15,50; Næstved 606 ‰ answers 10 lot at 15,51, 629 ‰ at pure silver.
@@ -779,14 +832,14 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > the text, which took the neighbouring 13-lod value (inference, not read: Heljeback does not correct it). Our data follow the
 > appendix (Lund .8102, Næstved .8096); difference 0,06 percentage points, no effect on any step.
 > **Counts per mark — analysis (2026-12-15).** All four sterling steps carry 296.
-> - **Næstved 10 lot, 1406: 296 documented and self-consistent.** Kilder 1989 nr. 582 prints «*upp de mark scrodet 4½ mark 2
+> - **Næstved 10 lot, 1406: 296 ~~documented~~ — SH's emendation, not a reading (corrected 2026-12-16, §2j (5a)); self-consistent with the mark rating.** Kilder 1989 nr. 582 prints «*upp de mark scrodet 4½ mark 2
 >   schillinge*» with the note «*I den trykte tekst X mark, en misforståelse af tegnet V = 4 1/2*»; 4½ ℳ 2 ß = 888 Pf / 3 = 296. The
 >   recess's own valuation «*so is de Lubesche mark nicht beter den 12 schillinge*» checks it: 64 sterlings at 10 lot / 296 = 31,60 g
 >   fine = 11,77 Lübeck ß (computed with the Witten of 1406, 196 / 12 lot, ß = 2,6846 g fine), −1,9 % to 12. A reading 5 ℳ 2 ß (328)
 >   would give 10,6 ß. «*de penningh 2 penninghe*» = 2¼ Pf (144 / 64) rounded.
 > - **Næstved 14 lot (before 1406): 296 not attested**, consistent with the value 3 Lübeck Pf (+0,9 %) and the 1407 deed; Heljeback's
 >   13-lot pieces weigh 0,70–0,74 g, not more than the rest.
-> - **Weights vs 296 (0,79 g): every individual weighing is 9–15 % light** — Bösarp hoard 538 pieces 0,716 g (−9,4 %); other SHM
+> - **Weights vs 296 (0,79 g): every individual weighing is 9–15 % light** — Bösarp hoard 538 pieces 0,716 g (−9,4 %; = 328 ±0,5 %, §2j (5a); ⚠ SHM accession 10252 also holds ≈ 695 later Hvide); other SHM
 >   finds of G 4, 34 pieces 0,703 g; Heljeback G 4, 8 pieces 0,672 g; Lindahl «*gennemsnitligt 0,70g*». Only the Flensborg hoard's bulk
 >   weight (6294 g / c. 8100 pieces) gives 0,78 g (−1,3 %). Cause of the shortfall not known (hypotheses: corrosion of uncleaned
 >   pieces, striking light within the remedy); the documented 296 stands.
