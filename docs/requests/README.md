@@ -144,7 +144,7 @@ Signatures are those of the former Staatsarchiv, as Wilcke cites them.
 | P-3 | Stefke, «Die Vorgeschichte des „wendischen Münzvereins“», Commentationes Numismaticae 1988 | 261–271 | 1350–1381 | A |
 | P-4 | Jesse, «Das lübeckische Münzbuch 1365–1376», Berliner Münzblätter NF 9 (1927) | 4–9 | the mint book's wording; could replace AHL-2 | A |
 | P-5 | Lindahl, «Et Nakskov-møntfund fra dronning Margrethes tid», NNÅ 1960 | 84–97, first 86 | weights of the 12 Skærve; could replace NM-2 | A |
-| P-6 | Galster, *Unionstidens udmøntninger* (1972) | 18–20, 48, catalogue | Lund / Næstved dates, fineness of several types, Galster 38, 89 / 90, 174 | A |
+| P-6 | Galster, *Unionstidens udmøntninger* (1972) | 18–20, 48, catalogue | Lund / Næstved dates, fineness of several types, Galster 38, 89 / 90, 174; s. 48: the two Penning (Galster 5) assays 26,3 % and 0,03 % (cited by Heljeback 2016:1 s. 8 without weight) — whether weights are given beside them (no online copy found 2026-12-16: web search, danskmoent, kb.dk, slaegtsbibliotek.dk) | A |
 | P-7 | Bendixen, addendum to the Nakskov find, NNUM Jan. 1966 | 3–4 | same find | B |
 | P-8 | Johansen, *Kilder til Danmarks møntvæsen i middelalderen* (1961) | nr. 630 | the rating of 1410–1416 | B |
 | P-9 | Galster, *Flensborg mønt* (1967) | 14th–15th c. | his later dating of the Flensborg coins | B |
