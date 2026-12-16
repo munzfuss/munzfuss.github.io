@@ -168,7 +168,7 @@ pieces per mark.
 5. Proposed for the card (curator «поки що подобається», 2026-12-16; NOT yet applied): two hypothetical standards instead of three
    (11 Lot 696/720; 8 Lot 720/768; 3 Lot 576) — upper «½ Lübeck Pfennig», lower «by the poorest pieces»; no piece count; fineness and
    weight given as ranges; a sentence on the fragments and on Heljeback's Källkritik (new key
-   `heljeback-2016-kallkritik-korrosion-urlakning`, to carry over).
+   `heljeback-2016-kaellkritik-ytan`, already a draft key).
 
 ## §10. Open — and what would settle it
 
