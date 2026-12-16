@@ -538,7 +538,7 @@ last attested norm should hold at S 15,16, less the Lot found; the remedy was ¼
 | Clötze: Lüneburg, Hohlpfennig, 14th c. – c. 1424, lower end (11,50) | none | 13 (14,16, on the limit); 13¼ (13,89); 9 (20,45) | **12½ (14,73), 12¼ (15,03), 12 (15,34): c. 1367–1373**; 12¾ (14,44): 1365–1373; 11¾ (15,67): c. 1373 | possible: shortfall 0,8 (13) – 1,1 (13¼) |
 | J 174: Hamburg, Hohlpfennig, c. 1350–1375, perhaps later (10,18) | none | 13 (12,52); 9 (18,09) | **11 (14,80), 10¾ (15,15), 10½ (15,51): c. 1367–1373 or 1375–1380**, at the latest 10 Mar 1392; 11¼ (14,47) in 1367–1373 only | unlikely: shortfall 2,1 against 13; finer than 9 |
 | Lüneburg table nos 16–17: Lübeck and Hamburg, Hohlpfennig, before c. 1440 (9,33) | none | 9 (16,59) | 10¼ (14,57), 10 (14,93), 9¾ (15,32), 9½ (15,72): 1375–1391 | no; the table is good to ½ Lot, 9 is not excluded |
-| J 175: Hamburg, Hohlpfennig, 1st half 15th c. (8,00) | none | 8: 1422–1424 (16,00); 9: 1392–1411 (14,22); 7¼ (17,66) | **8½ (15,06), 8¼ (15,52), 8¾ (14,63): 1411–1422**; 8¼ also as the upper remedy of 1422 | possible: shortfall 0,5 against 9 |
+| J 175: Hamburg, Hohlpfennig, 1st half 15th c. (8,00) | none | 8: 1422–1424 (16,00); 9: 1392–1411 (14,22); 7¼ (17,66) | ~~8½ (15,06), 8¼ (15,52), 8¾ (14,63): 1411–1422~~ (rejected 2026-12-16: J 175 is explained by the 1422 norm with its upper remedy (8¼, S 15,52); the window runs against the ban of Hohlgeld 1410–1411; 640 is attested nowhere; J 175's date is itself doubtful (⚠ J's ref. to S. 123, after 1492)); 8¼ also as the upper remedy of 1422 | possible: shortfall 0,5 against 9 |
 | J 176: Hamburg, Hohlpfennig, c. 1403–1440 (6,98) | 7¼: 8 Oct 1424 – 18 Sep 1432 (15,40) | 7: 1432–33 (15,95); 8 (13,95); 6½ (17,17) | 7½ (14,88): 1422–1424, no gap | no |
 | J 177: Hamburg, Scherf, 1st half 15th c. (5,76) | none | 8: 1398–1411 (11,52) | **6¼ (14,75): 1424–1432; 6 (15,36): 1432–1439** | unlikely as mere shortfall: 1,8 against 8; a town's own issue possible |
 | Travemünde: Lübeck, Hohlpfennig, before c. 1515 (5,00) | none | 6: 1492 – 1501 (13,33) | **5½ (14,55), 5¼ (15,24): 1502–1515** | possible: shortfall 0,7 against 6 |
@@ -551,7 +551,7 @@ last attested norm should hold at S 15,16, less the Lot found; the remedy was ¼
 | **1329–1345** | 532 / 14½ or 14¾ | 0,440 → 0,444 | 3-0-11; 3-0-1 | 1325 2-15-5; 1346 3-3-8 … 3-4-0 | good by yield and weight; the type is not bound to these years |
 | c. 1367–1373 | 576 / 12½–12 | 0,406 → 0,4 | 3-13-5 … 4-0-0 | c. 1350 3-9-11; 636 / 13 4-1-3; silver 3-9 … 3-14 | weak |
 | **c. 1367–1373 or 1375–1380** | 576–636 / 11–10½ | 0,406–0,368 → 0,37 (J), 0,322 (Gd) | 4-5-10 … 5-0-9 | flat penny 1375 4-10-1, 1379 4-12-5; 1392 5-2-8; silver 3-14 (1372), 4-2 (1375) | 1375–80 good by the yield, at the edge by the hoard; 1367–73 medium |
-| 1411–1422 | 640–684 / 8½–8¼ | 0,365–0,342 → 0,30 (J), 0,322 (Gd) | 6-4-5 … 6-14-7 | 1406 5-5-4; 1422 7-2-0; silver 5-0 (1411), 6-8 (1422) | medium |
+| ~~1411–1422~~ | ~~640–684 / 8½–8¼~~ | ~~0,365–0,342 → 0,30 (J), 0,322 (Gd)~~ | ~~6-4-5 … 6-14-7~~ | ~~1406 5-5-4; 1422 7-2-0; silver 5-0 (1411), 6-8 (1422)~~ | **rejected 2026-12-16** (see the bullet «1411–1422» below); not a norm — 640 is a computed count |
 | **1424–1439, Scherf** | 1392 / 6¼; 1488 / 6 | 0,168; 0,157 → 0,154 (J), 0,156 (Gd) | 9-4-6; 10-5-4 | penny 1424 8-0-0; 1432 8-13-8 | good |
 | **1502–1515** | 864 / 5½; 5¼ | 0,271 → 0,27 | 13-1-5; 13-11-5 | 1492 12-0-0; mark coins 1506–1515 13-0 … 13-4; silver 12-8 … 12-14 | good, debasement not excluded |
 
@@ -571,7 +571,7 @@ last attested norm should hold at S 15,16, less the Lot found; the remedy was ¼
   yield 4-5-10 (11 Lot) is above the average 4-2-4 of 1372. The 9 Lot after 1373 is J's «*wahrscheinlich ebenfalls 9 lötig*» (S. 87); the 9-Lot small penny of 9 Feb 1379 is the flat
   one («*de lutteke penningh schal ok plat wesen*», HR I 2 Nr. 172 S. 187). Nine Lot at 576 (5-5-4) would stand below the penny of 1392
   (5-2-8) and break the order.
-- **1411–1422.** Hohlgeld was banned in 1411, so a norm of these years would be against the recess or a town's own; the remedy of 1422
+- **1411–1422 — rejected (2026-12-16, curator).** Rejected 2026-12-16: J 175 is explained by the 1422 norm with its upper remedy (8¼, S 15,52); the window runs against the ban of Hohlgeld 1410–1411; 640 is attested nowhere; J 175's date is itself doubtful (⚠ J's ref. to S. 123, after 1492). The variant was once read as a norm in the Lybsk-card work (a «½ Hohlpfennig 1411, 640 / 8½» yardstick for the Danish Penning, withdrawn the same day); the argument below is kept as the record. Hohlgeld was banned in 1411, so a norm of these years would be against the recess or a town's own; the remedy of 1422
   («*8 lod fines sulvers, eyn qwintin untovaren, under edder boven*», HR I 7 S. 334) reaches 8¼ (S 15,52). At 6-8-0 for silver 8¾ Lot
   leaves nothing (6-8-3). ⚠ J S. 99 calls the recess not carried out; the Hamburg ordinance [1422/23] excepts from melting «*den holen
   penning, den se nu slan*» (Gr S. 207, page image). 9 Lot would need S 14,22, given only by the book of 1445 (Witten 1410, 10⅔).
