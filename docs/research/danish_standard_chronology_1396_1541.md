@@ -1216,6 +1216,19 @@ nordtydske Wittenpfennige stemmende Værdi*» — his reading, no document named
 - Fineness: nothing decides 13 / 12½ against neighbours. Weighed against the early Sterling standard (14 lot, 296), the
   Hvid at 192 / 12½ holds +3,2 % over ⁴⁄₃ Sterling [C]; for an exact 4 : 3 the Hvid would need ≈ 12,1 lot.
 
+**Galster 1966 (*Næstved mønt*, danskmoent `galster/nestved.htm`, read 2026-12-16).** In the cross-Hvid paragraph: «*Disse
+fire mønter vejer gennemsnitlig 1.10 g. De lybske witten, som var deres forbillede, skulle efter hanserecessen 1398 veje 193 stk.
+på den såkaldte kølnske mark; det er udregnet til 1.21 g, hvoraf 0.98 g fint sølv. De overleverede lybske witten vejer dog noget
+mindre, omtrent som de danske udmøntninger*». The crozier piece is identified as a Hvid by its weight: «*Det vejer 1.15 g og må
+således have gået som en hvid (tysk witten, latin albus) til fire penninge*». Why 1398 and not 1403: Galster dates neither type
+separately (crozier «*muligvis ældste*», cross «*ganske lignende*», the Hvid given up «*ret snart*» for the sterling; the only
+date beside them is the deed of 1 Oct 1402) and never mentions the Witten recess of 6 Feb 1403 — his Witten series is 1398, then
+«*tolvlødige witten fra 1,193 g i 1406 til 1,17 g i 1410 og til 1,124 g i 1411*» in the sterling section; «1403» occurs only for
+the Skåne-market complaints. So his 1398 is the norm current when Danish coinage began, applied to the Hvid as a group — not an
+argument against 1403 for the cross type. «*deres forbillede*» refers grammatically to the four cross pieces, in sense to the
+Hvid generally. Independent support for the Witten as model (beside Hauberg 1899) and for the weight finding above (Lübeck Witten
+as light as the Danish). Curator 2026-12-16: not put on the card (dossier only).
+
 **Rejected: Dittmer's reading for the Hvid.** 12½ lot «*lodiges*» = 12 lot fine (Dittmer) gives 1,218 × 12 / 16 = 0,9135 g,
 numerically = 4 Hohlpfennig (4 × 0,22838). The equality is an artefact: the card computes fine weight as weight × lot / 16 for
 every coin (Hohlpfennig 9 lot included); on one base for both, the 1403 Witten holds +4,2 % over 4 Hohlpfennig whichever base.
