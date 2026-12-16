@@ -1125,6 +1125,10 @@ the intact outer edge (iterative least squares, points falling > 1 % inside the 
 uniform thickness ≈ 1,20 g (1,15 × 1,045), at most ≈ 1,22 g — ≈ 1 % under the 193 norm (1,21169 g); Hauberg's 1,25 would need
 ≈ 8 % missing, which the photo does not show. Computed, assumes a round flan of even thickness; a medieval flan is not exactly
 round, so the circle is an upper bound.
+Figure: [`figures/erik7_hvid_galster3_full_weight_fit.jpg`](figures/erik7_hvid_galster3_full_weight_fit.jpg) — obverse and reverse
+from Märcher 2018 fig. 6.6 (photo as printed there), the traced silhouette (green) and the circle fitted to the intact edge (red).
+Reproducible: `figures/erik7_hvid_galster3_full_weight_fit.py <page image> <out.jpg>` (page image from `kb.py image denar-til-daler-2018
+360 --dpi 300`); per face and threshold 225 / 235 / 242 it prints missing area 4,42–4,63 % and full weight 1,201–1,203 g.
 
 #### 2n.2 The Hvid with cross, Galster 2 (`c-11a2b578`, attribution `galster: '2'`, «1403–1405», curator 2026-11-28)
 
