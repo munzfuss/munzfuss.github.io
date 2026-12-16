@@ -1192,6 +1192,39 @@ Galster 1936, Lindahl n. 8, the 1402 deed, the star / flower variants (Moesgaard
 (Moesgaard fig. 3–4): provenance and weights. (c) Luxdorph s. 45 (the 1411 gift, Lindahl n. 8) — which Luxdorph work.
 (d) Jensen 1992 *Danmarks middelalderlige skattefund* on the Stege hoard's deposition date.
 
+#### 2n.2a The two Hvid standards against the Lübeck Witten — what grounds them (2026-12-16, curator request)
+
+Card standards (curator 2026-12-13): crozier Hvid 193 / 13 lot (Münzsatzung 1398), cross Hvid 192 / 12½ lot (recess 6 Feb
+1403). No assay of either type (Heljeback 2016 s. 7 «*För de två typerna av hvider präglade under period 1 fanns inga mynt
+tillgängliga för en analys*»), no Danish document for count or fineness. Ground: Hauberg 1899 s. 226 (struck «*til en med de
+nordtydske Wittenpfennige stemmende Værdi*» — his reading, no document named), the 1 Hvid = 4 Penning reckoning, the weights.
+
+**Weights against actual Lübeck Witten (Jesse 1928, page text read).**
+- S. 93, the trefoil («Dreipaß») Witten Jesse assigns to 1398 «*aus allgemeinen Erwägungen*» (the recess prescribes no type):
+  «*Lübeck (Behrens 50 1,16; Slg. Roeper 1,15 und 1,26 g [429])*», Hamburg 0,96–1,12, Lüneburg 1,11, Wismar 1,1 / 1,6,
+  Rostock 1,15. The crozier Hvid, 1,15 g as damaged and ≈ 1,20 g reconstructed (§2n.1a), lies inside the Lübeck range and
+  1 % under the 193 norm (1,21169 g). The older norms are heavier — 176 (1379) 1,329 g, 180 (1387) 1,299 g; Witten before
+  1379 average 1,25–1,31 (J S. 79) — so the weight favours 1398 over them [C].
+- S. 94, the 1403 type (town arms both sides): «*Die Durchschnittsgewichte der übrigen Witten sind für Hamburg 0,93 —1,14,
+  im Funde von Peverstorf 1,05 (7 Stück), Lübeck: 1,11 g, Slg. Roeper 1,16 (9 Stück) … Bei diesen Gewichten ist indessen zu
+  berücksichtigen, daß 1406 derselbe Wittentyp im Schrot auf 196 Stück (1,19 g) herabgesetzt wurde*». The cross Hvid: Lindahl
+  «*gn. 1,10 g*»; the eight whole pieces we hold (Stege 4 × mean 1,10 per Galster 1966, Bruun 1,09, SHM 1,12 / 1,13 / 1,16)
+  average 1,11 g [C] — equal to the Lübeck average 1,11, both ≈ 9 % under the 192 norm (1,218 g); the Næstved sterlings are
+  9,4 % under 296 (§2k). Jesse's average mixes 192- and 196-count pieces, so the weights do not separate 1403 from 1406
+  (196 / 12, 1,19 g); our dating 1403–1405 (§2n.2) keeps 1403. 196 is an equal alternative on the weights alone, not shown
+  on the card (it would imply Hvid striking after 1406, which no source states).
+- Fineness: nothing decides 13 / 12½ against neighbours. Weighed against the early Sterling standard (14 lot, 296), the
+  Hvid at 192 / 12½ holds +3,2 % over ⁴⁄₃ Sterling [C]; for an exact 4 : 3 the Hvid would need ≈ 12,1 lot.
+
+**Rejected: Dittmer's reading for the Hvid.** 12½ lot «*lodiges*» = 12 lot fine (Dittmer) gives 1,218 × 12 / 16 = 0,9135 g,
+numerically = 4 Hohlpfennig (4 × 0,22838). The equality is an artefact: the card computes fine weight as weight × lot / 16 for
+every coin (Hohlpfennig 9 lot included); on one base for both, the 1403 Witten holds +4,2 % over 4 Hohlpfennig whichever base.
+Dittmer stays on the Lübeck side (1403 row) only.
+
+**Wording point.** The card first attributed «mean of the four Stege pieces 1,10 g» to Lindahl; Lindahl prints «*gn. 1,10 g*»
+and separately «*Stege (1898) 4 ex.*», without saying the mean is theirs (Galster 1966 says so). Card now «середня вага (1,10 г)»
+with Lindahl.
+
 #### 2n.3 The Skærv (half penning), Galster 6 (`c-b55315e2`, attribution `galster: '6'`, «1397–1405», curator 2026-11-28)
 
 **(1) The coin.** Uniface bracteate, the crown hollow penny's design on a smaller flan. Known in two pieces until the
