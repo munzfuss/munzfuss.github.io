@@ -1300,6 +1300,29 @@ Lindahl's trade ban of summer 1422.
 **(6) Open.** (a) The original wording of Rep. nr. 6205. (b) Galster 1972 s. 18–19, 48 — the ground for «ca. 1405-20».
 (c) A die study of Lund (Märcher s. 380: «*findes endnu ikke*»).
 
+**Silver per piece of the assayed sterlings (2026-12-16; ANALYSIS, computed from Heljeback appendix Nr 2–22, weight × Ag).**
+Asked after the Penning (`erik7_penning_g5_weight_fineness.md`) turned out to follow a fine weight rather than a Lot + count.
+The Sterling does not:
+
+| | Penning, whole | Sterling, all (21) | Næstved (8) | Lund (13) |
+|---|---|---|---|---|
+| r (weight, Ag) | −0,67 | −0,26 | +0,31 | −0,38 |
+| CV silver / CV if independent | 0,23 / 0,35 | 0,18 / 0,21 | 0,14 / 0,12 | 0,20 / 0,23 |
+| CV weight | 0,25 | 0,16 | 0,10 | 0,19 |
+
+Weight scatters ±16 % about one value (SHM 572 Galster 4: CV 14,7 %), the al-marco pattern of a fixed count; count and Lot are
+attested (1406, 1410, 1439 / Galster). So Lot + count stays the description. Against the norms (fine g):
+- 14 Lot / 296 = 0,691 — no Næstved piece reaches it; max 0,570 (Nr 4, 0,72 × .7921) = 83 %. The early standard rests on Lindahl's .857
+  and Heljeback's «*på 14 lod*».
+- 10 Lot / 296 = 0,494 — Næstved mean 0,483, median 0,486 (−2 %).
+- 9¾ = 0,481 and 9 = 0,444 — Lund mean 0,431, median 0,396 (= 9 Lot at Lund's mean weight 0,70: 0,394). The silver does not separate 9¾
+  from 9 within Lund.
+- The high-Ag Lund pieces are light: Nr 5, 8, 13, 14 (.67–.75 at 0,49–0,59 g) hold 0,34–0,40 g, no more than the 9-Lot pieces Nr 20–22
+  (0,35–0,46). Exceptions Nr 2 (.810, 0,74 g → 0,600) and Nr 16 (.653, 0,89 g → 0,582). Read as one more point against «improvement at
+  the opening of Lund» and for surface readings (hypothesis; whether the light pieces are damaged is not checked on the photographs —
+  would settle: appendix photographs of Nr 5, 8, 13, 14).
+Draft comments A / B / C added (curator «так» 2026-12-16; plan 10.6c).
+
 #### 2n.6 The crown hollow penny, Galster 5 — one type, two metals: billon 1403–1420 (`c-e1a1f8b6`), copper 1420–1424 (`c-f23676de`) (curator 2026-12-13)
 
 **(1) The coin.** Uniface bracteate, crown in a ring of rays; no legend, so the mint (Næstved, Lund) cannot be read off the coin
