@@ -1643,6 +1643,61 @@ says copper began in 1422 (Galster), period II names no copper after 1425.
 **(9) Open.** (a) The 1422/23 instrument on the coin. (b) A die study — would show whether there were two issues. (c) Moesgaard's tables
 1–4 are missing from our copy of the web reproduction (print: NNUM 2005 s. 79–86).
 
+#### 2n.8 Hypothesis: a two-tier coinage in period I — two-sided coins at the Lübeck norm, bracteates at half (curator hypothesis, analysed 2026-12-16)
+
+**The hypothesis (curator).** Of the first issues, the Hvid met the Lübeck standard, while the small change — Skærv and Penning — was
+debased by half. The crown's profit: a link the public accepts as full-value (the Hvid) is needed; the underweight coin is tied to it by
+tariff and so passes above its silver. Open question: the Sterling's place — full at first and debased later, or underweight from the start.
+
+**(1) Silver levels at the start against the Lübeck norms of 1398** (Witten 0,9845 g fine, Hohlpfennig 0,22838 g, Scherf 0,1015 g) [C]:
+
+| Coin | Account | Silver | Of the Lübeck counterpart |
+|---|---|---|---|
+| Hvid, crozier (G3) | 4 Penning | standard 0,9845 g; weight ≈ 1,20 g reconstructed (§2n.1a, −1 %) | ≈ 100 % of the Witten — by weight only, fineness not assayed |
+| Sterling, early | 3 Penning | standard 0,69129 g (14 lot / 296); actual ≈ 0,60 g (0,70 g × .857) | 101 % / 88 % of 3 Hohlpfennige; 79 % of the Dreiling 1392 (0,762 g) |
+| Penning (G5) | 1 | ≈ 0,105–0,114 g (§2n.6 (9), (10)) | 46–50 % of the Hohlpfennig |
+| Skærv (G6) | ½ | ≈ 0,054 g (§2n.3) | 47 % of ½ Hohlpfennig, 53 % of the Scherf |
+
+The line runs between the two-sided coins (near the full Lübeck norm) and the bracteates (half) — not between large and small denominations.
+
+**(2) For.**
+- The account is Lübeck's: Galster 1966 «*Skillingen deltes i to søslinge eller tre hvide eller fire sterlinge eller 12 penninge*»; the Hvid as
+  Witten «*må således have gået som en hvid (tysk witten, latin albus) til fire penninge*». So the Danish penny of account = the Lübeck Pfennig,
+  while the bracteate holds half its silver — the difference is the possible profit.
+- The towns' complaint, Dec 1403 (Galster 1966): «*det pagyment, som bliver slået i Danmark, som dronningen lader for fuldt udgive og ikke for
+  fuldt vil modtage*» — the mechanism «underweight passes as full» in contemporary words (via Galster; the recess itself not read here).
+- Galster's own reading (interpretation, not a document): «*Slog hun fuld god mønt, var der fare for, at den i gik i lommerne på de fremmede
+  kræmmere. Slog hun den i underkanten af det tilladelige, tjente hun på den, eller den blev i landet*».
+- No bracteate at the Lübeck level is known: the best whole penny 0,31 g × .377 = 0,117 g; fragments scaled ≈ 0,11–0,14 g (§2n.6 (9)). The
+  half level looks original, not a later debasement — the Skærv, dated to ≤ c. 1405, agrees.
+- The Hvid's quick end (Galster «*Man har øjensynlig ret snart opgivet udmøntningen af hviden til fordel for sterlingen*»; very few pieces): a
+  full Hvid tariffed at 4 half-value pennies held the silver of ≈ 8 — Gresham would withdraw it (hypothesis).
+
+**(3) Against / qualifying.**
+- The Hvid's full value rests on weight (and on Hauberg 1899 / Galster naming the Witten as model); no assay (Heljeback s. 7).
+- The recognised full-value link may have been the Lübeck coin itself, already current — Galster «*Man regnede nu med sølv efter vægt i løde
+  mark eller med fremmed sølvmønt: … lybske witten og penninge*». The Hvid then is its Danish counterpart, not a necessary anchor.
+- If the penny began only c. 1405 (§2n.3 (6)), it hardly overlapped the Hvid; its anchor was the Sterling or the Lübeck coin. The Skærv did
+  overlap the Hvid.
+- No tariff is recorded: Galster «*Vi kender desværre ikke nogen møntordning, udstedt af dronning Margrethe*». The «tariff» is the account
+  relation only.
+- The Lübeck Scherf was itself slightly below its share (0,1015 against ½ Pf 0,114 = 89 %): small change below value was common practice;
+  Denmark went to 50 %.
+
+**(4) The Sterling — near-full at first, then brought down step by step to the bracteate level** [C, hypothesis]:
+- *Start:* highest assay .857 (Lindahl 1955), Heljeback s. 8 «*på en mycket hög nivå*»; our early standard = 101 % of 3 Hohlpfennige and
+  fits the Hvid 4 : 3 (+3,2 %, §2n.2a); actual mean weight 0,70 g → ≈ 88 %; against the Dreiling, its direct model by Galster, ≈ 79 % —
+  hence his «*de nye danske trepenninge var deres tilforladelige præg til trods langt fra fuldvægtige*».
+- *1406:* towns' assay 10 lot (0,494 g at 296), rated 2 Lübeck Pf (≈ 67–72 % of 3 Pf). 2 Lübeck Pf = 4 Danish pennies of the half level.
+- *After 1416:* Galster «*Sterlingen blev forringet i sølvindhold til kun 9 lod (562,5 tusinddele) og endda forhøjet i værdi til at skulle gå
+  for fire penninge*»: ≈ 0,70 × .5625 = 0,39 g = 4 pennies (≈ 0,42–0,46 g) — the sterling reaches the bracteate level and takes the Hvid's old
+  tariff of 4 Pf.
+- *1422:* copper.
+- Against a full start: the complaints already in autumn 1403, the first Skåne season of the sterling — so perhaps never fully full, c. 80–90 %.
+
+**(5) Would test it:** an assay of a Hvid; dated early sterlings with assays (Bösarp, SHM); Lindahl 1960 — whether bracteates circulated beside
+the Hvid (requests P-5); the Lübeck recess of Dec 1403 itself (HR) for the wording of the complaint.
+
 ## §3. What the series shows [C, «можна вважати»]
 
 1. **Three kinds of tie, in sequence.** (a) 1424: a common formula — Danish coin = Lübeck coin by treaty (the only
