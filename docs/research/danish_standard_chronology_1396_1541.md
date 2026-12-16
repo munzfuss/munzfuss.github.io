@@ -1360,58 +1360,10 @@ weight ranges and averages of both works are given for the type, not by metal; t
 **(8) Open.** (a) The alloy of the crown pennies in Roskilde 1838, Korsør 1856, Antvorskov 1887 — would show whether the copper one ran on
 after 1424. (b) Skaare, NNÅ 1981 s. 141–143. (c) Fridh 2012 (275 Swedish single finds). (d) Galster 1972 s. 48.
 
-**(9) Weight × fineness of the billon pieces, measured on Heljeback's photographs (2026-12-16, curator request; ANALYSIS).**
-Heljeback's appendix gives weight and Ag % per piece but no diameter; each photograph carries a mm ruler (red ticks, 55–62 px/mm at a
-600-dpi render of appendix s. 4), from which diameter and the projected area were measured (area: background-distance mask with holes
-filled; ±10 %, a cupped bracteate photographed from above, Nr 23 and 26 partly bent). «Lot» below = standard Lot at S 14,5–15,8
-(N = f × 256 / S). Silver = weight × Ag.
-
-| Nr | State | Weight | Ag | Lot (S) | Diameter | Area | mg / mm² | Ag mg / mm² | Silver | Silver scaled to 153 mm² |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 28 | whole | 0,31 | 37,67 | 6½ (14,84) | 13,3–13,4 | 153 | 2,02 | 0,76 | 0,117 | — |
-| 30 | whole | 0,23 | 33,98 | 6 (14,50) / 5½ (15,82) | 13,5–14,3 | 148 | 1,55 | 0,53 | 0,078 | — |
-| 31 | whole | 0,21 ⚠ | 32,55 | 5½ (15,17) | 13,1–13,9 | 143 | 1,47 | 0,48 | 0,068 | — |
-| 33 | whole | 0,41 | 23,78 | 4 (15,22) | 14,3–14,5 | 167 | 2,45 | 0,58 | 0,098 | — |
-| 34 | whole | 0,36 | 18,21 | 3 (15,53) | 14,2–15,0 | 184 | 1,96 | 0,36 | 0,066 | — |
-| 23 | f | 0,15 | 67,60 | 11 | — | 138 | 1,09 | 0,74 | 0,101 | ≈ 0,113 |
-| 24 | f | 0,21 | 60,67 | 10 | — | 142 | 1,48 | 0,90 | 0,127 | ≈ 0,138 |
-| 25 | ks | 0,18 | 59,48 | 10 | — | 141 | 1,27 | 0,76 | 0,107 | ≈ 0,116 |
-| 26 | f | 0,12 | 48,42 | 8 | — | 131 | 0,92 | 0,44 | 0,058 | ≈ 0,067 |
-| 27 | f | 0,18 | 40,44 | 7 | — | 121 | 1,48 | 0,60 | 0,073 | ≈ 0,092 |
-| 29 | f | 0,09 | 35,68 | 6 | — | 79 | 1,15 | 0,41 | 0,032 | ≈ 0,063 |
-| 32 | f | 0,25 | 29,96 | 5 | — | 118 | 2,12 | 0,64 | 0,075 | ≈ 0,098 |
-
-(Lot column for the fragments = Heljeback's own; 153 mm² = median area of the five whole pieces.) ⚠ Nr 31 = SHM 3490157 at 0,30 g
-(see the ⚠ above); at 0,30 g it would stand at 2,1 mg / mm², with Nr 28.
-
-Figures: [`figures/erik7_penning_g5_heljeback_whole.jpg`](figures/erik7_penning_g5_heljeback_whole.jpg) (Nr 28, 30, 31, 33, 34) and
-[`figures/erik7_penning_g5_heljeback_fragments.jpg`](figures/erik7_penning_g5_heljeback_fragments.jpg) (Nr 23–27, 29, 32), both at
-30 px = 1 mm, scaled from each photograph's ruler (KMK photographs in Heljeback 2016:1, appendix s. 4; labels in Ukrainian).
-
-Findings (computed; n = 5 whole, 7 broken — indications, not proof):
-- **Wear explains little.** Hollow pennies barely rub; losses visible are edge breaks and corrosion (Nr 31, 33). The weight differences
-  come from flan thickness: Nr 30 / 31 are not smaller but ≈ ⅓ lighter per mm² than 28 / 33 / 34. The low-fineness whole pieces are the
-  largest and heaviest (33, 34).
-- **Fineness and weight offset each other in part.** Whole pieces: CV weight 0,25, Ag 0,24, silver 0,23 (independent product ≈ 0,35);
-  r(weight, Ag) = −0,67. Broken pieces with high Ag (23–25: 10–11 Lot) keep 90–93 % of a whole piece's area but weigh 1,1–1,5 mg / mm²;
-  scaled to a whole piece they hold ≈ 0,06–0,14 g silver, the band of the whole pieces (0,066–0,117). No higher-value 11-Lot issue is
-  visible. Hypothesis: the issue aimed at a fine weight per piece, not at a fixed Lot and count.
-- **Surface enrichment (hypothesis).** Heljeback s. 19 (Källkritik): «*Eftersom mätningen görs på myntens yta kan resultaten påverkas
-  av olika typer av föroreningar som patina, ärg, korrosion, urlakning*»; the coins are «*heller inte rengjorda i modern tid*». The thin,
-  brittle, light high-Ag fragments are the state in which copper leaches from the surface. In the same series: Eriksson 2017 on Hans'
-  6-Lot Hvide «*kan ha påverkats av anrikning av silver*»; Lindblad 2017: Haljak counts 60 % of the measured Ag for that reason.
-  Would settle: an assay of a cleaned section of Nr 23–25.
-- **Against the yardsticks** (§2k «Sterling — 4 Penning»; only yardsticks of the minting years c. 1405–1420 count; the new Hohlpfennig of
-  1424 is later and is only a later rating): ½ Lübeck Pfennig 1398–1411 0,105–0,114 g fine (Hohlpfennig 576 / 9; Witten 1406 196 / 12,
-  1411 208 / 12, Witten = 4 Pf) = ¼ Sterling at 9 Lot 0,111 g; ⅓ Sterling at 9 Lot 0,148 g (real silver 0,144 at S 15,5). Nr 28 (0,117)
-  and the scaled 23 / 25 sit at ½ Lübeck Pfennig; the scaled Nr 24 (≈ 0,138) is +20 % over it and 4 % under ⅓ Sterling; no whole piece
-  reaches ⅓ Sterling. Lowest: whole 31 / 34 0,066–0,068, scaled 26 / 29 0,063–0,067 (corrosion loss possible, so a lower bound) — no
-  contemporary yardstick; the recess of 8 Oct 1424 rates the crown pennies at ½ new Hohlpfennig = 0,07613 g, close to it.
-- **Weights without fineness (SHM, 134 whole G 5):** median 0,24 g, mean 0,255. Nr 33 / 34 (0,41 / 0,36) are in the heaviest ≈ 11 %;
-  a count read off them (576) does not represent the type.
-- **Other paired weight + fineness:** none held. Hauberg 1886 s. 167 gives a fineness only («*3 Lod 10 Gren*»); Lindahl 1955 s. 79
-  weight range and fineness range separately; Galster 1972 s. 48 (26,3 % and 0,03 %, via Heljeback s. 8) and Lindahl 1961 s. 94
-  (half pennies) not held — requests P-6.
+**(9) Weight × fineness of the assayed billon pieces (2026-12-16)** → moved to its own dossier
+[`erik7_penning_g5_weight_fineness.md`](erik7_penning_g5_weight_fineness.md): diameter and area measured on Heljeback's photographs,
+silver per piece scaled for the fragments, contemporary yardsticks, surface enrichment, SHM weights, two figures. In short: no Lot + count
+standard; silver per piece ≈ 0,06–0,14 g, upper point ≈ ½ Lübeck Pfennig 1398–1411, lower ≈ 0,07 g (hypothesis: a fine-weight target).
 
 #### 2n.7 The copper sterling, Galster 7 / 10 / 14 / 15 (`c-01a90515`, 1420–1424, 1426–1430/35) (curator 2026-12-13)
 
