@@ -459,7 +459,9 @@ vorhanden*», from Grautoff 3 S. 196.
 *The sign.* Grautoff reads plain V correctly in the same document: Rostock «*upp de mark scrodet V mark*», Prussia «*IIII mark V s.*», Livonia
 «*III mark V s.*» (S. 193–194, page images). Koppmann, *Kämmereirechnungen der Stadt Hamburg* I (1869) Einl., n. (corpus extract, l. 582),
 quoting Laurent 1841 S. 82 n. 6: «*Herr Dr. Lappenberg hat mich belehrt, dass ein Querstrich durch ein Glied der Römischen Zahlen in den
-mittelalterlichen Handschriften den Bruch ½ bedeute*» — the struck numeral for ½ is attested for Hamburg manuscripts, and pre-1842 readers
+mittelalterlichen Handschriften den Bruch ½ bedeute*» — read in Laurent himself (corpus `laurent-1841`, S. 82 n. 6, page image 2026-12-16), who goes on: «*Leider liess sich Dies im
+Druck nicht darstellen: zur Aushülfe sind … die perpendikularen Endstriche der Römischen Ziffern vorkommenden Falls etwas tiefer
+gesetzt*» (his edition of the Hamburg Handlungsbuch 1367 ff., the same archive) — the struck numeral for ½ is attested for Hamburg manuscripts, and pre-1842 readers
 missed it. A struck v can be taken for x. So the emendation V̶ = 4½ (SH s. 119 n. 7; Hb s. 163 n. 2; Kilder note «*tegnet V̶ = 4½*») has a
 palaeographic ground; a plain «v» misread as «x» has less. ⚠ But SH's own wording «*den sidste Tverstreg paa Femtallet tør da enten være
 forsvunden af Dokumentet eller den er bleven overseet*» assumes the stroke; nobody describes the sign. No facsimile known.
