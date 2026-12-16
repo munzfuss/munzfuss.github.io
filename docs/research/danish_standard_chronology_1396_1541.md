@@ -1565,6 +1565,32 @@ Nakskov hoard c. 1403) is. Doubled, its silver is 2 × (0,145 × .334 / .413) = 
 bracteates, so one way of setting the norm for both is plausible (curator) — hypothesis; the Skærv has no weight–fineness pairs, so it supports the
 level, not the «weight offset fineness» line. On the card in the Penning early-standard comment (variant A, Skærv comment kept).
 
+**(11) The lower level ≈ 0,07 g against the 1424 rating «*twe vor enen*» — why past coins sit near half of a later penny (2026-12-16, curator question).**
+The two poorest whole billon pieces (Heljeback 2016:1 appendix Nr 34, 0,36 g × 18,21 % = 0,0656 g; Nr 31, 0,21 g × 32,55 % = 0,0684 g) hold
+10–14 % less silver than ½ of the new hollow penny of the Danish–Hanseatic recess of 8 Oct 1424 (696 from 7¼ lot: 0,15225 g fine, half
+0,07613 g) [C]. Not an equality: the exact half existed only in the withdrawn «3 lot / 576» model (3/576 = 1/192 lot, 7¼/696 = 1/96 lot).
+Four readings weighed (curator):
+- *Chance.* Not needed as an explanation. Whole-piece silver runs 0,066–0,117 g (Nr 34 … Nr 28), so almost any round rating of the old stock
+  falls inside the range; a 10–14 % gap is no coincidence to explain.
+- *The rating was built from the sterling, not from the penny* — the reading kept. HR I 7 S. 499 § 3: the coins «*de to ver penninghen
+  vorkundighet sint*» go at «*der holen penninghe twe, de nocht slaghen scholen werden*»; § 4: the crown pennies «*dar de krone uppe steit
+  … twe vor enen*». ½ : 2 = 1 : 4, the Danish tariff 1 Sterling = 4 Penning. The sterling's rating, 0,3045 g, is −31 % to the 9-lot norm
+  (0,44441 g) and below the Lund pieces (0,34–0,46 g): round fractions of the new coin, with a discount. § 4 covers the whole stock «*de nu
+  in Dennemarken synt*» — one type, Galster 5, from ≈ 0,12 g silver down to copper — so it cannot measure the poorest pieces in particular.
+  A later act rating an existing coin in the new unit is the usual direction (as the towns' ratings of 1406, 1410, 1418 in Lübeck Pf).
+- *The pennies were struck after the 1424 Lübeck penny, at half of it* (curator's variant 2). Against: § 4 rates coins already in Denmark,
+  § 3 calls the new pennies still to be struck, so the rated coins are older than the norm; the recess sets a common Sechsling and Hohlpfennig
+  and no half-penny; Denmark struck full-value coin 1424–1425 and copper again after (Moesgaard). **Open:** the dating of the poorest billon
+  pieces before c. 1420 rests on Heljeback's sequence argument (the penny's fineness falls with the sterling's), not on a closed hoard. A hoard
+  with poor billon crown pennies and a terminus before (or clearly after) Oct 1424 would settle it.
+- *Lübeck set its penny at twice the Danish one.* No support: 7¼/696 = 1/1536 mark fine = 8 Mark lübisch per mark of fine silver, a round
+  Lübeck value, and the penny continues the Lübeck series 0,22838 g (1398) → 0,17095 g (1422) → 0,15225 g (1424).
+- *Error.* None found: the arithmetic and the two pieces were checked against the appendix.
+
+> ⚠ **Heljeback tab. 6 vs appendix.** Tab. 6 prints the 7-lot group as «2 … 0,31 … 40,44–37,67» — one weight for two pieces. The appendix
+> gives Nr 27, 40,44 %, as a fragment of 0,18 g («f») and Nr 28, 37,67 %, as the whole piece of 0,31 g. The highest-fineness whole penny is
+> therefore Nr 28 (0,31 g × .3767 = 0,117 g), not a 0,31-g piece at 40,44 % (0,125 g).
+
 #### 2n.7 The copper sterling, Galster 7 / 10 / 14 / 15 (`c-01a90515`, 1420–1424, 1426–1430/35) (curator 2026-12-13)
 
 **(1) The coin.** Crowned E / cross; Lund, Næstved, Odense, Randers; no date on the coin. One class for the four mints (§2m).
