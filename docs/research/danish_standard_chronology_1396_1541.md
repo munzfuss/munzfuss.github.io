@@ -1539,6 +1539,12 @@ after 1424. (b) Skaare, NNÅ 1981 s. 141–143. (c) Fridh 2012 (275 Swedish sing
 silver per piece scaled for the fragments, contemporary yardsticks, surface enrichment, SHM weights, two figures. In short: no Lot + count
 standard; silver per piece ≈ 0,06–0,14 g, upper point ≈ ½ Lübeck Pfennig 1398–1411, lower ≈ 0,07 g (hypothesis: a fine-weight target).
 
+**(10) The Skærv as a dated check on the upper level (2026-12-16).** The Penning's assays are not dated piece by piece; the Skærv (1397–1405,
+Nakskov hoard c. 1403) is. Doubled, its silver is 2 × (0,145 × .334 / .413) = 0,097–0,120 g [C], mean 0,108 — inside the early level ≈ 0,105–0,114 g
+(Galster 1966 «*Penningen kunne atter deles i to skærv*»). Mean weights: Penning 0,29 g (Lindahl 1955, copper included) = 2 × Skærv 0,145 g. Both are
+bracteates, so one way of setting the norm for both is plausible (curator) — hypothesis; the Skærv has no weight–fineness pairs, so it supports the
+level, not the «weight offset fineness» line. On the card in the Penning early-standard comment (variant A, Skærv comment kept).
+
 #### 2n.7 The copper sterling, Galster 7 / 10 / 14 / 15 (`c-01a90515`, 1420–1424, 1426–1430/35) (curator 2026-12-13)
 
 **(1) The coin.** Crowned E / cross; Lund, Næstved, Odense, Randers; no date on the coin. One class for the four mints (§2m).
