@@ -482,7 +482,7 @@ If Rostock's V were also struck (216 pieces), its figures would follow the 296 p
 no cut at the top), SHM G 4 median 0,72, Lindahl «*gn. 0,70 g*». The Stralsund Witten in Bösarp (Stefke 1995 n. 73, 48 pieces, 0,988 g) are
 +1,4 % to their 1406 count — no 9 % loss on coin of similar alloy. Only the Flensborg bulk weight (0,78 g) fits 296, and it is the weaker
 witness: part of the find lost («*sikkert bortkommet en Del*»), lumps dissolved and cleaned, the moment of weighing not stated, fragments
-counted as whole, mostly Lund — whose single pieces weigh 0,64–0,68 g. Hauberg 1886 s. 162 «*V. 0,75—1 Gr.*» and 1899 s. 213 «*normale Vægt
+counted as whole, mostly Lund — whose single pieces weigh 0,66–0,68 g. Hauberg 1886 s. 162 «*V. 0,75—1 Gr.*» and 1899 s. 213 «*normale Vægt
 … indtil 1 Gram*» lean heavy, without counts.
 ⚠ **SHM accession 10252 (Bösarp) also holds ≈ 695 Hvide of Christian I and Hans** (checked 2026-12-16: 539 Erik sterlings, 21 pennies,
 3 Hvide; 301 + 184 + 94 + 23 Hans Hvide, 93 Christian I) — a later find under the same number; the sterlings are taken as the c. 1410 hoard.
@@ -680,7 +680,7 @@ Standards that follow: Næstved **296 / 10 lot** (1406; 0,79005 g, 0,49378 g fin
 
 *An earlier, finer Sterling of Næstved (curator 2026-12-13: a fineness above the norm is not chance, so a norm must have set it).* 10 lot explains neither Lindahl's 857 ‰ (s. 78) nor
 Heljeback's Næstved pieces at 792 and 810 ‰. 13 lot (812,5 ‰) is below 857 ‰ and cannot be the top norm; **14 lot** gives 857 ‰ at 15,67-lot silver, and Heljeback s. 8 has the coinage begin «*på en mycket hög nivå
-på 14 lod*», then lowered in steps (his own analyses reach 13). With 296 pieces: 0,79005 g, **0,69129 g fine = +0,9 % to three Lübeck hollow pennies** of 1398–1406 (0,68513 g), i.e. a Sterling struck at par for 3 Pf; by 1406
+på 14 lod*», then lowered in steps (his own analyses reach 13). With 296 pieces: 0,79005 g, **0,6913 g fine = +0,9 % to three Lübeck hollow pennies** of 1398–1406 (0,68513 g), i.e. a Sterling struck at par for 3 Pf; by 1406
 (0,49378 g) it was worth 2. Weak points: one assay, method not stated; no count before 1406; XRF on the surface may overstate silver. 13 lot would be the next step (0,64192 g).
 
 *Lund above 9 lot (curator 2026-12-13, same principle).* Heljeback's 13 Lund pieces run 520–810 ‰. Top norm **13 lot, 296** (0,79005 g, 0,64192 g fine): 810 ‰ at 15,95-lot silver; others stand at 11–12 lot
@@ -703,7 +703,7 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 |---|---|---|---|---|
 | top assay, 676 ‰ | 11 lot, c. 768 (4 ℳ) | 0,3045 / 0,20934 g | 11 lot at 15,73-lot silver (Heljeback's own class: 11 lod); Lindahl's mean 0,29 g is −4,8 % to 768; 22 % of 133 whole SHM pieces reach 0,3045 g and their upper quartile (0,295 g) is −3,1 %, as 25 % and 0,0 % for the Næstved Sterling at 296; −8 % to the fine content of the Lübeck penny | the piece is a fragment; both weight series mix all alloys; +27 % against ⅓ of a 10-lot Sterling, −9 % against ⅓ of the 14-lot one (0,23043 g) |
 | middle | 8 lot, 768 | 0,3045 / 0,15225 g | 484 ‰ is 8 lot at 15,49-lot silver; the fine content equals the new hollow penny of 1424 (8/768 = 7¼/696 = 1/96) and is +2,8 % to ⅓ of the 9-lot Lund Sterling (0,14814 g) | one assay; the count is carried over from the top step |
-| bottom assay, 182 ‰ | 3 lot, 576 | 0,406 / 0,07613 g | 3 lot at 15,53-lot silver; the two poorest pieces are whole, 0,41 and 0,36 g (Nr 33, 34), mean −5,2 % to 576; Hauberg s. 167 «*3 Lod 10 Gren*» (222 ‰) | Nr 33 itself is nearer 4 lot (15,22-lot silver) |
+| bottom assay, 182 ‰ | 3 lot, 576 | 0,406 / 0,07613 g | 3 lot at 15,54-lot silver; the two poorest pieces are whole, 0,41 and 0,36 g (Nr 33, 34), mean −5,2 % to 576; Hauberg s. 167 «*3 Lod 10 Gren*» (222 ‰) | Nr 33 itself is nearer 4 lot (15,22-lot silver) |
 
 > **Counts revised (curator 2026-12-15).** Heljeback made no weight analysis («*någon viktanalys inte har gjorts*», s. 14), and the
 > 11-, 10- and 8-lot pieces are fragments (tab. 6, «f»), so the top and middle counts carry no weight of their own. The draft now gives
@@ -725,8 +725,8 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > change struck lighter), so none is proposed without a weight.
 > **Sterling steps revised and heavy SHM sterlings measured (curator 2026-12-15).** Accepted «pure» silver S 14,5–15,8 lot: Lund
 > top step 13 lot needs S 15,95 (.810) — moved to **13¼ lot** (S 15,65, as the early Næstved 14-lot step at S 15,67; fine 0,65426 g);
-> further Lund assays .748 / .700 / .689 read as ≈ 11½–12½ lot (12 lot for .748 would need S 15,96). Lund .520 fits 9 lot at S 14,79 or
-> 8½ at 15,66. Næstved 14 lot kept: .857 also fits 14½ / 15 lot (S 15,13 / 14,63), but these give +4,5 / +8 % over three Lübeck pennies.
+> further Lund assays .748 / .700 / .689 read as ≈ 11½–12½ lot (12 lot for .748 would need S 15,96). Lund .520 fits 9 lot at S 14,80 or
+> 8½ at 15,67. Næstved 14 lot kept: .857 also fits 14½ / 15 lot (S 15,13 / 14,63), but these give +4,5 / +8 % over three Lübeck pennies.
 > **Diameters.** SHM gives no diameter in any of 576 Galster-4 records; 574 have photos with a 1-mm ruler. Measured from 25 photos
 > (per-photo ruler calibration, 137,8–161 px/mm; coin extent by threshold; ±0,2 mm, computed, not a museum value): Sterling G 4,
 > 0,30–1,06 g — **15,1–16,4 mm** (20 pieces, incl. eight of 0,96–1,06 g from Bösarp); Hvid G 2 (Bösarp 1,12 / 1,13 / 1,16 g) — **19,0–19,4 mm**;
@@ -741,13 +741,13 @@ not the struck weight (the Sterling's median is −8,9 % to 296). 10 lot / 888, 
 > Hvid-size «Sterling» records, two Sterling G 4 (1,06 / 0,75 g), same scale (SHM photos, A. Wallin, CC BY 4.0). Galster 1966 (danskmoent
 > galster/nestved.htm): the sterling «*Den er lidt mindre, men ellers af ganske samme præg og omskrifter som den sidst nævnte hvid*».
 > Both records marked (*) on the seed (curator 2026-12-15, `991e42e`).
-> **Heavy sterlings closed (2026-12-15) — al-marco scatter, one population.** 572 whole SHM Sterling G 4 (without the two Hvid-size
+> **Heavy sterlings closed (2026-12-15) — al-marco scatter, one population.** 571 whole SHM Sterling G 4 (without the two Hvid-size
 > records): mean 0,716 g, sd 0,105 (CV 14,7 %), median 0,72, 5–95 % 0,55–0,88, max 1,06 (+3,3 sd). Tail against a normal fit:
 > ≥ 0,85 g 57 / 57,4 expected, ≥ 0,90 g 24 / 22,6, ≥ 0,95 g 8 / 7,3 — no second, heavier group. Heljeback tab. 5: the 13-lot pieces
 > weigh 0,70–0,74 g, a 0,98-g piece has 11 lot — the fine early issue was not also heavier. Consequence: for a large al-marco sample
 > the heaviest piece is the tail, not the norm; the «heaviest whole specimen» yardstick holds for small samples only (Hvid n = 5,
 > bottom Penning n = 2); here the mean is the measure: 0,716 g is −9,4 % to 296 (~~single losses from Bösarp churchyard, worn /
-> corroded~~ — corrected 2026-12-15: Bösarp 1896 is a hoard, «*der große … schonische Fund von Bösarp*», Stefke 1995), the Flensborg hoard (c. 8100 pieces) 0,78 g −1,3 %. Lund G 9: 25 whole pieces, CV 24,7 %, max 0,90 g (+1,7 sd).
+> corroded~~ — corrected 2026-12-15: Bösarp 1896 is a hoard, «*der große … schonische Fund von Bösarp*», Stefke 1995), the Flensborg hoard (c. 8100 pieces) 0,78 g −1,3 %. Lund G 9: 24 whole pieces (25 records, one a 0,174-g fragment), CV 24,7 %, max 0,90 g (+1,7 sd).
 > **Lund: start date and starting fineness (2026-12-15, open — curator to choose).** All held finenesses: Næstved — Hauberg .6059,
 > Galster (danskmoent epomg4 «*Finhed: 0,606-0,857*»), Lindahl .629 / .857, Heljeback XRF Nr 3–15 .659–.810 (8); Lund — Galster
 > (epomg9 «*0,50-0,560*»), Heljeback XRF Nr 2–22 .520–.810 (13), Lindahl .532, Hauberg .545. The draft had omitted Galster's two ranges.
@@ -1488,10 +1488,12 @@ attested (1406, 1410, 1439 / Galster). So Lot + count stays the description. Aga
   «−2 %» against the nominal; corrected.) Note: the pieces reach it with higher fineness (mean .712 ≈ 11,8 standard Lot) and lower weight.
 - 9¾ = 0,481 and 9 = 0,444 nominal (0,466 / 0,430 real at S 15,5) — Lund mean 0,431, median 0,396 (= 9 Lot at Lund's mean weight 0,70: 0,394). The silver does not separate 9¾
   from 9 within Lund.
-- The high-Ag Lund pieces are light: Nr 5, 8, 13, 14 (.67–.75 at 0,49–0,59 g) hold 0,34–0,40 g, no more than the 9-Lot pieces Nr 20–22
-  (0,35–0,46). Exceptions Nr 2 (.810, 0,74 g → 0,600) and Nr 16 (.653, 0,89 g → 0,582). Read as one more point against «improvement at
-  the opening of Lund» and for surface readings (hypothesis; whether the light pieces are damaged is not checked on the photographs —
-  would settle: appendix photographs of Nr 5, 8, 13, 14).
+- The high-Ag Lund pieces are lighter, but not poorer in silver. All seven at .653–.810 (Nr 2, 5, 8, 9, 13, 14, 16): mean .706,
+  0,63 g, 0,44 g silver (0,34–0,60); the 9-Lot pieces Nr 20–22: .527, 0,74 g, 0,39 g (0,35–0,46) → fineness +34 %, weight −15 %,
+  silver +15 %. ⚠ Corrected 2026-12-17: first written «Nr 5, 8, 13, 14 (.67–.75 at 0,49–0,59 g) hold 0,34–0,40 g, no more than the
+  9-Lot pieces», with Nr 2 and 16 as exceptions — the .67–.75 band has a fifth piece, Nr 9 (.689, 0,69 g → 0,475 g), missed; with the
+  full group «no more silver» does not hold, so it is no point against «improvement at the opening of Lund». Open: whether the light
+  pieces are damaged is not checked on the photographs (would settle: appendix photographs of Nr 5, 8, 13, 14).
 Draft comments A / B / C added (curator «так» 2026-12-16; plan 10.6c).
 
 #### 2n.6 The crown hollow penny, Galster 5 — one type, two metals: billon 1403–1420 (`c-e1a1f8b6`), copper 1420–1424 (`c-f23676de`) (curator 2026-12-13)
@@ -1680,7 +1682,7 @@ tariff and so passes above its silver. Open question: the Sterling's place — f
 | Coin | Account | Silver | Of the Lübeck counterpart |
 |---|---|---|---|
 | Hvid, crozier (G3) | 4 Penning | standard 0,9845 g; weight ≈ 1,20 g reconstructed (§2n.1a, −1 %) | ≈ 100 % of the Witten — by weight only, fineness not assayed |
-| Sterling, early | 3 Penning | standard 0,69129 g (14 lot / 296); actual ≈ 0,60 g (0,70 g × .857) | 101 % / 88 % of 3 Hohlpfennige; 79 % of the Dreiling 1392 (0,762 g) |
+| Sterling, early | 3 Penning | standard 0,6913 g (14 lot / 296); actual ≈ 0,60 g (0,70 g × .857) | 101 % / 88 % of 3 Hohlpfennige; 79 % of the Dreiling 1392 (0,762 g) |
 | Penning (G5) | 1 | ≈ 0,105–0,114 g (§2n.6 (9), (10)) | 46–50 % of the Hohlpfennig |
 | Skærv (G6) | ½ | ≈ 0,054 g (§2n.3) | 47 % of ½ Hohlpfennig, 53 % of the Scherf |
 
