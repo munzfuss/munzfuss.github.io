@@ -1509,9 +1509,18 @@ Draft comments A / B / C added (curator «так» 2026-12-16; plan 10.6c).
 - Our data: `lindahl-1955-sterling-fl32` + `hauberg-1886-sterling-uden-myntsted` are in the Lund final (`c-3f22c79f`, merge decision
   2026-12-08, on danskmoent epomg9 «blomsten i omskriften sandsynliggør Lund som møntsted»). Checked 2026-12-17 (curator, on the images):
   danskmoent's FL 32 photograph (`jpg/epomg9fl32.jpg`, H. P. Holgersen's collection) shows a flower at the start of the legend — the
-  rose variant (= Hauberg 1899 nr 15, Lund); the coin the curator saw in the PDF of the work carries a star (= Lindahl's ★, Hauberg 1886
-  s. 163, Næstved by Hauberg s. 166). So two coins stand under one label: danskmoent's flower remark is true of its photograph, not of
-  the star variant our two seeds describe. Curator 2026-12-17 (before this check): the seeds stay in the Lund row for now. → `instruments/FUSS_REVIEW_FINDINGS.md` A1.
+  rose variant (= Hauberg 1899 nr 15, Lund). So two coins stand under one label: danskmoent's flower remark is true of its photograph,
+  not of the star variant our two seeds describe (Lindahl's ★, Hauberg 1886 s. 163, Næstved by Hauberg s. 166).
+  ⚠ Corrected the same day: first written «the coin the curator saw in the PDF carries a star (= Lindahl's ★)». No image of the
+  both-sides star variant has been found: Lindahl prints FL 32 as a legend line only (s. 79); his only both-sides figure (s. 78,
+  Fig. 8–10, the 4th image, ERICVS on the cross side) has a FLOWER; his star image there is the ordinary Næstved reverse
+  (MONETA NESTWEDE). The star photograph the curator remembered is Heljeback 2016 appendix Nr 13 (below).
+- Heljeback 2016 appendix, table: Nr 13 «Lund · Sterling · 9 · Stjärna · 0,59 · 11 lod · Ag 67,11» — the only Lund (Galster 9)
+  sterling with a star in the sources read; photographs 013a / 013b (appendix pdf p. 3, 337 px). On the reverse the mark at the top
+  is star-like; the letters before it read, as far as the photograph allows, «…DE». Hypothesis (image too small to prove): the
+  legend is …NESTWEDE, i.e. a Næstved sterling filed under Lund — Lund legends in Hauberg 1886 s. 162 / 1899 s. 207 / Lindahl s. 78
+  end in -SIS / -SI / -S / -N, never «-DE». Would settle: a larger photograph of the piece (Heljeback / the find's museum).
+  In our data: a specimen of `metallanalyser-2016-1-g9-lund-sterling` (Lund row `c-3f22c79f`), ref «…Nr 13 … Stjärna». Curator 2026-12-17 (before this check): the seeds stay in the Lund row for now. → `instruments/FUSS_REVIEW_FINDINGS.md` A1.
 
 #### 2n.6 The crown hollow penny, Galster 5 — one type, two metals: billon 1403–1420 (`c-e1a1f8b6`), copper 1420–1424 (`c-f23676de`) (curator 2026-12-13)
 
