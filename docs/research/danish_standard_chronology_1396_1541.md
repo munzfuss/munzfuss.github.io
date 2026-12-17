@@ -1517,8 +1517,10 @@ Draft comments A / B / C added (curator «так» 2026-12-16; plan 10.6c).
   (MONETA NESTWEDE). The star photograph the curator remembered is Heljeback 2016 appendix Nr 13 (below).
 - Heljeback 2016 appendix, table: Nr 13 «Lund · Sterling · 9 · Stjärna · 0,59 · 11 lod · Ag 67,11» — the only Lund (Galster 9)
   sterling with a star in the sources read; photographs 013a / 013b (appendix pdf p. 3, 337 px). On the reverse the mark at the top
-  is star-like; the letters before it read, as far as the photograph allows, «…DE». Hypothesis (image too small to prove): the
-  legend is …NESTWEDE, i.e. a Næstved sterling filed under Lund — Lund legends in Hauberg 1886 s. 162 / 1899 s. 207 / Lindahl s. 78
+  is a STAR (curator 2026-12-17, on the photograph: pointed ends, not the round petals of the rose, partly worn, crossed by a line;
+  confirmed on a 3× contrast-enhanced crop of 013b: pointed rays, a vertical line through the mark). Before it «…DE», after it «M…»
+  (MONETA). Hypothesis (the town word is not legible as a whole): the legend is MONETA … NESTWEDE, i.e. a Næstved sterling filed
+  under Lund — Lund legends in Hauberg 1886 s. 162 / 1899 s. 207 / Lindahl s. 78
   end in -SIS / -SI / -S / -N, never «-DE». Would settle: a larger photograph of the piece (Heljeback / the find's museum).
   In our data: a specimen of `metallanalyser-2016-1-g9-lund-sterling` (Lund row `c-3f22c79f`), ref «…Nr 13 … Stjärna». Curator 2026-12-17 (before this check): the seeds stay in the Lund row for now. → `instruments/FUSS_REVIEW_FINDINGS.md` A1.
 
