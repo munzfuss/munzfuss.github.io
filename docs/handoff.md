@@ -16,6 +16,11 @@
 > `docs/TODO.md` (with full context).
 
 
+## 2026-12-17 — Lybsk Møntfod card live in track layout; periods 0 / I source-checked (local, unpushed)
+
+- **Shipped:** two-track Grundwerte card (`6508000`), card + periods 0 / I carried from the draft (`fad0580`), source re-check corrections (`3848c99`), Ribe Witten tooltip + Jesse no. 692 «nach 1396» (`b16397e`). Carry scratch (`tracks_uk.json` + `tr_*.json` + `assemble.py`) lives in the session scratchpad only — the YAML is now the source of truth; edit `fuesse.yml` / `denmark.yml` directly.
+- **Open (curator):** the 1410 Witten row (200 / 12 Lot) never reached the card; 7 carried pool keys are cited nowhere (list in `docs/research/luebischer_muenzfuss_plan.md` log 2026-12-17); the Skærv year tooltip (`attributions/danish_realm.yml`) paraphrases Moesgaard without «sandsynligvis»; earlier list still pending — Heljeback self-contradictions (⚠ in dossier), KMM 418676 head form, Moesgaard page → requests register, Koppmann «dictis» image, Stefke / Kilder 711 co-cites.
+
 ## 2026-12-14 — requests to institutions in one register (local, unpushed)
 
 - **`docs/requests/README.md`**: 40 items at archives and museums and 19 paper works, gathered from the dossiers; letters drafted for AHL Lübeck
