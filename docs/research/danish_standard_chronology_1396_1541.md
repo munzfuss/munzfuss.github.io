@@ -1507,9 +1507,11 @@ Draft comments A / B / C added (curator «так» 2026-12-16; plan 10.6c).
   WITH the rose, under Lund (page image read). Not in our data.
 - No Lund sterling with a star in Hauberg 1886 s. 162–163, Hauberg 1899 s. 207 / 214–215, Lindahl s. 78–79.
 - Our data: `lindahl-1955-sterling-fl32` + `hauberg-1886-sterling-uden-myntsted` are in the Lund final (`c-3f22c79f`, merge decision
-  2026-12-08, on danskmoent epomg9 «blomsten i omskriften sandsynliggør Lund som møntsted»). Hypothesis (not checked): danskmoent's FL 32
-  photograph shows the rose variant (Hauberg 1899 nr 15), not the star one — would settle: the epomg9 image against Lindahl's ★.
-  Curator 2026-12-17: the seeds stay in the Lund row for now. → `instruments/FUSS_REVIEW_FINDINGS.md` A1.
+  2026-12-08, on danskmoent epomg9 «blomsten i omskriften sandsynliggør Lund som møntsted»). Checked 2026-12-17 (curator, on the images):
+  danskmoent's FL 32 photograph (`jpg/epomg9fl32.jpg`, H. P. Holgersen's collection) shows a flower at the start of the legend — the
+  rose variant (= Hauberg 1899 nr 15, Lund); the coin the curator saw in the PDF of the work carries a star (= Lindahl's ★, Hauberg 1886
+  s. 163, Næstved by Hauberg s. 166). So two coins stand under one label: danskmoent's flower remark is true of its photograph, not of
+  the star variant our two seeds describe. Curator 2026-12-17 (before this check): the seeds stay in the Lund row for now. → `instruments/FUSS_REVIEW_FINDINGS.md` A1.
 
 #### 2n.6 The crown hollow penny, Galster 5 — one type, two metals: billon 1403–1420 (`c-e1a1f8b6`), copper 1420–1424 (`c-f23676de`) (curator 2026-12-13)
 
