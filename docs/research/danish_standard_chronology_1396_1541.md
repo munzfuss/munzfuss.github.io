@@ -1519,8 +1519,12 @@ Draft comments A / B / C added (curator «так» 2026-12-16; plan 10.6c).
   sterling with a star in the sources read; photographs 013a / 013b (appendix pdf p. 3, 337 px). On the reverse the mark at the top
   is a STAR (curator 2026-12-17, on the photograph: pointed ends, not the round petals of the rose, partly worn, crossed by a line;
   confirmed on a 3× contrast-enhanced crop of 013b: pointed rays, a vertical line through the mark). Before it «…DE», after it «M…»
-  (MONETA). Hypothesis (the town word is not legible as a whole): the legend is MONETA … NESTWEDE, i.e. a Næstved sterling filed
-  under Lund — Lund legends in Hauberg 1886 s. 162 / 1899 s. 207 / Lindahl s. 78
+  (MONETA). ⚠ Retracted the same day: I first read the letters before the star as «…DE» and proposed MONETA … NESTWEDE (a Næstved
+  piece filed under Lund). The curator compared the photograph with the other reverses of the appendix: the two letters before the
+  star are «NS», as on Nr 8 and Nr 9 (Lund, rose, …LVNDENS), against «ED» on Nr 3 (Næstved, star, …NESTWED). So Nr 13 is a Lund
+  sterling (LVNDENS) with a STAR, as Heljeback files it — an exception to Hauberg 1886 s. 166 («Stjernen … udmyntet i Næstved; …
+  Lund … Rose, Kløverblad eller Kors»). Consequence: a star alone does not place a sterling at Næstved; the both-sides star variant
+  (FL 32 / Hauberg 1886 «Uden Angivelse») is not shown to be Næstved by its mark — Lund legends in Hauberg 1886 s. 162 / 1899 s. 207 / Lindahl s. 78
   end in -SIS / -SI / -S / -N, never «-DE». Would settle: a larger photograph of the piece (Heljeback / the find's museum).
   In our data: a specimen of `metallanalyser-2016-1-g9-lund-sterling` (Lund row `c-3f22c79f`), ref «…Nr 13 … Stjärna». Curator 2026-12-17 (before this check): the seeds stay in the Lund row for now. → `instruments/FUSS_REVIEW_FINDINGS.md` A1.
 
