@@ -166,6 +166,8 @@ Basis: `danish_standard_chronology_1396_1541.md` §2k (events, Lübeck norms, re
 
 ## Log
 
+- 2026-12-17 — Period I: coin Notes for the eight rows written (`751451c`, archive links `2af46a4`). Draft: the Lund Sterling hypothetical 9-lot standard re-grounded on Galster («after 1416», key `galster-naestved-sterling-9-lod-4-penninge`); the 1439 Rigsråd quote (`kilder-3-711-1439-9-lot`) left period I, it belongs to period II (curator). FL 32 / Hauberg «Uden Angivelse» star variant stays in the Lund row (curator).
+
 - 2026-12-11 — final check of period 0 (draft, coins, tooltips). Curator-approved draft changes for 9.6: Flensborg pennies «не пізніше 1358/59 р.» (the Wittenborg entry is undated, «[1358-59]» per Dipl. Dan.; it gives a terminus ante quem, not a start); Dreiling «з 1380-х рр.», not «від ~1365»; period 0 and its first blocks start «~1350»; Ribe sentence on the unstarred Lüneburg Witten cited to Ernst (new key); «marca puri argenti» translated; Märcher Flensborg cite moved to the clause it backs; «за Jensen» / «можна вважати» hedges. Open for the curator's Note pass: Notes of Jesse 339 / 340 say the cross form matches Lübeck coins «before and after» 1379, Lindahl n. 3 assigns «før» to 339/340 and «efter» to the following type (371).
 
 - 2026-12-11 — Flensborg lordship 1340–1375 re-checked: nothing new for 1354–1360; Galster's 1373 and Jensen's 1375 not in conflict (king 1373–1375, counts from 1375); Waitz 1851 does not confirm the king's hold 1373–1375 (⚠ in both dossiers); the dating ~1365–1379/81 is not narrowed.
