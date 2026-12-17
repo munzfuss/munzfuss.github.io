@@ -1496,6 +1496,21 @@ attested (1406, 1410, 1439 / Galster). So Lot + count stays the description. Aga
   pieces are damaged is not checked on the photographs (would settle: appendix photographs of Nr 5, 8, 13, 14).
 Draft comments A / B / C added (curator «так» 2026-12-16; plan 10.6c).
 
+**The king's-name-both-sides sterling — which mint (2026-12-17, read from the page images; FINDING, no data change).**
+- Hauberg 1886 s. 163, «Uden Angivelse af Myntsted»: «Adv. ∗ ERICVS : REX : D : S : N — Rev. ∗ ERICVS : REX : D : S : N», Svendborg 10
+  (page image: the initial mark is the same ∗ as in his Næstved list on s. 162).
+- Hauberg 1886 s. 166: «Svendborg Fund … indeholdt flere ukjendte Variationer, deriblandt den med Kongens Navn paa Advers og Revers.
+  Stjernen i Omskriften viser, at denne er udmyntet i Næstved; Udmyntningerne fra Lund have en Rose, et Kløverblad eller et Kors i
+  Omskriften.» Hauberg thus places this variant at Næstved explicitly.
+- Lindahl 1955 s. 79, FL 32 (Jesse 695): the same both-sides legend with ★, printed after the Næstved list without a mint heading.
+- Hauberg 1899 s. 207 (Lund list), nr 15: «❀ ERICVS : REX : D : S : N — ❀ ERICVS : REX : D : S : N», 11 pieces — a both-sides variant
+  WITH the rose, under Lund (page image read). Not in our data.
+- No Lund sterling with a star in Hauberg 1886 s. 162–163, Hauberg 1899 s. 207 / 214–215, Lindahl s. 78–79.
+- Our data: `lindahl-1955-sterling-fl32` + `hauberg-1886-sterling-uden-myntsted` are in the Lund final (`c-3f22c79f`, merge decision
+  2026-12-08, on danskmoent epomg9 «blomsten i omskriften sandsynliggør Lund som møntsted»). Hypothesis (not checked): danskmoent's FL 32
+  photograph shows the rose variant (Hauberg 1899 nr 15), not the star one — would settle: the epomg9 image against Lindahl's ★.
+  Curator 2026-12-17: the seeds stay in the Lund row for now. → `instruments/FUSS_REVIEW_FINDINGS.md` A1.
+
 #### 2n.6 The crown hollow penny, Galster 5 — one type, two metals: billon 1403–1420 (`c-e1a1f8b6`), copper 1420–1424 (`c-f23676de`) (curator 2026-12-13)
 
 **(1) The coin.** Uniface bracteate, crown in a ring of rays; no legend, so the mint (Næstved, Lund) cannot be read off the coin
