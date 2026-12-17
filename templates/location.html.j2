@@ -1145,6 +1145,39 @@
     </div>
   </div>
   {% endif %}
+  {% if gw.tracks %}
+  {#- Two-track card (Lybsk Møntfod, curator 2026-12-17): Lübeck norms left,
+      Danish coinage right, period by period. Notes longer than 4½ lines open
+      shortened (app.js «trk» block); a details section keeps its open state. -#}
+  {% macro trk_row(r) -%}
+      <div class="gw-row{% if r.kind == 'decree' %} gw-decree{% endif %}"{% if r.act %} data-act="{{ r.act }}"{% endif %}>
+        <div class="gw-k">{{ r.key|t(lang) }}</div>
+        <div class="gw-v">{{ r.value|t(lang)|gw_kv|nb_units|safe }}</div>
+      </div>
+  {%- endmacro %}
+  {% macro trk_parts(parts, align=false) -%}
+    {%- for p in parts -%}
+      {%- if p.head %}<div class="trk-head">{{ p.head|t(lang)|safe }}</div>
+      {%- elif p.rows %}<div class="gw-rows{% if align %} trk-cell{% endif %}">{% for r in p.rows %}{{ trk_row(r) }}{% endfor %}</div>
+      {%- elif p.text %}<div class="trk-p0-text">{{ p.text|t(lang)|safe }}</div>
+      {%- elif p.box %}<div class="gw-fr trk-box">{% if p.box_label %}<span class="gw-fr-label">{{ p.box_label|t(lang) }}</span>{% endif %}{{ p.box|t(lang)|safe }}</div>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endmacro %}
+  {% macro trk_blocks(blocks) -%}
+    {%- for b in blocks -%}
+      {%- if b.common is not none %}<div class="trk-common{% if b.period %} trk-p0{% endif %}">{{ trk_parts(b.common) }}</div>
+      {%- elif b.left %}<div>{{ trk_parts(b.left.parts, b.left.align) }}</div><div>{{ trk_parts(b.right.parts, b.right.align) }}</div>
+      {%- elif b.details %}<details class="trk-common p0-det" data-state-key="{{ b.details.state_key }}"><summary class="p0-bar"><span class="p0-sum">{{ b.details.summary|t(lang)|safe }}</span><span class="p0-pill"><i class="p0-ic"></i><span class="p0-show">{{ ui_get('fuss.show_details') }}</span><span class="p0-hide">{{ ui_get('phase.hide_details') }}</span></span></summary><div class="trk trk-sub">{{ trk_blocks(b.details.blocks) }}</div></details>
+      {%- elif b.divider %}<div class="trk-end"></div>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endmacro %}
+  <div class="gw-body trk" data-more="{{ ui_get('trk.note_more') }}" data-less="{{ ui_get('trk.note_less') }}">
+    <div class="trk-loc">{{ gw.tracks.labels[0]|t(lang) }}</div><div class="trk-loc">{{ gw.tracks.labels[1]|t(lang) }}</div>
+    {{ trk_blocks(gw.tracks.blocks) }}
+  </div>
+  {% else %}
   <div class="gw-body">
     {% if gw.rows %}
     <div class="gw-rows">
@@ -1183,6 +1216,7 @@
     </div>
     {% endif %}
   </div>
+  {% endif %}
   {% if gw.below %}
   <div class="gw-below">
     {% if gw.below_label %}<span class="gw-fr-label">{{ gw.below_label|t(lang) }}</span>{% endif %}

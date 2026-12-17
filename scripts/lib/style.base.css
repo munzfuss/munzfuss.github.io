@@ -1844,6 +1844,52 @@ h2[style] {
   margin-bottom: 6px;
 }
 
+/* Two-track card (grundwerte.tracks; Lybsk Møntfod, curator 2026-12-17):
+   Lübeck left, Denmark right, period blocks across both columns, collapsible
+   details sections, long notes opened shortened by app.js. */
+.trk { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; row-gap: 14px !important; }
+.trk-loc { font: 600 12px var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--text-primary); border-bottom: 1px solid var(--border-soft); padding-bottom: 3px; }
+.trk-common { grid-column: 1 / -1; }
+.trk-head { font: 600 13px var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 2px 0 8px; }
+.trk-p0 { border-bottom: 1px solid var(--border-soft); padding-bottom: 12px; }
+.trk-p0-text p { margin: 0 0 .6em; }
+.trk-p0-text p:last-child { margin-bottom: 0; }
+.trk-end { grid-column: 1 / -1; border-top: 1px dashed var(--accent); height: 0; }
+.trk-box { margin: 0 0 10px; }
+.trk-common > .trk-box { margin: 0; border-left: 0; border-radius: 4px; }
+.trk2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+.trk-sub { display: grid; column-gap: 28px; margin-top: 16px; }
+.trk-cell { height: 100%; display: flex; flex-direction: column; }
+.trk-cell > .gw-row { flex: 1 1 auto; }
+.trk .gw-decree .gw-k { color: var(--accent); }
+.trk .gw-decree .gw-phase:not(.kv) > .gw-phase-label { color: var(--text-muted); }
+.trk .gw-yr { color: var(--accent); }
+.trk .gw-phase.kv + .gw-phase:has(> .gw-note:only-child) { margin-top: 2px; }
+.p0-det > summary { list-style: none; }
+.p0-det > summary::-webkit-details-marker { display: none; }
+.p0-bar { display: flex; align-items: stretch; border: var(--hairline) solid var(--border); border-radius: 6px; overflow: hidden; cursor: pointer; user-select: none; margin-top: -4px; }
+.p0-bar:hover { border-color: var(--accent); }
+.p0-sum { flex: 1; padding: 8px 14px; font: 500 12px var(--font-sans); color: var(--text-muted); letter-spacing: .04em; }
+.p0-sum b { color: var(--text-primary); font-weight: 600; }
+.p0-pill { display: flex; align-items: center; gap: 8px; padding: 0 18px; background: linear-gradient(180deg, var(--accent-glow), var(--accent)); color: var(--bg-page); font: 600 11px var(--font-sans); letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; }
+.p0-bar:hover .p0-pill { filter: brightness(1.08); }
+.p0-ic:before { content: "+"; font: 700 15px var(--font-mono); font-style: normal; }
+.p0-det[open] .p0-ic:before { content: "−"; }
+.p0-hide { display: none; }
+.p0-det[open] .p0-show { display: none; }
+.p0-det[open] .p0-hide { display: inline; }
+.trk .gw-note.nclamp { overflow: hidden; }
+.trk .nmore { display: block; width: 100%; text-align: center; background: none; border: 0; padding: 2px 0 0; margin: 0; cursor: pointer; font: 500 10px var(--font-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent, #d4a574); }
+.trk .nmore:hover { text-decoration: underline; }
+.trk .nmore + .gw-phase { margin-top: 8px; }
+@media (max-width: 720px) {
+  .trk { column-gap: 10px !important; }
+  .trk2 { gap: 0 10px; }
+  .p0-bar { flex-wrap: wrap; }
+  .p0-sum { flex: 1 1 100%; }
+  .p0-pill { flex: 1 1 100%; justify-content: center; padding: 10px 16px; }
+}
+
 /* --- Metal-indicator badge inside .gw-head ------------------------------- */
 /* Rendered by the template as `<span class="bx {{ fuss.metal }}">…</span>`.
    Default style = silver. `.bx.gold` is a modifier for gold-fuss badges

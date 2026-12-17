@@ -1264,3 +1264,83 @@
     document.addEventListener("DOMContentLoaded", function () { observe(document); });
   else observe(document);
 })();
+
+// Two-track card (grundwerte.tracks): a details section keeps its open state.
+(function(){
+  var P='mz-trk:';
+  document.querySelectorAll('details.p0-det[data-state-key]').forEach(function(d){
+    var k=P+d.getAttribute('data-state-key'), v=null;
+    try{v=localStorage.getItem(k);}catch(e){}
+    if(v==='1') d.open=true; else if(v==='0') d.open=false;
+    d.addEventListener('toggle',function(){try{localStorage.setItem(k,d.open?'1':'0');}catch(e){}});
+  });
+})();
+// Two-track card: a note group taller than 4½ lines opens at two lines with a
+// «show in full» button; a pair cell whose expanded notes fit the row stays open
+// (curator 2026-12-16).
+(function(){
+  var box=document.querySelector('.gw-body.trk'); if(!box) return;
+  var MORE=box.getAttribute('data-more')||'▾', LESS=box.getAttribute('data-less')||'▴';
+  function isNW(e){return !!(e&&e.classList&&e.classList.contains('gw-phase')&&!e.classList.contains('kv')&&e.firstElementChild&&e.firstElementChild.classList.contains('gw-note'));}
+  // button goes OUTSIDE the note's box (wrapper or kv row): inside it would change the note's own margins (:last-child / :only-child rules)
+  function place(b,n){
+    var w=n.parentElement, a=(isNW(w)||w.classList.contains('kv'))?w:n;
+    a.after(b); b.style.marginLeft='0'; b.style.width='';
+    var r=b.getBoundingClientRect(), nr=n.getBoundingClientRect();
+    b.style.marginLeft=(nr.left-r.left)+'px'; b.style.width=nr.width+'px';
+  }
+  function plain(n){n.classList.remove('nclamp');n.style.maxHeight='';n.style.webkitMaskImage=n.style.maskImage='';}
+  var groups=[], seen=new Set();
+  document.querySelectorAll('.trk .gw-note').forEach(function(n){
+    if(seen.has(n)) return;
+    var g=[n]; seen.add(n);
+    var w=n.parentElement;
+    if(isNW(w)){ var s=w.nextElementSibling; while(isNW(s)){ g.push(s.firstElementChild); seen.add(s.firstElementChild); s=s.nextElementSibling; } }
+    groups.push({notes:g, open:false, btn:null});
+  });
+  function fit(G){
+    var g=G.notes, first=g[0];
+    if(!first.offsetParent&&!G.open&&!G.btn) return;
+    g.forEach(function(n){ plain(n); if(n!==first&&isNW(n.parentElement)) n.parentElement.style.display=''; });
+    if(!first.offsetParent) return;
+    if(G.free){ if(G.btn){ G.btn.remove(); G.btn=null; } G.open=false; return; }
+    var L=parseFloat(getComputedStyle(first).lineHeight)||16.5, tot=0;
+    g.forEach(function(n){ tot+=n.scrollHeight; });
+    if(tot<=4.5*L){ if(G.btn){ G.btn.remove(); G.btn=null; } G.open=false; return; }
+    if(!G.btn){
+      G.btn=document.createElement('button'); G.btn.type='button'; G.btn.className='nmore';
+      G.btn.addEventListener('click',function(){ G.open=!G.open; fit(G); });
+    }
+    if(G.open){ place(G.btn,g[g.length-1]); G.btn.textContent=LESS; return; }
+    first.classList.add('nclamp'); first.style.maxHeight=(2*L)+'px';
+    first.style.webkitMaskImage=first.style.maskImage='linear-gradient(#000 '+L+'px,transparent '+(2*L)+'px)';
+    g.forEach(function(n){ if(n!==first&&isNW(n.parentElement)) n.parentElement.style.display='none'; });
+    place(G.btn,first); G.btn.textContent=MORE;
+  }
+  // a block that, fully expanded, is no taller than its row with collapsed notes is never collapsed (curator 2026-12-16)
+  function nat(c){ var a=c.style.alignSelf; c.style.alignSelf='start'; var h=c.getBoundingClientRect().height; c.style.alignSelf=a; return h; }
+  function pairs(){
+    document.querySelectorAll('.trk-sub').forEach(function(t){
+      var kids=[].slice.call(t.children);
+      for(var i=0;i+1<kids.length;i+=2){
+        var pair=[kids[i],kids[i+1]];
+        if(!pair[0].offsetParent||Math.abs(pair[0].getBoundingClientRect().top-pair[1].getBoundingClientRect().top)>2) continue;
+        var gs=pair.map(function(c){ return groups.filter(function(G){ return c.contains(G.notes[0]); }); });
+        if(!gs[0].length&&!gs[1].length) continue;
+        var hc=[],he=[];
+        pair.forEach(function(c,j){
+          var save=gs[j].map(function(G){ return G.open; });
+          gs[j].forEach(function(G){ G.open=false; fit(G); }); hc[j]=nat(c);
+          gs[j].forEach(function(G){ G.free=true; fit(G); }); he[j]=nat(c);
+          gs[j].forEach(function(G,k){ G.free=false; G.open=save[k]; fit(G); });
+        });
+        var H=Math.max(hc[0],hc[1]);
+        pair.forEach(function(c,j){ if(he[j]<=H+1) gs[j].forEach(function(G){ G.free=true; fit(G); }); });
+      }
+    });
+  }
+  function all(){ groups.forEach(function(G){ G.free=false; }); groups.forEach(fit); pairs(); }
+  all();
+  document.addEventListener('toggle',function(){ all(); },true);
+  var t; window.addEventListener('resize',function(){ clearTimeout(t); t=setTimeout(all,150); });
+})();

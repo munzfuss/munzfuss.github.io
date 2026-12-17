@@ -485,6 +485,94 @@ class GrundwerteRowPatch(_StrictBase):
     value: I18nTextOptional | None = None
 
 
+class GwTrackPart(_StrictBase):
+    """One piece of a track cell — exactly one of `head`, `rows`, `text`, `box`.
+
+    `head` is a track heading (span or section title), `rows` card rows as in
+    `Grundwerte.rows`, `text` prose paragraphs (safe HTML), `box` a framed
+    block like the right column of the plain card (`box_label` on top)."""
+    head: I18nText | None = None
+    rows: list[GrundwerteRow] | None = None
+    text: I18nText | None = None
+    box_label: I18nTextOptional | None = None
+    box: I18nText | None = None
+
+    @model_validator(mode="after")
+    def _one(self) -> "GwTrackPart":
+        n = sum(x is not None for x in (self.head, self.rows, self.text, self.box))
+        if n != 1:
+            raise ValueError("grundwerte.tracks part: exactly one of head / rows / text / box")
+        if self.box_label is not None and self.box is None:
+            raise ValueError("grundwerte.tracks part: box_label without box")
+        return self
+
+
+class GwTrackCell(_StrictBase):
+    """One column of a paired track block. `align: true` stretches the cell's
+    single row to the height of its partner (rows paired by denomination)."""
+    parts: list[GwTrackPart] = Field(default_factory=list)
+    align: bool = False
+
+
+class GwTrackDetails(_StrictBase):
+    """A collapsible section of the track card: a bar with `summary` (safe
+    HTML) and the «Details» pill; `state_key` keeps its open state per reader."""
+    summary: I18nText
+    state_key: str = Field(pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+    blocks: list["GwTrackBlock"]
+
+
+class GwTrackBlock(_StrictBase):
+    """A block of the two-track card — exactly one of:
+    `common` (full width; `period: true` draws it as a period heading block),
+    `left` + `right` (a pair of cells, Lübeck beside Denmark),
+    `details` (collapsible section of further blocks), `divider`."""
+    common: list[GwTrackPart] | None = None
+    period: bool = False
+    left: GwTrackCell | None = None
+    right: GwTrackCell | None = None
+    details: GwTrackDetails | None = None
+    divider: bool = False
+
+    @model_validator(mode="after")
+    def _one(self) -> "GwTrackBlock":
+        kinds = [self.common is not None, self.left is not None or self.right is not None,
+                 self.details is not None, self.divider]
+        if sum(kinds) != 1:
+            raise ValueError("grundwerte.tracks block: exactly one of common / left+right / details / divider")
+        if (self.left is None) != (self.right is None):
+            raise ValueError("grundwerte.tracks block: left and right go together")
+        if self.period and self.common is None:
+            raise ValueError("grundwerte.tracks block: period only on a common block")
+        return self
+
+    def iter_rows(self):
+        for p in self.common or []:
+            yield from p.rows or []
+        for c in (self.left, self.right):
+            for p in (c.parts if c else []):
+                yield from p.rows or []
+        if self.details:
+            for b in self.details.blocks:
+                yield from b.iter_rows()
+
+
+class GwTracks(_StrictBase):
+    """Two-track layout of the card (Lybsk Møntfod on the Denmark page,
+    curator 2026-12-17): the Lübeck norms on the left, the Danish coinage on
+    the right, period by period. When set, it replaces the plain body (`rows`
+    and the right-column blocks); `below` still follows it."""
+    labels: list[I18nText] = Field(min_length=2, max_length=2)
+    blocks: list[GwTrackBlock]
+
+    def iter_rows(self):
+        for b in self.blocks:
+            yield from b.iter_rows()
+
+
+GwTrackDetails.model_rebuild()
+
+
 class Grundwerte(_StrictBase):
     """Base-value card shown under each Müntzfuß header."""
     heading: I18nText | None = None
@@ -525,6 +613,12 @@ class Grundwerte(_StrictBase):
     # curator 2026-10-15). Safe HTML, cites like the rest of the card.
     below_label: I18nTextOptional | None = None
     below: I18nText | None = None
+    # Two-track layout; replaces the plain body when set (see GwTracks).
+    tracks: GwTracks | None = None
+
+    def all_rows(self) -> list[GrundwerteRow]:
+        """Rows of the plain body followed by the rows inside `tracks`."""
+        return list(self.rows) + (list(self.tracks.iter_rows()) if self.tracks else [])
 
     @model_validator(mode="after")
     def _check_acts(self) -> "Grundwerte":
@@ -536,7 +630,7 @@ class Grundwerte(_StrictBase):
         1514 Møntordning») form no cycle, so a hover card that follows the
         chain always reaches figures."""
         acts: dict[str, int] = {}
-        for i, row in enumerate(self.rows):
+        for i, row in enumerate(self.all_rows()):
             if row.act is None:
                 continue
             if row.kind != "decree":
@@ -545,7 +639,7 @@ class Grundwerte(_StrictBase):
                 raise ValueError(f"grundwerte: act slug {row.act!r} used by rows {acts[row.act]} and {i}")
             acts[row.act] = i
         edges: dict[str, set[str]] = {}
-        for i, row in enumerate(self.rows):
+        for i, row in enumerate(self.all_rows()):
             for lang, html in (row.value.model_dump() if hasattr(row.value, "model_dump") else dict(row.value)).items():
                 if not html:
                     continue
